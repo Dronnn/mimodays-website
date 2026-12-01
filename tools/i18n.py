@@ -22,8 +22,8 @@ I18N = ROOT / "i18n"
 SITE = "https://mimodays.mrmaier.com"
 PAGES = ["index.html", "support/index.html", "privacy-policy/index.html", "terms/index.html", "404.html",
          "whats-new/index.html", "compare/index.html"] + [
-         f"compare/{slug}/index.html" for slug in ("1-second-everyday", "bereal", "day-one", "journey", "daylio", "diarium",
-                                                  "apple-journal")]
+         # One page per compared app, as tools/pages.py writes them.
+         p.relative_to(PUBLIC).as_posix() for p in sorted(PUBLIC.glob("compare/*/index.html"))]
 
 # (path, hreflang, native name, right to left), in the app's order.
 LANGS = [

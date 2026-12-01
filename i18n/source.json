@@ -38,6 +38,9 @@
  "See how it works&nbsp;↓": {
   "page": "index.html"
  },
+ "On a computer? Scan it with your iPhone camera.": {
+  "page": "index.html"
+ },
  "A private memory journal. No feed. No pressure.": {
   "page": "index.html"
  },
@@ -323,6 +326,9 @@
  "Download on the App Store": {
   "page": "index.html"
  },
+ "QR code for MimoDays on the App Store": {
+  "page": "index.html"
+ },
  "The Today screen of MimoDays": {
   "page": "index.html"
  },
@@ -345,9 +351,6 @@
   "page": "index.html"
  },
  "The movie editor": {
-  "page": "index.html"
- },
- "QR code for MimoDays on the App Store": {
   "page": "index.html"
  },
  "Support · MimoDays": {
@@ -914,6 +917,75 @@
  "MimoDays and 1 Second Everyday side by side: price, privacy, cameras, movies and more. Checked on 1 December 2026.": {
   "page": "compare/1-second-everyday/index.html"
  },
+ "MimoDays vs Apple Journal · MimoDays": {
+  "page": "compare/apple-journal/index.html"
+ },
+ "MimoDays vs Apple Journal": {
+  "page": "compare/apple-journal/index.html"
+ },
+ "Apple’s Journal app comes with iPhone and suggests what to write about from your day. MimoDays asks at a random moment instead and keeps the scene with both cameras.": {
+  "page": "compare/apple-journal/index.html"
+ },
+ "MimoDays and Apple Journal side by side": {
+  "page": "compare/apple-journal/index.html"
+ },
+ "Apple Journal": {
+  "page": "compare/apple-journal/index.html"
+ },
+ "Free, part of iPhone": {
+  "page": "compare/apple-journal/index.html"
+ },
+ "An Apple Account for iCloud sync": {
+  "page": "compare/apple-journal/index.html"
+ },
+ "iCloud": {
+  "page": "compare/apple-journal/index.html"
+ },
+ "Reminders on a schedule or at times it picks from your routine; not random": {
+  "page": "compare/apple-journal/index.html"
+ },
+ "Text, photos, videos and audio": {
+  "page": "compare/apple-journal/index.html"
+ },
+ "iPhone, iPad and Mac": {
+  "page": "compare/apple-journal/index.html"
+ },
+ "Not checked": {
+  "page": "compare/apple-journal/index.html"
+ },
+ "Where Apple Journal is strong": {
+  "page": "compare/apple-journal/index.html"
+ },
+ "It’s already on your iPhone and free.": {
+  "page": "compare/apple-journal/index.html"
+ },
+ "Its Journaling Suggestions turn your day into ideas to write about.": {
+  "page": "compare/apple-journal/index.html"
+ },
+ "Entries sync through iCloud.": {
+  "page": "compare/apple-journal/index.html"
+ },
+ "A surprise at a random moment, so the moment isn’t planned.": {
+  "page": "compare/apple-journal/index.html"
+ },
+ "Both cameras at once, and movies made from your moments.": {
+  "page": "compare/apple-journal/index.html"
+ },
+ "On this day, a calendar and Collections.": {
+  "page": "compare/apple-journal/index.html"
+ },
+ "From 1.0.7, MimoDays can start a moment from a Journaling Suggestion too.": {
+  "page": "compare/apple-journal/index.html"
+ },
+ "If you mostly write and want it built in, Apple Journal is right there. If you want to catch the moment itself and watch your year as a movie, try MimoDays.": {
+  "page": "compare/apple-journal/index.html"
+ },
+ "Apple Journal is a trademark of its owner. MimoDays isn’t affiliated with it. Something out of date? Write to <a href=\"mailto:mimodays@mrmaier.com\">mimodays@mrmaier.com</a>.": {
+  "page": "compare/apple-journal/index.html"
+ },
+ "MimoDays and Apple Journal side by side: price, privacy, cameras, movies and more. Checked on 1 December 2026.": {
+  "page": "compare/apple-journal/index.html"
+ },
  "MimoDays vs BeReal · MimoDays": {
   "page": "compare/bereal/index.html"
  },
@@ -951,9 +1023,6 @@
   "page": "compare/bereal/index.html"
  },
  "Ads in the free app": {
-  "page": "compare/bereal/index.html"
- },
- "Not checked": {
   "page": "compare/bereal/index.html"
  },
  "Where BeReal is strong": {
@@ -1048,72 +1117,6 @@
  },
  "MimoDays and Day One side by side: price, privacy, cameras, movies and more. Checked on 1 December 2026.": {
   "page": "compare/day-one/index.html"
- },
- "MimoDays vs Journey · MimoDays": {
-  "page": "compare/journey/index.html"
- },
- "MimoDays vs Journey": {
-  "page": "compare/journey/index.html"
- },
- "Journey is a journal and diary that runs on almost any device and syncs through its own cloud or your Google Drive. MimoDays stays on your iPhone and starts with a surprise, both cameras and a movie at the end.": {
-  "page": "compare/journey/index.html"
- },
- "MimoDays and Journey side by side": {
-  "page": "compare/journey/index.html"
- },
- "Journey": {
-  "page": "compare/journey/index.html"
- },
- "Free. Membership is $6.99 a month or $49.99 a year, or $199 for life.": {
-  "page": "compare/journey/index.html"
- },
- "Sign-in for cloud features": {
-  "page": "compare/journey/index.html"
- },
- "Journey Cloud Sync or your Google Drive": {
-  "page": "compare/journey/index.html"
- },
- "A daily reminder; random timing not mentioned": {
-  "page": "compare/journey/index.html"
- },
- "Text, photos, videos and audio": {
-  "page": "compare/journey/index.html"
- },
- "Throwback reminders": {
-  "page": "compare/journey/index.html"
- },
- "No feed. Shared journals and web links.": {
-  "page": "compare/journey/index.html"
- },
- "iPhone, iPad, Mac, Android, Windows and the web": {
-  "page": "compare/journey/index.html"
- },
- "Where Journey is strong": {
-  "page": "compare/journey/index.html"
- },
- "It runs on almost everything, Windows and the web included.": {
-  "page": "compare/journey/index.html"
- },
- "Shared journals and links you can send.": {
-  "page": "compare/journey/index.html"
- },
- "A surprise at a random moment instead of a fixed reminder.": {
-  "page": "compare/journey/index.html"
- },
- "Both cameras at once, and movies made from your moments.": {
-  "page": "compare/journey/index.html"
- },
- "Every feature is free, with no account.": {
-  "page": "compare/journey/index.html"
- },
- "If you need your journal on Windows or the web, Journey covers that. If you live on your iPhone and want small surprises that turn into a movie, try MimoDays.": {
-  "page": "compare/journey/index.html"
- },
- "Journey is a trademark of its owner. MimoDays isn’t affiliated with it. Something out of date? Write to <a href=\"mailto:mimodays@mrmaier.com\">mimodays@mrmaier.com</a>.": {
-  "page": "compare/journey/index.html"
- },
- "MimoDays and Journey side by side: price, privacy, cameras, movies and more. Checked on 1 December 2026.": {
-  "page": "compare/journey/index.html"
  },
  "MimoDays vs Daylio · MimoDays": {
   "page": "compare/daylio/index.html"
@@ -1229,65 +1232,65 @@
  "MimoDays and Diarium side by side: price, privacy, cameras, movies and more. Checked on 1 December 2026.": {
   "page": "compare/diarium/index.html"
  },
- "MimoDays vs Apple Journal · MimoDays": {
-  "page": "compare/apple-journal/index.html"
+ "MimoDays vs Journey · MimoDays": {
+  "page": "compare/journey/index.html"
  },
- "MimoDays vs Apple Journal": {
-  "page": "compare/apple-journal/index.html"
+ "MimoDays vs Journey": {
+  "page": "compare/journey/index.html"
  },
- "Apple’s Journal app comes with iPhone and suggests what to write about from your day. MimoDays asks at a random moment instead and keeps the scene with both cameras.": {
-  "page": "compare/apple-journal/index.html"
+ "Journey is a journal and diary that runs on almost any device and syncs through its own cloud or your Google Drive. MimoDays stays on your iPhone and starts with a surprise, both cameras and a movie at the end.": {
+  "page": "compare/journey/index.html"
  },
- "MimoDays and Apple Journal side by side": {
-  "page": "compare/apple-journal/index.html"
+ "MimoDays and Journey side by side": {
+  "page": "compare/journey/index.html"
  },
- "Apple Journal": {
-  "page": "compare/apple-journal/index.html"
+ "Journey": {
+  "page": "compare/journey/index.html"
  },
- "Free, part of iPhone": {
-  "page": "compare/apple-journal/index.html"
+ "Free. Membership is $6.99 a month or $49.99 a year, or $199 for life.": {
+  "page": "compare/journey/index.html"
  },
- "An Apple Account for iCloud sync": {
-  "page": "compare/apple-journal/index.html"
+ "Sign-in for cloud features": {
+  "page": "compare/journey/index.html"
  },
- "iCloud": {
-  "page": "compare/apple-journal/index.html"
+ "Journey Cloud Sync or your Google Drive": {
+  "page": "compare/journey/index.html"
  },
- "Reminders on a schedule or at times it picks from your routine; not random": {
-  "page": "compare/apple-journal/index.html"
+ "A daily reminder; random timing not mentioned": {
+  "page": "compare/journey/index.html"
  },
- "iPhone, iPad and Mac": {
-  "page": "compare/apple-journal/index.html"
+ "Throwback reminders": {
+  "page": "compare/journey/index.html"
  },
- "Where Apple Journal is strong": {
-  "page": "compare/apple-journal/index.html"
+ "No feed. Shared journals and web links.": {
+  "page": "compare/journey/index.html"
  },
- "It’s already on your iPhone and free.": {
-  "page": "compare/apple-journal/index.html"
+ "iPhone, iPad, Mac, Android, Windows and the web": {
+  "page": "compare/journey/index.html"
  },
- "Its Journaling Suggestions turn your day into ideas to write about.": {
-  "page": "compare/apple-journal/index.html"
+ "Where Journey is strong": {
+  "page": "compare/journey/index.html"
  },
- "Entries sync through iCloud.": {
-  "page": "compare/apple-journal/index.html"
+ "It runs on almost everything, Windows and the web included.": {
+  "page": "compare/journey/index.html"
  },
- "A surprise at a random moment, so the moment isn’t planned.": {
-  "page": "compare/apple-journal/index.html"
+ "Shared journals and links you can send.": {
+  "page": "compare/journey/index.html"
  },
- "On this day, a calendar and Collections.": {
-  "page": "compare/apple-journal/index.html"
+ "A surprise at a random moment instead of a fixed reminder.": {
+  "page": "compare/journey/index.html"
  },
- "From 1.0.7, MimoDays can start a moment from a Journaling Suggestion too.": {
-  "page": "compare/apple-journal/index.html"
+ "Every feature is free, with no account.": {
+  "page": "compare/journey/index.html"
  },
- "If you mostly write and want it built in, Apple Journal is right there. If you want to catch the moment itself and watch your year as a movie, try MimoDays.": {
-  "page": "compare/apple-journal/index.html"
+ "If you need your journal on Windows or the web, Journey covers that. If you live on your iPhone and want small surprises that turn into a movie, try MimoDays.": {
+  "page": "compare/journey/index.html"
  },
- "Apple Journal is a trademark of its owner. MimoDays isn’t affiliated with it. Something out of date? Write to <a href=\"mailto:mimodays@mrmaier.com\">mimodays@mrmaier.com</a>.": {
-  "page": "compare/apple-journal/index.html"
+ "Journey is a trademark of its owner. MimoDays isn’t affiliated with it. Something out of date? Write to <a href=\"mailto:mimodays@mrmaier.com\">mimodays@mrmaier.com</a>.": {
+  "page": "compare/journey/index.html"
  },
- "MimoDays and Apple Journal side by side: price, privacy, cameras, movies and more. Checked on 1 December 2026.": {
-  "page": "compare/apple-journal/index.html"
+ "MimoDays and Journey side by side: price, privacy, cameras, movies and more. Checked on 1 December 2026.": {
+  "page": "compare/journey/index.html"
  },
  "Language": {
   "page": "(added by the build)",

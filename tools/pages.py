@@ -190,7 +190,8 @@ def shell(title, description, path, main, current=None):
     source = (PUBLIC / "support" / "index.html").read_text()
     source = re.sub(r"\n?[ \t]*<!-- i18n:(\w+) -->.*?<!-- /i18n:\1 -->", "", source, flags=re.S)
     url = f"{SITE}{path}"
-    old_title, old_desc = "Support · MimoDays", re.search(r'<meta name="description" content="([^"]*)"', source).group(1)
+    old_title = re.search(r"<title>([^<]*)</title>", source).group(1)
+    old_desc = re.search(r'<meta name="description" content="([^"]*)"', source).group(1)
     source = source.replace(f"<title>{old_title}</title>", f"<title>{title}</title>")
     source = source.replace(f'content="{old_title}"', f'content="{html.escape(title, quote=True)}"')
     source = source.replace(f'content="{old_desc}"', f'content="{html.escape(description, quote=True)}"')
@@ -250,6 +251,8 @@ def whats_new():
 
 def compare_page(app):
     name = app["name"]
+    if not len(ROWS) == len(MIMODAYS) == len(app["cells"]):
+        raise SystemExit(f"{name}: {len(app['cells'])} cells for {len(ROWS)} rows")
     rows = "\n".join(
         f'              <tr><th scope="row">{r}</th><td>{m}</td><td>{c}</td></tr>'
         for r, m, c in zip(ROWS, MIMODAYS, app["cells"]))
@@ -260,9 +263,9 @@ def compare_page(app):
       <h1>MimoDays vs {name}</h1>
       <p class="intro">{app["intro"]}</p>
       <h2>Side by side</h2>
-      <div class="compare-table cut" data-radius="24" data-amp="3">
+      <div class="compare-table cut" data-radius="24" data-amp="3" role="region" tabindex="0" aria-labelledby="compare-caption">
         <table>
-          <caption class="visually-hidden">MimoDays and {name} side by side</caption>
+          <caption class="visually-hidden" id="compare-caption">MimoDays and {name} side by side</caption>
           <thead>
             <tr><td></td><th scope="col">MimoDays</th><th scope="col">{name}</th></tr>
           </thead>
