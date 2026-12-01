@@ -281,6 +281,9 @@
  "Your life, in little pieces. A private memory journal for iPhone and iPad.": {
   "page": "index.html"
  },
+ "Scan with your iPhone camera to get MimoDays from the App Store.": {
+  "page": "index.html"
+ },
  "<a href=\"/privacy-policy/\">Privacy Policy</a>": {
   "page": "index.html"
  },
@@ -336,6 +339,9 @@
   "page": "index.html"
  },
  "The movie editor": {
+  "page": "index.html"
+ },
+ "QR code for MimoDays on the App Store": {
   "page": "index.html"
  },
  "Support · MimoDays": {

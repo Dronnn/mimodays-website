@@ -237,6 +237,12 @@ h1, h2, h3, p { margin: 0; }
 .site-footer .wrap { padding-top: 40px; padding-bottom: 48px; background: linear-gradient(var(--border), var(--border)) top center / calc(100% - 2 * var(--gutter)) 1px no-repeat; display: grid; grid-template-columns: 1fr auto; gap: 18px 40px; }
 .site-footer .wordmark { font-size: 22px; }
 .site-footer p { margin-top: 10px; font-size: 15px; color: var(--muted); }
+/* S5: a QR code to the App Store for visitors on a computer; phones have the badge, so it hides there. */
+.footer-qr { display: flex; align-items: center; gap: 14px; margin-top: 18px; max-width: 330px; }
+.site-footer .footer-qr p { margin: 0; font-size: 14px; line-height: 1.4; }
+.footer-qr__code { flex: none; display: block; padding: 6px; --cut-stroke: var(--border); border-radius: 14px; }
+.footer-qr img { display: block; width: 88px; height: 88px; }
+@media (max-width: 759px), (hover: none) and (pointer: coarse) { .footer-qr { display: none; } }
 .footer-links { display: flex; gap: 32px; list-style: none; margin: 0; padding: 0; }
 .footer-links a { font-weight: 700; text-decoration: none; }
 .footer-links a:hover, .footer-links a[aria-current] { color: var(--link); }
