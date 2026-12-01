@@ -20,7 +20,10 @@ ROOT = Path(__file__).resolve().parents[1]
 PUBLIC = ROOT / "public"
 I18N = ROOT / "i18n"
 SITE = "https://mimodays.mrmaier.com"
-PAGES = ["index.html", "support/index.html", "privacy-policy/index.html", "terms/index.html", "404.html"]
+PAGES = ["index.html", "support/index.html", "privacy-policy/index.html", "terms/index.html", "404.html",
+         "whats-new/index.html", "compare/index.html"] + [
+         f"compare/{slug}/index.html" for slug in ("1-second-everyday", "bereal", "day-one", "journey", "daylio", "diarium",
+                                                  "apple-journal")]
 
 # (path, hreflang, native name, right to left), in the app's order.
 LANGS = [
@@ -35,8 +38,9 @@ LANGS = [
 ]
 APP_CODE = {"pt-br": "pt-BR", "zh-hans": "zh-Hans", "zh-hant": "zh-Hant"}  # store/l10n file names
 
-UNIT_TAGS = {"title", "h1", "h2", "h3", "p", "summary", "li", "a", "span", "small", "figcaption", "button"}
-CONTAINERS = {"div", "ul", "ol", "section", "figure", "details", "nav", "header", "footer", "main", "article", "svg", "video"}
+UNIT_TAGS = {"title", "h1", "h2", "h3", "p", "summary", "li", "a", "span", "small", "figcaption", "button", "th", "td", "caption"}
+CONTAINERS = {"div", "ul", "ol", "section", "figure", "details", "nav", "header", "footer", "main", "article", "svg", "video",
+              "table", "thead", "tbody", "tr"}
 TEXT_ATTRS = {"alt", "aria-label"}
 META_TEXT = {"description", "og:title", "og:description", "og:image:alt"}
 KEEP = {"MimoDays", "MIMODAYS"}

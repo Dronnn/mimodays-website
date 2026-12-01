@@ -284,6 +284,12 @@
  "Scan with your iPhone camera to get MimoDays from the App Store.": {
   "page": "index.html"
  },
+ "<a href=\"/whats-new/\">What’s new</a>": {
+  "page": "index.html"
+ },
+ "<a href=\"/compare/\">Compare</a>": {
+  "page": "index.html"
+ },
  "<a href=\"/privacy-policy/\">Privacy Policy</a>": {
   "page": "index.html"
  },
@@ -574,6 +580,714 @@
  },
  "This page doesn’t exist.": {
   "page": "404.html"
+ },
+ "What’s new · MimoDays": {
+  "page": "whats-new/index.html"
+ },
+ "<img src=\"/assets/star.svg\" alt=\"\">Updates": {
+  "page": "whats-new/index.html"
+ },
+ "What’s new in MimoDays": {
+  "page": "whats-new/index.html"
+ },
+ "Every version and what it brought, and what I’m working on next. Every feature is free, and so is every update.": {
+  "page": "whats-new/index.html"
+ },
+ "Coming soon · in App Review": {
+  "page": "whats-new/index.html"
+ },
+ "Version 1.0.7": {
+  "page": "whats-new/index.html"
+ },
+ "The camera in one press: open it from the Lock Screen, Control Center, Siri or the Action button.": {
+  "page": "whats-new/index.html"
+ },
+ "Widgets: On this day and Random memory on your Home Screen.": {
+  "page": "whats-new/index.html"
+ },
+ "Moments in words: write a moment when there’s nothing to film.": {
+  "page": "whats-new/index.html"
+ },
+ "From your photo library: bring in photos, Live Photos with their motion, and videos. On a day with no moment yet, MimoDays offers what you took that day.": {
+  "page": "whats-new/index.html"
+ },
+ "Journaling Suggestions: start a moment from a suggestion iOS makes on your iPhone.": {
+  "page": "whats-new/index.html"
+ },
+ "Tags and mood: mark a moment your way and find it again in Search.": {
+  "page": "whats-new/index.html"
+ },
+ "Hide from memories: keep a moment or a whole day out of On this day, widgets and automatic movies.": {
+  "page": "whats-new/index.html"
+ },
+ "Then &amp; Now: capture the same scene again and see both side by side.": {
+  "page": "whats-new/index.html"
+ },
+ "One second a day: a movie of your month or year, one beat per day.": {
+  "page": "whats-new/index.html"
+ },
+ "Remind me later on a surprise, and an optional reminder at a fixed time on a day without one.": {
+  "page": "whats-new/index.html"
+ },
+ "Zoom and tap to focus in the camera, and a choice of video size to keep your library smaller.": {
+  "page": "whats-new/index.html"
+ },
+ "Storage: Make smaller shrinks older videos, and Move originals keeps the full-size files in a Files folder or on a drive, with a compact copy on your iPhone.": {
+  "page": "whats-new/index.html"
+ },
+ "Many fixes for VoiceOver, Voice Control, larger text and right-to-left languages.": {
+  "page": "whats-new/index.html"
+ },
+ "November 2026 · the first release": {
+  "page": "whats-new/index.html"
+ },
+ "Version 1.0.5": {
+  "page": "whats-new/index.html"
+ },
+ "A surprise at a random moment: a notification asks you to capture what’s around you, right then. You choose how often, on which days and between which hours.": {
+  "page": "whats-new/index.html"
+ },
+ "Both cameras at once: the scene in front of you and your face in a small window, on iPhones that can use both cameras together.": {
+  "page": "whats-new/index.html"
+ },
+ "Photos and videos with a caption, a note or a voice note. The time is kept automatically; the place only if you want it.": {
+  "page": "whats-new/index.html"
+ },
+ "Memories by date and place: a calendar, a map, a timeline, Collections and On this day.": {
+  "page": "whats-new/index.html"
+ },
+ "Movies: pick a month, a year, a place or any stretch of time, and MimoDays makes a short movie with your captions and voices. Trim it, reorder it, add music and export it.": {
+  "page": "whats-new/index.html"
+ },
+ "Private by design: no account, no feed, no ads, no tracking. Your moments stay on your iPhone, App Lock keeps them behind Face ID, and backups are files you keep.": {
+  "page": "whats-new/index.html"
+ },
+ "22 languages, and you can switch the language in Settings.": {
+  "page": "whats-new/index.html"
+ },
+ "Coming next": {
+  "page": "whats-new/index.html"
+ },
+ "Planned for the next versions, in no particular order. No dates: each one ships when it’s ready.": {
+  "page": "whats-new/index.html"
+ },
+ "Trim the ends of a video, right after you film it or any time later.": {
+  "page": "whats-new/index.html"
+ },
+ "Very short clips: 1, 2, 3 or 5 seconds.": {
+  "page": "whats-new/index.html"
+ },
+ "Delete one of a moment’s two cameras and keep the other.": {
+  "page": "whats-new/index.html"
+ },
+ "Everything a Journaling Suggestion holds: all its photos and videos, and its songs, workouts and places too.": {
+  "page": "whats-new/index.html"
+ },
+ "Full-size originals in your own iCloud, with a smaller copy on your iPhone.": {
+  "page": "whats-new/index.html"
+ },
+ "An Off switch for the videos that play in tiles.": {
+  "page": "whats-new/index.html"
+ },
+ "Live Photos in the MimoDays camera. This one is being explored first, so it may change.": {
+  "page": "whats-new/index.html"
+ },
+ "Have an idea? Write to <a href=\"mailto:mimodays@mrmaier.com\">mimodays@mrmaier.com</a>.": {
+  "page": "whats-new/index.html"
+ },
+ "<a href=\"/whats-new/\" aria-current=\"page\">What’s new</a>": {
+  "page": "whats-new/index.html"
+ },
+ "Every MimoDays version and what it brought, from the first release, and what’s coming next. Every update is free.": {
+  "page": "whats-new/index.html"
+ },
+ "Compare MimoDays with other apps · MimoDays": {
+  "page": "compare/index.html"
+ },
+ "<img src=\"/assets/star.svg\" alt=\"\">Compare": {
+  "page": "compare/index.html"
+ },
+ "MimoDays and other apps": {
+  "page": "compare/index.html"
+ },
+ "How MimoDays compares with other diary, journal and one-second-a-day apps. Honest tables, what each does well, and who each one is for.": {
+  "page": "compare/index.html"
+ },
+ "<a href=\"/compare/1-second-everyday/\">MimoDays vs 1 Second Everyday</a>": {
+  "page": "compare/index.html"
+ },
+ "<a href=\"/compare/bereal/\">MimoDays vs BeReal</a>": {
+  "page": "compare/index.html"
+ },
+ "<a href=\"/compare/day-one/\">MimoDays vs Day One</a>": {
+  "page": "compare/index.html"
+ },
+ "<a href=\"/compare/journey/\">MimoDays vs Journey</a>": {
+  "page": "compare/index.html"
+ },
+ "<a href=\"/compare/daylio/\">MimoDays vs Daylio</a>": {
+  "page": "compare/index.html"
+ },
+ "<a href=\"/compare/diarium/\">MimoDays vs Diarium</a>": {
+  "page": "compare/index.html"
+ },
+ "<a href=\"/compare/apple-journal/\">MimoDays vs Apple Journal</a>": {
+  "page": "compare/index.html"
+ },
+ "Checked on 1 December 2026 on each app’s App Store page and website.": {
+  "page": "compare/index.html"
+ },
+ "<a href=\"/compare/\" aria-current=\"page\">Compare</a>": {
+  "page": "compare/index.html"
+ },
+ "MimoDays side by side with 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium and Apple Journal.": {
+  "page": "compare/index.html"
+ },
+ "MimoDays vs 1 Second Everyday · MimoDays": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "MimoDays vs 1 Second Everyday": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "1 Second Everyday is the app behind the one-second-a-day idea: film a little every day, and it strings the seconds together. MimoDays comes at everyday memories from another side: a surprise at a random moment, both cameras, and photos, notes and voice next to video.": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "Side by side": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "MimoDays and 1 Second Everyday side by side": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "1 Second Everyday": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "Price": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "Free, every feature. An optional tip unlocks nothing.": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "Free app. 1SE Pro is $9.99 a month or $49.99 a year, with a lifetime option.": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "Account needed": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "No": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "Not mentioned": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "Where your moments live": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "On your iPhone. Backups are files you keep.": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "Cloud backup with Pro": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "A reminder at a random moment": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "Yes, that’s the idea: a surprise at a random moment": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "Reminders; random timing not mentioned": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "Both cameras at once": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "Yes, on iPhones that can use both together": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "What you can keep": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "Photos and videos with notes and voice notes": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "Video clips with notes": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "Movies made from your moments": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "Yes: a month, a year, a place or any stretch of time": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "Yes, it’s the core of the app": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "One second per day": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "Coming in 1.0.7": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "On this day": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "Yes": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "Map of places": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "Social feed": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "None": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "No feed. Share links, and invite friends with Pro.": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "Ads and tracking": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "No tracking label on its App Store page": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "Devices": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "iPhone and iPad": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "iPhone and Android": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "Languages": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "1 (English)": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "Checked on 1 December 2026 on each app’s App Store page and website. Prices are in US dollars. “Not mentioned” means neither said anything about it.": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "Where 1 Second Everyday is strong": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "It made one second a day famous and has kept it going for years, with 4.8 stars from 49K ratings in the US.": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "It runs on Android too.": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "With Pro, friends can add to a project together.": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "What MimoDays does differently": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "You don’t pick your second. A surprise comes at a random moment, so you keep a real piece of an ordinary day.": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "Both cameras at once: the scene and your face in one moment.": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "Photos, notes and voice notes, not just video.": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "Every feature is free. There’s no subscription.": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "22 languages.": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "Which one is for you": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "If you want a strict video habit of one second every day, or you use Android, 1 Second Everyday is made for that. If you’d rather be surprised, and keep photos, videos and words for free and in private, try MimoDays.": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "1 Second Everyday is a trademark of its owner. MimoDays isn’t affiliated with it. Something out of date? Write to <a href=\"mailto:mimodays@mrmaier.com\">mimodays@mrmaier.com</a>.": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "<a href=\"/compare/\">All comparisons</a>": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "MimoDays and 1 Second Everyday side by side: price, privacy, cameras, movies and more. Checked on 1 December 2026.": {
+  "page": "compare/1-second-everyday/index.html"
+ },
+ "MimoDays vs BeReal · MimoDays": {
+  "page": "compare/bereal/index.html"
+ },
+ "MimoDays vs BeReal": {
+  "page": "compare/bereal/index.html"
+ },
+ "BeReal sends everyone the same notification once a day and shares your front and back photo with your friends. MimoDays borrows the surprise and the two cameras, but keeps the moment for you alone.": {
+  "page": "compare/bereal/index.html"
+ },
+ "MimoDays and BeReal side by side": {
+  "page": "compare/bereal/index.html"
+ },
+ "BeReal": {
+  "page": "compare/bereal/index.html"
+ },
+ "Free, with ads. A paid No Ads option in the US.": {
+  "page": "compare/bereal/index.html"
+ },
+ "Yes: phone number, name, email and date of birth": {
+  "page": "compare/bereal/index.html"
+ },
+ "On BeReal’s servers": {
+  "page": "compare/bereal/index.html"
+ },
+ "Yes, once a day, with two minutes to post": {
+  "page": "compare/bereal/index.html"
+ },
+ "Photos and videos with captions": {
+  "page": "compare/bereal/index.html"
+ },
+ "A Memories archive of your posts": {
+  "page": "compare/bereal/index.html"
+ },
+ "Yes: friends, a discovery feed and chat": {
+  "page": "compare/bereal/index.html"
+ },
+ "Ads in the free app": {
+  "page": "compare/bereal/index.html"
+ },
+ "Not checked": {
+  "page": "compare/bereal/index.html"
+ },
+ "Where BeReal is strong": {
+  "page": "compare/bereal/index.html"
+ },
+ "It’s made for friends: you see what they are doing right now.": {
+  "page": "compare/bereal/index.html"
+ },
+ "The daily notification and the front-and-back photo are what it’s known for.": {
+  "page": "compare/bereal/index.html"
+ },
+ "It’s only for you: no friends, no feed, no followers, no likes.": {
+  "page": "compare/bereal/index.html"
+ },
+ "No account, no ads, no tracking. Your moments stay on your iPhone.": {
+  "page": "compare/bereal/index.html"
+ },
+ "No two-minute rush. Busy? Skip it, nothing is lost.": {
+  "page": "compare/bereal/index.html"
+ },
+ "Videos, notes and voice notes, and moments become movies, with On this day and a map.": {
+  "page": "compare/bereal/index.html"
+ },
+ "If you want to share the day with friends, BeReal is built for that. If you want the same surprise but a private diary that’s only yours, try MimoDays.": {
+  "page": "compare/bereal/index.html"
+ },
+ "BeReal is a trademark of its owner. MimoDays isn’t affiliated with it. Something out of date? Write to <a href=\"mailto:mimodays@mrmaier.com\">mimodays@mrmaier.com</a>.": {
+  "page": "compare/bereal/index.html"
+ },
+ "MimoDays and BeReal side by side: price, privacy, cameras, movies and more. Checked on 1 December 2026.": {
+  "page": "compare/bereal/index.html"
+ },
+ "MimoDays vs Day One · MimoDays": {
+  "page": "compare/day-one/index.html"
+ },
+ "MimoDays vs Day One": {
+  "page": "compare/day-one/index.html"
+ },
+ "Day One is a well-known journal for writing, with sync across many devices. MimoDays is a camera-first diary: a surprise asks for a quick capture, and the moments become movies.": {
+  "page": "compare/day-one/index.html"
+ },
+ "MimoDays and Day One side by side": {
+  "page": "compare/day-one/index.html"
+ },
+ "Day One": {
+  "page": "compare/day-one/index.html"
+ },
+ "Free Basic plan. Silver is $49.99 a year, Gold $74.99 a year.": {
+  "page": "compare/day-one/index.html"
+ },
+ "For sync and backups": {
+  "page": "compare/day-one/index.html"
+ },
+ "Day One’s cloud, end-to-end encrypted": {
+  "page": "compare/day-one/index.html"
+ },
+ "Text and photos; video and audio with a paid plan": {
+  "page": "compare/day-one/index.html"
+ },
+ "No feed. Private shared journals.": {
+  "page": "compare/day-one/index.html"
+ },
+ "iPhone, iPad, Mac, Android, the web and more": {
+  "page": "compare/day-one/index.html"
+ },
+ "Where Day One is strong": {
+  "page": "compare/day-one/index.html"
+ },
+ "It’s one of the best-known journals, with 4.8 stars from 119K ratings in the US.": {
+  "page": "compare/day-one/index.html"
+ },
+ "It syncs across iPhone, iPad, Mac, Android and the web.": {
+  "page": "compare/day-one/index.html"
+ },
+ "You can share a journal with people you choose.": {
+  "page": "compare/day-one/index.html"
+ },
+ "You don’t sit down to write. A surprise asks for a quick capture of what’s around you.": {
+  "page": "compare/day-one/index.html"
+ },
+ "Movies made from your moments.": {
+  "page": "compare/day-one/index.html"
+ },
+ "Video and voice notes are free, like every feature. No account.": {
+  "page": "compare/day-one/index.html"
+ },
+ "If you write long entries and want them on every device, Day One fits. If you’d rather catch small moments as they happen and watch them as a movie later, try MimoDays.": {
+  "page": "compare/day-one/index.html"
+ },
+ "Day One is a trademark of its owner. MimoDays isn’t affiliated with it. Something out of date? Write to <a href=\"mailto:mimodays@mrmaier.com\">mimodays@mrmaier.com</a>.": {
+  "page": "compare/day-one/index.html"
+ },
+ "MimoDays and Day One side by side: price, privacy, cameras, movies and more. Checked on 1 December 2026.": {
+  "page": "compare/day-one/index.html"
+ },
+ "MimoDays vs Journey · MimoDays": {
+  "page": "compare/journey/index.html"
+ },
+ "MimoDays vs Journey": {
+  "page": "compare/journey/index.html"
+ },
+ "Journey is a journal and diary that runs on almost any device and syncs through its own cloud or your Google Drive. MimoDays stays on your iPhone and starts with a surprise, both cameras and a movie at the end.": {
+  "page": "compare/journey/index.html"
+ },
+ "MimoDays and Journey side by side": {
+  "page": "compare/journey/index.html"
+ },
+ "Journey": {
+  "page": "compare/journey/index.html"
+ },
+ "Free. Membership is $6.99 a month or $49.99 a year, or $199 for life.": {
+  "page": "compare/journey/index.html"
+ },
+ "Sign-in for cloud features": {
+  "page": "compare/journey/index.html"
+ },
+ "Journey Cloud Sync or your Google Drive": {
+  "page": "compare/journey/index.html"
+ },
+ "A daily reminder; random timing not mentioned": {
+  "page": "compare/journey/index.html"
+ },
+ "Text, photos, videos and audio": {
+  "page": "compare/journey/index.html"
+ },
+ "Throwback reminders": {
+  "page": "compare/journey/index.html"
+ },
+ "No feed. Shared journals and web links.": {
+  "page": "compare/journey/index.html"
+ },
+ "iPhone, iPad, Mac, Android, Windows and the web": {
+  "page": "compare/journey/index.html"
+ },
+ "Where Journey is strong": {
+  "page": "compare/journey/index.html"
+ },
+ "It runs on almost everything, Windows and the web included.": {
+  "page": "compare/journey/index.html"
+ },
+ "Shared journals and links you can send.": {
+  "page": "compare/journey/index.html"
+ },
+ "A surprise at a random moment instead of a fixed reminder.": {
+  "page": "compare/journey/index.html"
+ },
+ "Both cameras at once, and movies made from your moments.": {
+  "page": "compare/journey/index.html"
+ },
+ "Every feature is free, with no account.": {
+  "page": "compare/journey/index.html"
+ },
+ "If you need your journal on Windows or the web, Journey covers that. If you live on your iPhone and want small surprises that turn into a movie, try MimoDays.": {
+  "page": "compare/journey/index.html"
+ },
+ "Journey is a trademark of its owner. MimoDays isn’t affiliated with it. Something out of date? Write to <a href=\"mailto:mimodays@mrmaier.com\">mimodays@mrmaier.com</a>.": {
+  "page": "compare/journey/index.html"
+ },
+ "MimoDays and Journey side by side: price, privacy, cameras, movies and more. Checked on 1 December 2026.": {
+  "page": "compare/journey/index.html"
+ },
+ "MimoDays vs Daylio · MimoDays": {
+  "page": "compare/daylio/index.html"
+ },
+ "MimoDays vs Daylio": {
+  "page": "compare/daylio/index.html"
+ },
+ "Daylio is a mood diary: a few taps for your mood and activities, then charts and statistics. MimoDays keeps the moments themselves: what you saw, who you were with, and how it sounded.": {
+  "page": "compare/daylio/index.html"
+ },
+ "MimoDays and Daylio side by side": {
+  "page": "compare/daylio/index.html"
+ },
+ "Daylio": {
+  "page": "compare/daylio/index.html"
+ },
+ "Free. Premium as a subscription, or $59.99 for life.": {
+  "page": "compare/daylio/index.html"
+ },
+ "On your phone, with an optional backup": {
+  "page": "compare/daylio/index.html"
+ },
+ "Moods, activities, text, photos and voice memos": {
+  "page": "compare/daylio/index.html"
+ },
+ "No feed. You can share out.": {
+  "page": "compare/daylio/index.html"
+ },
+ "iPhone, iPad, Apple Watch and Android": {
+  "page": "compare/daylio/index.html"
+ },
+ "Where Daylio is strong": {
+  "page": "compare/daylio/index.html"
+ },
+ "Tracking your mood takes seconds, and the charts show patterns over time.": {
+  "page": "compare/daylio/index.html"
+ },
+ "It speaks 47 languages and runs on Apple Watch and Android.": {
+  "page": "compare/daylio/index.html"
+ },
+ "It keeps the moment itself: a photo or video from both cameras, with a note or your voice.": {
+  "page": "compare/daylio/index.html"
+ },
+ "A surprise at a random moment, not a set time.": {
+  "page": "compare/daylio/index.html"
+ },
+ "Movies made from your moments, a map and a calendar.": {
+  "page": "compare/daylio/index.html"
+ },
+ "Every feature is free.": {
+  "page": "compare/daylio/index.html"
+ },
+ "If you want to track your mood and see the numbers, Daylio is great at that. If you want to see and hear your days again, try MimoDays.": {
+  "page": "compare/daylio/index.html"
+ },
+ "Daylio is a trademark of its owner. MimoDays isn’t affiliated with it. Something out of date? Write to <a href=\"mailto:mimodays@mrmaier.com\">mimodays@mrmaier.com</a>.": {
+  "page": "compare/daylio/index.html"
+ },
+ "MimoDays and Daylio side by side: price, privacy, cameras, movies and more. Checked on 1 December 2026.": {
+  "page": "compare/daylio/index.html"
+ },
+ "MimoDays vs Diarium · MimoDays": {
+  "page": "compare/diarium/index.html"
+ },
+ "MimoDays vs Diarium": {
+  "page": "compare/diarium/index.html"
+ },
+ "Diarium is a private journal on many platforms, with no account and no subscription. MimoDays shares that privacy and adds a surprise at a random moment, both cameras and movies.": {
+  "page": "compare/diarium/index.html"
+ },
+ "MimoDays and Diarium side by side": {
+  "page": "compare/diarium/index.html"
+ },
+ "Diarium": {
+  "page": "compare/diarium/index.html"
+ },
+ "Free. Pro is $14.99 once, no subscription.": {
+  "page": "compare/diarium/index.html"
+ },
+ "On your device; sync to your own cloud with Pro": {
+  "page": "compare/diarium/index.html"
+ },
+ "A daily reminder at a time you choose": {
+  "page": "compare/diarium/index.html"
+ },
+ "No ads": {
+  "page": "compare/diarium/index.html"
+ },
+ "iPhone, iPad, Mac, Android and Windows": {
+  "page": "compare/diarium/index.html"
+ },
+ "Where Diarium is strong": {
+  "page": "compare/diarium/index.html"
+ },
+ "It runs on Windows and Android as well as Apple devices.": {
+  "page": "compare/diarium/index.html"
+ },
+ "With Pro it syncs through a cloud you already use.": {
+  "page": "compare/diarium/index.html"
+ },
+ "A surprise at a random moment instead of a reminder at a set time.": {
+  "page": "compare/diarium/index.html"
+ },
+ "Every feature is free, with nothing to unlock.": {
+  "page": "compare/diarium/index.html"
+ },
+ "If you write on a Windows PC or an Android phone, Diarium goes there. If your days happen on your iPhone and you want them captured by surprise and turned into a movie, try MimoDays.": {
+  "page": "compare/diarium/index.html"
+ },
+ "Diarium is a trademark of its owner. MimoDays isn’t affiliated with it. Something out of date? Write to <a href=\"mailto:mimodays@mrmaier.com\">mimodays@mrmaier.com</a>.": {
+  "page": "compare/diarium/index.html"
+ },
+ "MimoDays and Diarium side by side: price, privacy, cameras, movies and more. Checked on 1 December 2026.": {
+  "page": "compare/diarium/index.html"
+ },
+ "MimoDays vs Apple Journal · MimoDays": {
+  "page": "compare/apple-journal/index.html"
+ },
+ "MimoDays vs Apple Journal": {
+  "page": "compare/apple-journal/index.html"
+ },
+ "Apple’s Journal app comes with iPhone and suggests what to write about from your day. MimoDays asks at a random moment instead and keeps the scene with both cameras.": {
+  "page": "compare/apple-journal/index.html"
+ },
+ "MimoDays and Apple Journal side by side": {
+  "page": "compare/apple-journal/index.html"
+ },
+ "Apple Journal": {
+  "page": "compare/apple-journal/index.html"
+ },
+ "Free, part of iPhone": {
+  "page": "compare/apple-journal/index.html"
+ },
+ "An Apple Account for iCloud sync": {
+  "page": "compare/apple-journal/index.html"
+ },
+ "iCloud": {
+  "page": "compare/apple-journal/index.html"
+ },
+ "Reminders on a schedule or at times it picks from your routine; not random": {
+  "page": "compare/apple-journal/index.html"
+ },
+ "iPhone, iPad and Mac": {
+  "page": "compare/apple-journal/index.html"
+ },
+ "Where Apple Journal is strong": {
+  "page": "compare/apple-journal/index.html"
+ },
+ "It’s already on your iPhone and free.": {
+  "page": "compare/apple-journal/index.html"
+ },
+ "Its Journaling Suggestions turn your day into ideas to write about.": {
+  "page": "compare/apple-journal/index.html"
+ },
+ "Entries sync through iCloud.": {
+  "page": "compare/apple-journal/index.html"
+ },
+ "A surprise at a random moment, so the moment isn’t planned.": {
+  "page": "compare/apple-journal/index.html"
+ },
+ "On this day, a calendar and Collections.": {
+  "page": "compare/apple-journal/index.html"
+ },
+ "From 1.0.7, MimoDays can start a moment from a Journaling Suggestion too.": {
+  "page": "compare/apple-journal/index.html"
+ },
+ "If you mostly write and want it built in, Apple Journal is right there. If you want to catch the moment itself and watch your year as a movie, try MimoDays.": {
+  "page": "compare/apple-journal/index.html"
+ },
+ "Apple Journal is a trademark of its owner. MimoDays isn’t affiliated with it. Something out of date? Write to <a href=\"mailto:mimodays@mrmaier.com\">mimodays@mrmaier.com</a>.": {
+  "page": "compare/apple-journal/index.html"
+ },
+ "MimoDays and Apple Journal side by side: price, privacy, cameras, movies and more. Checked on 1 December 2026.": {
+  "page": "compare/apple-journal/index.html"
  },
  "Language": {
   "page": "(added by the build)",
