@@ -237,6 +237,13 @@ h1, h2, h3, p { margin: 0; }
 .site-footer .wrap { padding-top: 40px; padding-bottom: 48px; background: linear-gradient(var(--border), var(--border)) top center / calc(100% - 2 * var(--gutter)) 1px no-repeat; display: grid; grid-template-columns: 1fr auto; gap: 18px 40px; }
 .site-footer .wordmark { font-size: 22px; }
 .site-footer p { margin-top: 10px; font-size: 15px; color: var(--muted); }
+/* S5: the hero's QR code beside the App Store badge, for visitors on a computer. */
+.hero-qr { display: flex; align-items: center; gap: 14px; margin-top: 22px; }
+.hero-qr__code { flex: none; display: block; padding: 6px; --cut-stroke: var(--border); border-radius: 12px; }
+.hero-qr img { display: block; width: 76px; height: 76px; }
+.hero-qr p { font-size: 15px; line-height: 1.4; color: var(--muted); max-width: 220px; }
+.footer-store { display: inline-block; margin-top: 16px; }
+@media (max-width: 759px), (hover: none) and (pointer: coarse) { .hero-qr { display: none; } }
 /* S5: a QR code to the App Store for visitors on a computer; phones have the badge, so it hides there. */
 .footer-qr { display: flex; align-items: center; gap: 14px; margin-top: 18px; max-width: 330px; }
 .site-footer .footer-qr p { margin: 0; font-size: 14px; line-height: 1.4; }

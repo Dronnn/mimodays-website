@@ -42,6 +42,8 @@ And one more: **it's private.** No feed, no followers, no pressure.
 | `/privacy-policy/` | The privacy policy |
 | `/terms/` | Terms of use |
 | `/support/` | How to get help |
+| `/whats-new/` | Every version and what it brought, and what's coming next |
+| `/compare/`, `/compare/<app>/` | MimoDays side by side with other diary and one-second-a-day apps |
 | `/<language>/…` | The same pages in each of the app's other 21 languages, e.g. `/de/`, `/pt-br/support/`, `/zh-hant/terms/` |
 
 ## How it works
@@ -58,6 +60,8 @@ The site speaks the app's 22 languages. The English pages in `public/` are the s
 - `python3 tools/i18n.py extract` collects every text of the English pages into `i18n/source.json`.
 - `i18n/<language>.json` holds that language's text for each English one, with the same markup inside. `python3 tools/i18n.py check <language>` confirms nothing is missing and no tag or link changed.
 - `python3 tools/i18n.py build` writes `public/<language>/…`, adds the language menu (footer) and `hreflang` alternates to every page, English included, and rewrites `sitemap.xml`.
+
+What's new and the comparisons are made from data in `tools/pages.py` (`python3 tools/pages.py` writes their English pages); change them there, not in the HTML. The comparison facts carry the date they were checked.
 
 After changing English copy: extract, update the languages, check, build. Pages under `public/<language>/` are generated; edit the English page or the language file, not them.
 
