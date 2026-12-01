@@ -599,7 +599,7 @@
  "Every version and what it brought, and what I’m working on next. Every feature is free, and so is every update.": {
   "page": "whats-new/index.html"
  },
- "Coming soon · in App Review": {
+ "December 2026": {
   "page": "whats-new/index.html"
  },
  "Version 1.0.7": {
@@ -633,6 +633,9 @@
   "page": "whats-new/index.html"
  },
  "Remind me later on a surprise, and an optional reminder at a fixed time on a day without one.": {
+  "page": "whats-new/index.html"
+ },
+ "On iOS 26, movies keep exporting when you leave the app.": {
   "page": "whats-new/index.html"
  },
  "Zoom and tap to focus in the camera, and a choice of video size to keep your library smaller.": {
@@ -809,7 +812,7 @@
  "What you can keep": {
   "page": "compare/1-second-everyday/index.html"
  },
- "Photos and videos with notes and voice notes": {
+ "Photos, videos and moments in words, with notes and voice notes": {
   "page": "compare/1-second-everyday/index.html"
  },
  "Video clips with notes": {
@@ -827,13 +830,10 @@
  "One second per day": {
   "page": "compare/1-second-everyday/index.html"
  },
- "Coming in 1.0.7": {
+ "Yes": {
   "page": "compare/1-second-everyday/index.html"
  },
  "On this day": {
-  "page": "compare/1-second-everyday/index.html"
- },
- "Yes": {
   "page": "compare/1-second-everyday/index.html"
  },
  "Map of places": {
@@ -974,7 +974,7 @@
  "On this day, a calendar and Collections.": {
   "page": "compare/apple-journal/index.html"
  },
- "From 1.0.7, MimoDays can start a moment from a Journaling Suggestion too.": {
+ "MimoDays can start a moment from a Journaling Suggestion too.": {
   "page": "compare/apple-journal/index.html"
  },
  "If you mostly write and want it built in, Apple Journal is right there. If you want to catch the moment itself and watch your year as a movie, try MimoDays.": {

@@ -22,7 +22,7 @@ CHECKED = "1 December 2026"
 # ---- What's new ---------------------------------------------------------------------------------------------------
 
 RELEASES = [
-    ("1.0.7", "Coming soon · in App Review", [
+    ("1.0.7", "December 2026", [
         "The camera in one press: open it from the Lock Screen, Control Center, Siri or the Action button.",
         "Widgets: On this day and Random memory on your Home Screen.",
         "Moments in words: write a moment when there’s nothing to film.",
@@ -33,6 +33,7 @@ RELEASES = [
         "Then &amp; Now: capture the same scene again and see both side by side.",
         "One second a day: a movie of your month or year, one beat per day.",
         "Remind me later on a surprise, and an optional reminder at a fixed time on a day without one.",
+        "On iOS 26, movies keep exporting when you leave the app.",
         "Zoom and tap to focus in the camera, and a choice of video size to keep your library smaller.",
         "Storage: Make smaller shrinks older videos, and Move originals keeps the full-size files in a Files folder or on a drive, with a compact copy on your iPhone.",
         "Many fixes for VoiceOver, Voice Control, larger text and right-to-left languages.",
@@ -66,8 +67,8 @@ ROWS = ["Price", "Account needed", "Where your moments live", "A reminder at a r
         "Social feed", "Ads and tracking", "Devices", "Languages"]
 MIMODAYS = ["Free, every feature. An optional tip unlocks nothing.", "No", "On your iPhone. Backups are files you keep.",
             "Yes, that’s the idea: a surprise at a random moment", "Yes, on iPhones that can use both together",
-            "Photos and videos with notes and voice notes", "Yes: a month, a year, a place or any stretch of time",
-            "Coming in 1.0.7", "Yes", "Yes", "None", "None", "iPhone and iPad", "22"]
+            "Photos, videos and moments in words, with notes and voice notes", "Yes: a month, a year, a place or any stretch of time",
+            "Yes", "Yes", "Yes", "None", "None", "iPhone and iPad", "22"]
 NO_TRACKING = "No tracking label on its App Store page"
 
 APPS = [
@@ -179,7 +180,7 @@ APPS = [
         "different": ["A surprise at a random moment, so the moment isn’t planned.",
                       "Both cameras at once, and movies made from your moments.",
                       "On this day, a calendar and Collections.",
-                      "From 1.0.7, MimoDays can start a moment from a Journaling Suggestion too."],
+                      "MimoDays can start a moment from a Journaling Suggestion too."],
         "which": "If you mostly write and want it built in, Apple Journal is right there. If you want to catch the moment itself and watch your year as a movie, try MimoDays.",
     },
 ]
