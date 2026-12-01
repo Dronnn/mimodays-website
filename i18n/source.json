@@ -20,6 +20,12 @@
  "<a href=\"#faq\">FAQ</a>": {
   "page": "index.html"
  },
+ "<a href=\"/whats-new/\">What’s new</a>": {
+  "page": "index.html"
+ },
+ "<a href=\"/compare/\">Compare</a>": {
+  "page": "index.html"
+ },
  "<span></span><span></span><span></span><span class=\"visually-hidden\">Menu</span>": {
   "page": "index.html"
  },
@@ -285,12 +291,6 @@
   "page": "index.html"
  },
  "Scan with your iPhone camera to get MimoDays from the App Store.": {
-  "page": "index.html"
- },
- "<a href=\"/whats-new/\">What’s new</a>": {
-  "page": "index.html"
- },
- "<a href=\"/compare/\">Compare</a>": {
   "page": "index.html"
  },
  "<a href=\"/privacy-policy/\">Privacy Policy</a>": {
@@ -587,6 +587,9 @@
  "What’s new · MimoDays": {
   "page": "whats-new/index.html"
  },
+ "<a href=\"/whats-new/\" aria-current=\"page\">What’s new</a>": {
+  "page": "whats-new/index.html"
+ },
  "<img src=\"/assets/star.svg\" alt=\"\">Updates": {
   "page": "whats-new/index.html"
  },
@@ -698,13 +701,13 @@
  "Have an idea? Write to <a href=\"mailto:mimodays@mrmaier.com\">mimodays@mrmaier.com</a>.": {
   "page": "whats-new/index.html"
  },
- "<a href=\"/whats-new/\" aria-current=\"page\">What’s new</a>": {
-  "page": "whats-new/index.html"
- },
  "Every MimoDays version and what it brought, from the first release, and what’s coming next. Every update is free.": {
   "page": "whats-new/index.html"
  },
  "Compare MimoDays with other apps · MimoDays": {
+  "page": "compare/index.html"
+ },
+ "<a href=\"/compare/\" aria-current=\"page\">Compare</a>": {
   "page": "compare/index.html"
  },
  "<img src=\"/assets/star.svg\" alt=\"\">Compare": {
@@ -738,9 +741,6 @@
   "page": "compare/index.html"
  },
  "Checked on 1 December 2026 on each app’s App Store page and website.": {
-  "page": "compare/index.html"
- },
- "<a href=\"/compare/\" aria-current=\"page\">Compare</a>": {
   "page": "compare/index.html"
  },
  "MimoDays side by side with 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium and Apple Journal.": {
