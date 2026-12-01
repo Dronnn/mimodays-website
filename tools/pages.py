@@ -244,7 +244,7 @@ def whats_new():
       <p>Have an idea? Write to <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>.</p>
     </article>
 {CTA}"""
-    return shell("What’s new · MimoDays",
+    return shell("What’s new in MimoDays: updates and release notes",
                  "Every MimoDays version and what it brought, from the first release, and what’s coming next. Every update is free.",
                  "/whats-new/", main, "/whats-new/")
 
@@ -289,8 +289,9 @@ def compare_page(app):
       <p><a href="/compare/">All comparisons</a></p>
     </article>
 {CTA}"""
-    return shell(f"MimoDays vs {name} · MimoDays",
-                 f"MimoDays and {name} side by side: price, privacy, cameras, movies and more. Checked on {CHECKED}.",
+    # Titles name the search people make ("<app> alternative"); the page itself says "MimoDays vs <app>".
+    return shell(f"{name} alternative: MimoDays vs {name}",
+                 f"Looking for {'an' if name[0] in 'AEIOU' else 'a'} {name} alternative? MimoDays and {name} side by side: price, privacy, cameras, movies and more. Checked on {CHECKED}.",
                  f"/compare/{app['slug']}/", main)
 
 
@@ -308,8 +309,8 @@ def compare_index():
       <p class="compare-note">Checked on {CHECKED} on each app’s App Store page and website.</p>
     </article>
 {CTA}"""
-    return shell("Compare MimoDays with other apps · MimoDays",
-                 "MimoDays side by side with 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium and Apple Journal.",
+    return shell("Diary and journal app alternatives: MimoDays compared",
+                 "Looking for another diary, journal or one-second-a-day app? MimoDays side by side with 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium and Apple Journal.",
                  "/compare/", main, "/compare/")
 
 

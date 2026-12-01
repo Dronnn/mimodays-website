@@ -240,11 +240,33 @@ def alternates(page, english):
     return "<!-- i18n:alternates -->\n  " + "\n  ".join(lines) + "\n  <!-- /i18n:alternates -->"
 
 
+def breadcrumbs(text, path, page):
+    """Search results show a page's place in the site (BreadcrumbList), in the page's own words: the home page,
+    the Compare page as the menu names it, and the page's heading. Only What's new and the comparisons have one."""
+    if not page.startswith(("whats-new/", "compare/")):
+        return ""
+    def plain(fragment):
+        return html.unescape(re.sub(r"<[^>]+>", "", fragment)).strip()
+    trail = [("MimoDays", page_url(path, "index.html"))]
+    if page.startswith("compare/") and page != "compare/index.html":
+        compare = page_url(path, "compare/index.html")
+        name = re.search(rf'<a href="{re.escape(compare.removeprefix(SITE))}"[^>]*>(.*?)</a>', text).group(1)
+        trail.append((plain(name), compare))
+    trail.append((plain(re.search(r"<h1[^>]*>(.*?)</h1>", text, re.S).group(1)), page_url(path, page)))
+    data = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": i, "name": name, "item": url} for i, (name, url) in enumerate(trail, 1)]}
+    return ("<!-- i18n:breadcrumbs -->\n  <script type=\"application/ld+json\">"
+            + json.dumps(data, ensure_ascii=False) + "</script>\n  <!-- /i18n:breadcrumbs -->")
+
+
 def decorate(text, path, page, label):
-    """The language menu (footer) and alternates (head) for one page, replacing earlier ones."""
+    """The language menu (footer), alternates and breadcrumbs (head) for one page, replacing earlier ones."""
     text = BLOCK.sub("", text)
     if page != "404.html":
         text = text.replace("</head>", "  " + alternates(page, path == "en") + "\n</head>", 1)
+    crumbs = breadcrumbs(text, path, page)
+    if crumbs:
+        text = text.replace("</head>", "  " + crumbs + "\n</head>", 1)
     text = text.replace('<a class="store"', language_switch(path, page, label) + '\n      <a class="store"', 1)
     menu = language_menu(path, page, label)
     text = re.sub(r'(\n\s*<p class="legal-line">)', "\n      " + menu + r"\1", text, count=1)

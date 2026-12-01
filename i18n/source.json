@@ -584,7 +584,7 @@
  "This page doesn’t exist.": {
   "page": "404.html"
  },
- "What’s new · MimoDays": {
+ "What’s new in MimoDays: updates and release notes": {
   "page": "whats-new/index.html"
  },
  "<a href=\"/whats-new/\" aria-current=\"page\">What’s new</a>": {
@@ -704,7 +704,7 @@
  "Every MimoDays version and what it brought, from the first release, and what’s coming next. Every update is free.": {
   "page": "whats-new/index.html"
  },
- "Compare MimoDays with other apps · MimoDays": {
+ "Diary and journal app alternatives: MimoDays compared": {
   "page": "compare/index.html"
  },
  "<a href=\"/compare/\" aria-current=\"page\">Compare</a>": {
@@ -743,10 +743,10 @@
  "Checked on 1 December 2026 on each app’s App Store page and website.": {
   "page": "compare/index.html"
  },
- "MimoDays side by side with 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium and Apple Journal.": {
+ "Looking for another diary, journal or one-second-a-day app? MimoDays side by side with 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium and Apple Journal.": {
   "page": "compare/index.html"
  },
- "MimoDays vs 1 Second Everyday · MimoDays": {
+ "1 Second Everyday alternative: MimoDays vs 1 Second Everyday": {
   "page": "compare/1-second-everyday/index.html"
  },
  "MimoDays vs 1 Second Everyday": {
@@ -914,10 +914,10 @@
  "<a href=\"/compare/\">All comparisons</a>": {
   "page": "compare/1-second-everyday/index.html"
  },
- "MimoDays and 1 Second Everyday side by side: price, privacy, cameras, movies and more. Checked on 1 December 2026.": {
+ "Looking for a 1 Second Everyday alternative? MimoDays and 1 Second Everyday side by side: price, privacy, cameras, movies and more. Checked on 1 December 2026.": {
   "page": "compare/1-second-everyday/index.html"
  },
- "MimoDays vs Apple Journal · MimoDays": {
+ "Apple Journal alternative: MimoDays vs Apple Journal": {
   "page": "compare/apple-journal/index.html"
  },
  "MimoDays vs Apple Journal": {
@@ -983,10 +983,10 @@
  "Apple Journal is a trademark of its owner. MimoDays isn’t affiliated with it. Something out of date? Write to <a href=\"mailto:mimodays@mrmaier.com\">mimodays@mrmaier.com</a>.": {
   "page": "compare/apple-journal/index.html"
  },
- "MimoDays and Apple Journal side by side: price, privacy, cameras, movies and more. Checked on 1 December 2026.": {
+ "Looking for an Apple Journal alternative? MimoDays and Apple Journal side by side: price, privacy, cameras, movies and more. Checked on 1 December 2026.": {
   "page": "compare/apple-journal/index.html"
  },
- "MimoDays vs BeReal · MimoDays": {
+ "BeReal alternative: MimoDays vs BeReal": {
   "page": "compare/bereal/index.html"
  },
  "MimoDays vs BeReal": {
@@ -1052,10 +1052,10 @@
  "BeReal is a trademark of its owner. MimoDays isn’t affiliated with it. Something out of date? Write to <a href=\"mailto:mimodays@mrmaier.com\">mimodays@mrmaier.com</a>.": {
   "page": "compare/bereal/index.html"
  },
- "MimoDays and BeReal side by side: price, privacy, cameras, movies and more. Checked on 1 December 2026.": {
+ "Looking for a BeReal alternative? MimoDays and BeReal side by side: price, privacy, cameras, movies and more. Checked on 1 December 2026.": {
   "page": "compare/bereal/index.html"
  },
- "MimoDays vs Day One · MimoDays": {
+ "Day One alternative: MimoDays vs Day One": {
   "page": "compare/day-one/index.html"
  },
  "MimoDays vs Day One": {
@@ -1115,10 +1115,10 @@
  "Day One is a trademark of its owner. MimoDays isn’t affiliated with it. Something out of date? Write to <a href=\"mailto:mimodays@mrmaier.com\">mimodays@mrmaier.com</a>.": {
   "page": "compare/day-one/index.html"
  },
- "MimoDays and Day One side by side: price, privacy, cameras, movies and more. Checked on 1 December 2026.": {
+ "Looking for a Day One alternative? MimoDays and Day One side by side: price, privacy, cameras, movies and more. Checked on 1 December 2026.": {
   "page": "compare/day-one/index.html"
  },
- "MimoDays vs Daylio · MimoDays": {
+ "Daylio alternative: MimoDays vs Daylio": {
   "page": "compare/daylio/index.html"
  },
  "MimoDays vs Daylio": {
@@ -1175,10 +1175,10 @@
  "Daylio is a trademark of its owner. MimoDays isn’t affiliated with it. Something out of date? Write to <a href=\"mailto:mimodays@mrmaier.com\">mimodays@mrmaier.com</a>.": {
   "page": "compare/daylio/index.html"
  },
- "MimoDays and Daylio side by side: price, privacy, cameras, movies and more. Checked on 1 December 2026.": {
+ "Looking for a Daylio alternative? MimoDays and Daylio side by side: price, privacy, cameras, movies and more. Checked on 1 December 2026.": {
   "page": "compare/daylio/index.html"
  },
- "MimoDays vs Diarium · MimoDays": {
+ "Diarium alternative: MimoDays vs Diarium": {
   "page": "compare/diarium/index.html"
  },
  "MimoDays vs Diarium": {
@@ -1229,10 +1229,10 @@
  "Diarium is a trademark of its owner. MimoDays isn’t affiliated with it. Something out of date? Write to <a href=\"mailto:mimodays@mrmaier.com\">mimodays@mrmaier.com</a>.": {
   "page": "compare/diarium/index.html"
  },
- "MimoDays and Diarium side by side: price, privacy, cameras, movies and more. Checked on 1 December 2026.": {
+ "Looking for a Diarium alternative? MimoDays and Diarium side by side: price, privacy, cameras, movies and more. Checked on 1 December 2026.": {
   "page": "compare/diarium/index.html"
  },
- "MimoDays vs Journey · MimoDays": {
+ "Journey alternative: MimoDays vs Journey": {
   "page": "compare/journey/index.html"
  },
  "MimoDays vs Journey": {
@@ -1289,7 +1289,7 @@
  "Journey is a trademark of its owner. MimoDays isn’t affiliated with it. Something out of date? Write to <a href=\"mailto:mimodays@mrmaier.com\">mimodays@mrmaier.com</a>.": {
   "page": "compare/journey/index.html"
  },
- "MimoDays and Journey side by side: price, privacy, cameras, movies and more. Checked on 1 December 2026.": {
+ "Looking for a Journey alternative? MimoDays and Journey side by side: price, privacy, cameras, movies and more. Checked on 1 December 2026.": {
   "page": "compare/journey/index.html"
  },
  "Language": {
