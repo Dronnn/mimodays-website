@@ -55,15 +55,19 @@
     cuts.forEach(draw);
   }
 
-  // The header bar on one line in every language: the badge goes first, then the menu folds behind its button.
+  // The header bar in every language: one line; a long menu takes two lines; then the badge goes (it waits in the
+  // hero), and last the menu folds behind its button.
   const header = document.querySelector(".site-header");
   const bar = header && header.querySelector(".wrap");
   if (bar) {
-    const overflows = () => bar.scrollWidth > bar.clientWidth + 1;
+    const items = [...header.querySelectorAll(".nav li")];
+    const rows = () => new Set(items.map((li) => li.offsetTop)).size;
+    const overflows = () => bar.scrollWidth > bar.clientWidth + 1 || (header.classList.contains("is-wrapped") && rows() > 2);
     const fit = () => {
-      header.classList.remove("is-tight", "is-folded");
+      header.classList.remove("is-wrapped", "is-tight", "is-folded");
+      if (overflows()) header.classList.add("is-wrapped");
       if (overflows()) header.classList.add("is-tight");
-      if (overflows()) header.classList.add("is-folded");
+      if (overflows()) header.classList.replace("is-wrapped", "is-folded");
     };
     fit();
     addEventListener("resize", fit);

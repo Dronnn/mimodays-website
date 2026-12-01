@@ -305,8 +305,11 @@ h1, h2, h3, p { margin: 0; }
 }
 
 /* Narrow screens: no sticky phone, each chapter shows its own. */
-/* The bar keeps to one line in every language: site.js folds it when it doesn't fit (the badge first, it waits in
+/* The bar keeps to one line, or two for a long menu: site.js folds it when that does not fit (the badge first, it waits in
    the hero; then the menu behind its button). Without script, the widths below do the same. */
+/* A menu too long for one line takes two, centred, before anything is hidden. */
+.site-header.is-wrapped .nav { flex: 1 1 auto; min-width: 0; }
+.site-header.is-wrapped .nav ul { flex-wrap: wrap; justify-content: center; row-gap: 6px; }
 .site-header.is-tight .store { display: none; }
 .site-header.is-folded .menu-button { display: block; }
 .site-header.is-folded .nav { display: none; position: absolute; top: 88px; left: var(--gutter); right: var(--gutter); padding: 14px 22px; border-radius: 18px; background: var(--card); box-shadow: 0 16px 40px -14px rgba(74, 39, 52, .4); }
