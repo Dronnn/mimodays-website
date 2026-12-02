@@ -146,7 +146,7 @@ test('the first screen stays light', () => {
   // A speed budget without Lighthouse: each page with its stylesheet, scripts and first poster, before fonts
   // (19.2). Today: about 60 KB of page, CSS and JS and a 100 KB poster.
   const size = (path) => statSync(join(pub, path)).size;
-  const shared = size('assets/site.css') + size('assets/site.js') + size('assets/lang.js');
+  const shared = size('assets/site.css') + size('assets/site.js') + size('assets/lang.js') + size('assets/theme.js');
   for (const [file, text] of html) {
     const poster = text.includes('class="story"') ? size('assets/video/today.jpg') : 0;
     const total = statSync(file).size + shared + poster;
@@ -190,7 +190,7 @@ test('the sitemap lists every page and only real ones', () => {
 
 test('the stylesheet and scripts kept for a year are always asked for by version', () => {
   const headers = readFileSync(join(pub, '_headers'), 'utf8');
-  for (const name of ['site.css', 'site.js', 'lang.js']) {
+  for (const name of ['site.css', 'site.js', 'lang.js', 'theme.js']) {
     assert.match(headers, new RegExp(`/assets/${name.replace('.', '\\.')}\\n  ! Cache-Control\\n  Cache-Control: public, max-age=31536000, immutable`), name);
     for (const [file, text] of html) {
       for (const m of text.matchAll(new RegExp(`/assets/${name.replace('.', '\\.')}[^"]*`, 'g'))) {
@@ -231,5 +231,24 @@ test('every font the stylesheet and pages load is here', () => {
     for (const m of readFileSync(page, 'utf8').matchAll(/href="\/assets\/fonts\/([^"]+)"/g)) {
       assert.ok(urls.includes(m[1]), `${relative(pub, page)} preloads ${m[1]}, which site.css does not use`);
     }
+  }
+});
+
+test('a picked theme is set before the page paints, Auto leaves it to the system', () => {
+  const script = readFileSync(join(pub, 'assets', 'theme.js'), 'utf8');
+  const run = (stored) => {
+    const documentElement = { dataset: {} };
+    const localStorage = { getItem: () => stored };
+    runInNewContext(script, { document: { documentElement }, localStorage });
+    return documentElement.dataset.theme;
+  };
+  assert.equal(run('dark'), 'dark');
+  assert.equal(run('light'), 'light');
+  assert.equal(run('auto'), undefined);
+  assert.equal(run(null), undefined);
+  for (const [file, text] of html) {
+    const head = text.slice(0, text.indexOf('</head>'));
+    assert.ok(head.indexOf('/assets/theme.js') > 0 && head.indexOf('/assets/theme.js') < head.indexOf('/assets/site.css'), `${urlPath(file)} loads theme.js first`);
+    assert.match(text, /data-theme-pick="auto"/, `${urlPath(file)} has the theme switch`);
   }
 });

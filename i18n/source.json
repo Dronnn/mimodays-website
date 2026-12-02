@@ -1998,6 +1998,22 @@
   "page": "(added by the build)",
   "note": "Footer: label of the language menu"
  },
+ "Theme": {
+  "page": "(added by the build)",
+  "note": "Header: label of the light/dark theme button"
+ },
+ "Light": {
+  "page": "(added by the build)",
+  "note": "Header theme menu: light colours"
+ },
+ "Dark": {
+  "page": "(added by the build)",
+  "note": "Header theme menu: dark colours"
+ },
+ "Auto": {
+  "page": "(added by the build)",
+  "note": "Header theme menu: follow the system setting (light or dark)"
+ },
  "This translation is provided for convenience. If it differs from the English version, the English version applies.": {
   "page": "(added by the build)",
   "note": "Legal pages (privacy policy, terms), translated versions only: a note under the title"

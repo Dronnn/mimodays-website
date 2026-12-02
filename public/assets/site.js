@@ -40,8 +40,8 @@
     svg.setAttribute("viewBox", `0 0 ${cw} ${ch}`);
     const path = svg.firstChild;
     path.setAttribute("d", wobble(cw, ch, +(el.dataset.seed || 1), amp, Math.min(r, ch / 2.5)));
-    path.setAttribute("fill", style.getPropertyValue("--cut-fill").trim() || "#FBF6EF");
-    path.setAttribute("stroke", style.getPropertyValue("--cut-stroke").trim() || "#4A2734");
+    path.setAttribute("fill", style.getPropertyValue("--cut-fill").trim() || style.getPropertyValue("--card").trim());
+    path.setAttribute("stroke", style.getPropertyValue("--cut-stroke").trim() || style.getPropertyValue("--ink").trim());
     path.setAttribute("stroke-width", "1.25");
     path.setAttribute("vector-effect", "non-scaling-stroke");
     el.classList.add("is-drawn");
@@ -74,13 +74,29 @@
     if (document.fonts) document.fonts.ready.then(fit);
   }
 
-  // The header's language panel closes on a click elsewhere or Escape.
-  const switcher = document.querySelector(".lang-switch");
-  if (switcher) {
+  // The header's theme and language panels close on a click elsewhere or Escape.
+  document.querySelectorAll(".lang-switch").forEach(switcher => {
     document.addEventListener("click", e => { if (switcher.open && !switcher.contains(e.target)) switcher.open = false; });
     document.addEventListener("keydown", e => {
       if (e.key === "Escape" && switcher.open) { switcher.open = false; switcher.querySelector("summary").focus(); }
     });
+  });
+
+  // Light, Dark or Auto: set at once and kept for the next visit (theme.js applies it before the page paints).
+  const themeSwitch = document.querySelector(".theme-switch");
+  if (themeSwitch) {
+    const picks = themeSwitch.querySelectorAll("[data-theme-pick]");
+    const mark = theme => picks.forEach(b => b.setAttribute("aria-pressed", String(b.dataset.themePick === theme)));
+    mark(document.documentElement.dataset.theme || "auto");
+    picks.forEach(b => b.addEventListener("click", () => {
+      const theme = b.dataset.themePick;
+      if (theme === "auto") delete document.documentElement.dataset.theme;
+      else document.documentElement.dataset.theme = theme;
+      try { localStorage.setItem("mimodays.theme", theme); } catch (e) { /* storage blocked: this page still switches */ }
+      mark(theme);
+      themeSwitch.open = false;
+      themeSwitch.querySelector("summary").focus();
+    }));
   }
 
   // A language picked in the header or the footer sticks (lang.js reads it on the English pages).

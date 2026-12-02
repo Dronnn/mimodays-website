@@ -665,5 +665,9 @@
  "<a href=\"/guides/everyday-life-video-reels-tiktok/\">An everyday-life video for TikTok, Reels and Stories</a>": "<a href=\"/guides/everyday-life-video-reels-tiktok/\">Видео об обычной жизни для TikTok, Reels и Stories</a>",
  "How-to guides for a video diary on iPhone: what to film, how to make a movie of your month or year, private alternatives to BeReal and 1 Second Everyday.": "Статьи о видеодневнике на iPhone: что снимать, как сделать фильм о месяце или годе, приватные альтернативы BeReal и 1 Second Everyday.",
  "<img src=\"/assets/star.svg\" alt=\"\">Guide": "<img src=\"/assets/star.svg\" alt=\"\">Статья",
- "<a href=\"/guides/\">All guides</a>": "<a href=\"/guides/\">Все статьи</a>"
+ "<a href=\"/guides/\">All guides</a>": "<a href=\"/guides/\">Все статьи</a>",
+ "Theme": "Тема",
+ "Light": "Светлая",
+ "Dark": "Тёмная",
+ "Auto": "Авто"
 }

@@ -53,6 +53,10 @@ KEEP = {"MimoDays", "MIMODAYS"}
 # Texts the build adds itself, not found on the English pages.
 EXTRA = {
     "Language": "Footer: label of the language menu",
+    "Theme": "Header: label of the light/dark theme button",
+    "Light": "Header theme menu: light colours",
+    "Dark": "Header theme menu: dark colours",
+    "Auto": "Header theme menu: follow the system setting (light or dark)",
     "This translation is provided for convenience. If it differs from the English version, the English version applies.":
         "Legal pages (privacy policy, terms), translated versions only: a note under the title",
 }
@@ -237,6 +241,25 @@ def language_switch(current, page, label):
             "      <!-- /i18n:switch -->")
 
 
+# The theme button shows the current choice: a sun, a moon, or a half-filled circle for Auto.
+THEME_ICONS = ('<svg class="lang-switch__globe theme-switch__icon" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" '
+               'stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">'
+               '<g class="theme-switch__light"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.2M12 19v2.2M2.8 12h2.2M19 12h2.2'
+               'M5.5 5.5l1.6 1.6M16.9 16.9l1.6 1.6M5.5 18.5l1.6-1.6M16.9 7.1l1.6-1.6"/></g>'
+               '<path class="theme-switch__dark" d="M19.6 14.6A8 8 0 0 1 9.4 4.4a8 8 0 1 0 10.2 10.2z"/>'
+               '<g class="theme-switch__auto"><circle cx="12" cy="12" r="8.6"/><path d="M12 3.4a8.6 8.6 0 0 1 0 17.2z" fill="currentColor"/></g>'
+               '</g></svg>')
+
+
+def theme_switch(words):
+    """The header's theme button, made like the language one: Light, Dark or Auto (the system's), the current one marked."""
+    items = "".join(f'<li><button type="button" data-theme-pick="{v}">{html.escape(words[n])}</button></li>'
+                    for v, n in (("light", "Light"), ("dark", "Dark"), ("auto", "Auto")))
+    return (f'<details class="lang-switch theme-switch"><summary>{THEME_ICONS}'
+            f'<span class="visually-hidden">{html.escape(words["Theme"])}</span></summary>'
+            f'<div class="lang-switch__panel theme-switch__panel cut" data-seed="9" data-radius="20"><ul>{items}</ul></div></details>')
+
+
 def alternates(page, english):
     lines = [f'<link rel="alternate" hreflang="{h}" href="{page_url(p, page)}">' for p, h, _, _ in LANGS]
     lines.append(f'<link rel="alternate" hreflang="x-default" href="{page_url("en", page)}">')
@@ -276,15 +299,19 @@ def breadcrumbs(text, path, page):
             + "\n  <!-- /i18n:breadcrumbs -->")
 
 
-def decorate(text, path, page, label):
-    """The language menu (footer), alternates and breadcrumbs (head) for one page, replacing earlier ones."""
+def decorate(text, path, page, words):
+    """The theme script, alternates and breadcrumbs (head), the theme and language buttons (header) and the
+    language menu (footer) for one page, replacing earlier ones."""
+    label = words["Language"]
     text = BLOCK.sub("", text)
+    text = text.replace('  <link rel="stylesheet"', '  <!-- i18n:theme -->\n  <script src="/assets/theme.js"></script>\n  <!-- /i18n:theme -->\n  <link rel="stylesheet"', 1)
     if page != "404.html":
         text = text.replace("</head>", "  " + alternates(page, path == "en") + "\n</head>", 1)
     crumbs = breadcrumbs(text, path, page)
     if crumbs:
         text = text.replace("</head>", "  " + crumbs + "\n</head>", 1)
-    text = text.replace('<a class="store"', language_switch(path, page, label) + '\n      <a class="store"', 1)
+    switches = language_switch(path, page, label).replace("<!-- i18n:switch -->\n      ", "<!-- i18n:switch -->\n      " + theme_switch(words) + "\n      ", 1)
+    text = text.replace('<a class="store"', switches + '\n      <a class="store"', 1)
     menu = language_menu(path, page, label)
     text = re.sub(r'(\n\s*<p class="legal-line">)', "\n      " + menu + r"\1", text, count=1)
     return text
@@ -323,7 +350,7 @@ def translate(page, path, hreflang, rtl, table):
     if page in ("privacy-policy/index.html", "terms/index.html"):
         note = table["This translation is provided for convenience. If it differs from the English version, the English version applies."]
         text = re.sub(r"(</h1>)", rf'\1\n      <p class="translation-note">{html.escape(note)}</p>', text, count=1)
-    return decorate(text, path, page, table["Language"])
+    return decorate(text, path, page, table)
 
 
 # Apple's "Download on the App Store" badge exists in these; the others show the English one, as Apple asks.
@@ -348,9 +375,9 @@ def stamp_assets():
     """Assets are cached for a week: each page asks for its stylesheet and scripts by their content, so a new
     version reaches visitors at once."""
     import hashlib
-    names = ["site.css", "site.js", "lang.js"]
+    names = ["site.css", "site.js", "lang.js", "theme.js"]
     stamps = {n: hashlib.sha256((PUBLIC / "assets" / n).read_bytes()).hexdigest()[:10] for n in names}
-    pattern = re.compile(r'(/assets/(site\.css|site\.js|lang\.js))(\?v=[0-9a-f]+)?"')
+    pattern = re.compile(r'(/assets/(site\.css|site\.js|lang\.js|theme\.js))(\?v=[0-9a-f]+)?"')
     for page in PUBLIC.rglob("*.html"):
         text = page.read_text()
         new = pattern.sub(lambda m: f'{m.group(1)}?v={stamps[m.group(2)]}"', text)
@@ -368,7 +395,7 @@ def build():
         sys.exit(f"not built: incomplete {', '.join(missing)}")
     for page in PAGES:
         english = (PUBLIC / page).read_text()
-        (PUBLIC / page).write_text(decorate(english, "en", page, "Language"))
+        (PUBLIC / page).write_text(decorate(english, "en", page, {k: k for k in EXTRA}))
     for path, hreflang, rtl in ready:
         table = json.loads((I18N / f"{path}.json").read_text())
         for page in PAGES:

@@ -48,6 +48,40 @@
   --content: 1200px;
 }
 
+/* Dark: the app's dark palette. Auto follows the system; a pick in the header (theme.js) sets data-theme. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --canvas: #211C24;
+  --soft: #2A232C;
+  --card: #2E272F;
+  --ink: #F5EADF;
+  --muted: #BFAEA8;
+  --coral: #D9623F;
+  --link: #F2896A;
+  --peach: #4A3330;
+  --mint: #363D33;
+  --apricot: #E8A04A;
+  --plum: #17131A;
+  --border: #3E353D;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --canvas: #211C24;
+    --soft: #2A232C;
+    --card: #2E272F;
+    --ink: #F5EADF;
+    --muted: #BFAEA8;
+    --coral: #D9623F;
+    --link: #F2896A;
+    --peach: #4A3330;
+    --mint: #363D33;
+    --apricot: #E8A04A;
+    --plum: #17131A;
+    --border: #3E353D;
+  }
+}
+
 :root:lang(ru), :root:lang(uk), :root:lang(be), :root:lang(kk) { --serif: "Balsamiq Sans", ui-rounded, system-ui, sans-serif; --sans: "Comfortaa", ui-rounded, system-ui, sans-serif; --hand: "Shantell Sans", ui-rounded, system-ui, sans-serif; }
 /* Small labels are Inter only in Latin letters; elsewhere they take the body face. */
 :root:lang(ru), :root:lang(uk), :root:lang(be), :root:lang(kk), :root:lang(he), :root:lang(ar), :root:lang(hy), :root:lang(ka), :root:lang(ja), :root:lang(ko), :root:lang(zh) { --label: var(--sans); }
@@ -103,6 +137,8 @@ h1, h2, h3, p { margin: 0; }
 .cut { position: relative; isolation: isolate; background: var(--cut-fill, var(--card)); border: 1.25px solid var(--cut-stroke, var(--ink)); border-radius: 22px; }
 .cut.is-drawn { background: none; border-color: transparent; }
 .cut > svg.cut__shape { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; z-index: -1; pointer-events: none; }
+/* The outline follows the theme without a redraw. */
+.cut > svg.cut__shape path { fill: var(--cut-fill, var(--card)); stroke: var(--cut-stroke, var(--ink)); }
 
 /* Header */
 .site-header { position: relative; z-index: 10; }
@@ -129,6 +165,17 @@ h1, h2, h3, p { margin: 0; }
 .lang-switch__panel a[aria-current] { background: var(--peach); font-weight: 700; }
 .lang-switch__panel a[aria-current]::after { content: ""; width: 13px; height: 13px; margin-inline-start: auto; background: url("star.svg") center / contain no-repeat; }
 .lang-switch + .store { margin-inline-start: -8px; }
+.theme-switch + .lang-switch { margin-inline-start: -14px; }
+.theme-switch .lang-switch__globe { color: var(--coral); }
+.theme-switch__light, .theme-switch__dark, .theme-switch__auto { display: none; }
+:root:not([data-theme]) .theme-switch__auto, :root[data-theme="light"] .theme-switch__light, :root[data-theme="dark"] .theme-switch__dark { display: inline; }
+.theme-switch__panel { width: 220px; }
+.theme-switch__panel ul { grid-template-columns: 1fr; }
+.theme-switch__panel button { display: flex; align-items: center; gap: 8px; width: 100%; min-height: 40px; padding: 8px 12px; border: 0; border-radius: 12px; background: none; color: var(--ink); font: inherit; font-size: 15px; text-align: start; cursor: pointer; }
+.theme-switch__panel button:hover { background: var(--soft); }
+.theme-switch__panel button:focus-visible { outline: 2.5px solid var(--link); outline-offset: -2px; }
+.theme-switch__panel button[aria-pressed="true"] { background: var(--peach); font-weight: 700; }
+.theme-switch__panel button[aria-pressed="true"]::after { content: ""; width: 13px; height: 13px; margin-inline-start: auto; background: url("star.svg") center / contain no-repeat; }
 .menu-button { display: none; width: 44px; height: 44px; border: 0; background: none; padding: 10px; color: var(--ink); cursor: pointer; }
 .menu-button span { display: block; height: 2.5px; border-radius: 2px; background: currentColor; margin: 5px 0; }
 
@@ -170,6 +217,8 @@ h1, h2, h3, p { margin: 0; }
 
 /* Section extras */
 .notification { display: grid; grid-template-columns: 38px 1fr auto; gap: 4px 12px; align-items: start; max-width: 400px; margin-top: 44px; padding: 14px 18px; border-radius: 22px; background: rgba(251, 246, 239, .95); box-shadow: 0 10px 30px -12px rgba(74, 39, 52, .35); font-family: var(--label); }
+/* The notification is a picture of the light iPhone banner: it keeps its colours in the dark theme. */
+.notification { --ink: #4A2734; --muted: #725C61; color: var(--ink); }
 .notification img { grid-row: span 3; width: 38px; height: 38px; border-radius: 9px; }
 .notification .app { font-size: 12px; font-weight: 600; letter-spacing: .04em; color: var(--muted); }
 .notification .time { font-size: 12px; color: var(--muted); }
@@ -247,7 +296,7 @@ h1, h2, h3, p { margin: 0; }
 /* S5: a QR code to the App Store for visitors on a computer; phones have the badge, so it hides there. */
 .footer-qr { display: flex; align-items: center; gap: 14px; margin-top: 18px; max-width: 330px; }
 .site-footer .footer-qr p { margin: 0; font-size: 14px; line-height: 1.4; }
-.footer-qr__code { flex: none; display: block; padding: 6px; --cut-stroke: var(--border); border-radius: 14px; }
+.footer-qr__code { flex: none; display: block; padding: 6px; --cut-fill: #FBF6EF; --cut-stroke: var(--border); border-radius: 14px; }
 .footer-qr img { display: block; width: 88px; height: 88px; }
 @media (max-width: 759px), (hover: none) and (pointer: coarse) { .footer-qr { display: none; } }
 .footer-links { display: flex; gap: 32px; list-style: none; margin: 0; padding: 0; }
@@ -342,6 +391,20 @@ h1, h2, h3, p { margin: 0; }
   .site-header .wrap { height: 76px; }
   .wordmark { font-size: 22px; }
   .lang-switch summary { height: 44px; padding-inline: 12px 14px; }
+  /* Logo, theme, language and menu share one line on a phone. */
+  .site-header .wrap { gap: 10px; }
+  .theme-switch + .lang-switch { margin-inline-start: 0; }
+  .theme-switch summary { padding-inline: 11px 12px; gap: 6px; }
+}
+@media (max-width: 419px) {
+  .lang-switch summary { padding-inline: 11px; gap: 6px; }
+  .lang-switch summary::after { display: none; }
+}
+@media (max-width: 359px) {
+  .site-header .wrap { gap: 8px; }
+  .lang-switch summary { padding-inline: 10px; white-space: nowrap; }
+  .lang-switch:not(.theme-switch) .lang-switch__globe { display: none; }
+  .menu-button { flex: none; }
   .nav, .site-header.is-folded .nav { top: 70px; }
   .lang-switch__panel { position: fixed; top: 72px; inset-inline: var(--gutter); width: auto; max-height: calc(100dvh - 88px); overflow-y: auto; }
   .privacy, .faq { padding: 64px 0; }
