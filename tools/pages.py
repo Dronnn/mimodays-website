@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """English source pages made from data: What's new and the comparisons with other apps.
 
-  tools/pages.py   -> public/whats-new/index.html, public/compare/index.html, public/compare/<app>/index.html
+  tools/pages.py   -> public/whats-new/index.html, public/compare/index.html, public/compare/<app>/index.html,
+                      public/guides/index.html, public/guides/<slug>/index.html (from guides/<slug>.md)
 
 The pages take the support page's head, header and footer, so they look like the rest of the site. After running it:
 tools/i18n.py extract, update the languages, check, build (README, Languages).
@@ -315,6 +316,146 @@ def compare_index():
                  "/compare/", main, "/compare/")
 
 
+# ---- Guides --------------------------------------------------------------------------------------------------------
+# Each guide is a small Markdown file in guides/: front matter (slug, order, published, title, description), then
+# # heading, paragraphs, lists, tables, ![alt](/assets/guides/x.jpg) pictures, [[store]] for an App Store badge, and
+# after a closing --- line the call to action: **Heading.** [link text](App Store link) — lead.
+# Translations go through i18n.py like every other page; the Russian guide texts were approved by Andrew.
+
+GUIDES_DIR = ROOT / "guides"
+
+
+def badge(href):
+    return (f'<a class="store" href="{href}"><img src="/assets/badges/app-store-en.svg" '
+            'alt="Download on the App Store" width="120" height="40"></a>')
+
+
+def inline(text):
+    text = html.escape(text, quote=False)
+    text = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r'<a href="\2">\1</a>', text)
+    text = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", text)
+    text = re.sub(r"(?<![*\w])\*([^*]+)\*(?![*\w])", r"<em>\1</em>", text)
+    return text
+
+
+def guide_body(body, store):
+    """Markdown blocks to the site's markup."""
+    out, lines, i = [], body.split("\n"), 0
+    while i < len(lines):
+        line = lines[i]
+        if not line.strip():
+            i += 1
+        elif line.strip() == "[[store]]":
+            out.append(f'      <p class="guide-store">{badge(store)}</p>')
+            i += 1
+        elif m := re.match(r"^!\[([^\]]*)\]\(([^)]+)\)$", line.strip()):
+            out.append(f'      <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="{m.group(2)}" '
+                       f'alt="{html.escape(m.group(1), quote=True)}" width="552" height="1200" loading="lazy"></figure>')
+            i += 1
+        elif line.startswith("|"):
+            rows = []
+            while i < len(lines) and lines[i].startswith("|"):
+                if not re.match(r"^\|[-| ]+\|$", lines[i]):
+                    rows.append([c.strip() for c in lines[i].strip().strip("|").split("|")])
+                i += 1
+            head = "".join(f'<th scope="col">{inline(c)}</th>' for c in rows[0][1:])
+            body_rows = "\n".join(
+                f'              <tr><th scope="row">{inline(r[0])}</th>' + "".join(f"<td>{inline(c)}</td>" for c in r[1:]) + "</tr>"
+                for r in rows[1:])
+            out.append(f"""      <div class="compare-table cut" data-radius="24" data-amp="3" role="region" tabindex="0">
+        <table>
+          <thead>
+            <tr><td></td>{head}</tr>
+          </thead>
+          <tbody>
+{body_rows}
+          </tbody>
+        </table>
+      </div>""")
+        elif m := re.match(r"^(#{1,2}) (.*)$", line):
+            tag = "h1" if len(m.group(1)) == 1 else "h2"
+            out.append(f"      <{tag}>{inline(m.group(2))}</{tag}>")
+            i += 1
+        elif re.match(r"^- ", line) or re.match(r"^\d+\. ", line):
+            ordered = bool(re.match(r"^\d+\. ", line))
+            items = []
+            while i < len(lines) and re.match(r"^(\d+\.|-) ", lines[i]):
+                items.append(re.sub(r"^(\d+\.|-) ", "", lines[i]))
+                i += 1
+            tag = "ol" if ordered else "ul"
+            lis = "\n".join(f"        <li>{inline(x)}</li>" for x in items)
+            out.append(f"      <{tag}>\n{lis}\n      </{tag}>")
+        else:
+            para = []
+            while i < len(lines) and lines[i].strip() and not re.match(r"^(#|- |\d+\. |\||!\[|\[\[)", lines[i]):
+                para.append(inline(lines[i].strip()))
+                i += 1
+            text = "<br>".join(para)
+            cls = ' class="compare-note"' if re.fullmatch(r"<em>.*</em>", text) else ""
+            out.append(f"      <p{cls}>{text}</p>")
+    return "\n".join(out)
+
+
+def read_guide(path):
+    source = path.read_text()
+    front, rest = re.match(r"(?s)^---\n(.*?)\n---\n(.*)$", source).groups()
+    meta = dict(re.findall(r"^(\w+): (.*)$", front, re.M))
+    body, _, tail = rest.rpartition("\n---\n")
+    cta = re.match(r"^\*\*(.+?)\*\*\s*\[[^\]]*\]\(([^)]+)\)\s*[—-]\s*(.*)$", tail.strip().split("\n")[0])
+    meta["cta_title"], meta["store"], meta["cta_lead"] = cta.group(1), cta.group(2), cta.group(3)
+    meta["footnote"] = "\n".join(tail.strip().split("\n")[1:]).strip()
+    meta["body"] = body
+    meta["h1"] = re.search(r"^# (.*)$", body, re.M).group(1)
+    return meta
+
+
+def guides():
+    return sorted((read_guide(p) for p in GUIDES_DIR.glob("*.md")), key=lambda g: int(g["order"]))
+
+
+def guide_page(g):
+    body = guide_body(g["body"], g["store"])
+    note = guide_body(g["footnote"], g["store"]) if g["footnote"] else ""
+    main = f"""    <article class="doc doc--wide guide">
+      <p class="eyebrow"><img src="/assets/star.svg" alt="">Guide</p>
+{body}
+{note}
+      <p><a href="/guides/">All guides</a></p>
+    </article>
+    <section class="final final--plain" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="final__panel cut" data-amp="4" data-radius="36">
+          <img src="/assets/star.svg" alt="" width="17">
+          <h2 class="h2" id="final-title">{inline(g["cta_title"])}</h2>
+          <p class="lead">{inline(g["cta_lead"][:1].upper() + g["cta_lead"][1:])}</p>
+          <div class="cta-row">
+            {badge(g["store"])}
+          </div>
+        </div>
+      </div>
+    </section>"""
+    page = shell(g["title"], g["description"], f"/guides/{g['slug']}/", main)
+    return page.replace('<meta property="og:type" content="website">', '<meta property="og:type" content="article">', 1)
+
+
+def guides_index(items):
+    lis = "\n".join(
+        f'        <li class="compare-list__item cut" data-radius="22" data-amp="3"><a href="/guides/{g["slug"]}/">{inline(g["h1"])}</a></li>'
+        for g in items)
+    main = f"""    <article class="doc doc--wide">
+      <p class="eyebrow"><img src="/assets/star.svg" alt="">Guides</p>
+      <h1>Guides: video diary, movies and everyday moments</h1>
+      <p class="intro">How to keep a video diary on iPhone, make a movie of your month or year, and keep everyday moments just for you.</p>
+      <ul class="compare-list">
+{lis}
+      </ul>
+    </article>
+{CTA}"""
+    return shell("Guides: video diary, everyday moments and movies on iPhone",
+                 "How-to guides for a video diary on iPhone: what to film, how to make a movie of your month or year, private alternatives to BeReal and 1 Second Everyday.",
+                 "/guides/", main, "/guides/")
+
+
 def write(path, text):
     out = PUBLIC / path
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -327,3 +468,7 @@ if __name__ == "__main__":
     write("compare/index.html", compare_index())
     for app in APPS:
         write(f"compare/{app['slug']}/index.html", compare_page(app))
+    items = guides()
+    write("guides/index.html", guides_index(items))
+    for g in items:
+        write(f"guides/{g['slug']}/index.html", guide_page(g))

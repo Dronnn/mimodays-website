@@ -21,9 +21,15 @@ PUBLIC = ROOT / "public"
 I18N = ROOT / "i18n"
 SITE = "https://mimodays.mrmaier.com"
 PAGES = ["index.html", "support/index.html", "privacy-policy/index.html", "terms/index.html", "404.html",
-         "whats-new/index.html", "compare/index.html"] + [
-         # One page per compared app, as tools/pages.py writes them.
-         p.relative_to(PUBLIC).as_posix() for p in sorted(PUBLIC.glob("compare/*/index.html"))]
+         "whats-new/index.html", "compare/index.html", "guides/index.html"] + [
+         # One page per compared app and per guide, as tools/pages.py writes them.
+         p.relative_to(PUBLIC).as_posix() for p in sorted(PUBLIC.glob("compare/*/index.html"))] + [
+         p.relative_to(PUBLIC).as_posix() for p in sorted(PUBLIC.glob("guides/*/index.html"))]
+# Guides are articles: their publication date for search results (Article), by slug.
+GUIDE_DATES = {}
+for _md in sorted((ROOT / "guides").glob("*.md")):
+    _front = _md.read_text().split("\n---\n", 1)[0]
+    GUIDE_DATES[re.search(r"^slug: (.*)$", _front, re.M).group(1)] = re.search(r"^published: (.*)$", _front, re.M).group(1)
 
 # (path, hreflang, native name, right to left), in the app's order.
 LANGS = [
@@ -243,20 +249,31 @@ def alternates(page, english):
 def breadcrumbs(text, path, page):
     """Search results show a page's place in the site (BreadcrumbList), in the page's own words: the home page,
     the Compare page as the menu names it, and the page's heading. Only What's new and the comparisons have one."""
-    if not page.startswith(("whats-new/", "compare/")):
+    if not page.startswith(("whats-new/", "compare/", "guides/")):
         return ""
     def plain(fragment):
         return html.unescape(re.sub(r"<[^>]+>", "", fragment)).strip()
     trail = [("MimoDays", page_url(path, "index.html"))]
-    if page.startswith("compare/") and page != "compare/index.html":
-        compare = page_url(path, "compare/index.html")
-        name = re.search(rf'<a href="{re.escape(compare.removeprefix(SITE))}"[^>]*>(.*?)</a>', text).group(1)
-        trail.append((plain(name), compare))
+    for section in ("compare", "guides"):
+        if page.startswith(f"{section}/") and page != f"{section}/index.html":
+            index = page_url(path, f"{section}/index.html")
+            name = re.search(rf'<a href="{re.escape(index.removeprefix(SITE))}"[^>]*>(.*?)</a>', text).group(1)
+            trail.append((plain(name), index))
     trail.append((plain(re.search(r"<h1[^>]*>(.*?)</h1>", text, re.S).group(1)), page_url(path, page)))
     data = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": i, "name": name, "item": url} for i, (name, url) in enumerate(trail, 1)]}
-    return ("<!-- i18n:breadcrumbs -->\n  <script type=\"application/ld+json\">"
-            + json.dumps(data, ensure_ascii=False) + "</script>\n  <!-- /i18n:breadcrumbs -->")
+    scripts = [data]
+    slug = page.split("/")[1] if page.startswith("guides/") and page != "guides/index.html" else None
+    if slug:
+        hreflang = next(h for p, h, *_ in LANGS if p == path)
+        scripts.append({"@context": "https://schema.org", "@type": "Article", "headline": trail[-1][0],
+                        "inLanguage": hreflang, "datePublished": GUIDE_DATES[slug], "dateModified": GUIDE_DATES[slug],
+                        "author": {"@type": "Person", "name": "Andrew Maier"},
+                        "publisher": {"@type": "Organization", "name": "MimoDays", "logo": f"{SITE}/assets/icon-512.png"},
+                        "image": f"{SITE}/assets/social-card.jpg", "mainEntityOfPage": trail[-1][1]})
+    return ("<!-- i18n:breadcrumbs -->\n  " + "\n  ".join(
+        '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + "</script>" for d in scripts)
+            + "\n  <!-- /i18n:breadcrumbs -->")
 
 
 def decorate(text, path, page, label):

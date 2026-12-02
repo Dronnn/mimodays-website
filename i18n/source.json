@@ -26,6 +26,9 @@
  "<a href=\"/compare/\">Compare</a>": {
   "page": "index.html"
  },
+ "<a href=\"/guides/\">Guides</a>": {
+  "page": "index.html"
+ },
  "<span></span><span></span><span></span><span class=\"visually-hidden\">Menu</span>": {
   "page": "index.html"
  },
@@ -752,6 +755,36 @@
  "Looking for another diary, journal or one-second-a-day app? MimoDays side by side with 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium and Apple Journal.": {
   "page": "compare/index.html"
  },
+ "Guides: video diary, everyday moments and movies on iPhone": {
+  "page": "guides/index.html"
+ },
+ "<a href=\"/guides/\" aria-current=\"page\">Guides</a>": {
+  "page": "guides/index.html"
+ },
+ "<img src=\"/assets/star.svg\" alt=\"\">Guides": {
+  "page": "guides/index.html"
+ },
+ "Guides: video diary, movies and everyday moments": {
+  "page": "guides/index.html"
+ },
+ "How to keep a video diary on iPhone, make a movie of your month or year, and keep everyday moments just for you.": {
+  "page": "guides/index.html"
+ },
+ "<a href=\"/guides/video-diary-iphone/\">How to keep a video diary on iPhone</a>": {
+  "page": "guides/index.html"
+ },
+ "<a href=\"/guides/1-second-everyday-alternatives/\">1 Second Everyday alternatives</a>": {
+  "page": "guides/index.html"
+ },
+ "<a href=\"/guides/private-bereal-for-yourself/\">BeReal without friends: a private BeReal just for you</a>": {
+  "page": "guides/index.html"
+ },
+ "<a href=\"/guides/everyday-life-video-reels-tiktok/\">An everyday-life video for TikTok, Reels and Stories</a>": {
+  "page": "guides/index.html"
+ },
+ "How-to guides for a video diary on iPhone: what to film, how to make a movie of your month or year, private alternatives to BeReal and 1 Second Everyday.": {
+  "page": "guides/index.html"
+ },
  "1 Second Everyday alternative: MimoDays vs 1 Second Everyday": {
   "page": "compare/1-second-everyday/index.html"
  },
@@ -1294,6 +1327,672 @@
  },
  "Looking for a Journey alternative? MimoDays and Journey side by side: price, privacy, cameras, movies and more. Checked on 1 December 2026.": {
   "page": "compare/journey/index.html"
+ },
+ "1 Second Everyday alternatives: free and without an account": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "<img src=\"/assets/star.svg\" alt=\"\">Guide": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "1 Second Everyday alternatives": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "<strong>1 Second Everyday</strong> (1SE) made a simple idea famous: film a second every day, and at the end of the year you get a movie of your life. It’s a great idea, and the app has 4.8 stars from 49 thousand ratings in the US.": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "But people look for a replacement for understandable reasons: some features are in the 1SE Pro subscription ($9.99 a month or $49.99 a year), the app is in English only, and filming every day on schedule doesn’t work for everyone. Here’s what you can use on iPhone instead.": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "At a glance": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "Account": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "Movie from clips": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "Reminder": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "Free, Pro $9.99/month or $49.99/year": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "Yes, the heart of the app": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "Photos + iMovie": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "Free": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "Apple Account": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "By hand": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "Apple Account for iCloud": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "On a schedule": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "Basic is free, video in a paid plan from $49.99/year": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "For sync": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "Free, every feature": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "Not needed": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "Yes, a month, a year or any period": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "At a random moment": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "1. Photos and iMovie — free and by hand": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "You can repeat the 1SE idea without a separate app: film a short video in the regular Camera every day and put it in an album in Photos. At the end of the year open iMovie, add all the clips and trim each one to a second or two.": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "<strong>Suits you if</strong> you’re disciplined and don’t mind spending an evening editing.<br><strong>The catch:</strong> nobody reminds you to film, and trimming 365 clips by hand takes a long time.": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "2. Apple Journal — built in, but not about video": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "The <strong>Journal</strong> app comes with iPhones on iOS 17.2 or later. An entry can hold text, photos, videos and audio, and Journaling Suggestions offer ideas from your day. Entries sync through iCloud.": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "<strong>Suits you if</strong> you mostly write and want everything built in.<br><strong>The catch:</strong> there’s no movie from your entries, and that’s the main reason people install 1SE.": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "3. Day One — a well-known diary with sync": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "<strong>Day One</strong> is one of the most popular diaries: 4.8 stars from 119 thousand ratings. It syncs across iPhone, iPad, Mac, Android and the web, and you can share journals with people close to you.": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "<strong>Suits you if</strong> you want a full diary on every device.<br><strong>The catch:</strong> video and audio are only in a paid plan (Silver, $49.99 a year), and there are no movies from your entries.": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "4. MimoDays — a free video diary with movies": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "<a href=\"/\">MimoDays</a> takes the best of the 1SE idea — a movie of your life from short moments — and comes at it from another side.": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "<strong>You don’t pick the moment, it picks you.</strong> At a random time within the hours you choose, a surprise notification arrives. You film what’s around you, right now. What you get isn’t staged shots but real pieces of an ordinary day.": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "<strong>Both cameras at once.</strong> What’s in front of you and your face in a small window. You’re in the movie on every day.": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "<strong>Not just video.</strong> Videos up to a minute, photos, moments in words, notes and voice notes.": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "<strong>A built-in video editor.</strong> Pick a month, a year, a place or any span of time, and MimoDays makes a movie from your videos, captions, notes and voices. Trim it, change the order, add music, export in 9:16, 16:9 or square.": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "<strong>The One second per day mode,</strong> if you want the classic 1SE-style movie: one moment for each day of a month or a year. You can swap the moment for any day by hand.": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "<strong>Free and private.</strong> Every feature is open, no subscription. No account, feed, ads or tracking, and your moments stay on your iPhone. 22 languages.": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "<strong>Suits you if</strong> you want a diary that reminds you at an unexpected moment, and a movie of your year without a subscription.<br><strong>The catch:</strong> iPhone and iPad only, there’s no Android version. MimoDays doesn’t do shared projects with friends like 1SE Pro — it’s a personal diary.": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "Which one to choose": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "<strong>You need Android or a shared project with friends</strong> — stay with 1 Second Everyday.": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "<strong>You mostly write</strong> — Apple Journal or Day One.": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "<strong>You want a movie of your year, free and private, without a strict daily habit</strong> — try MimoDays.": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "How to make a movie of your year by 31 December": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "If you start today, by New Year you’ll have a movie of at least December, and a year from now one of the whole year. In MimoDays: Movies › New movie › pick a year or a month, and the movie is made from your moments. Then you fine-tune it in the editor and save it to Photos.": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "Frequently asked questions": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "<strong>Can MimoDays import videos from 1 Second Everyday?</strong><br>There’s no special import from 1SE. But if you save the videos to Photos, you can add them to MimoDays from your library — photos, videos and Live Photos with their motion.": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "<strong>Do I have to film every day?</strong><br>No. A missed surprise breaks nothing: there are no streaks and no guilt. The movie is made from the days you have.": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "<em>1 Second Everyday, Day One and Journal are trademarks of their owners. MimoDays isn’t affiliated with them.</em>": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "<a href=\"/guides/\">All guides</a>": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "Make your own movie of the year.": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "Free, no subscription, no account.": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "What to use instead of 1 Second Everyday on iPhone: Photos and iMovie, Apple’s Journal, Day One and MimoDays. What each one does, what it costs and who it suits.": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "Choosing the moments for a month’s movie in MimoDays": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "The MimoDays movie editor with a month of clips on the timeline": {
+  "page": "guides/1-second-everyday-alternatives/index.html"
+ },
+ "An everyday-life video for TikTok, Reels and Stories: how to film and edit it": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "An everyday-life video for TikTok, Reels and Stories": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "Millions of people watch “my month in a minute”, “a day in my life” and “my year in seconds” videos. There’s nothing special in them: coffee, a commute, a window, friends, a cat. That’s exactly what hooks people — it’s life, not an ad.": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "The hardest part of such a video isn’t the editing, it’s the footage. By the end of the month it turns out there was nothing to film, or what you filmed got lost among screenshots. Here’s how to collect footage without effort and turn it into a video for TikTok, Reels and Stories.": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "Formats that work": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "<strong>“My month in a minute.”</strong> One or two short shots for each day of the month. Simple and always clear.": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "<strong>“A day in my life.”</strong> Morning, commute, work, lunch, evening — 10–20 shots from one day.": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "<strong>“My year in seconds.”</strong> One moment for every day of the year. Perfect for 31 December.": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "<strong>“An ordinary Tuesday.”</strong> Nothing happens — and that’s the whole point. Works well with an ironic caption.": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "<strong>“Then and now.”</strong> The same place or angle, months apart.": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "Step 1. Collect the footage": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "A good everyday-life video is made of dozens of short moments filmed on different days. Here’s how to collect them.": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "<strong>Option A: the regular Camera.</strong> Film 3–5 seconds whenever you remember and put the clips in a separate album in Photos. It works if you don’t forget. Usually you forget.": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "<strong>Option B: MimoDays.</strong> <a href=\"/\">MimoDays</a> reminds you to film. At a random moment within the hours you choose, a surprise notification arrives: you put things aside and film what’s around you. Over a month you collect footage you’d never have filmed yourself — exactly the ordinary shots these videos are made of.": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "Two more pluses for social media:": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "<strong>Both cameras at once.</strong> What’s in front of you and your face in a small window. The video shows both the world and you — like BeReal, except the shots stay with you.": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "<strong>Voice notes.</strong> A couple of sentences about the day that you can keep in the video later.": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "Step 2. Put the video together in 9:16": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "<strong>In MimoDays it takes a couple of minutes:</strong>": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "Open Movies › New movie.": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "Pick a month, a year, a place or any span of time.": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "Choose 9:16 — vertical, for TikTok, Reels, Stories and Shorts.": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "In the editor, trim what you don’t need, change the order of the clips and adjust the captions.": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "Export to Photos.": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "Want the classic “year in seconds”? Choose the One second per day mode — one moment for each day of a month or a year, and you can swap any day by hand.": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "<strong>Without MimoDays:</strong> put the clips from your album together in CapCut or iMovie. It takes longer: you have to trim each clip and put them in order by hand.": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "Step 3. Sound": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "<strong>Add music inside TikTok or Instagram.</strong> They have a library of tracks you’re allowed to use. A popular song baked into the video beforehand can get the sound muted.": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "<strong>Keep the live sound in at least a couple of places.</strong> Street noise, laughter, a voice — that’s what separates a video about life from a slideshow.": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "<strong>Voice-over.</strong> One or two sentences from a voice note work better than any text.": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "Step 4. Captions and the first seconds": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "<strong>Hook from the first second.</strong> Start with your liveliest shot or with a caption like “My November, in which nothing happened”.": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "<strong>Put text on screen.</strong> Many people watch without sound. A date, a place or a couple of words on the shot help people understand what’s going on.": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "<strong>Mind the interface.</strong> At the bottom and on the right the caption, buttons and likes cover the screen — don’t put important text there.": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "<strong>Short clips.</strong> 1–2 seconds per shot keeps the pace. Save long shots for one or two important moments.": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "Step 5. What to show and what not to": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "A video about your life is still a post. A couple of rules:": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "ask the people in the shot whether they mind, especially children and friends;": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "don’t show your address, house number, documents or screens with personal details;": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "if you don’t want people to know where you live, don’t label places near your home.": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "In MimoDays everything you film stays on your iPhone, with no feed and no account. Only the video you export and post yourself reaches social media.": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "Ideas for this month": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "Film the same view from your window on 10 different days.": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "“What I ate in December”: one shot a day.": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "Your way to work in different weather.": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "Your face in the front camera every evening — no filters.": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "By 31 December — “My year in a minute”.": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "<strong>How long should the video be?</strong><br>For “a month” and “a day in my life”, 30–60 seconds is enough. “A year in seconds” can be longer — people watch it to the end out of curiosity.": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "<strong>Can I make a horizontal video for YouTube?</strong><br>Yes, MimoDays also has 16:9 and square formats.": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "<strong>Do I have to film every day?</strong><br>No. Even 15–20 moments a month are enough for a good video. A missed surprise breaks nothing.": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "Start collecting footage for a video of your month.": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "Free, no account, no ads.": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "How to make a “my month” or “day in my life” video for TikTok, Reels and Stories: where to get the footage, how to put it together in 9:16, sound, captions and formats people watch.": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "The MimoDays camera with both cameras: a dog in front and a face in the small window": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "A finished movie in MimoDays: save to Photos, share or save to Files": {
+  "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "BeReal without friends: how to make a private BeReal just for you": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "BeReal without friends: a private BeReal just for you": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "What hooks people about BeReal is the idea itself. Once a day a notification arrives, you drop everything and film what’s happening right now, with the back and front cameras at once. No filters, no posing — just your day as it is.": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "But many people don’t like the rest: friends see every photo, there’s a feed and ads, you get two minutes to post, and signing up takes a phone number, a name, an email and a date of birth. You want the same surprise, but just for yourself. Here’s how to do it.": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "Can you use BeReal without friends?": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "Technically you can sign up and add no one. But BeReal is built around friends: the feed, reactions, chat, recommendations. Without them what’s left is an app where your photos live on BeReal’s servers, with ads in the free version and a required account. That’s an odd choice for a personal diary.": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "Option 1. Make a “BeReal” from the iPhone’s built-in apps": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "You can repeat part of the idea without any new apps.": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "<strong>The reminder.</strong> In Reminders, create a daily reminder “Film what’s around you”. The catch: it comes at the same time every day, and the whole point of BeReal is the surprise.": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "<strong>The photo.</strong> Take a shot with the regular Camera, then switch to the front camera and take one of yourself.": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "<strong>Keeping it.</strong> Put everything in a separate album in Photos.": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "<strong>What won’t work:</strong> the iPhone’s regular Camera doesn’t film with both cameras at the same time, so instead of one moment you get two separate shots. And you know the time of the “surprise” in advance.": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "Option 2. MimoDays — the same surprise, but just for you": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "<a href=\"/\">MimoDays</a> takes BeReal’s two best ideas — the surprise and the two cameras — and removes everything social.": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "<strong>What’s the same as BeReal:</strong>": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "<strong>A surprise at a random moment.</strong> The notification comes unexpectedly, within the hours and days you choose. Tap it, and the camera is already open.": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "<strong>Both cameras at once.</strong> What’s in front of you and your face in a small window, in one shot. iPhones that can’t film with both cameras at once use one.": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "<strong>What’s different:</strong>": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "<strong>Just for you.</strong> No friends, no feed, no followers, no likes.": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "<strong>No account, ads or tracking.</strong> You don’t give a phone number or an email. Your moments stay on your iPhone, not on someone’s server.": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "<strong>No rush.</strong> No two minutes. Busy? Skip it, you lose nothing: there are no streaks and no reminders about a missed day.": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "<strong>Not just photos.</strong> Videos up to a minute, moments in words, notes and voice notes.": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "<strong>Movies from your moments.</strong> The built-in video editor turns a month or a year into a movie: videos, captions, notes and voices together. You can trim it, change the order and add music.": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "<strong>Memories.</strong> A calendar, a map of places and On This Day — what happened exactly a year ago.": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "MimoDays is free, every feature is open, no subscription. iPhone and iPad with iOS 18 or later, 22 languages.": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "A surprise at a random moment": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "Yes, once a day, two minutes to post": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "Yes, within the hours and days you choose, no rush": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "Who sees it": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "Friends, there’s a feed": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "Only you": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "Phone number, name, email, date of birth": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "Where it’s kept": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "BeReal’s servers": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "Your iPhone": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "Ads": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "In the free version": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "Video, notes, voice": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "Videos, photos, text, notes, voice": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "Movies from moments": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "Checked on 1 December 2026 on BeReal’s App Store page and website. More: <a href=\"/compare/bereal/\">MimoDays vs BeReal</a>.": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "Why a private “BeReal” works better as a diary": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "When friends see your photos, you can’t help filming for them: you look for a more interesting angle, or put it off if things around you are dull. When only you see them, what remains is the real day: an unwashed mug, a grey sky, a tired face. A year later these are exactly the shots most worth watching again — they’re honest.": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "And the two cameras bring the diary to life: every shot shows not only where you were, but what your face looked like.": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "How to start": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "Install MimoDays and choose the hours and days surprises may come in — for example, 9 am to 9 pm on weekdays.": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "When the notification arrives, tap it and film what’s around you. If you like, add a few words or a voice note.": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "At the end of the month open Movies and make a movie of the month.": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "<strong>Can I move photos from BeReal to MimoDays?</strong><br>If you save them to Photos, you can add them to MimoDays from your library.": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "<strong>Can I share moments from MimoDays?</strong><br>Yes, but only when you choose to: you can export a moment or a finished movie and send it anywhere. There’s no feed inside the app.": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "<em>BeReal is a trademark of its owner. MimoDays isn’t affiliated with it.</em>": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "Your own BeReal that only you see.": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "Like the BeReal idea but don’t want to show your day to friends? How to keep the surprise and the two-camera shot but keep your moments to yourself.": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "A MimoDays surprise notification on the Lock Screen": {
+  "page": "guides/private-bereal-for-yourself/index.html"
+ },
+ "How to keep a video diary on iPhone: three ways and what to film": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "How to keep a video diary on iPhone": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "A year from now it’s almost impossible to remember what an ordinary Tuesday in March was like. Holidays and trips stay in your photos, but everyday life blurs into one. A video diary fixes that: a few seconds a day, and you have the story of your life to watch again.": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "You don’t need a tripod, editing skills or a free evening. An iPhone and a couple of minutes a day are enough. Below are three ways, from the simplest to the most convenient, and tips on what to film.": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "What a video diary is and why keep one": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "A video diary is a set of short videos about your days, filmed one at a time and kept in one place. Not a vlog for followers, but a record for yourself: what you saw, where you were, what you were thinking about.": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "It works because video remembers more than a photo. The sound of the street, a child’s voice, the light in the room, your face that day. Years later it’s these small things that hit hardest: “oh, that was the old flat”, “oh, the cat was still with us then”.": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "Way 1. Camera and Photos, no new apps": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "The simplest option, and everything is already on your iPhone.": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "Open <strong>Photos</strong> and make an album, for example “Video diary”.": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "Film one short video a day in the regular <strong>Camera</strong>. 5–15 seconds is enough.": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "Add the video to the album right away: tap Share › Add to Album.": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "At the end of the month open the album and watch it all in a row. If you want a movie, put the clips together in <strong>iMovie</strong> (Apple’s free app) or make a movie right in Photos.": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "<strong>Pros:</strong> free, nothing to install.<br><strong>Cons:</strong> it’s easy to forget to film, the videos get lost among hundreds of other shots, and there’s nowhere to keep notes with them. In practice this kind of diary often ends in week two.": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "Way 2. Apple’s Journal app": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "iPhones with iOS 17.2 or later have the <strong>Journal</strong> app. An entry can hold text, photos, videos and audio, and reminders come on a schedule or at a time Journal picks from your routine.": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "Open Journal and tap +.": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "Film a video or pick one from your library, and add a few words.": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "Turn on reminders in Journal’s settings.": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "<strong>Pros:</strong> free, built in, syncs through iCloud.<br><strong>Cons:</strong> it’s a diary for writing first of all. It won’t make a movie from your entries, and the reminder comes at a predictable time, when you’re usually at home.": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "Way 3. MimoDays: a diary that reminds you at a random moment": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "<a href=\"/\">MimoDays</a> is made for exactly this: a video diary of ordinary days. The main idea is the surprise: at a random moment within the hours you choose, a notification arrives. You put things aside and film what’s around you, right now. So your diary gets real moments, not staged shots: the queue at the shop, lunch, an evening walk.": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "What else it does:": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "<strong>Both cameras at once.</strong> What’s in front of you and your face in a small window, in one moment. A year later you’ll see not only where you were, but who you were.": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "<strong>Videos up to a minute, photos and moments in words.</strong> When there’s nothing to film, you can just write a couple of lines.": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "<strong>Notes and voice notes</strong> with every moment. A voice is more interesting to hear a year later than text is to read.": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "<strong>A built-in video editor.</strong> Pick a month, a year, a place or any span of time, and MimoDays makes a movie from your videos, captions, notes and voices. Trim it, change the order, add music and export it, for example in 9:16 for Reels or Shorts.": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "<strong>Calendar, map and On This Day.</strong> See which days are filled, where you’ve been and what happened exactly a year ago.": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "<strong>Private.</strong> No account, no feed, no ads and no tracking. Your moments stay on your iPhone, and a backup is a file you keep yourself.": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "MimoDays is free, every feature is open, and there’s no subscription. It works on iPhone and iPad with iOS 18 or later.": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "<strong>Busy and can’t film?</strong> Just skip it. There are no streaks to break and no reminders about a missed day.": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "What to film for a video diary": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "The most common problem is “nothing interesting happened today”. But the ordinary is exactly what’s interesting. A few ideas:": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "the view from your window in the morning — a year later you’ll see the seasons change;": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "what you eat or cook;": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "your way to work or school;": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "the people around you: family, friends, colleagues (if they’re fine with it);": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "what you’re working on: your desk, screen or workshop;": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "the weather: rain on the glass, the first snow, the heat;": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "one sentence to the camera: what mattered today or what’s on your mind.": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "Tips so you don’t give up after a week": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "<strong>Keep it short.</strong> 5–15 seconds is enough. Long videos are a chore to film and a chore to watch.": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "<strong>Don’t wait for the perfect shot.</strong> Uneven light and blurry motion are fine — it’s a real day.": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "<strong>Keep the sound.</strong> It takes you back to the moment more than the picture does.": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "<strong>Add a few words.</strong> In six months you won’t remember why it mattered.": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "<strong>Don’t punish yourself for gaps.</strong> A diary with gaps beats an abandoned one.": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "<strong>Make a movie once a month.</strong> It’s the best reward: a whole month in a minute.": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "How to turn a video diary into a movie": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "In Way 1 you have to put the clips together by hand in iMovie. In MimoDays it takes a minute: open Movies › New movie, pick a period — say, last month — and MimoDays makes a movie from your moments with their dates, places and voice notes. Then you can fine-tune it in the editor and save it to Photos or share it.": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "By New Year you’ll have a movie of a whole year — a present to yourself that nobody else could make.": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "<strong>How much space does a video diary take?</strong><br>Ten seconds of video every day adds up to several gigabytes a year, depending on the quality. In MimoDays you can choose the video size and shrink older videos, and move the originals to Files or a drive.": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "<strong>Do I have to film every day?</strong><br>No. Even three or four moments a week add up to a good story over a year.": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "<strong>Who will see my videos?</strong><br>In Ways 1 and 3, only you. MimoDays has no feed and no account, and your moments stay on your iPhone.": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "Start your video diary today.": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "A video diary on iPhone without much effort: the built-in Camera and Photos, Apple’s Journal app and MimoDays. What to film, how much, and how to turn it into a movie.": {
+  "page": "guides/video-diary-iphone/index.html"
+ },
+ "The MimoDays Today screen with today’s moment and the day’s surprise": {
+  "page": "guides/video-diary-iphone/index.html"
  },
  "Language": {
   "page": "(added by the build)",
