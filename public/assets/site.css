@@ -141,7 +141,9 @@ h1, h2, h3, p { margin: 0; }
 .cut > svg.cut__shape path { fill: var(--cut-fill, var(--card)); stroke: var(--cut-stroke, var(--ink)); }
 
 /* Header */
-.site-header { position: relative; z-index: 10; }
+/* The header stays on top while the page scrolls. */
+.site-header { position: sticky; top: 0; z-index: 10; background: var(--canvas); box-shadow: 0 1px 0 var(--border); }
+html { scroll-padding-top: 112px; }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 100px; }
 .wordmark { display: inline-flex; align-items: flex-start; gap: 2px; min-height: 24px; font: 600 26px/1 var(--serif); text-decoration: none; } /* 24 px to touch (WCAG 2.2, 2.5.8) */
 .wordmark img { width: 17px; margin-top: -6px; }
@@ -212,7 +214,7 @@ h1, h2, h3, p { margin: 0; }
 .phone__screen { position: relative; aspect-ratio: 402 / 874; border-radius: calc(var(--pw) * .14); overflow: hidden; background: #3b2e31; }
 .phone__screen > * { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .45s ease; }
 .phone__screen > .is-on { opacity: 1; }
-.rail .phone { --pw: min(340px, 25vw, calc((100vh - 72px) / 2.35)); position: sticky; top: max(24px, calc(50vh - var(--pw) * 1.05)); }
+.rail .phone { --pw: min(340px, 25vw, calc((100vh - 172px) / 2.35)); position: sticky; top: max(124px, calc(50px + 50vh - var(--pw) * 1.05)); }
 .phone--inline { display: none; margin: 40px auto 0; }
 
 /* Section extras */
@@ -344,7 +346,7 @@ h1, h2, h3, p { margin: 0; }
 .guide-shot img { display: block; width: 100%; height: auto; }
 .doc .guide-store { margin-top: 22px; }
 .guide-store .store { display: inline-block; }
-.compare-list { list-style: none; padding: 0; margin: 28px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
+.compare-list, .doc .compare-list { list-style: none; padding: 0; margin: 40px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
 .doc .compare-list__item { margin: 0; }
 .compare-list__item a { display: block; padding: 22px 24px; font: 600 20px/1.3 var(--serif); color: var(--ink); text-decoration: none; }
 .compare-list__item a:hover { color: var(--link); }
@@ -389,6 +391,7 @@ h1, h2, h3, p { margin: 0; }
 }
 @media (max-width: 759px) {
   .site-header .wrap { height: 76px; }
+  html { scroll-padding-top: 88px; }
   .wordmark { font-size: 22px; }
   .lang-switch summary { height: 44px; padding-inline: 12px 14px; }
   /* Logo, theme, language and menu share one line on a phone. */
