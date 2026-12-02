@@ -383,8 +383,11 @@ def guide_body(body, store):
                 items.append(re.sub(r"^(\d+\.|-) ", "", lines[i]))
                 i += 1
             tag = "ol" if ordered else "ul"
+            # A numbered list may go on after a heading (6., 7., ...): it keeps its numbers.
+            first = int(re.match(r"^(\d+)\.", line).group(1)) if ordered else 1
+            start = f' start="{first}"' if first != 1 else ""
             lis = "\n".join(f"        <li>{inline(x)}</li>" for x in items)
-            out.append(f"      <{tag}>\n{lis}\n      </{tag}>")
+            out.append(f"      <{tag}{start}>\n{lis}\n      </{tag}>")
         else:
             para = []
             while i < len(lines) and lines[i].strip() and not re.match(r"^(#|- |\d+\. |\||!\[|\[\[)", lines[i]):
@@ -411,6 +414,20 @@ def read_guide(path):
 
 def guides():
     return sorted((read_guide(p) for p in GUIDES_DIR.glob("*.md")), key=lambda g: int(g["order"]))
+
+
+def today():
+    """The publishing day (UTC). TODAY=YYYY-MM-DD pretends another day; GUIDES_ALL=1 publishes every guide (checks)."""
+    import datetime
+    import os
+    if os.environ.get("GUIDES_ALL"):
+        return "9999-12-31"
+    return os.environ.get("TODAY") or datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+
+
+def published(items):
+    """Guides go live on their date: a queued guide has no page, no index entry and no sitemap URL yet."""
+    return [g for g in items if g["published"] <= today()]
 
 
 def guide_page(g):
@@ -468,7 +485,14 @@ if __name__ == "__main__":
     write("compare/index.html", compare_index())
     for app in APPS:
         write(f"compare/{app['slug']}/index.html", compare_page(app))
-    items = guides()
+    import shutil
+    every = guides()
+    items = published(every)
     write("guides/index.html", guides_index(items))
     for g in items:
         write(f"guides/{g['slug']}/index.html", guide_page(g))
+    # A guide moved to a later date leaves no page behind, in any language.
+    for g in every:
+        if g not in items:
+            for folder in [PUBLIC / "guides" / g["slug"], *PUBLIC.glob(f"*/guides/{g['slug']}")]:
+                shutil.rmtree(folder, ignore_errors=True)

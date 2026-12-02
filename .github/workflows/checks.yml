@@ -11,7 +11,7 @@ jobs:
         with:
           node-version: 24
       - name: Every language translated
-        run: python3 tools/i18n.py check $(ls i18n | grep -v source.json | sed 's/\.json$//')
+        run: python3 tools/i18n.py check $(ls i18n | grep '\.json$' | grep -v source.json | sed 's/\.json$//')
       - name: Built pages are up to date
         run: python3 tools/i18n.py build && git diff --exit-code -- public
       - name: Page checks

@@ -1,0 +1,57 @@
+# Every morning: publish the guides whose date has come (tools/publish.py), check the site, push to main
+# (which deploys), then tell Bing and Yandex about the new pages through IndexNow.
+name: Publish guides
+on:
+  schedule:
+    - cron: "0 5 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: publish
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Publish what is due
+        id: publish
+        run: |
+          python3 tools/publish.py > new-urls.txt
+          cat new-urls.txt
+          if [ -n "$(git status --porcelain -- public i18n)" ]; then echo "changed=true" >> "$GITHUB_OUTPUT"; fi
+      - name: Check the site
+        if: steps.publish.outputs.changed == 'true'
+        run: |
+          python3 tools/i18n.py check $(ls i18n | grep '\.json$' | grep -v source.json | sed 's/\.json$//')
+          node --test tests/site.test.mjs
+      - name: Commit and push
+        if: steps.publish.outputs.changed == 'true'
+        run: |
+          git config user.name "$(git log -1 --format=%an)"
+          git config user.email "$(git log -1 --format=%ae)"
+          git add public i18n
+          git commit -m "Publish guides: $(grep -o 'guides/[^/]*/$' new-urls.txt | sort -u | sed 's|guides/||; s|/$||' | paste -sd ', ' -)"
+          git push origin HEAD:main
+      - name: IndexNow
+        if: steps.publish.outputs.changed == 'true'
+        run: |
+          sleep 120
+          python3 - <<'PY'
+          import json, urllib.request
+          urls = [u.strip() for u in open("new-urls.txt") if u.strip()]
+          if urls:
+              key = "c686ae19717a56cd76f1d080b746cb44"
+              body = json.dumps({"host": "mimodays.mrmaier.com", "key": key,
+                                 "keyLocation": f"https://mimodays.mrmaier.com/{key}.txt", "urlList": urls}).encode()
+              for endpoint in ("https://api.indexnow.org/indexnow", "https://www.bing.com/indexnow", "https://yandex.com/indexnow"):
+                  request = urllib.request.Request(endpoint, body, {"Content-Type": "application/json; charset=utf-8"})
+                  try:
+                      print(endpoint, urllib.request.urlopen(request, timeout=30).status)
+                  except Exception as error:
+                      print(endpoint, error)
+          PY
