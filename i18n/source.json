@@ -284,6 +284,21 @@
  "No. Every feature is free. If MimoDays helps you, you can leave an optional tip; it doesn’t unlock anything.": {
   "page": "index.html"
  },
+ "<img src=\"/assets/star.svg\" alt=\"MimoDays\" aria-hidden=\"true\">Guides": {
+  "page": "index.html"
+ },
+ "<a href=\"/guides/everyday-life-video-reels-tiktok/\">An everyday-life video for TikTok, Reels and Stories</a>": {
+  "page": "index.html"
+ },
+ "<a href=\"/guides/private-bereal-for-yourself/\">BeReal without friends: a private BeReal just for you</a>": {
+  "page": "index.html"
+ },
+ "<a href=\"/guides/1-second-everyday-alternatives/\">1 Second Everyday alternatives</a>": {
+  "page": "index.html"
+ },
+ "<a href=\"/guides/\">All guides</a>": {
+  "page": "index.html"
+ },
  "One ordinary day. <br>A story worth keeping.": {
   "page": "index.html"
  },
@@ -761,9 +776,6 @@
  "<a href=\"/guides/\" aria-current=\"page\">Guides</a>": {
   "page": "guides/index.html"
  },
- "<img src=\"/assets/star.svg\" alt=\"MimoDays\" aria-hidden=\"true\">Guides": {
-  "page": "guides/index.html"
- },
  "Guides: video diary, movies and everyday moments": {
   "page": "guides/index.html"
  },
@@ -771,15 +783,6 @@
   "page": "guides/index.html"
  },
  "<a href=\"/guides/video-diary-iphone/\">How to keep a video diary on iPhone</a>": {
-  "page": "guides/index.html"
- },
- "<a href=\"/guides/1-second-everyday-alternatives/\">1 Second Everyday alternatives</a>": {
-  "page": "guides/index.html"
- },
- "<a href=\"/guides/private-bereal-for-yourself/\">BeReal without friends: a private BeReal just for you</a>": {
-  "page": "guides/index.html"
- },
- "<a href=\"/guides/everyday-life-video-reels-tiktok/\">An everyday-life video for TikTok, Reels and Stories</a>": {
   "page": "guides/index.html"
  },
  "How-to guides for a video diary on iPhone: what to film, how to make a movie of your month or year, private alternatives to BeReal and 1 Second Everyday.": {
@@ -1479,9 +1482,6 @@
   "page": "guides/1-second-everyday-alternatives/index.html"
  },
  "<em>1 Second Everyday, Day One and Journal are trademarks of their owners. MimoDays isn’t affiliated with them.</em>": {
-  "page": "guides/1-second-everyday-alternatives/index.html"
- },
- "<a href=\"/guides/\">All guides</a>": {
   "page": "guides/1-second-everyday-alternatives/index.html"
  },
  "Make your own movie of the year.": {

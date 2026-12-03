@@ -473,6 +473,28 @@ def guides_index(items):
                  "/guides/", main, "/guides/")
 
 
+def latest_guides(items, count=3):
+    """Puts the newest published guides on the home page, between the questions and the final call."""
+    newest = sorted(items, key=lambda g: (g["published"], g["order"]), reverse=True)[:count]
+    lis = "\n".join(
+        f'          <li class="compare-list__item cut" data-radius="22" data-amp="3"><a href="/guides/{g["slug"]}/">{inline(g["h1"])}</a></li>'
+        for g in newest)
+    block = f"""    <!-- latest-guides -->
+    <section class="latest" aria-labelledby="latest-title">
+      <div class="wrap">
+        <p class="eyebrow" id="latest-title"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Guides</p>
+        <ul class="compare-list">
+{lis}
+        </ul>
+        <p class="latest__all"><a href="/guides/">All guides</a></p>
+      </div>
+    </section>
+    <!-- /latest-guides -->"""
+    home = PUBLIC / "index.html"
+    text = re.sub(r"    <!-- latest-guides -->.*?<!-- /latest-guides -->", lambda m: block, home.read_text(), count=1, flags=re.S)
+    home.write_text(text)
+
+
 def write(path, text):
     out = PUBLIC / path
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -489,6 +511,7 @@ if __name__ == "__main__":
     every = guides()
     items = published(every)
     write("guides/index.html", guides_index(items))
+    latest_guides(items)
     for g in items:
         write(f"guides/{g['slug']}/index.html", guide_page(g))
     # A guide moved to a later date leaves no page behind, in any language.
