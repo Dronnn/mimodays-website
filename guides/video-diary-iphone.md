@@ -3,7 +3,7 @@ slug: video-diary-iphone
 order: 1
 published: 2026-12-02
 title: How to keep a video diary on iPhone: three ways and what to film
-description: A video diary on iPhone without much effort: the built-in Camera and Photos, Apple’s Journal app and MimoDays. What to film, how much, and how to turn it into a movie.
+description: A video diary on iPhone without much effort: Camera and Photos, Apple’s Journal and MimoDays. What to film, how much, and how to make a movie of it.
 ---
 
 # How to keep a video diary on iPhone

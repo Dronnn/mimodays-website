@@ -35,7 +35,7 @@
  "<span class=\"motion-toggle__icon\" aria-hidden=\"true\"></span>Pause videos": {
   "page": "index.html"
  },
- "<img src=\"/assets/star.svg\" alt=\"\">Life is happening right now": {
+ "<img src=\"/assets/star.svg\" alt=\"MimoDays\" aria-hidden=\"true\">Life is happening right now": {
   "page": "index.html"
  },
  "Your life,<br>in little <span class=\"underlined\">pieces.</span>": {
@@ -71,7 +71,7 @@
  "Look around. This could be a memory.": {
   "page": "index.html"
  },
- "<span class=\"ribbon cut\" data-amp=\"2\" data-radius=\"20\"><img src=\"/assets/star.svg\" alt=\"\">Your next surprise is on its way</span>": {
+ "<span class=\"ribbon cut\" data-amp=\"2\" data-radius=\"20\"><img src=\"/assets/star.svg\" alt=\"MimoDays\" aria-hidden=\"true\">Your next surprise is on its way</span>": {
   "page": "index.html"
  },
  "Two cameras, one moment": {
@@ -311,7 +311,7 @@
  "<span>© 2026 Andrew Maier</span><span>Apple, the Apple logo and iPhone are trademarks of Apple Inc.</span>": {
   "page": "index.html"
  },
- "A private memory journal for iPhone and iPad. A small surprise reminds you to catch the moment, both cameras keep the scene and you, and one day the little pieces become a movie.": {
+ "A private memory journal for iPhone and iPad. A surprise reminds you to catch the moment, both cameras keep it, and the pieces become a movie.": {
   "page": "index.html"
  },
  "MimoDays: your life, in little pieces": {
@@ -596,7 +596,7 @@
  "<a href=\"/whats-new/\" aria-current=\"page\">What’s new</a>": {
   "page": "whats-new/index.html"
  },
- "<img src=\"/assets/star.svg\" alt=\"\">Updates": {
+ "<img src=\"/assets/star.svg\" alt=\"MimoDays\" aria-hidden=\"true\">Updates": {
   "page": "whats-new/index.html"
  },
  "What’s new in MimoDays": {
@@ -719,7 +719,7 @@
  "<a href=\"/compare/\" aria-current=\"page\">Compare</a>": {
   "page": "compare/index.html"
  },
- "<img src=\"/assets/star.svg\" alt=\"\">Compare": {
+ "<img src=\"/assets/star.svg\" alt=\"MimoDays\" aria-hidden=\"true\">Compare": {
   "page": "compare/index.html"
  },
  "MimoDays and other apps": {
@@ -752,7 +752,7 @@
  "Checked on 1 December 2026 on each app’s App Store page and website.": {
   "page": "compare/index.html"
  },
- "Looking for another diary, journal or one-second-a-day app? MimoDays side by side with 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium and Apple Journal.": {
+ "Looking for a diary or one-second-a-day app? MimoDays next to 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium and Apple Journal.": {
   "page": "compare/index.html"
  },
  "Guides: video diary, everyday moments and movies on iPhone": {
@@ -761,7 +761,7 @@
  "<a href=\"/guides/\" aria-current=\"page\">Guides</a>": {
   "page": "guides/index.html"
  },
- "<img src=\"/assets/star.svg\" alt=\"\">Guides": {
+ "<img src=\"/assets/star.svg\" alt=\"MimoDays\" aria-hidden=\"true\">Guides": {
   "page": "guides/index.html"
  },
  "Guides: video diary, movies and everyday moments": {
@@ -1331,7 +1331,7 @@
  "1 Second Everyday alternatives: free and without an account": {
   "page": "guides/1-second-everyday-alternatives/index.html"
  },
- "<img src=\"/assets/star.svg\" alt=\"\">Guide": {
+ "<img src=\"/assets/star.svg\" alt=\"MimoDays\" aria-hidden=\"true\">Guide": {
   "page": "guides/1-second-everyday-alternatives/index.html"
  },
  "1 Second Everyday alternatives": {
@@ -1490,7 +1490,7 @@
  "Free, no subscription, no account.": {
   "page": "guides/1-second-everyday-alternatives/index.html"
  },
- "What to use instead of 1 Second Everyday on iPhone: Photos and iMovie, Apple’s Journal, Day One and MimoDays. What each one does, what it costs and who it suits.": {
+ "What to use instead of 1 Second Everyday on iPhone: Photos and iMovie, Apple’s Journal, Day One and MimoDays. What each does and what it costs.": {
   "page": "guides/1-second-everyday-alternatives/index.html"
  },
  "Choosing the moments for a month’s movie in MimoDays": {
@@ -1655,7 +1655,7 @@
  "Free, no account, no ads.": {
   "page": "guides/everyday-life-video-reels-tiktok/index.html"
  },
- "How to make a “my month” or “day in my life” video for TikTok, Reels and Stories: where to get the footage, how to put it together in 9:16, sound, captions and formats people watch.": {
+ "How to make a “day in my life” or “my month” video for TikTok, Reels and Stories: footage, editing in 9:16, sound, captions and formats people watch.": {
   "page": "guides/everyday-life-video-reels-tiktok/index.html"
  },
  "The MimoDays camera with both cameras: a dog in front and a face in the small window": {
@@ -1988,7 +1988,7 @@
  "Start your video diary today.": {
   "page": "guides/video-diary-iphone/index.html"
  },
- "A video diary on iPhone without much effort: the built-in Camera and Photos, Apple’s Journal app and MimoDays. What to film, how much, and how to turn it into a movie.": {
+ "A video diary on iPhone without much effort: Camera and Photos, Apple’s Journal and MimoDays. What to film, how much, and how to make a movie of it.": {
   "page": "guides/video-diary-iphone/index.html"
  },
  "The MimoDays Today screen with today’s moment and the day’s surprise": {

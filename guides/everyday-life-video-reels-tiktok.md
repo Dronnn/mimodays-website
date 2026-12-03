@@ -3,7 +3,7 @@ slug: everyday-life-video-reels-tiktok
 order: 4
 published: 2026-12-02
 title: An everyday-life video for TikTok, Reels and Stories: how to film and edit it
-description: How to make a “my month” or “day in my life” video for TikTok, Reels and Stories: where to get the footage, how to put it together in 9:16, sound, captions and formats people watch.
+description: How to make a “day in my life” or “my month” video for TikTok, Reels and Stories: footage, editing in 9:16, sound, captions and formats people watch.
 ---
 
 # An everyday-life video for TikTok, Reels and Stories

@@ -208,7 +208,7 @@ def shell(title, description, path, main, current=None):
 CTA = f"""    <section class="final final--plain" aria-labelledby="final-title">
       <div class="wrap">
         <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="" width="17">
+          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
           <h2 class="h2" id="final-title">One ordinary day. <br>A story worth keeping.</h2>
           <p class="lead">Start collecting life’s little pieces with MimoDays.</p>
           <div class="cta-row">
@@ -234,7 +234,7 @@ def whats_new():
       </section>""")
     coming = "\n".join(f"        <li>{i}</li>" for i in COMING)
     main = f"""    <article class="doc doc--wide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="">Updates</p>
+      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Updates</p>
       <h1>What’s new in MimoDays</h1>
       <p class="intro">Every version and what it brought, and what I’m working on next. Every feature is free, and so is every update.</p>
 {chr(10).join(blocks)}
@@ -261,7 +261,7 @@ def compare_page(app):
     strong = "\n".join(f"        <li>{s}</li>" for s in app["strong"])
     different = "\n".join(f"        <li>{s}</li>" for s in app["different"])
     main = f"""    <article class="doc doc--wide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="">Compare</p>
+      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Compare</p>
       <h1>MimoDays vs {name}</h1>
       <p class="intro">{app["intro"]}</p>
       <h2>Side by side</h2>
@@ -302,7 +302,7 @@ def compare_index():
         f'        <li class="compare-list__item cut" data-radius="22" data-amp="3"><a href="/compare/{a["slug"]}/">MimoDays vs {a["name"]}</a></li>'
         for a in APPS)
     main = f"""    <article class="doc doc--wide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="">Compare</p>
+      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Compare</p>
       <h1>MimoDays and other apps</h1>
       <p class="intro">How MimoDays compares with other diary, journal and one-second-a-day apps. Honest tables, what each does well, and who each one is for.</p>
       <ul class="compare-list">
@@ -312,7 +312,7 @@ def compare_index():
     </article>
 {CTA}"""
     return shell("Diary and journal app alternatives: MimoDays compared",
-                 "Looking for another diary, journal or one-second-a-day app? MimoDays side by side with 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium and Apple Journal.",
+                 "Looking for a diary or one-second-a-day app? MimoDays next to 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium and Apple Journal.",
                  "/compare/", main, "/compare/")
 
 
@@ -434,7 +434,7 @@ def guide_page(g):
     body = guide_body(g["body"], g["store"])
     note = guide_body(g["footnote"], g["store"]) if g["footnote"] else ""
     main = f"""    <article class="doc doc--wide guide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="">Guide</p>
+      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Guide</p>
 {body}
 {note}
       <p><a href="/guides/">All guides</a></p>
@@ -442,7 +442,7 @@ def guide_page(g):
     <section class="final final--plain" aria-labelledby="final-title">
       <div class="wrap">
         <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="" width="17">
+          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
           <h2 class="h2" id="final-title">{inline(g["cta_title"])}</h2>
           <p class="lead">{inline(g["cta_lead"][:1].upper() + g["cta_lead"][1:])}</p>
           <div class="cta-row">
@@ -460,7 +460,7 @@ def guides_index(items):
         f'        <li class="compare-list__item cut" data-radius="22" data-amp="3"><a href="/guides/{g["slug"]}/">{inline(g["h1"])}</a></li>'
         for g in items)
     main = f"""    <article class="doc doc--wide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="">Guides</p>
+      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Guides</p>
       <h1>Guides: video diary, movies and everyday moments</h1>
       <p class="intro">How to keep a video diary on iPhone, make a movie of your month or year, and keep everyday moments just for you.</p>
       <ul class="compare-list">

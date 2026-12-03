@@ -3,7 +3,7 @@ slug: 1-second-everyday-alternatives
 order: 2
 published: 2026-12-02
 title: 1 Second Everyday alternatives: free and without an account
-description: What to use instead of 1 Second Everyday on iPhone: Photos and iMovie, Apple’s Journal, Day One and MimoDays. What each one does, what it costs and who it suits.
+description: What to use instead of 1 Second Everyday on iPhone: Photos and iMovie, Apple’s Journal, Day One and MimoDays. What each does and what it costs.
 ---
 
 # 1 Second Everyday alternatives
