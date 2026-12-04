@@ -440,7 +440,7 @@
  "Privacy Policy": {
   "page": "privacy-policy/index.html"
  },
- "Last updated: November 18, 2026. The short version: your moments stay on your device and never reach me. There is no account and no MimoDays server.": {
+ "Last updated: December 4, 2026. The short version: your moments stay on your device and never reach me. There is no account and no MimoDays server.": {
   "page": "privacy-policy/index.html"
  },
  "Who makes MimoDays": {
@@ -467,7 +467,7 @@
  "<strong>Location:</strong> optional, and only while you use the app. To name a place, its coordinates go to Apple’s map service, which handles them under Apple’s privacy policy: when a new moment is ready to save, when you look for a nearby place or search for one, and when you import photos with their places. You choose how precise places found for you are, and you can turn them off. A place you pick yourself is kept as you picked it, and an imported photo keeps the location stored in its file.": {
   "page": "privacy-policy/index.html"
  },
- "<strong>Photos:</strong> MimoDays can only add to your library, to save what you export. Photos you import are chosen in Apple’s picker, and MimoDays sees only the ones you pick.": {
+ "<strong>Photos:</strong> photos and videos you import, and what Journaling Suggestions hands over, are chosen in Apple’s pickers, and MimoDays sees only what you pick. Find moments in Photos is the one place that asks to read your library: it shows the photos and videos taken on a day you choose, on your device, and nothing is copied until you import some. Saving what you export only adds to your library.": {
   "page": "privacy-policy/index.html"
  },
  "<strong>Notifications:</strong> surprises are scheduled on your device; no server sends them.": {
