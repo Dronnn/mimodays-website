@@ -2,7 +2,7 @@
 slug: private-diary-app-iphone
 order: 9
 published: 2026-12-17
-title: Private diary on iPhone: how to keep one nobody else can read
+title: Diary app with a lock on iPhone: how to keep a private diary
 description: What “private” really means for a diary app on iPhone: where entries live, accounts, trackers and locks. Built-in options and a checklist.
 ---
 

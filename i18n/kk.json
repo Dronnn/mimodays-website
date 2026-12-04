@@ -97,7 +97,6 @@
  "<a href=\"/terms/\">Terms of Use</a>": "<a href=\"/terms/\">Пайдалану шарттары</a>",
  "<a href=\"/support/\">Support</a>": "<a href=\"/support/\">Қолдау</a>",
  "<span>© 2026 Andrew Maier</span><span>Apple, the Apple logo and iPhone are trademarks of Apple Inc.</span>": "<span>© 2026 Andrew Maier</span><span>Apple, Apple логотипі және iPhone — Apple Inc. компаниясының сауда белгілері.</span>",
- "A private memory journal for iPhone and iPad. No feed. No pressure.": "iPhone мен iPad-қа арналған жеке естелік күнделігі. Лента да, қысым да жоқ.",
  "MimoDays on iPhone: the Today screen and the camera with both views": "iPhone-дағы MimoDays: «Бүгін» экраны және екі көріністі көрсететін камера",
  "MimoDays home": "MimoDays басты беті",
  "Main": "Негізгі мәзір",
@@ -188,7 +187,6 @@
  "This page doesn’t exist.": "Мұндай бет жоқ.",
  "Language": "Тіл",
  "This translation is provided for convenience. If it differs from the English version, the English version applies.": "Бұл аударма ыңғайлы болу үшін ұсынылған. Ол ағылшын тіліндегі нұсқадан өзгеше болса, ағылшын тіліндегі нұсқа қолданылады.",
- "MimoDays: your life, in little pieces · memory journal for iPhone": "MimoDays: өміріңнің шағын сәттері · iPhone-ға арналған естелік күнделігі",
  "Download on the App Store": "App Store-дан жүктеп алыңыз",
  "QR code for MimoDays on the App Store": "App Store-дағы MimoDays QR коды",
  "Scan with your iPhone camera to get MimoDays from the App Store.": "MimoDays қолданбасын App Store-дан жүктеу үшін iPhone камерасымен сканерлеңіз.",
@@ -665,9 +663,11 @@
  "Light": "Ашық",
  "Dark": "Қараңғы",
  "Auto": "Авто",
- "A private memory journal for iPhone and iPad. A surprise reminds you to catch the moment, both cameras keep it, and the pieces become a movie.": "iPhone мен iPad-қа арналған жеке естелік күнделігі. Тосын сый сәтті ұстап қалуды еске салады, екі камера оны сақтайды, ал сәттер фильмге айналады.",
  "A video diary on iPhone without much effort: Camera and Photos, Apple’s Journal and MimoDays. What to film, how much, and how to make a movie of it.": "iPhone-дағы бейнекүнделік оңай: Камера және Фотолар, Apple Journal және MimoDays. Не түсіру керек, қанша және оны фильмге қалай айналдыру керек.",
  "How to make a “day in my life” or “my month” video for TikTok, Reels and Stories: footage, editing in 9:16, sound, captions and formats people watch.": "TikTok, Reels және Stories үшін «менің айым» немесе «өмірімдегі бір күн» бейнесі: материал, 9:16 монтажы, дыбыс, жазулар, адамдар көретін форматтар.",
  "What to use instead of 1 Second Everyday on iPhone: Photos and iMovie, Apple’s Journal, Day One and MimoDays. What each does and what it costs.": "iPhone-да 1 Second Everyday орнына не қолдану керек: Фотолар және iMovie, Apple Journal, Day One және MimoDays. Әрқайсысы не істейді, қанша тұрады.",
- "Looking for a diary or one-second-a-day app? MimoDays next to 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium and Apple Journal.": "Күнделік пе, әлде күніне бір секунд па? MimoDays 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium және Apple Journal-мен қатар."
+ "Looking for a diary or one-second-a-day app? MimoDays next to 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium and Apple Journal.": "Күнделік пе, әлде күніне бір секунд па? MimoDays 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium және Apple Journal-мен қатар.",
+ "MimoDays: private video diary and photo journal for iPhone": "MimoDays: iPhone-ға арналған жеке бейнекүнделік және фотокүнделік",
+ "A private video diary and photo journal for iPhone and iPad. A surprise reminds you to catch the moment, both cameras keep it, the pieces become a movie.": "iPhone мен iPad-қа жеке бейнекүнделік және фотокүнделік. Тосын сый сәтті ұстап қалуды еске салады, екі камера оны сақтайды, сәттер фильмге айналады.",
+ "A private video diary and photo journal for iPhone and iPad. No feed. No pressure.": "iPhone мен iPad-қа арналған жеке бейнекүнделік және фотокүнделік. Лента да, қысым да жоқ."
 }

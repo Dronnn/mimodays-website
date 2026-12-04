@@ -97,7 +97,6 @@
  "<a href=\"/terms/\">Terms of Use</a>": "<a href=\"/terms/\">利用規約</a>",
  "<a href=\"/support/\">Support</a>": "<a href=\"/support/\">サポート</a>",
  "<span>© 2026 Andrew Maier</span><span>Apple, the Apple logo and iPhone are trademarks of Apple Inc.</span>": "<span>© 2026 Andrew Maier</span><span>Apple、Appleのロゴ、iPhoneはApple Inc.の商標です。</span>",
- "A private memory journal for iPhone and iPad. No feed. No pressure.": "iPhoneとiPadで、自分だけの思い出を残す日記です。フィードも、気負いもありません。",
  "MimoDays on iPhone: the Today screen and the camera with both views": "iPhoneのMimoDays：「今日」画面と、2つの視点を映すカメラ",
  "MimoDays home": "MimoDaysのホーム",
  "Main": "メインナビゲーション",
@@ -188,7 +187,6 @@
  "This page doesn’t exist.": "このページは存在しません。",
  "Language": "言語",
  "This translation is provided for convenience. If it differs from the English version, the English version applies.": "この翻訳は便宜上提供しています。英語版と内容が異なる場合は、英語版が優先されます。",
- "MimoDays: your life, in little pieces · memory journal for iPhone": "MimoDays：日々のかけらが、人生になる。 · iPhoneの思い出日記",
  "Download on the App Store": "App Storeからダウンロード",
  "QR code for MimoDays on the App Store": "App StoreのMimoDaysのQRコード",
  "Scan with your iPhone camera to get MimoDays from the App Store.": "iPhoneのカメラで読み取ると、App StoreでMimoDaysを入手できます。",
@@ -665,9 +663,11 @@
  "Light": "ライト",
  "Dark": "ダーク",
  "Auto": "自動",
- "A private memory journal for iPhone and iPad. A surprise reminds you to catch the moment, both cameras keep it, and the pieces become a movie.": "iPhoneとiPadで、自分だけの思い出を残す日記です。小さなサプライズをきっかけにモーメントを撮ると、2つのカメラが景色と自分の姿を残します。いつか、日々のかけらがムービーになります。",
  "A video diary on iPhone without much effort: Camera and Photos, Apple’s Journal and MimoDays. What to film, how much, and how to make a movie of it.": "手間をかけずにiPhoneでビデオ日記をつける方法：カメラと写真、Apple Journal、MimoDays。何を撮るか、どのくらい撮るか、どうムービーにするか。",
  "How to make a “day in my life” or “my month” video for TikTok, Reels and Stories: footage, editing in 9:16, sound, captions and formats people watch.": "TikTok、Reels、Stories向けの「私の1か月」や「私の一日」動画の作り方：素材の入手、9:16での組み立て、音、キャプション、視聴されるフォーマット。",
  "What to use instead of 1 Second Everyday on iPhone: Photos and iMovie, Apple’s Journal, Day One and MimoDays. What each does and what it costs.": "iPhoneで1 Second Everydayの代わりに使えるもの：写真とiMovie、Apple Journal、Day One、MimoDays。それぞれの機能、料金、向いている人をまとめました。",
- "Looking for a diary or one-second-a-day app? MimoDays next to 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium and Apple Journal.": "日記や1日1秒アプリをお探しですか？ MimoDaysを、1 Second Everyday、BeReal、Day One、Journey、Daylio、Diarium、Apple Journalと並べて比較します。"
+ "Looking for a diary or one-second-a-day app? MimoDays next to 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium and Apple Journal.": "日記や1日1秒アプリをお探しですか？ MimoDaysを、1 Second Everyday、BeReal、Day One、Journey、Daylio、Diarium、Apple Journalと並べて比較します。",
+ "MimoDays: private video diary and photo journal for iPhone": "MimoDays：iPhoneのプライベートな動画日記とフォト日記",
+ "A private video diary and photo journal for iPhone and iPad. A surprise reminds you to catch the moment, both cameras keep it, the pieces become a movie.": "iPhoneとiPadのためのプライベートな動画日記とフォト日記。サプライズが瞬間を捉えるきっかけになり、2つのカメラがそれを残し、かけらはムービーになります。",
+ "A private video diary and photo journal for iPhone and iPad. No feed. No pressure.": "iPhoneとiPadのプライベートな動画日記とフォト日記。フィードも、気負いもありません。"
 }

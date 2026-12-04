@@ -97,7 +97,6 @@
  "<a href=\"/terms/\">Terms of Use</a>": "<a href=\"/terms/\">使用條款</a>",
  "<a href=\"/support/\">Support</a>": "<a href=\"/support/\">支援</a>",
  "<span>© 2026 Andrew Maier</span><span>Apple, the Apple logo and iPhone are trademarks of Apple Inc.</span>": "<span>© 2026 Andrew Maier</span><span>Apple、Apple 標誌和 iPhone 是 Apple Inc. 的商標。</span>",
- "A private memory journal for iPhone and iPad. No feed. No pressure.": "iPhone 和 iPad 上的私人回憶日記。沒有動態牆，沒有壓力。",
  "MimoDays on iPhone: the Today screen and the camera with both views": "iPhone 上的 MimoDays：「今天」畫面和同時顯示兩個視角的相機",
  "MimoDays home": "MimoDays 首頁",
  "Main": "主要導覽",
@@ -188,7 +187,6 @@
  "This page doesn’t exist.": "這個網頁不存在。",
  "Language": "語言",
  "This translation is provided for convenience. If it differs from the English version, the English version applies.": "本翻譯僅為方便閱讀而提供。若與英文版本有任何差異，以英文版本為準。",
- "MimoDays: your life, in little pieces · memory journal for iPhone": "MimoDays：生活，盡在點滴 · iPhone 回憶日記",
  "Download on the App Store": "在 App Store 下載",
  "QR code for MimoDays on the App Store": "App Store 上 MimoDays 的 QR 碼",
  "Scan with your iPhone camera to get MimoDays from the App Store.": "用 iPhone 相機掃描，即可從 App Store 取得 MimoDays。",
@@ -665,9 +663,11 @@
  "Light": "淺色",
  "Dark": "深色",
  "Auto": "自動",
- "A private memory journal for iPhone and iPad. A surprise reminds you to catch the moment, both cameras keep it, and the pieces become a movie.": "iPhone 和 iPad 上的私人回憶日記。小驚喜提醒捕捉瞬間，雙鏡頭留下眼前的景象和自己。有一天，這些生活點滴會成為一部短片。",
  "A video diary on iPhone without much effort: Camera and Photos, Apple’s Journal and MimoDays. What to film, how much, and how to make a movie of it.": "iPhone 上輕鬆的影片日記：自帶的相機與照片、Apple Journal 和 MimoDays。拍什麼、拍多少，以及如何變成影片。",
  "How to make a “day in my life” or “my month” video for TikTok, Reels and Stories: footage, editing in 9:16, sound, captions and formats people watch.": "如何為 TikTok、Reels 和 Stories 製作「我的一個月」或「我的一天」影片：從哪裡取得素材、如何拼成 9:16、聲音、說明文字與人們愛看的格式。",
  "What to use instead of 1 Second Everyday on iPhone: Photos and iMovie, Apple’s Journal, Day One and MimoDays. What each does and what it costs.": "iPhone 上 1 Second Everyday 的替代方案：照片與 iMovie、Apple Journal、Day One 和 MimoDays。各自能做什麼、花費多少、適合誰。",
- "Looking for a diary or one-second-a-day app? MimoDays next to 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium and Apple Journal.": "尋找日記或每日一秒應用？MimoDays 與 1 Second Everyday、BeReal、Day One、Journey、Daylio、Diarium 和 Apple Journal 的並排比較。"
+ "Looking for a diary or one-second-a-day app? MimoDays next to 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium and Apple Journal.": "尋找日記或每日一秒應用？MimoDays 與 1 Second Everyday、BeReal、Day One、Journey、Daylio、Diarium 和 Apple Journal 的並排比較。",
+ "MimoDays: private video diary and photo journal for iPhone": "MimoDays：iPhone 上的私密影片日記與照片日記",
+ "A private video diary and photo journal for iPhone and iPad. A surprise reminds you to catch the moment, both cameras keep it, the pieces become a movie.": "iPhone 和 iPad 上的私密影片日記與照片日記。小驚喜提醒你捕捉瞬間，雙鏡頭將它留下，點滴終會成為一部影片。",
+ "A private video diary and photo journal for iPhone and iPad. No feed. No pressure.": "iPhone 和 iPad 上的私密影片日記與照片日記。沒有動態牆，沒有壓力。"
 }

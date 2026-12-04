@@ -97,7 +97,6 @@
  "<a href=\"/terms/\">Terms of Use</a>": "<a href=\"/terms/\">이용약관</a>",
  "<a href=\"/support/\">Support</a>": "<a href=\"/support/\">지원</a>",
  "<span>© 2026 Andrew Maier</span><span>Apple, the Apple logo and iPhone are trademarks of Apple Inc.</span>": "<span>© 2026 Andrew Maier</span><span>Apple, Apple 로고 및 iPhone은 Apple Inc.의 상표예요.</span>",
- "A private memory journal for iPhone and iPad. No feed. No pressure.": "iPhone과 iPad를 위한 나만의 추억 일기예요. 피드도, 부담도 없어요.",
  "MimoDays on iPhone: the Today screen and the camera with both views": "iPhone의 MimoDays: 오늘 화면과 두 시선을 함께 담는 카메라",
  "MimoDays home": "MimoDays 홈",
  "Main": "주 메뉴",
@@ -188,7 +187,6 @@
  "This page doesn’t exist.": "이 페이지는 존재하지 않아요.",
  "Language": "언어",
  "This translation is provided for convenience. If it differs from the English version, the English version applies.": "이 번역은 편의를 위해 제공해요. 영어 버전과 내용이 다르면 영어 버전이 적용돼요.",
- "MimoDays: your life, in little pieces · memory journal for iPhone": "MimoDays: 작은 조각으로 담아낸 일상 · iPhone 추억 일기",
  "Download on the App Store": "App Store에서 다운로드",
  "QR code for MimoDays on the App Store": "App Store의 MimoDays QR 코드",
  "Scan with your iPhone camera to get MimoDays from the App Store.": "iPhone 카메라로 스캔하면 App Store에서 MimoDays를 받을 수 있어요.",
@@ -665,9 +663,11 @@
  "Light": "라이트",
  "Dark": "다크",
  "Auto": "자동",
- "A private memory journal for iPhone and iPad. A surprise reminds you to catch the moment, both cameras keep it, and the pieces become a movie.": "iPhone과 iPad를 위한 나만의 추억 일기예요. 작은 서프라이즈가 순간을 담을 시간을 알려 주고, 두 카메라가 풍경과 나를 함께 담아요. 언젠가 작은 조각들이 한 편의 무비가 돼요.",
  "A video diary on iPhone without much effort: Camera and Photos, Apple’s Journal and MimoDays. What to film, how much, and how to make a movie of it.": "수고 없이 iPhone 비디오 일기: 기본 카메라와 사진, Apple Journal, MimoDays. 무엇을 찍을지, 얼마나 찍을지, 무비로 바꾸는 법.",
  "How to make a “day in my life” or “my month” video for TikTok, Reels and Stories: footage, editing in 9:16, sound, captions and formats people watch.": "TikTok, Reels, Stories용 “한 달” 또는 “나의 하루” 영상 만드는 법: 촬영물 얻는 곳, 9:16 조립, 사운드, 캡션, 사람들이 보는 형식.",
  "What to use instead of 1 Second Everyday on iPhone: Photos and iMovie, Apple’s Journal, Day One and MimoDays. What each does and what it costs.": "iPhone에서 1 Second Everyday 대신 쓸 수 있는 것: 사진과 iMovie, Apple Journal, Day One, MimoDays. 각각의 기능, 비용, 어울리는 사람.",
- "Looking for a diary or one-second-a-day app? MimoDays next to 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium and Apple Journal.": "다이어리나 하루 1초 앱을 찾고 있나요? MimoDays를 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium, Apple Journal과 나란히 비교해요."
+ "Looking for a diary or one-second-a-day app? MimoDays next to 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium and Apple Journal.": "다이어리나 하루 1초 앱을 찾고 있나요? MimoDays를 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium, Apple Journal과 나란히 비교해요.",
+ "MimoDays: private video diary and photo journal for iPhone": "MimoDays: iPhone을 위한 비공개 영상 일기와 사진 일기",
+ "A private video diary and photo journal for iPhone and iPad. A surprise reminds you to catch the moment, both cameras keep it, the pieces become a movie.": "iPhone과 iPad를 위한 비공개 영상 일기와 사진 일기. 작은 서프라이즈가 순간을 담을 시간을 알려 주고, 두 카메라가 남기며, 조각들은 영화가 돼요.",
+ "A private video diary and photo journal for iPhone and iPad. No feed. No pressure.": "iPhone과 iPad를 위한 비공개 영상 일기와 사진 일기예요. 피드도, 부담도 없어요."
 }

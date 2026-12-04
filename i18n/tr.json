@@ -97,7 +97,6 @@
  "<a href=\"/terms/\">Terms of Use</a>": "<a href=\"/terms/\">Kullanım Koşulları</a>",
  "<a href=\"/support/\">Support</a>": "<a href=\"/support/\">Destek</a>",
  "<span>© 2026 Andrew Maier</span><span>Apple, the Apple logo and iPhone are trademarks of Apple Inc.</span>": "<span>© 2026 Andrew Maier</span><span>Apple, Apple logosu ve iPhone, Apple Inc. şirketinin ticari markalarıdır.</span>",
- "A private memory journal for iPhone and iPad. No feed. No pressure.": "iPhone ve iPad için sana özel bir anı günlüğü. Akış yok. Baskı yok.",
  "MimoDays on iPhone: the Today screen and the camera with both views": "iPhone'da MimoDays: Bugün ekranı ve iki görüntüyü birden gösteren kamera",
  "MimoDays home": "MimoDays ana sayfa",
  "Main": "Ana menü",
@@ -188,7 +187,6 @@
  "This page doesn’t exist.": "Böyle bir sayfa yok.",
  "Language": "Dil",
  "This translation is provided for convenience. If it differs from the English version, the English version applies.": "Bu çeviri kolaylık sağlamak amacıyla sunulmuştur. İngilizce sürümle arasında farklılık olması hâlinde İngilizce sürüm geçerlidir.",
- "MimoDays: your life, in little pieces · memory journal for iPhone": "MimoDays: hayatın, küçük parçalar hâlinde · iPhone için anı günlüğü",
  "Download on the App Store": "App Store’dan İndirin",
  "QR code for MimoDays on the App Store": "App Store’da MimoDays için QR kod",
  "Scan with your iPhone camera to get MimoDays from the App Store.": "MimoDays’i App Store’dan indirmek için iPhone kameranızla tarayın.",
@@ -665,9 +663,11 @@
  "Light": "Açık",
  "Dark": "Koyu",
  "Auto": "Otomatik",
- "A private memory journal for iPhone and iPad. A surprise reminds you to catch the moment, both cameras keep it, and the pieces become a movie.": "iPhone ve iPad için özel bir anı günlüğü. Bir sürpriz o anı yakalamanı hatırlatır, iki kamera onu kaydeder ve parçalar bir gün filme dönüşür.",
  "A video diary on iPhone without much effort: Camera and Photos, Apple’s Journal and MimoDays. What to film, how much, and how to make a movie of it.": "iPhone'da kolayca video günlük: Kamera ve Fotoğraflar, Apple Journal ve MimoDays. Ne çekileceği, ne kadar çekileceği ve filme nasıl dönüştürüleceği.",
  "How to make a “day in my life” or “my month” video for TikTok, Reels and Stories: footage, editing in 9:16, sound, captions and formats people watch.": "TikTok, Reels ve Stories için “ayım” veya “bir günüm” videosu: görüntü, 9:16'da kurgu, ses, altyazılar ve insanların izlediği formatlar.",
  "What to use instead of 1 Second Everyday on iPhone: Photos and iMovie, Apple’s Journal, Day One and MimoDays. What each does and what it costs.": "iPhone'da 1 Second Everyday yerine ne kullanılır: Fotoğraflar ve iMovie, Apple Journal, Day One ve MimoDays. Her biri ne yapar, ne kadara mal olur.",
- "Looking for a diary or one-second-a-day app? MimoDays next to 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium and Apple Journal.": "Günlük veya günde bir saniye uygulaması? MimoDays, 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium ve Apple Journal ile yan yana."
+ "Looking for a diary or one-second-a-day app? MimoDays next to 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium and Apple Journal.": "Günlük veya günde bir saniye uygulaması? MimoDays, 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium ve Apple Journal ile yan yana.",
+ "MimoDays: private video diary and photo journal for iPhone": "MimoDays: iPhone için özel video günlüğü ve foto günlüğü",
+ "A private video diary and photo journal for iPhone and iPad. A surprise reminds you to catch the moment, both cameras keep it, the pieces become a movie.": "iPhone ve iPad için özel video günlüğü ve foto günlüğü. Bir sürpriz o anı yakalamanı hatırlatır, iki kamera onu kaydeder ve parçalar filme dönüşür.",
+ "A private video diary and photo journal for iPhone and iPad. No feed. No pressure.": "iPhone ve iPad için özel video günlüğü ve foto günlüğü. Akış yok. Baskı yok."
 }

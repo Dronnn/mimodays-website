@@ -2,7 +2,7 @@
 slug: travel-diary-iphone-map
 order: 11
 published: 2026-12-21
-title: Travel diary on iPhone with a map: one moment a day
+title: Travel journal app with a map on iPhone: one moment a day
 description: How to keep a travel diary on iPhone without spending your trip on it: one moment a day, places on a map, voice notes, and a movie of the trip at the end.
 ---
 

@@ -97,7 +97,6 @@
  "<a href=\"/terms/\">Terms of Use</a>": "<a href=\"/terms/\">Termos de Uso</a>",
  "<a href=\"/support/\">Support</a>": "<a href=\"/support/\">Suporte</a>",
  "<span>© 2026 Andrew Maier</span><span>Apple, the Apple logo and iPhone are trademarks of Apple Inc.</span>": "<span>© 2026 Andrew Maier</span><span>Apple, o logotipo da Apple e iPhone são marcas comerciais da Apple Inc.</span>",
- "A private memory journal for iPhone and iPad. No feed. No pressure.": "Um diário privado de memórias para iPhone e iPad. Sem feed. Sem pressão.",
  "MimoDays on iPhone: the Today screen and the camera with both views": "MimoDays no iPhone: a tela Hoje e a câmera com os dois pontos de vista",
  "MimoDays home": "Página inicial do MimoDays",
  "Main": "Principal",
@@ -188,7 +187,6 @@
  "This page doesn’t exist.": "Esta página não existe.",
  "Language": "Idioma",
  "This translation is provided for convenience. If it differs from the English version, the English version applies.": "Esta tradução é fornecida para sua conveniência. Em caso de divergência em relação à versão em inglês, prevalece a versão em inglês.",
- "MimoDays: your life, in little pieces · memory journal for iPhone": "MimoDays: sua vida, em pedacinhos · diário de memórias para iPhone",
  "Download on the App Store": "Baixar na App Store",
  "QR code for MimoDays on the App Store": "QR code do MimoDays na App Store",
  "Scan with your iPhone camera to get MimoDays from the App Store.": "Escaneie com a câmera do iPhone para baixar o MimoDays na App Store.",
@@ -665,9 +663,11 @@
  "Light": "Claro",
  "Dark": "Escuro",
  "Auto": "Automático",
- "A private memory journal for iPhone and iPad. A surprise reminds you to catch the moment, both cameras keep it, and the pieces become a movie.": "Diário privado de memórias para iPhone e iPad. Uma surpresa lembra você de capturar o momento, as duas câmeras guardam tudo e os pedaços viram filme.",
  "A video diary on iPhone without much effort: Camera and Photos, Apple’s Journal and MimoDays. What to film, how much, and how to make a movie of it.": "Um diário em vídeo no iPhone sem muito esforço: Câmera e Fotos, Apple Journal e MimoDays. O que filmar, quanto e como transformar em um filme.",
  "How to make a “day in my life” or “my month” video for TikTok, Reels and Stories: footage, editing in 9:16, sound, captions and formats people watch.": "Um vídeo de “meu mês” ou “um dia na minha vida” para TikTok, Reels e Stories: material, montagem em 9:16, som, legendas e formatos que funcionam.",
  "What to use instead of 1 Second Everyday on iPhone: Photos and iMovie, Apple’s Journal, Day One and MimoDays. What each does and what it costs.": "O que usar em vez do 1 Second Everyday no iPhone: Fotos e iMovie, Apple Journal, Day One e MimoDays. O que cada um faz e quanto custa.",
- "Looking for a diary or one-second-a-day app? MimoDays next to 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium and Apple Journal.": "App de diário ou um segundo por dia? MimoDays ao lado de 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium e Apple Journal."
+ "Looking for a diary or one-second-a-day app? MimoDays next to 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium and Apple Journal.": "App de diário ou um segundo por dia? MimoDays ao lado de 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium e Apple Journal.",
+ "MimoDays: private video diary and photo journal for iPhone": "MimoDays: diário em vídeo e diário de fotos privados para iPhone",
+ "A private video diary and photo journal for iPhone and iPad. A surprise reminds you to catch the moment, both cameras keep it, the pieces become a movie.": "Diário em vídeo e fotodiário privados para iPhone e iPad. Uma surpresa te lembra de capturar o momento, duas câmeras o guardam e os pedaços viram filme.",
+ "A private video diary and photo journal for iPhone and iPad. No feed. No pressure.": "Diário em vídeo e diário de fotos privados para iPhone e iPad. Sem feed. Sem pressão."
 }

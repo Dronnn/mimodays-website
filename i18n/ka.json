@@ -97,7 +97,6 @@
  "<a href=\"/terms/\">Terms of Use</a>": "<a href=\"/terms/\">გამოყენების პირობები</a>",
  "<a href=\"/support/\">Support</a>": "<a href=\"/support/\">მხარდაჭერა</a>",
  "<span>© 2026 Andrew Maier</span><span>Apple, the Apple logo and iPhone are trademarks of Apple Inc.</span>": "<span>© 2026 Andrew Maier</span><span>Apple, Apple-ის ლოგო და iPhone არის Apple Inc.-ის სავაჭრო ნიშნები.</span>",
- "A private memory journal for iPhone and iPad. No feed. No pressure.": "მოგონებების პირადი დღიური iPhone-ისა და iPad-ისთვის. არც ლენტი, არც წნეხი.",
  "MimoDays on iPhone: the Today screen and the camera with both views": "MimoDays iPhone-ზე: ეკრანი „დღეს“ და კამერა ორივე ხედით",
  "MimoDays home": "MimoDays-ის მთავარი გვერდი",
  "Main": "მთავარი ნავიგაცია",
@@ -188,7 +187,6 @@
  "This page doesn’t exist.": "ეს გვერდი არ არსებობს.",
  "Language": "ენა",
  "This translation is provided for convenience. If it differs from the English version, the English version applies.": "ეს თარგმანი მოხერხებულობისთვისაა მოცემული. თუ ის ინგლისური ვერსიისგან განსხვავდება, უპირატესობა ინგლისურ ვერსიას ენიჭება.",
- "MimoDays: your life, in little pieces · memory journal for iPhone": "MimoDays: შენი ცხოვრება, პატარა ნაწილებად · მოგონებების დღიური iPhone-ისთვის",
  "Download on the App Store": "ჩამოტვირთეთ App Store-დან",
  "QR code for MimoDays on the App Store": "MimoDays-ის QR კოდი App Store-ში",
  "Scan with your iPhone camera to get MimoDays from the App Store.": "დაასკანერეთ iPhone-ის კამერით, რომ MimoDays App Store-იდან ჩამოტვირთოთ.",
@@ -665,9 +663,11 @@
  "Light": "ღია",
  "Dark": "მუქი",
  "Auto": "ავტომატური",
- "A private memory journal for iPhone and iPad. A surprise reminds you to catch the moment, both cameras keep it, and the pieces become a movie.": "მოგონებების პირადი დღიური iPhone-ისა და iPad-ისთვის. სიურპრიზი მომენტის გადაღებას გახსენებს, ორივე კამერა ინახავს, ერთ დღეს კი ნაწილები ფილმად იქცევა.",
  "A video diary on iPhone without much effort: Camera and Photos, Apple’s Journal and MimoDays. What to film, how much, and how to make a movie of it.": "ვიდეოდღიური iPhone-ზე მარტივად: კამერა და Photos, Apple Journal და MimoDays. რა გადაიღო, რამდენი და როგორ აქციო ის ფილმად.",
  "How to make a “day in my life” or “my month” video for TikTok, Reels and Stories: footage, editing in 9:16, sound, captions and formats people watch.": "„ჩემი თვე“ ან „დღე ჩემს ცხოვრებაში“ TikTok-ის, Reels-ისა და Stories-ისთვის: მასალა, მონტაჟი 9:16-ში, ხმა, წარწერები, ფორმატები, რომლებსაც უყურებენ.",
  "What to use instead of 1 Second Everyday on iPhone: Photos and iMovie, Apple’s Journal, Day One and MimoDays. What each does and what it costs.": "რით ჩაანაცვლო 1 Second Everyday iPhone-ზე: Photos და iMovie, Apple Journal, Day One და MimoDays. რას აკეთებს თითოეული და რა ღირს.",
- "Looking for a diary or one-second-a-day app? MimoDays next to 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium and Apple Journal.": "დღიურის ან დღეში ერთი წამის აპს ეძებთ? MimoDays და 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium და Apple Journal გვერდიგვერდ."
+ "Looking for a diary or one-second-a-day app? MimoDays next to 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium and Apple Journal.": "დღიურის ან დღეში ერთი წამის აპს ეძებთ? MimoDays და 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium და Apple Journal გვერდიგვერდ.",
+ "MimoDays: private video diary and photo journal for iPhone": "MimoDays: პირადი ვიდეოდღიური და ფოტოდღიური iPhone-ისთვის",
+ "A private video diary and photo journal for iPhone and iPad. A surprise reminds you to catch the moment, both cameras keep it, the pieces become a movie.": "პირადი ვიდეოდღიური და ფოტოდღიური iPhone-ისა და iPad-ისთვის. სიურპრიზი მომენტის გადაღებას გახსენებს, ორივე კამერა ინახავს, ნაწილები კი ფილმად იქცევა.",
+ "A private video diary and photo journal for iPhone and iPad. No feed. No pressure.": "პირადი ვიდეოდღიური და ფოტოდღიური iPhone-ისა და iPad-ისთვის. არც ლენტი, არც წნეხი."
 }

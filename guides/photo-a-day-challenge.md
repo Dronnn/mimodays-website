@@ -2,7 +2,7 @@
 slug: photo-a-day-challenge
 order: 13
 published: 2026-12-09
-title: Photo a day challenge 2027: rules, 31 prompts and how not to quit
+title: 365 photo challenge 2027: a photo a day, rules and 31 prompts
 description: How to do a photo a day challenge in 2027: simple rules, 31 prompts for January, where to keep the photos on iPhone, and how to keep going after week two.
 ---
 

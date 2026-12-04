@@ -97,7 +97,6 @@
  "<a href=\"/terms/\">Terms of Use</a>": "<a href=\"/terms/\">Օգտագործման պայմաններ</a>",
  "<a href=\"/support/\">Support</a>": "<a href=\"/support/\">Աջակցություն</a>",
  "<span>© 2026 Andrew Maier</span><span>Apple, the Apple logo and iPhone are trademarks of Apple Inc.</span>": "<span>© 2026 Andrew Maier</span><span>Apple-ը, Apple-ի պատկերանշանը և iPhone-ը Apple Inc.-ի ապրանքային նշաններն են։</span>",
- "A private memory journal for iPhone and iPad. No feed. No pressure.": "Հիշողությունների անձնական օրագիր՝ iPhone-ի և iPad-ի համար։ Առանց լրահոսի։ Առանց ճնշման։",
  "MimoDays on iPhone: the Today screen and the camera with both views": "MimoDays-ը iPhone-ում․ «Այսօր» էկրանը և տեսախցիկը՝ երկու տեսանկյուններով",
  "MimoDays home": "MimoDays-ի գլխավոր էջ",
  "Main": "Հիմնական",
@@ -188,7 +187,6 @@
  "This page doesn’t exist.": "Այս էջը գոյություն չունի։",
  "Language": "Լեզու",
  "This translation is provided for convenience. If it differs from the English version, the English version applies.": "Այս թարգմանությունը տրամադրվում է հարմարության համար։ Եթե այն տարբերվում է անգլերեն տարբերակից, կիրառվում է անգլերեն տարբերակը։",
- "MimoDays: your life, in little pieces · memory journal for iPhone": "MimoDays․ քո կյանքը՝ փոքրիկ պատառներով · հիշողությունների օրագիր iPhone-ի համար",
  "Download on the App Store": "Ներբեռնեք App Store-ից",
  "QR code for MimoDays on the App Store": "MimoDays-ի QR կոդը App Store-ում",
  "Scan with your iPhone camera to get MimoDays from the App Store.": "Սկանավորեք iPhone-ի տեսախցիկով՝ MimoDays-ը App Store-ից ներբեռնելու համար։",
@@ -665,9 +663,11 @@
  "Light": "Բաց",
  "Dark": "Մուգ",
  "Auto": "Ավտոմատ",
- "A private memory journal for iPhone and iPad. A surprise reminds you to catch the moment, both cameras keep it, and the pieces become a movie.": "Անձնական հիշողությունների օրագիր iPhone-ի և iPad-ի համար։ Անակնկալը հիշեցնում է որսալ պահը, երկու տեսախցիկ պահում են այն, պատառները դառնում են ֆիլմ։",
  "A video diary on iPhone without much effort: Camera and Photos, Apple’s Journal and MimoDays. What to film, how much, and how to make a movie of it.": "Տեսաօրագիր iPhone-ում՝ առանց ջանքերի․ Տեսախցիկ և Լուսանկարներ, Apple Journal և MimoDays։ Ինչ նկարել, որքան և ինչպես այն վերածել ֆիլմի։",
  "How to make a “day in my life” or “my month” video for TikTok, Reels and Stories: footage, editing in 9:16, sound, captions and formats people watch.": "«Իմ ամիսը» կամ «օր իմ կյանքից» տեսանյութ TikTok-ի, Reels-ի և Stories-ի համար․ նյութ, մոնտաժ 9:16-ում, ձայն, մակագրություններ և ձևաչափեր, որ դիտում են։",
  "What to use instead of 1 Second Everyday on iPhone: Photos and iMovie, Apple’s Journal, Day One and MimoDays. What each does and what it costs.": "Ինչով փոխարինել 1 Second Everyday-ը iPhone-ում․ Լուսանկարներ և iMovie, Apple Journal, Day One և MimoDays։ Ինչ է անում յուրաքանչյուրը և ինչ արժե։",
- "Looking for a diary or one-second-a-day app? MimoDays next to 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium and Apple Journal.": "Օրագիր կամ օրական մեկ վայրկյան։ MimoDays-ը՝ 1 Second Everyday-ի, BeReal-ի, Day One-ի, Journey-ի, Daylio-ի, Diarium-ի և Apple Journal-ի կողքին։"
+ "Looking for a diary or one-second-a-day app? MimoDays next to 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium and Apple Journal.": "Օրագիր կամ օրական մեկ վայրկյան։ MimoDays-ը՝ 1 Second Everyday-ի, BeReal-ի, Day One-ի, Journey-ի, Daylio-ի, Diarium-ի և Apple Journal-ի կողքին։",
+ "MimoDays: private video diary and photo journal for iPhone": "MimoDays․ անձնական տեսաօրագիր և ֆոտոօրագիր iPhone-ի համար",
+ "A private video diary and photo journal for iPhone and iPad. A surprise reminds you to catch the moment, both cameras keep it, the pieces become a movie.": "Անձնական տեսաօրագիր և ֆոտոօրագիր iPhone-ի և iPad-ի համար։ Անակնկալը հիշեցնում է որսալ պահը, երկու տեսախցիկ պահում են այն, պատառները դառնում են ֆիլմ։",
+ "A private video diary and photo journal for iPhone and iPad. No feed. No pressure.": "Անձնական տեսաօրագիր և ֆոտոօրագիր iPhone-ի և iPad-ի համար։ Առանց լրահոսի։ Առանց ճնշման։"
 }

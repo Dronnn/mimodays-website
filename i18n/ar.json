@@ -97,7 +97,6 @@
  "<a href=\"/terms/\">Terms of Use</a>": "<a href=\"/terms/\">شروط الاستخدام</a>",
  "<a href=\"/support/\">Support</a>": "<a href=\"/support/\">الدعم</a>",
  "<span>© 2026 Andrew Maier</span><span>Apple, the Apple logo and iPhone are trademarks of Apple Inc.</span>": "<span>© 2026 Andrew Maier</span><span>Apple وشعار Apple وiPhone علامات تجارية لشركة Apple Inc.</span>",
- "A private memory journal for iPhone and iPad. No feed. No pressure.": "يوميات خاصة لذكرياتك على iPhone وiPad. بلا موجز عام. بلا ضغوط.",
  "MimoDays on iPhone: the Today screen and the camera with both views": "MimoDays على iPhone: شاشة «اليوم» والكاميرا بالمنظرين",
  "MimoDays home": "الصفحة الرئيسية لـ MimoDays",
  "Main": "التنقل الرئيسي",
@@ -188,7 +187,6 @@
  "This page doesn’t exist.": "هذه الصفحة غير موجودة.",
  "Language": "اللغة",
  "This translation is provided for convenience. If it differs from the English version, the English version applies.": "تُقدّم هذه الترجمة للتيسير. في حال اختلافها عن النسخة الإنجليزية، يُعتدّ بالنسخة الإنجليزية.",
- "MimoDays: your life, in little pieces · memory journal for iPhone": "MimoDays: حياتك، بتفاصيل صغيرة · يوميات ذكريات على iPhone",
  "Download on the App Store": "حمّله من App Store",
  "QR code for MimoDays on the App Store": "رمز QR لتطبيق MimoDays على App Store",
  "Scan with your iPhone camera to get MimoDays from the App Store.": "امسح الرمز بكاميرا iPhone لتنزيل MimoDays من App Store.",
@@ -665,9 +663,11 @@
  "Light": "فاتح",
  "Dark": "داكن",
  "Auto": "تلقائي",
- "A private memory journal for iPhone and iPad. A surprise reminds you to catch the moment, both cameras keep it, and the pieces become a movie.": "يوميات خاصة لذكرياتك على iPhone وiPad. مفاجأة تذكّرك بالتقاط اللحظة، والكاميرتان تحفظانها، وتصبح التفاصيل الصغيرة فيلمًا.",
  "A video diary on iPhone without much effort: Camera and Photos, Apple’s Journal and MimoDays. What to film, how much, and how to make a movie of it.": "يوميات فيديو على iPhone دون جهد كبير: الكاميرا والصور، وApple Journal، وMimoDays. ماذا تصوّر، وكم، وكيف تحوّله إلى فيلم.",
  "How to make a “day in my life” or “my month” video for TikTok, Reels and Stories: footage, editing in 9:16, sound, captions and formats people watch.": "كيف تصنع فيديو «شهري» أو «يوم في حياتي» لـTikTok وReels وStories: اللقطات، والتجميع بتنسيق 9:16، والصوت، والتعليقات، والتنسيقات التي يشاهدها الناس.",
  "What to use instead of 1 Second Everyday on iPhone: Photos and iMovie, Apple’s Journal, Day One and MimoDays. What each does and what it costs.": "ماذا تستخدم بدل 1 Second Everyday على iPhone: الصور وiMovie، وApple Journal، وDay One وMimoDays. ما يفعله كل منها وتكلفته.",
- "Looking for a diary or one-second-a-day app? MimoDays next to 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium and Apple Journal.": "تبحث عن تطبيق لليوميات أو ثانية واحدة يوميًا؟ MimoDays مع 1 Second Everyday وBeReal وDay One وJourney وDaylio وDiarium وApple Journal."
+ "Looking for a diary or one-second-a-day app? MimoDays next to 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium and Apple Journal.": "تبحث عن تطبيق لليوميات أو ثانية واحدة يوميًا؟ MimoDays مع 1 Second Everyday وBeReal وDay One وJourney وDaylio وDiarium وApple Journal.",
+ "MimoDays: private video diary and photo journal for iPhone": "MimoDays: يوميات فيديو ويوميات صور خاصة على iPhone",
+ "A private video diary and photo journal for iPhone and iPad. A surprise reminds you to catch the moment, both cameras keep it, the pieces become a movie.": "يوميات فيديو ويوميات صور خاصة على iPhone وiPad. مفاجأة تذكّرك بالتقاط اللحظة، والكاميرتان تحفظانها، وتصبح التفاصيل فيلمًا.",
+ "A private video diary and photo journal for iPhone and iPad. No feed. No pressure.": "يوميات فيديو ويوميات صور خاصة على iPhone وiPad. بلا موجز عام. بلا ضغوط."
 }

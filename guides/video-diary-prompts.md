@@ -2,7 +2,7 @@
 slug: video-diary-prompts
 order: 7
 published: 2026-12-13
-title: 30 video diary prompts: what to film when “nothing happened today”
+title: 30 video diary prompts and daily vlog ideas for ordinary days
 description: 30 simple video diary prompts for ordinary days: mornings, the street, people, home, feelings and seasons. Plus how to use them so the habit sticks.
 ---
 

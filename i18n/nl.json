@@ -97,7 +97,6 @@
  "<a href=\"/terms/\">Terms of Use</a>": "<a href=\"/terms/\">Gebruiksvoorwaarden</a>",
  "<a href=\"/support/\">Support</a>": "<a href=\"/support/\">Ondersteuning</a>",
  "<span>© 2026 Andrew Maier</span><span>Apple, the Apple logo and iPhone are trademarks of Apple Inc.</span>": "<span>© 2026 Andrew Maier</span><span>Apple, het Apple logo en iPhone zijn handelsmerken van Apple Inc.</span>",
- "A private memory journal for iPhone and iPad. No feed. No pressure.": "Een dagboek voor je herinneringen op iPhone en iPad, helemaal voor jou. Geen feed. Geen druk.",
  "MimoDays on iPhone: the Today screen and the camera with both views": "MimoDays op iPhone: het scherm Vandaag en de camera met beide beelden",
  "MimoDays home": "MimoDays-startpagina",
  "Main": "Hoofdnavigatie",
@@ -188,7 +187,6 @@
  "This page doesn’t exist.": "Deze pagina bestaat niet.",
  "Language": "Taal",
  "This translation is provided for convenience. If it differs from the English version, the English version applies.": "Deze vertaling wordt voor het gemak aangeboden. Als deze afwijkt van de Engelse versie, geldt de Engelse versie.",
- "MimoDays: your life, in little pieces · memory journal for iPhone": "MimoDays: je leven, in kleine stukjes · herinneringsdagboek voor iPhone",
  "Download on the App Store": "Download in de App Store",
  "QR code for MimoDays on the App Store": "QR-code voor MimoDays in de App Store",
  "Scan with your iPhone camera to get MimoDays from the App Store.": "Scan met de camera van je iPhone om MimoDays uit de App Store te halen.",
@@ -665,9 +663,11 @@
  "Light": "Licht",
  "Dark": "Donker",
  "Auto": "Automatisch",
- "A private memory journal for iPhone and iPad. A surprise reminds you to catch the moment, both cameras keep it, and the pieces become a movie.": "Privédagboek vol herinneringen op iPhone en iPad. Een verrassing herinnert je eraan, twee camera’s leggen het moment vast, de stukjes worden een film.",
  "A video diary on iPhone without much effort: Camera and Photos, Apple’s Journal and MimoDays. What to film, how much, and how to make a movie of it.": "Een videodagboek op je iPhone zonder moeite: Camera en Foto’s, Apple Journal en MimoDays. Wat je filmt, hoeveel, en hoe je er een film van maakt.",
  "How to make a “day in my life” or “my month” video for TikTok, Reels and Stories: footage, editing in 9:16, sound, captions and formats people watch.": "Video van «mijn maand» of «een dag uit mijn leven» voor TikTok, Reels en Stories: beeld, montage in 9:16, geluid, bijschriften en formaten die werken.",
  "What to use instead of 1 Second Everyday on iPhone: Photos and iMovie, Apple’s Journal, Day One and MimoDays. What each does and what it costs.": "Wat je in plaats van 1 Second Everyday op je iPhone kunt gebruiken: Foto’s en iMovie, Apple Journal, Day One en MimoDays. Wat elk doet en kost.",
- "Looking for a diary or one-second-a-day app? MimoDays next to 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium and Apple Journal.": "Zoek je een app voor dagboek of één seconde per dag? MimoDays naast 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium en Apple Journal."
+ "Looking for a diary or one-second-a-day app? MimoDays next to 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium and Apple Journal.": "Zoek je een app voor dagboek of één seconde per dag? MimoDays naast 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium en Apple Journal.",
+ "MimoDays: private video diary and photo journal for iPhone": "MimoDays: privévideodagboek en fotodagboek voor iPhone",
+ "A private video diary and photo journal for iPhone and iPad. A surprise reminds you to catch the moment, both cameras keep it, the pieces become a movie.": "Privé video- en fotodagboek voor iPhone en iPad. Een verrassing herinnert je: pak het moment, twee camera's leggen het vast, de stukjes worden een film.",
+ "A private video diary and photo journal for iPhone and iPad. No feed. No pressure.": "Privé videodagboek en fotodagboek voor iPhone en iPad. Geen feed. Geen druk."
 }

@@ -97,7 +97,6 @@
  "<a href=\"/terms/\">Terms of Use</a>": "<a href=\"/terms/\">Умови використання</a>",
  "<a href=\"/support/\">Support</a>": "<a href=\"/support/\">Підтримка</a>",
  "<span>© 2026 Andrew Maier</span><span>Apple, the Apple logo and iPhone are trademarks of Apple Inc.</span>": "<span>© 2026 Andrew Maier</span><span>Apple, логотип Apple та iPhone є торговельними марками Apple Inc.</span>",
- "A private memory journal for iPhone and iPad. No feed. No pressure.": "Особистий щоденник спогадів для iPhone та iPad. Без стрічки. Без тиску.",
  "MimoDays on iPhone: the Today screen and the camera with both views": "MimoDays на iPhone: екран «Сьогодні» та камера з двома ракурсами",
  "MimoDays home": "Головна сторінка MimoDays",
  "Main": "Головна навігація",
@@ -188,7 +187,6 @@
  "This page doesn’t exist.": "Цієї сторінки не існує.",
  "Language": "Мова",
  "This translation is provided for convenience. If it differs from the English version, the English version applies.": "Цей переклад надано для зручності. У разі розбіжностей з англійською версією застосовується англійська версія.",
- "MimoDays: your life, in little pieces · memory journal for iPhone": "MimoDays: твоє життя — маленькими шматочками · щоденник спогадів для iPhone",
  "Download on the App Store": "Завантажте в App Store",
  "QR code for MimoDays on the App Store": "QR-код MimoDays в App Store",
  "Scan with your iPhone camera to get MimoDays from the App Store.": "Наведіть камеру iPhone, щоб завантажити MimoDays з App Store.",
@@ -665,9 +663,11 @@
  "Light": "Світла",
  "Dark": "Темна",
  "Auto": "Авто",
- "A private memory journal for iPhone and iPad. A surprise reminds you to catch the moment, both cameras keep it, and the pieces become a movie.": "Особистий щоденник спогадів для iPhone та iPad. Сюрприз нагадує зловити момент, дві камери зберігають його, а шматочки стають фільмом.",
  "A video diary on iPhone without much effort: Camera and Photos, Apple’s Journal and MimoDays. What to film, how much, and how to make a movie of it.": "Відеощоденник на iPhone без зайвих зусиль: Камера і Фото, Apple Journal та MimoDays. Що знімати, скільки і як усе перетворити на фільм.",
  "How to make a “day in my life” or “my month” video for TikTok, Reels and Stories: footage, editing in 9:16, sound, captions and formats people watch.": "Ролик «мій місяць» або «день із мого життя» для TikTok, Reels і Stories: матеріал, монтаж у 9:16, звук, підписи та формати, які дивляться.",
  "What to use instead of 1 Second Everyday on iPhone: Photos and iMovie, Apple’s Journal, Day One and MimoDays. What each does and what it costs.": "Чим замінити 1 Second Everyday на iPhone: Фото та iMovie, Apple Journal, Day One і MimoDays. Що вміє кожен, скільки коштує і кому підійде.",
- "Looking for a diary or one-second-a-day app? MimoDays next to 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium and Apple Journal.": "Застосунок для щоденника або однієї секунди на день? MimoDays поруч із 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium та Apple Journal."
+ "Looking for a diary or one-second-a-day app? MimoDays next to 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium and Apple Journal.": "Застосунок для щоденника або однієї секунди на день? MimoDays поруч із 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium та Apple Journal.",
+ "MimoDays: private video diary and photo journal for iPhone": "MimoDays: особистий відеощоденник і фотодневник для iPhone",
+ "A private video diary and photo journal for iPhone and iPad. A surprise reminds you to catch the moment, both cameras keep it, the pieces become a movie.": "Особистий відеощоденник і фотодневник для iPhone та iPad. Сюрприз нагадує зловити момент, дві камери зберігають його, а шматочки стають фільмом.",
+ "A private video diary and photo journal for iPhone and iPad. No feed. No pressure.": "Особистий відеощоденник і фотодневник для iPhone та iPad. Без стрічки. Без тиску."
 }

@@ -97,7 +97,6 @@
  "<a href=\"/terms/\">Terms of Use</a>": "<a href=\"/terms/\">Conditions d’utilisation</a>",
  "<a href=\"/support/\">Support</a>": "<a href=\"/support/\">Assistance</a>",
  "<span>© 2026 Andrew Maier</span><span>Apple, the Apple logo and iPhone are trademarks of Apple Inc.</span>": "<span>© 2026 Andrew Maier</span><span>Apple, le logo Apple et iPhone sont des marques d’Apple Inc.</span>",
- "A private memory journal for iPhone and iPad. No feed. No pressure.": "Un journal de souvenirs privé pour iPhone et iPad. Pas de fil d’actualité. Pas de pression.",
  "MimoDays on iPhone: the Today screen and the camera with both views": "MimoDays sur iPhone : l’écran Aujourd’hui et la caméra avec les deux vues",
  "MimoDays home": "Accueil MimoDays",
  "Main": "Navigation principale",
@@ -188,7 +187,6 @@
  "This page doesn’t exist.": "Cette page n’existe pas.",
  "Language": "Langue",
  "This translation is provided for convenience. If it differs from the English version, the English version applies.": "Cette traduction est fournie à titre indicatif. En cas de divergence avec la version anglaise, cette dernière prévaut.",
- "MimoDays: your life, in little pieces · memory journal for iPhone": "MimoDays : ta vie, par petits bouts · journal de souvenirs pour iPhone",
  "Download on the App Store": "Télécharger dans l’App Store",
  "QR code for MimoDays on the App Store": "QR code de MimoDays sur l’App Store",
  "Scan with your iPhone camera to get MimoDays from the App Store.": "Scannez avec l’appareil photo de votre iPhone pour obtenir MimoDays sur l’App Store.",
@@ -665,9 +663,11 @@
  "Light": "Clair",
  "Dark": "Sombre",
  "Auto": "Automatique",
- "A private memory journal for iPhone and iPad. A surprise reminds you to catch the moment, both cameras keep it, and the pieces become a movie.": "Un journal de souvenirs privé pour iPhone et iPad. Une surprise t’invite à saisir le moment, les deux caméras le gardent, et tout devient un film.",
  "A video diary on iPhone without much effort: Camera and Photos, Apple’s Journal and MimoDays. What to film, how much, and how to make a movie of it.": "Un vidéojournal sur iPhone sans trop d’effort : Caméra et Photos, Apple Journal et MimoDays. Quoi filmer, combien, et comment en faire un film.",
  "How to make a “day in my life” or “my month” video for TikTok, Reels and Stories: footage, editing in 9:16, sound, captions and formats people watch.": "Une vidéo « mon mois » ou « une journée de ma vie » pour TikTok, Reels et Stories : images, montage en 9:16, son, légendes et formats qui marchent.",
  "What to use instead of 1 Second Everyday on iPhone: Photos and iMovie, Apple’s Journal, Day One and MimoDays. What each does and what it costs.": "Quoi utiliser au lieu de 1 Second Everyday sur iPhone : Photos et iMovie, Apple Journal, Day One et MimoDays. Ce que chacun fait et son prix.",
- "Looking for a diary or one-second-a-day app? MimoDays next to 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium and Apple Journal.": "Appli de journal intime ou d’une seconde par jour ? MimoDays face à 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium et Apple Journal."
+ "Looking for a diary or one-second-a-day app? MimoDays next to 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium and Apple Journal.": "Appli de journal intime ou d’une seconde par jour ? MimoDays face à 1 Second Everyday, BeReal, Day One, Journey, Daylio, Diarium et Apple Journal.",
+ "MimoDays: private video diary and photo journal for iPhone": "MimoDays : journal vidéo et journal photo privés pour iPhone",
+ "A private video diary and photo journal for iPhone and iPad. A surprise reminds you to catch the moment, both cameras keep it, the pieces become a movie.": "Un journal vidéo et photo privé pour iPhone et iPad. Une surprise t’invite à saisir le moment, deux caméras le gardent, les morceaux deviennent un film.",
+ "A private video diary and photo journal for iPhone and iPad. No feed. No pressure.": "Un journal vidéo et photo privé pour iPhone et iPad. Pas de fil d’actualité. Pas de pression."
 }
