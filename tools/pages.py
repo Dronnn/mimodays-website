@@ -261,13 +261,13 @@ def whats_new():
       <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Updates</p>
       <h1>What’s new in MimoDays</h1>
       <p class="intro">Every version and what it brought, and what I’m working on next. Every feature is free, and so is every update.</p>
-{chr(10).join(blocks)}
       <h2 id="next">Coming in 1.0.9</h2>
       <p>Version 1.0.9 is being built right now. No date yet: it ships when it’s ready.</p>
       <ul class="next">
 {coming}
       </ul>
       <p>Have an idea? Write to <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>.</p>
+{chr(10).join(blocks)}
     </article>
 {CTA}"""
     return shell("What’s new in MimoDays: updates and release notes",
