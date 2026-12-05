@@ -64,10 +64,23 @@ RELEASES = [
 ]
 
 COMING = [
+    "Pattern lock: lock the whole diary, one day or one moment with a pattern you draw, or with Face ID.",
+    "The Vault: shake your iPhone, draw your pattern, and a private place opens that shows up nowhere else.",
+    "Lock a collection with your pattern or Face ID.",
+    "Text and stickers on your photos and videos.",
+    "Video filters, and effects over your videos: confetti, fireworks and sparklers.",
+    "Slow motion and a choice of frame rate.",
+    "Video stabilization in the camera.",
+    "Hold the shutter to record a video, and moments that are just a voice note.",
     "Trim the ends of a video, right after you film it or any time later.",
-    "Delete one of a moment’s two cameras and keep the other.",
+    "Delete one of a moment’s two cameras and keep the other, or turn the selfie camera off.",
+    "In the movie editor, set every sound in each clip: the camera, the voice note, a voice-over and music, with smooth fades.",
+    "A new Today screen, and Mosaic in Memories.",
+    "Capture a moment from the Lock Screen without unlocking, and a Live Activity while a surprise waits.",
     "Everything a Journaling Suggestion holds: all its photos and videos, and its songs, workouts and places too.",
     "Full-size originals in your own iCloud, with a smaller copy on your iPhone.",
+    "MimoDays on Apple Watch.",
+    "Subtitles from what’s said in your videos. This one is being explored first, so it may change.",
     "Live Photos in the MimoDays camera. This one is being explored first, so it may change.",
 ]
 
@@ -249,8 +262,8 @@ def whats_new():
       <h1>What’s new in MimoDays</h1>
       <p class="intro">Every version and what it brought, and what I’m working on next. Every feature is free, and so is every update.</p>
 {chr(10).join(blocks)}
-      <h2 id="next">Coming next</h2>
-      <p>Planned for the next versions, in no particular order. No dates: each one ships when it’s ready.</p>
+      <h2 id="next">Coming in 1.0.9</h2>
+      <p>Version 1.0.9 is being built right now. No date yet: it ships when it’s ready.</p>
       <ul class="next">
 {coming}
       </ul>
