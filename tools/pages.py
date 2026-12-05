@@ -23,6 +23,19 @@ CHECKED = "1 December 2026"
 # ---- What's new ---------------------------------------------------------------------------------------------------
 
 RELEASES = [
+    ("1.0.8", "December 2026", [
+        "Log a mood: a new item in Add a moment. Pick one of five faces, add a few words if you like, and the day keeps how it felt.",
+        "Add to MimoDays from any app: share photos, Live Photos, videos or text, and they become moments. Import from Photos is now in Add a moment too.",
+        "Finer control over how many seconds a video lasts.",
+        "Optional auto-record when the camera opens from a surprise or a control.",
+        "Movies take every kind of moment: videos, photos, Live Photos, moments in words and moods. One second per day now gives each day exactly one second.",
+        "Your year as a movie: from December 31, MimoDays suggests it, ready in 9:16 for TikTok, Instagram Reels and YouTube Shorts.",
+        "Lock Screen and StandBy widgets, and widgets now update as soon as you save a moment. On this day no longer waits a year: until there’s a moment from past years, it shows an earlier one.",
+        "Voice notes are written down for you on iOS 26 and later, in 17 languages.",
+        "A Focus filter, and Playing at once can now be turned off.",
+        "Small celebrations at milestones.",
+        "Fixes: with the selfie window hidden, your face never becomes the photo; Retake asks before dropping a take with tags or a mood; a saved surprise no longer looks unanswered; plus fixes for VoiceOver and Voice Control.",
+    ]),
     ("1.0.7", "December 2026", [
         "The camera in one press: open it from the Lock Screen, Control Center, Siri or the Action button.",
         "Widgets: On this day and Random memory on your Home Screen.",
@@ -52,11 +65,9 @@ RELEASES = [
 
 COMING = [
     "Trim the ends of a video, right after you film it or any time later.",
-    "Very short clips: 1, 2, 3 or 5 seconds.",
     "Delete one of a moment’s two cameras and keep the other.",
     "Everything a Journaling Suggestion holds: all its photos and videos, and its songs, workouts and places too.",
     "Full-size originals in your own iCloud, with a smaller copy on your iPhone.",
-    "An Off switch for the videos that play in tiles.",
     "Live Photos in the MimoDays camera. This one is being explored first, so it may change.",
 ]
 
