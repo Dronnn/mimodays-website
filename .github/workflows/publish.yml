@@ -1,9 +1,7 @@
-# Every morning: publish the guides whose date has come (tools/publish.py), check the site, push to main
+# Run by hand (no schedule since 2026-12-07, GitHub started its scheduled runs hours late): publish the guides whose date has come (tools/publish.py), check the site, push to main
 # (which deploys), then tell Bing and Yandex about the new pages through IndexNow.
 name: Publish guides
 on:
-  schedule:
-    - cron: "0 5 * * *"
   workflow_dispatch:
 permissions:
   contents: write
