@@ -287,13 +287,13 @@
  "<img src=\"/assets/star.svg\" alt=\"MimoDays\" aria-hidden=\"true\">Guides": {
   "page": "index.html"
  },
+ "<a href=\"/guides/1-second-a-day-video/\">How to make a 1 second a day video of 2027</a>": {
+  "page": "index.html"
+ },
  "<a href=\"/guides/year-in-review-video-iphone/\">How to make a year in review video on iPhone</a>": {
   "page": "index.html"
  },
  "<a href=\"/guides/everyday-life-video-reels-tiktok/\">An everyday-life video for TikTok, Reels and Stories</a>": {
-  "page": "index.html"
- },
- "<a href=\"/guides/private-bereal-for-yourself/\">BeReal without friends: a private BeReal just for you</a>": {
   "page": "index.html"
  },
  "<a href=\"/guides/\">All guides</a>": {
@@ -857,6 +857,9 @@
  "<a href=\"/guides/1-second-everyday-alternatives/\">1 Second Everyday alternatives</a>": {
   "page": "guides/index.html"
  },
+ "<a href=\"/guides/private-bereal-for-yourself/\">BeReal without friends: a private BeReal just for you</a>": {
+  "page": "guides/index.html"
+ },
  "How-to guides for a video diary on iPhone: what to film, how to make a movie of your month or year, private alternatives to BeReal and 1 Second Everyday.": {
   "page": "guides/index.html"
  },
@@ -1403,10 +1406,121 @@
  "Looking for a Journey alternative? MimoDays and Journey side by side: price, privacy, cameras, movies and more. Checked on 1 December 2026.": {
   "page": "compare/journey/index.html"
  },
- "1 Second Everyday alternatives: free and without an account": {
-  "page": "guides/1-second-everyday-alternatives/index.html"
+ "How to make a 1 second a day video of 2027, for free": {
+  "page": "guides/1-second-a-day-video/index.html"
  },
  "<img src=\"/assets/star.svg\" alt=\"MimoDays\" aria-hidden=\"true\">Guide": {
+  "page": "guides/1-second-a-day-video/index.html"
+ },
+ "How to make a 1 second a day video of 2027": {
+  "page": "guides/1-second-a-day-video/index.html"
+ },
+ "The idea is simple: film a little every day, keep about a second of each day, and on December 31 you have a video of your whole year that lasts six minutes. It’s fun to watch, and it changes how you see your days.": {
+  "page": "guides/1-second-a-day-video/index.html"
+ },
+ "If you want to start on January 1, here’s how to do it by hand, how to do it in an app, and how to get through the first week.": {
+  "page": "guides/1-second-a-day-video/index.html"
+ },
+ "How it works": {
+  "page": "guides/1-second-a-day-video/index.html"
+ },
+ "<strong>Film every day.</strong> A few seconds is enough, but film more than one second: you’ll pick the best second later.": {
+  "page": "guides/1-second-a-day-video/index.html"
+ },
+ "<strong>One second per day.</strong> 365 days of one second is about six minutes. Short enough to watch, long enough to remember the year.": {
+  "page": "guides/1-second-a-day-video/index.html"
+ },
+ "<strong>No perfect shots.</strong> The magic is in the ordinary: breakfast, the commute, the window, a friend laughing.": {
+  "page": "guides/1-second-a-day-video/index.html"
+ },
+ "By hand: Camera, Photos and iMovie": {
+  "page": "guides/1-second-a-day-video/index.html"
+ },
+ "<strong>Make an album</strong> in Photos called “2027”.": {
+  "page": "guides/1-second-a-day-video/index.html"
+ },
+ "<strong>Film a short clip every day</strong> with the regular Camera and add it to the album right away.": {
+  "page": "guides/1-second-a-day-video/index.html"
+ },
+ "<strong>Once a month,</strong> open iMovie, add that month’s clips, and trim each to one second. Doing it monthly beats 365 clips in December.": {
+  "page": "guides/1-second-a-day-video/index.html"
+ },
+ "<strong>On December 31,</strong> put the twelve months together and export.": {
+  "page": "guides/1-second-a-day-video/index.html"
+ },
+ "<strong>Good:</strong> free, nothing to install.<br><strong>Not so good:</strong> trimming takes time, nothing reminds you to film, and it’s easy to lose the thread in March.": {
+  "page": "guides/1-second-a-day-video/index.html"
+ },
+ "In MimoDays: the year is already in order": {
+  "page": "guides/1-second-a-day-video/index.html"
+ },
+ "<a href=\"/\">MimoDays</a> is a memory journal for iPhone, and it can make this kind of video for you. Choose One second per day mode when you make a movie: MimoDays takes one moment for each day of a month or a year. Don’t like the moment it picked for a day? Swap it by hand.": {
+  "page": "guides/1-second-a-day-video/index.html"
+ },
+ "But MimoDays doesn’t make you live by the second. A moment can be a video up to a minute, a photo or a few words, with a note or a voice note. So the same year can also become a fuller movie: Movies › New movie, pick the year, and the built-in editor puts your videos, captions, notes and voices together. Trim, change the order, add music, and export in 9:16, 16:9 or square.": {
+  "page": "guides/1-second-a-day-video/index.html"
+ },
+ "How do the moments get there? At a random moment within the hours you choose, a surprise notification arrives, and you capture what’s around you right then. Most people forget to film on ordinary days. A surprise solves that.": {
+  "page": "guides/1-second-a-day-video/index.html"
+ },
+ "<strong>Both cameras at once:</strong> the scene and your face in a small window.": {
+  "page": "guides/1-second-a-day-video/index.html"
+ },
+ "<strong>No streaks.</strong> A missed surprise breaks nothing.": {
+  "page": "guides/1-second-a-day-video/index.html"
+ },
+ "<strong>Private.</strong> No account, no feed, no ads. Your moments stay on your iPhone.": {
+  "page": "guides/1-second-a-day-video/index.html"
+ },
+ "It’s free, with every feature open and no subscription.": {
+  "page": "guides/1-second-a-day-video/index.html"
+ },
+ "Tips for the first week": {
+  "page": "guides/1-second-a-day-video/index.html"
+ },
+ "<strong>Film on January 1, even if it’s just the ceiling.</strong> Starting matters more than the shot.": {
+  "page": "guides/1-second-a-day-video/index.html"
+ },
+ "<strong>Film more than a second.</strong> Three to five seconds gives you something to choose from.": {
+  "page": "guides/1-second-a-day-video/index.html"
+ },
+ "<strong>Mix it up.</strong> Don’t film the same desk every day. Go outside, film people, film the weather.": {
+  "page": "guides/1-second-a-day-video/index.html"
+ },
+ "<strong>Keep the sound.</strong> A second of a laugh or a street says a lot.": {
+  "page": "guides/1-second-a-day-video/index.html"
+ },
+ "<strong>Missed a day?</strong> Skip it and keep going. A video with 340 days is still your year.": {
+  "page": "guides/1-second-a-day-video/index.html"
+ },
+ "Frequently asked questions": {
+  "page": "guides/1-second-a-day-video/index.html"
+ },
+ "<strong>How long is a 1 second a day video?</strong><br>About six minutes for a year, a bit over half a minute for a month.": {
+  "page": "guides/1-second-a-day-video/index.html"
+ },
+ "<strong>Can I start after January 1?</strong><br>Yes. Start any day and make a video of a year from that day, or start with a video of one month.": {
+  "page": "guides/1-second-a-day-video/index.html"
+ },
+ "<strong>Do I have to use exactly one second?</strong><br>No. Many people keep one or two seconds per day, or longer clips for special days. In the MimoDays editor you decide.": {
+  "page": "guides/1-second-a-day-video/index.html"
+ },
+ "Start your year on January 1.": {
+  "page": "guides/1-second-a-day-video/index.html"
+ },
+ "Free, no subscription, no account.": {
+  "page": "guides/1-second-a-day-video/index.html"
+ },
+ "How to make a “1 second a day” video from January 1: by hand with Camera, Photos and iMovie, or in MimoDays. Plus tips for the first week.": {
+  "page": "guides/1-second-a-day-video/index.html"
+ },
+ "Choosing the moments for a movie in MimoDays": {
+  "page": "guides/1-second-a-day-video/index.html"
+ },
+ "A MimoDays surprise notification on the Lock Screen": {
+  "page": "guides/1-second-a-day-video/index.html"
+ },
+ "1 Second Everyday alternatives: free and without an account": {
   "page": "guides/1-second-everyday-alternatives/index.html"
  },
  "1 Second Everyday alternatives": {
@@ -1544,9 +1658,6 @@
  "If you start today, by New Year you’ll have a movie of at least December, and a year from now one of the whole year. In MimoDays: Movies › New movie › pick a year or a month, and the movie is made from your moments. Then you fine-tune it in the editor and save it to Photos.": {
   "page": "guides/1-second-everyday-alternatives/index.html"
  },
- "Frequently asked questions": {
-  "page": "guides/1-second-everyday-alternatives/index.html"
- },
  "<strong>Can MimoDays import videos from 1 Second Everyday?</strong><br>There’s no special import from 1SE. But if you save the videos to Photos, you can add them to MimoDays from your library — photos, videos and Live Photos with their motion.": {
   "page": "guides/1-second-everyday-alternatives/index.html"
  },
@@ -1557,9 +1668,6 @@
   "page": "guides/1-second-everyday-alternatives/index.html"
  },
  "Make your own movie of the year.": {
-  "page": "guides/1-second-everyday-alternatives/index.html"
- },
- "Free, no subscription, no account.": {
   "page": "guides/1-second-everyday-alternatives/index.html"
  },
  "What to use instead of 1 Second Everyday on iPhone: Photos and iMovie, Apple’s Journal, Day One and MimoDays. What each does and what it costs.": {
@@ -1895,9 +2003,6 @@
  "Like the BeReal idea but don’t want to show your day to friends? How to keep the surprise and the two-camera shot but keep your moments to yourself.": {
   "page": "guides/private-bereal-for-yourself/index.html"
  },
- "A MimoDays surprise notification on the Lock Screen": {
-  "page": "guides/private-bereal-for-yourself/index.html"
- },
  "How to keep a video diary on iPhone: three ways and what to film": {
   "page": "guides/video-diary-iphone/index.html"
  },
@@ -2199,9 +2304,6 @@
   "page": "guides/year-in-review-video-iphone/index.html"
  },
  "Three ways to make a “my year” video on iPhone: a Memory in Photos, iMovie by hand, and MimoDays. Where to find clips, length, music and captions.": {
-  "page": "guides/year-in-review-video-iphone/index.html"
- },
- "Choosing the moments for a movie in MimoDays": {
   "page": "guides/year-in-review-video-iphone/index.html"
  },
  "Language": {
