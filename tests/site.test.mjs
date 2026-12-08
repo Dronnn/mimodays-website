@@ -183,7 +183,10 @@ test('the sitemap lists every page and only real ones', () => {
   const sitemap = readFileSync(join(pub, 'sitemap.xml'), 'utf8');
   const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
   for (const loc of locs) assert.ok(served(loc.slice(origin.length)), `sitemap: ${loc}`);
-  for (const file of pages.filter((f) => !is404(f))) assert.ok(locs.includes(origin + urlPath(file)), `sitemap lacks ${urlPath(file)}`);
+  for (const file of pages.filter((f) => !is404(f))) {
+    const noindex = /<meta name="robots" content="noindex/.test(readFileSync(file, 'utf8'));
+    assert.equal(locs.includes(origin + urlPath(file)), !noindex, `${urlPath(file)}: in the sitemap exactly when indexable`);
+  }
   const robots = readFileSync(join(pub, 'robots.txt'), 'utf8');
   assert.match(robots, new RegExp(`Sitemap: ${origin}/sitemap.xml`));
 });

@@ -63,6 +63,12 @@ EXTRA = {
 BLOCK = re.compile(r"\n?[ \t]*<!-- i18n:(\w+) -->.*?<!-- /i18n:\1 -->", re.S)
 
 
+def hidden(path, page):
+    """Pages kept out of search: the legal ones in every language and the translated support pages. They bring no
+    searches, and a young site gets only so much of Google's attention: it should go to the guides and comparisons."""
+    return page in ("privacy-policy/index.html", "terms/index.html") or (page == "support/index.html" and path != "en")
+
+
 def words(fragment):
     text = html.unescape(re.sub(r"<[^>]+>", "", fragment)).strip()
     return text if re.search(r"[^\W\d_]", text) and text not in KEEP else None
@@ -307,6 +313,8 @@ def decorate(text, path, page, words):
     text = text.replace('  <link rel="stylesheet"', '  <!-- i18n:theme -->\n  <script src="/assets/theme.js"></script>\n  <!-- /i18n:theme -->\n  <link rel="stylesheet"', 1)
     if page != "404.html":
         text = text.replace("</head>", "  " + alternates(page, path == "en") + "\n</head>", 1)
+    if hidden(path, page):
+        text = text.replace("</head>", '  <!-- i18n:robots --><meta name="robots" content="noindex, follow"><!-- /i18n:robots -->\n</head>', 1)
     crumbs = breadcrumbs(text, path, page)
     if crumbs:
         text = text.replace("</head>", "  " + crumbs + "\n</head>", 1)
@@ -403,7 +411,7 @@ def build():
             out.parent.mkdir(parents=True, exist_ok=True)
             out.write_text(translate(page, path, hreflang, rtl, table))
     stamp_assets()
-    urls = [page_url(p, page) for page in PAGES if page != "404.html" for p, *_ in LANGS]
+    urls = [page_url(p, page) for page in PAGES if page != "404.html" for p, *_ in LANGS if not hidden(p, page)]
     (PUBLIC / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n")
