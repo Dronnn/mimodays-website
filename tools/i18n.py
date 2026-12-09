@@ -20,9 +20,9 @@ ROOT = Path(__file__).resolve().parents[1]
 PUBLIC = ROOT / "public"
 I18N = ROOT / "i18n"
 SITE = "https://mimodays.mrmaier.com"
-# Cloudflare Web Analytics (mrmaier.com): counts visits without cookies; public/_headers lets only its beacon in.
+# Cloudflare Web Analytics (its own site for mimodays.mrmaier.com): counts visits without cookies; public/_headers lets only its beacon in.
 ANALYTICS = ('<!-- i18n:analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" '
-             """data-cf-beacon='{"token": "df7a997f8d8e4215b238029960f60876"}'></script><!-- /i18n:analytics -->""")
+             """data-cf-beacon='{"token": "e688ac67ae40460e9e1d348ebefde781"}'></script><!-- /i18n:analytics -->""")
 PAGES = ["index.html", "support/index.html", "privacy-policy/index.html", "terms/index.html", "404.html",
          "whats-new/index.html", "compare/index.html", "guides/index.html"] + [
          # One page per compared app and per guide, as tools/pages.py writes them.
