@@ -73,7 +73,6 @@
  "Your backups, your files": "Deine Backups, deine Dateien",
  "Save a backup to Files or iCloud Drive whenever you like.": "Speichere jederzeit ein Backup in „Dateien“ oder iCloud Drive.",
  "No ads, no tracking": "Keine Werbung, kein Tracking",
- "No analytics and no third-party trackers, in the app or on this site.": "Keine Nutzungsanalysen und keine Tracker von Drittanbietern, weder in der App noch auf dieser Website.",
  "Export everything": "Alles exportieren",
  "Take your photos and videos out, as you see them or as the originals.": "Exportiere deine Fotos und Videos so, wie du sie siehst, oder als Originale.",
  "Questions": "Fragen",
@@ -130,7 +129,6 @@
  "Help with MimoDays: moving to a new iPhone, surprises that don’t arrive, the camera or microphone, and how to write to me.": "Hilfe zu MimoDays: Wechsel auf ein neues iPhone, Überraschungen, die nicht ankommen, Kamera oder Mikrofon und wie du mir schreiben kannst.",
  "Privacy Policy · MimoDays": "Datenschutzerklärung · MimoDays",
  "Privacy Policy": "Datenschutzerklärung",
- "Last updated: December 4, 2026. The short version: your moments stay on your device and never reach me. There is no account and no MimoDays server.": "Zuletzt aktualisiert: 4. Dezember 2026. Die Kurzfassung: Deine Momente bleiben auf deinem Gerät und gelangen nie zu mir. Es gibt keinen Account und keinen MimoDays-Server.",
  "Who makes MimoDays": "Wer MimoDays entwickelt",
  "MimoDays is made by Andrew Maier, an independent developer. Questions about this policy: <a href=\"mailto:mimodays@mrmaier.com\">mimodays@mrmaier.com</a>.": "MimoDays wird von Andrew Maier entwickelt, einem unabhängigen Entwickler. Fragen zu dieser Datenschutzerklärung: <a href=\"mailto:mimodays@mrmaier.com\">mimodays@mrmaier.com</a>.",
  "What stays on your device": "Was auf deinem Gerät bleibt",
@@ -150,7 +148,6 @@
  "No tracking": "Kein Tracking",
  "MimoDays has no ads, no analytics and no third-party trackers. If you choose to share crash reports with app developers in iOS Settings, Apple may pass anonymous crash data to me.": "MimoDays enthält keine Werbung, keine Nutzungsanalysen und keine Tracker von Drittanbietern. Wenn du dich in den iOS-Einstellungen dafür entscheidest, Absturzberichte mit App-Entwicklern zu teilen, kann Apple anonyme Absturzdaten an mich weitergeben.",
  "This website": "Diese Website",
- "This site is static: no cookies, no analytics, no forms. Its hosting provider may process technical data such as your IP address to deliver the pages and protect the site.": "Diese Website ist statisch: keine Cookies, keine Nutzungsanalysen, keine Formulare. Ihr Hosting-Anbieter kann technische Daten wie deine IP-Adresse verarbeiten, um die Seiten bereitzustellen und die Website zu schützen.",
  "Your choices": "Deine Möglichkeiten",
  "You can delete any moment. It waits in Recently deleted for 30 days, unless you delete it there for good. Settings › Privacy &amp; App Lock › Delete all data removes everything at once. Deleting the app removes all its data from the device. Backups and exports you made stay where you saved them.": "Du kannst jeden Moment einzeln löschen. Er bleibt 30 Tage unter „Zuletzt gelöscht“, sofern du ihn dort nicht endgültig löschst. Einstellungen › Datenschutz &amp; App-Sperre › Alle Daten löschen entfernt alles auf einmal. Wenn du die App löschst, werden alle ihre Daten vom Gerät entfernt. Deine Backups und exportierten Dateien bleiben dort, wo du sie gespeichert hast.",
  "Children": "Kinder",
@@ -846,5 +843,8 @@
  "<strong>Can I post my photos?</strong><br>Sure, if you want to. But you don’t have to: a challenge just for yourself is often more honest.": "<strong>Kann ich meine Fotos posten?</strong><br>Klar, wenn du willst. Aber du musst nicht: Eine Challenge nur für dich ist oft ehrlicher.",
  "Start your photo a day year.": "Starte dein Foto-pro-Tag-Jahr.",
  "How to do a photo a day challenge in 2027: simple rules, 31 prompts for January, where to keep the photos on iPhone, and how to keep going after week two.": "Wie du 2027 eine Foto-pro-Tag-Challenge machst: einfache Regeln, 31 Impulse für den Januar, wo die Fotos auf dem iPhone bleiben und wie du nach der zweiten Woche weitermachst.",
- "Every day in its place: the MimoDays calendar for a month with a moment on each day": "Jeder Tag an seinem Platz: der MimoDays-Kalender für einen Monat mit einem Moment an jedem Tag"
+ "Every day in its place: the MimoDays calendar for a month with a moment on each day": "Jeder Tag an seinem Platz: der MimoDays-Kalender für einen Monat mit einem Moment an jedem Tag",
+ "No analytics and no third-party trackers in the app. This site only counts visits, without cookies.": "Keine Nutzungsanalysen und keine Tracker von Drittanbietern in der App. Diese Website zählt nur Besuche, ohne Cookies.",
+ "This site is static: no cookies and no forms. It counts visits with Cloudflare Web Analytics, which sets no cookies and doesn’t follow you to other sites. Its hosting provider may process technical data such as your IP address to deliver the pages and protect the site.": "Diese Website ist statisch: keine Cookies, keine Formulare. Sie zählt Besuche mit Cloudflare Web Analytics, das keine Cookies setzt und dir nicht auf andere Websites folgt. Ihr Hosting-Anbieter kann technische Daten wie deine IP-Adresse verarbeiten, um die Seiten bereitzustellen und die Website zu schützen.",
+ "Last updated: December 9, 2026. The short version: your moments stay on your device and never reach me. There is no account and no MimoDays server.": "Zuletzt aktualisiert: 9. Dezember 2026. Die Kurzfassung: Deine Momente bleiben auf deinem Gerät und gelangen nie zu mir. Es gibt keinen Account und keinen MimoDays-Server."
 }

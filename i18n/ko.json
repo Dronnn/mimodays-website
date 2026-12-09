@@ -73,7 +73,6 @@
  "Your backups, your files": "직접 보관하는 백업 파일",
  "Save a backup to Files or iCloud Drive whenever you like.": "원할 때 언제든 파일 앱이나 iCloud Drive에 백업을 저장해요.",
  "No ads, no tracking": "광고도, 추적도 없어요",
- "No analytics and no third-party trackers, in the app or on this site.": "앱에도 이 사이트에도 분석 도구나 타사 추적 도구가 없어요.",
  "Export everything": "모두 내보내기",
  "Take your photos and videos out, as you see them or as the originals.": "사진과 동영상을 보이는 그대로, 또는 원본으로 내보내요.",
  "Questions": "궁금한 점",
@@ -130,7 +129,6 @@
  "Help with MimoDays: moving to a new iPhone, surprises that don’t arrive, the camera or microphone, and how to write to me.": "MimoDays 사용 도움말이에요. 새 iPhone으로 옮기기, 도착하지 않는 깜짝 알림, 카메라나 마이크, 저에게 메시지 보내는 방법을 알아보세요.",
  "Privacy Policy · MimoDays": "개인정보 처리방침 · MimoDays",
  "Privacy Policy": "개인정보 처리방침",
- "Last updated: December 4, 2026. The short version: your moments stay on your device and never reach me. There is no account and no MimoDays server.": "최종 업데이트: 2026년 12월 4일. 요약하면, 순간은 기기에 그대로 있고 저에게 전송되지 않아요. 계정도 MimoDays 서버도 없어요.",
  "Who makes MimoDays": "MimoDays 개발자",
  "MimoDays is made by Andrew Maier, an independent developer. Questions about this policy: <a href=\"mailto:mimodays@mrmaier.com\">mimodays@mrmaier.com</a>.": "MimoDays는 독립 개발자 Andrew Maier가 만들어요. 이 방침에 관한 문의는 <a href=\"mailto:mimodays@mrmaier.com\">mimodays@mrmaier.com</a>으로 보내 주세요.",
  "What stays on your device": "기기에 보관되는 데이터",
@@ -150,7 +148,6 @@
  "No tracking": "추적하지 않아요",
  "MimoDays has no ads, no analytics and no third-party trackers. If you choose to share crash reports with app developers in iOS Settings, Apple may pass anonymous crash data to me.": "MimoDays에는 광고, 분석 도구, 타사 추적 도구가 없어요. iOS 설정에서 앱 개발자와 충돌 보고서를 공유하기로 선택하면 Apple이 익명 충돌 데이터를 저에게 전달할 수 있어요.",
  "This website": "이 웹사이트",
- "This site is static: no cookies, no analytics, no forms. Its hosting provider may process technical data such as your IP address to deliver the pages and protect the site.": "이 사이트는 정적 사이트로, 쿠키, 분석 도구, 입력 양식이 없어요. 호스팅 제공업체는 페이지를 제공하고 사이트를 보호하기 위해 IP 주소와 같은 기술 데이터를 처리할 수 있어요.",
  "Your choices": "직접 선택할 수 있어요",
  "You can delete any moment. It waits in Recently deleted for 30 days, unless you delete it there for good. Settings › Privacy &amp; App Lock › Delete all data removes everything at once. Deleting the app removes all its data from the device. Backups and exports you made stay where you saved them.": "원하는 순간을 삭제할 수 있어요. ‘최근 삭제된 항목’에서 영구 삭제하지 않으면 그곳에 30일 동안 남아요. 설정 › 개인정보 보호 &amp; 앱 잠금 › 모든 데이터 삭제…에서 모든 데이터를 한꺼번에 삭제할 수 있어요. 앱을 삭제하면 기기에서 앱의 모든 데이터가 지워져요. 직접 만든 백업과 내보낸 파일은 저장한 곳에 그대로 남아요.",
  "Children": "아동",
@@ -846,5 +843,8 @@
  "<strong>Can I post my photos?</strong><br>Sure, if you want to. But you don’t have to: a challenge just for yourself is often more honest.": "<strong>사진을 올려도 되나요?</strong><br>물론이죠, 원한다면요. 하지만 꼭 그럴 필요는 없어요. 나만을 위한 챌린지가 더 솔직할 때가 많아요.",
  "Start your photo a day year.": "하루 한 장, 1년을 시작하세요.",
  "How to do a photo a day challenge in 2027: simple rules, 31 prompts for January, where to keep the photos on iPhone, and how to keep going after week two.": "2027년 하루 한 장 사진 챌린지 하는 법: 간단한 규칙, 1월의 31가지 주제, iPhone에서 사진을 보관할 곳, 둘째 주 이후에도 계속하는 법.",
- "Every day in its place: the MimoDays calendar for a month with a moment on each day": "매일이 제자리에: 날마다 순간이 담긴 한 달의 MimoDays 캘린더"
+ "Every day in its place: the MimoDays calendar for a month with a moment on each day": "매일이 제자리에: 날마다 순간이 담긴 한 달의 MimoDays 캘린더",
+ "No analytics and no third-party trackers in the app. This site only counts visits, without cookies.": "앱에는 분석 도구나 타사 추적 도구가 없어요. 이 사이트는 쿠키 없이 방문 수만 세요.",
+ "This site is static: no cookies and no forms. It counts visits with Cloudflare Web Analytics, which sets no cookies and doesn’t follow you to other sites. Its hosting provider may process technical data such as your IP address to deliver the pages and protect the site.": "이 사이트는 정적 사이트로, 쿠키와 입력 양식이 없어요. 방문 수는 Cloudflare Web Analytics로 세는데, 쿠키를 쓰지 않고 다른 사이트에서 사용자를 추적하지도 않아요. 호스팅 제공업체는 페이지를 제공하고 사이트를 보호하기 위해 IP 주소와 같은 기술 데이터를 처리할 수 있어요.",
+ "Last updated: December 9, 2026. The short version: your moments stay on your device and never reach me. There is no account and no MimoDays server.": "최종 업데이트: 2026년 12월 9일. 요약하면, 순간은 기기에 그대로 있고 저에게 전송되지 않아요. 계정도 MimoDays 서버도 없어요."
 }

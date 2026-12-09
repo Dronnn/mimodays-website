@@ -73,7 +73,6 @@
  "Your backups, your files": "备份自己做，文件自己留",
  "Save a backup to Files or iCloud Drive whenever you like.": "随时可以将备份存储到“文件”或 iCloud 云盘。",
  "No ads, no tracking": "没有广告，没有跟踪",
- "No analytics and no third-party trackers, in the app or on this site.": "App 和本网站都没有分析工具，也没有第三方跟踪器。",
  "Export everything": "全部都能导出",
  "Take your photos and videos out, as you see them or as the originals.": "照片和视频，既能按显示效果导出，也能导出原始文件。",
  "Questions": "常见问题",
@@ -130,7 +129,6 @@
  "Help with MimoDays: moving to a new iPhone, surprises that don’t arrive, the camera or microphone, and how to write to me.": "MimoDays 使用帮助：如何换用新 iPhone、没收到惊喜怎么办、相机或麦克风问题，以及如何给我留言。",
  "Privacy Policy · MimoDays": "隐私政策 · MimoDays",
  "Privacy Policy": "隐私政策",
- "Last updated: December 4, 2026. The short version: your moments stay on your device and never reach me. There is no account and no MimoDays server.": "最后更新：2026年12月4日。简而言之：你的瞬间留在自己的设备上，永远不会传到我这里。无需账户，也没有 MimoDays 服务器。",
  "Who makes MimoDays": "MimoDays 的开发者",
  "MimoDays is made by Andrew Maier, an independent developer. Questions about this policy: <a href=\"mailto:mimodays@mrmaier.com\">mimodays@mrmaier.com</a>.": "MimoDays 由独立开发者 Andrew Maier 开发。对本政策有任何疑问，请联系：<a href=\"mailto:mimodays@mrmaier.com\">mimodays@mrmaier.com</a>。",
  "What stays on your device": "哪些内容保存在设备上",
@@ -150,7 +148,6 @@
  "No tracking": "没有跟踪",
  "MimoDays has no ads, no analytics and no third-party trackers. If you choose to share crash reports with app developers in iOS Settings, Apple may pass anonymous crash data to me.": "MimoDays 没有广告、分析工具或第三方跟踪器。如果在 iOS“设置”中选择与 App 开发者共享崩溃报告，Apple 可能会将匿名崩溃数据提供给我。",
  "This website": "本网站",
- "This site is static: no cookies, no analytics, no forms. Its hosting provider may process technical data such as your IP address to deliver the pages and protect the site.": "本网站是静态网站：没有 Cookie、分析工具或表单。托管服务提供商可能会处理 IP 地址等技术数据，以提供网页并保护网站。",
  "Your choices": "自主选择",
  "You can delete any moment. It waits in Recently deleted for 30 days, unless you delete it there for good. Settings › Privacy &amp; App Lock › Delete all data removes everything at once. Deleting the app removes all its data from the device. Backups and exports you made stay where you saved them.": "可以删除任意瞬间。删除的瞬间会在“最近删除”中保留 30 天，除非提前将其永久删除。通过“设置 › 隐私 &amp; 应用锁 › 删除所有数据…”可以一次删除全部内容。删除 App 会从设备上移除该 App 的所有数据。自行创建的备份和导出的文件会留在原来的保存位置。",
  "Children": "儿童",
@@ -846,5 +843,8 @@
  "<strong>Can I post my photos?</strong><br>Sure, if you want to. But you don’t have to: a challenge just for yourself is often more honest.": "<strong>可以发布照片吗？</strong><br>当然，想发就发。但也不必：只属于自己的挑战往往更真实。",
  "Start your photo a day year.": "开始你的每天一张照片的一年。",
  "How to do a photo a day challenge in 2027: simple rules, 31 prompts for January, where to keep the photos on iPhone, and how to keep going after week two.": "如何在 2027 年进行每天一张照片挑战：简单的规则、1 月的 31 个提示、照片在 iPhone 上放在哪里，以及第二周之后如何坚持。",
- "Every day in its place: the MimoDays calendar for a month with a moment on each day": "每一天各归其位：MimoDays 日历，一个月里每天都有瞬间"
+ "Every day in its place: the MimoDays calendar for a month with a moment on each day": "每一天各归其位：MimoDays 日历，一个月里每天都有瞬间",
+ "No analytics and no third-party trackers in the app. This site only counts visits, without cookies.": "App 没有分析工具，也没有第三方跟踪器。本网站只统计访问次数，不使用 Cookie。",
+ "This site is static: no cookies and no forms. It counts visits with Cloudflare Web Analytics, which sets no cookies and doesn’t follow you to other sites. Its hosting provider may process technical data such as your IP address to deliver the pages and protect the site.": "本网站是静态网站：没有 Cookie 和表单。我们用 Cloudflare Web Analytics 统计访问次数，它不设置 Cookie，也不会在其他网站跟踪你。托管服务提供商可能会处理 IP 地址等技术数据，以提供网页并保护网站。",
+ "Last updated: December 9, 2026. The short version: your moments stay on your device and never reach me. There is no account and no MimoDays server.": "最后更新：2026年12月9日。简而言之：你的瞬间留在自己的设备上，永远不会传到我这里。无需账户，也没有 MimoDays 服务器。"
 }

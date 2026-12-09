@@ -73,7 +73,6 @@
  "Your backups, your files": "Jouw reservekopieën, jouw bestanden",
  "Save a backup to Files or iCloud Drive whenever you like.": "Bewaar een reservekopie in Bestanden of iCloud Drive wanneer je maar wilt.",
  "No ads, no tracking": "Geen advertenties, geen tracking",
- "No analytics and no third-party trackers, in the app or on this site.": "Geen analyses en geen trackers van derden, in de app of op deze site.",
  "Export everything": "Exporteer alles",
  "Take your photos and videos out, as you see them or as the originals.": "Exporteer je foto’s en video’s zoals je ze ziet of als de originele bestanden.",
  "Questions": "Vragen",
@@ -130,7 +129,6 @@
  "Help with MimoDays: moving to a new iPhone, surprises that don’t arrive, the camera or microphone, and how to write to me.": "Hulp bij MimoDays: overstappen op een nieuwe iPhone, verrassingen die niet aankomen, de camera of microfoon en hoe je me kunt schrijven.",
  "Privacy Policy · MimoDays": "Privacybeleid · MimoDays",
  "Privacy Policy": "Privacybeleid",
- "Last updated: December 4, 2026. The short version: your moments stay on your device and never reach me. There is no account and no MimoDays server.": "Laatst bijgewerkt: 4 december 2026. In het kort: je momenten blijven op je apparaat en komen nooit bij mij terecht. Er is geen account en geen server van MimoDays.",
  "Who makes MimoDays": "Wie MimoDays maakt",
  "MimoDays is made by Andrew Maier, an independent developer. Questions about this policy: <a href=\"mailto:mimodays@mrmaier.com\">mimodays@mrmaier.com</a>.": "MimoDays is gemaakt door Andrew Maier, een onafhankelijke ontwikkelaar. Vragen over dit beleid: <a href=\"mailto:mimodays@mrmaier.com\">mimodays@mrmaier.com</a>.",
  "What stays on your device": "Wat op je apparaat blijft",
@@ -150,7 +148,6 @@
  "No tracking": "Geen tracking",
  "MimoDays has no ads, no analytics and no third-party trackers. If you choose to share crash reports with app developers in iOS Settings, Apple may pass anonymous crash data to me.": "MimoDays heeft geen advertenties, geen analyses en geen trackers van derden. Als je er in de iOS-instellingen voor kiest om crashrapporten met appontwikkelaars te delen, kan Apple anonieme crashgegevens aan mij doorgeven.",
  "This website": "Deze website",
- "This site is static: no cookies, no analytics, no forms. Its hosting provider may process technical data such as your IP address to deliver the pages and protect the site.": "Deze site is statisch: geen cookies, geen analyses, geen formulieren. De hostingprovider kan technische gegevens zoals je IP-adres verwerken om de pagina’s te leveren en de site te beschermen.",
  "Your choices": "Jouw keuzes",
  "You can delete any moment. It waits in Recently deleted for 30 days, unless you delete it there for good. Settings › Privacy &amp; App Lock › Delete all data removes everything at once. Deleting the app removes all its data from the device. Backups and exports you made stay where you saved them.": "Je kunt elk moment verwijderen. Het blijft 30 dagen in ‘Recent verwijderd’, tenzij je het daar definitief verwijdert. Via Instellingen › Privacy &amp; App-vergrendeling › ‘Verwijder alle gegevens…’ verwijder je alles in één keer. Als je de app verwijdert, worden alle gegevens van de app van het apparaat verwijderd. Je reservekopieën en geëxporteerde bestanden blijven waar je ze hebt bewaard.",
  "Children": "Kinderen",
@@ -846,5 +843,8 @@
  "<strong>Can I post my photos?</strong><br>Sure, if you want to. But you don’t have to: a challenge just for yourself is often more honest.": "<strong>Kan ik mijn foto’s plaatsen?</strong><br>Zeker, als je wilt. Maar het hoeft niet: een uitdaging alleen voor jezelf is vaak eerlijker.",
  "Start your photo a day year.": "Begin je jaar met elke dag een foto.",
  "How to do a photo a day challenge in 2027: simple rules, 31 prompts for January, where to keep the photos on iPhone, and how to keep going after week two.": "Hoe je in 2027 elke dag een foto maakt: eenvoudige regels, 31 opdrachten voor januari, waar je de foto’s op je iPhone bewaart en hoe je na week twee doorgaat.",
- "Every day in its place: the MimoDays calendar for a month with a moment on each day": "Elke dag op zijn plek: de kalender van MimoDays voor een maand met een moment op elke dag"
+ "Every day in its place: the MimoDays calendar for a month with a moment on each day": "Elke dag op zijn plek: de kalender van MimoDays voor een maand met een moment op elke dag",
+ "No analytics and no third-party trackers in the app. This site only counts visits, without cookies.": "Geen analyses en geen trackers van derden in de app. Deze site telt alleen bezoeken, zonder cookies.",
+ "This site is static: no cookies and no forms. It counts visits with Cloudflare Web Analytics, which sets no cookies and doesn’t follow you to other sites. Its hosting provider may process technical data such as your IP address to deliver the pages and protect the site.": "Deze site is statisch: geen cookies, geen formulieren. Hij telt bezoeken met Cloudflare Web Analytics, dat geen cookies plaatst en je niet volgt naar andere sites. De hostingprovider kan technische gegevens zoals je IP-adres verwerken om de pagina’s te leveren en de site te beschermen.",
+ "Last updated: December 9, 2026. The short version: your moments stay on your device and never reach me. There is no account and no MimoDays server.": "Laatst bijgewerkt: 9 december 2026. In het kort: je momenten blijven op je apparaat en komen nooit bij mij terecht. Er is geen account en geen server van MimoDays."
 }

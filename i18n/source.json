@@ -236,7 +236,7 @@
  "No ads, no tracking": {
   "page": "index.html"
  },
- "No analytics and no third-party trackers, in the app or on this site.": {
+ "No analytics and no third-party trackers in the app. This site only counts visits, without cookies.": {
   "page": "index.html"
  },
  "Export everything": {
@@ -440,7 +440,7 @@
  "Privacy Policy": {
   "page": "privacy-policy/index.html"
  },
- "Last updated: December 4, 2026. The short version: your moments stay on your device and never reach me. There is no account and no MimoDays server.": {
+ "Last updated: December 9, 2026. The short version: your moments stay on your device and never reach me. There is no account and no MimoDays server.": {
   "page": "privacy-policy/index.html"
  },
  "Who makes MimoDays": {
@@ -500,7 +500,7 @@
  "This website": {
   "page": "privacy-policy/index.html"
  },
- "This site is static: no cookies, no analytics, no forms. Its hosting provider may process technical data such as your IP address to deliver the pages and protect the site.": {
+ "This site is static: no cookies and no forms. It counts visits with Cloudflare Web Analytics, which sets no cookies and doesn’t follow you to other sites. Its hosting provider may process technical data such as your IP address to deliver the pages and protect the site.": {
   "page": "privacy-policy/index.html"
  },
  "Your choices": {

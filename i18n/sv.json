@@ -73,7 +73,6 @@
  "Your backups, your files": "Dina säkerhetskopior, dina filer",
  "Save a backup to Files or iCloud Drive whenever you like.": "Spara en säkerhetskopia i Filer eller iCloud Drive när du vill.",
  "No ads, no tracking": "Ingen reklam, ingen spårning",
- "No analytics and no third-party trackers, in the app or on this site.": "Ingen analys och inga spårare från tredje part, varken i appen eller på den här webbplatsen.",
  "Export everything": "Exportera allt",
  "Take your photos and videos out, as you see them or as the originals.": "Exportera dina bilder och videor som du ser dem eller som original.",
  "Questions": "Frågor",
@@ -130,7 +129,6 @@
  "Help with MimoDays: moving to a new iPhone, surprises that don’t arrive, the camera or microphone, and how to write to me.": "Hjälp med MimoDays: byte till en ny iPhone, överraskningar som inte kommer fram, kameran eller mikrofonen och hur du skriver till mig.",
  "Privacy Policy · MimoDays": "Integritetspolicy · MimoDays",
  "Privacy Policy": "Integritetspolicy",
- "Last updated: December 4, 2026. The short version: your moments stay on your device and never reach me. There is no account and no MimoDays server.": "Senast uppdaterad: 4 december 2026. Den korta versionen: Dina ögonblick stannar på din enhet och når mig aldrig. Det finns inget konto och ingen MimoDays-server.",
  "Who makes MimoDays": "Vem som utvecklar MimoDays",
  "MimoDays is made by Andrew Maier, an independent developer. Questions about this policy: <a href=\"mailto:mimodays@mrmaier.com\">mimodays@mrmaier.com</a>.": "MimoDays utvecklas av Andrew Maier, en oberoende utvecklare. Frågor om denna policy: <a href=\"mailto:mimodays@mrmaier.com\">mimodays@mrmaier.com</a>.",
  "What stays on your device": "Vad som stannar på din enhet",
@@ -150,7 +148,6 @@
  "No tracking": "Ingen spårning",
  "MimoDays has no ads, no analytics and no third-party trackers. If you choose to share crash reports with app developers in iOS Settings, Apple may pass anonymous crash data to me.": "MimoDays har ingen reklam, ingen analys och inga spårare från tredje part. Om du väljer att dela kraschrapporter med apputvecklare i iOS-inställningar kan Apple vidarebefordra anonyma kraschdata till mig.",
  "This website": "Den här webbplatsen",
- "This site is static: no cookies, no analytics, no forms. Its hosting provider may process technical data such as your IP address to deliver the pages and protect the site.": "Webbplatsen är statisk: inga kakor, ingen analys, inga formulär. Webbhotellet kan behandla tekniska data, till exempel din IP-adress, för att leverera sidorna och skydda webbplatsen.",
  "Your choices": "Dina val",
  "You can delete any moment. It waits in Recently deleted for 30 days, unless you delete it there for good. Settings › Privacy &amp; App Lock › Delete all data removes everything at once. Deleting the app removes all its data from the device. Backups and exports you made stay where you saved them.": "Du kan radera vilket ögonblick som helst. Det ligger kvar i Nyligen raderade i 30 dagar, om du inte raderar det permanent därifrån. Inställningar › Integritet &amp; Applås › Radera all data tar bort allt på en gång. Om du raderar appen tas alla dess data bort från enheten. Dina säkerhetskopior och exporterade filer finns kvar där du sparade dem.",
  "Children": "Barn",
@@ -846,5 +843,8 @@
  "<strong>Can I post my photos?</strong><br>Sure, if you want to. But you don’t have to: a challenge just for yourself is often more honest.": "<strong>Kan jag lägga upp mina foton?</strong><br>Visst, om du vill. Men du behöver inte: en utmaning bara för dig själv är ofta ärligare.",
  "Start your photo a day year.": "Börja ditt år med ett foto om dagen.",
  "How to do a photo a day challenge in 2027: simple rules, 31 prompts for January, where to keep the photos on iPhone, and how to keep going after week two.": "Så här gör du utmaningen ett foto om dagen 2027: enkla regler, 31 idéer för januari, var du förvarar fotona på iPhone och hur du håller igång efter vecka två.",
- "Every day in its place: the MimoDays calendar for a month with a moment on each day": "Varje dag på sin plats: kalendern i MimoDays för en månad med ett ögonblick på varje dag"
+ "Every day in its place: the MimoDays calendar for a month with a moment on each day": "Varje dag på sin plats: kalendern i MimoDays för en månad med ett ögonblick på varje dag",
+ "No analytics and no third-party trackers in the app. This site only counts visits, without cookies.": "Ingen analys och inga spårare från tredje part i appen. Webbplatsen räknar bara besök, utan kakor.",
+ "This site is static: no cookies and no forms. It counts visits with Cloudflare Web Analytics, which sets no cookies and doesn’t follow you to other sites. Its hosting provider may process technical data such as your IP address to deliver the pages and protect the site.": "Webbplatsen är statisk: inga kakor, inga formulär. Den räknar besök med Cloudflare Web Analytics, som inte sätter kakor och inte följer dig till andra webbplatser. Webbhotellet kan behandla tekniska data, till exempel din IP-adress, för att leverera sidorna och skydda webbplatsen.",
+ "Last updated: December 9, 2026. The short version: your moments stay on your device and never reach me. There is no account and no MimoDays server.": "Senast uppdaterad: 9 december 2026. Den korta versionen: Dina ögonblick stannar på din enhet och når mig aldrig. Det finns inget konto och ingen MimoDays-server."
 }

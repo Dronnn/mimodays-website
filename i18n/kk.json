@@ -73,7 +73,6 @@
  "Your backups, your files": "Өз сақтық көшірмелерің, өз файлдарың",
  "Save a backup to Files or iCloud Drive whenever you like.": "Сақтық көшірмені қалаған кезде «Файлдар» қолданбасына немесе iCloud Drive ішіне сақта.",
  "No ads, no tracking": "Жарнама да, бақылау да жоқ",
- "No analytics and no third-party trackers, in the app or on this site.": "Қолданбада да, осы сайтта да аналитика мен үшінші тарап трекерлері жоқ.",
  "Export everything": "Бәрін экспортта",
  "Take your photos and videos out, as you see them or as the originals.": "Фото мен бейнелеріңді өзің көріп тұрған күйінде немесе түпнұсқа түрінде экспортта.",
  "Questions": "Сұрақтар",
@@ -130,7 +129,6 @@
  "Help with MimoDays: moving to a new iPhone, surprises that don’t arrive, the camera or microphone, and how to write to me.": "MimoDays бойынша көмек: жаңа iPhone-ға көшу, келмей қалған тосынсыйлар, камера не микрофон және маған қалай жазуға болады.",
  "Privacy Policy · MimoDays": "Құпиялылық саясаты · MimoDays",
  "Privacy Policy": "Құпиялылық саясаты",
- "Last updated: December 4, 2026. The short version: your moments stay on your device and never reach me. There is no account and no MimoDays server.": "Соңғы жаңарту: 2026 жылғы 4 желтоқсан. Қысқаша: сәттерің құрылғыңда қалады және маған ешқашан жетпейді. Аккаунт та, MimoDays сервері де жоқ.",
  "Who makes MimoDays": "MimoDays қолданбасын кім жасайды",
  "MimoDays is made by Andrew Maier, an independent developer. Questions about this policy: <a href=\"mailto:mimodays@mrmaier.com\">mimodays@mrmaier.com</a>.": "MimoDays қолданбасын тәуелсіз әзірлеуші Andrew Maier жасайды. Осы саясат туралы сұрақтар үшін: <a href=\"mailto:mimodays@mrmaier.com\">mimodays@mrmaier.com</a>.",
  "What stays on your device": "Құрылғыңда не сақталады",
@@ -150,7 +148,6 @@
  "No tracking": "Бақылау жоқ",
  "MimoDays has no ads, no analytics and no third-party trackers. If you choose to share crash reports with app developers in iOS Settings, Apple may pass anonymous crash data to me.": "MimoDays ішінде жарнама, аналитика және үшінші тарап трекерлері жоқ. iOS жүйесінің «Реттеулер» қолданбасында қолданба әзірлеушілеріне апаттық жабылу есептерін жіберуді таңдасаң, Apple маған апаттық жабылу туралы анонимді деректерді беруі мүмкін.",
  "This website": "Осы веб-сайт",
- "This site is static: no cookies, no analytics, no forms. Its hosting provider may process technical data such as your IP address to deliver the pages and protect the site.": "Бұл сайт статикалық: cookie файлдары, аналитика және формалар жоқ. Оның хостинг провайдері беттерді жеткізу және сайтты қорғау үшін IP мекенжайың сияқты техникалық деректерді өңдеуі мүмкін.",
  "Your choices": "Өз таңдауың",
  "You can delete any moment. It waits in Recently deleted for 30 days, unless you delete it there for good. Settings › Privacy &amp; App Lock › Delete all data removes everything at once. Deleting the app removes all its data from the device. Backups and exports you made stay where you saved them.": "Кез келген сәтті жоя аласың. Оны «Жақында жойылғандар» бөлімінен біржола жоймасаң, ол сонда 30 күн тұрады. Параметрлер › Құпиялылық &amp; қолданба құлпы › Барлық деректерді жою… арқылы бәрін бірден жоя аласың. Қолданбаны жою оның барлық деректерін құрылғыдан жояды. Сақтық көшірмелерің мен экспорттаған файлдарың өзің сақтаған жерде қалады.",
  "Children": "Балалар",
@@ -846,5 +843,8 @@
  "<strong>Can I post my photos?</strong><br>Sure, if you want to. But you don’t have to: a challenge just for yourself is often more honest.": "<strong>Фотоларымды жариялай аламын ба?</strong><br>Әрине, қаласаң. Бірақ міндетті емес: тек өзің үшін жасалған челлендж көбіне шынайырақ.",
  "Start your photo a day year.": "«Күніне бір фото» жылыңды баста.",
  "How to do a photo a day challenge in 2027: simple rules, 31 prompts for January, where to keep the photos on iPhone, and how to keep going after week two.": "2027 жылы «күніне бір фото» челленджін қалай өткізуге болады: қарапайым ережелер, қаңтарға 31 тапсырма, iPhone-да фотоларды қайда сақтау және екінші аптадан кейін қалай жалғастыру.",
- "Every day in its place: the MimoDays calendar for a month with a moment on each day": "Әр күн өз орнында: әр күні бір сәті бар айға арналған MimoDays күнтізбесі"
+ "Every day in its place: the MimoDays calendar for a month with a moment on each day": "Әр күн өз орнында: әр күні бір сәті бар айға арналған MimoDays күнтізбесі",
+ "No analytics and no third-party trackers in the app. This site only counts visits, without cookies.": "Қолданбада аналитика мен үшінші тарап трекерлері жоқ. Бұл сайт cookie файлдарынсыз тек кірулер санын есептейді.",
+ "This site is static: no cookies and no forms. It counts visits with Cloudflare Web Analytics, which sets no cookies and doesn’t follow you to other sites. Its hosting provider may process technical data such as your IP address to deliver the pages and protect the site.": "Бұл сайт статикалық: cookie файлдары мен формалар жоқ. Ол кірулерді Cloudflare Web Analytics арқылы санайды, ол cookie қоймайды және сені басқа сайттарда бақыламайды. Оның хостинг провайдері беттерді жеткізу және сайтты қорғау үшін IP мекенжайың сияқты техникалық деректерді өңдеуі мүмкін.",
+ "Last updated: December 9, 2026. The short version: your moments stay on your device and never reach me. There is no account and no MimoDays server.": "Соңғы жаңарту: 2026 жылғы 9 желтоқсан. Қысқаша: сәттерің құрылғыңда қалады және маған ешқашан жетпейді. Аккаунт та, MimoDays сервері де жоқ."
 }

@@ -73,7 +73,6 @@
  "Your backups, your files": "הגיבויים שלך, הקבצים שלך",
  "Save a backup to Files or iCloud Drive whenever you like.": "אפשר לשמור גיבוי בקבצים או ב־iCloud Drive מתי שמתחשק.",
  "No ads, no tracking": "בלי פרסומות, בלי מעקב",
- "No analytics and no third-party trackers, in the app or on this site.": "בלי ניתוח נתוני שימוש ובלי כלי מעקב של צד שלישי, באפליקציה או באתר הזה.",
  "Export everything": "לייצא הכול",
  "Take your photos and videos out, as you see them or as the originals.": "לייצא את התמונות והסרטונים שלך, כמו שהם נראים באפליקציה או כקבצים המקוריים.",
  "Questions": "שאלות",
@@ -130,7 +129,6 @@
  "Help with MimoDays: moving to a new iPhone, surprises that don’t arrive, the camera or microphone, and how to write to me.": "עזרה עם MimoDays: מעבר ל־iPhone חדש, הפתעות שלא מגיעות, המצלמה או המיקרופון ואיך לכתוב לי.",
  "Privacy Policy · MimoDays": "מדיניות פרטיות · MimoDays",
  "Privacy Policy": "מדיניות פרטיות",
- "Last updated: December 4, 2026. The short version: your moments stay on your device and never reach me. There is no account and no MimoDays server.": "עדכון אחרון: 4 בדצמבר 2026. בקצרה: הרגעים שלך נשארים במכשיר שלך ולעולם לא מגיעים אליי. אין חשבון ואין שרת של MimoDays.",
  "Who makes MimoDays": "מי עומד מאחורי MimoDays",
  "MimoDays is made by Andrew Maier, an independent developer. Questions about this policy: <a href=\"mailto:mimodays@mrmaier.com\">mimodays@mrmaier.com</a>.": "MimoDays נוצרה בידי Andrew Maier, מפתח עצמאי. לשאלות על המדיניות הזו: <a href=\"mailto:mimodays@mrmaier.com\">mimodays@mrmaier.com</a>.",
  "What stays on your device": "מה נשאר במכשיר שלך",
@@ -150,7 +148,6 @@
  "No tracking": "בלי מעקב",
  "MimoDays has no ads, no analytics and no third-party trackers. If you choose to share crash reports with app developers in iOS Settings, Apple may pass anonymous crash data to me.": "ב־MimoDays אין פרסומות, ניתוח נתוני שימוש או כלי מעקב של צד שלישי. אם בחרת לשתף דוחות קריסה עם מפתחי אפליקציות בהגדרות iOS, Apple עשויה להעביר אליי נתוני קריסה אנונימיים.",
  "This website": "האתר הזה",
- "This site is static: no cookies, no analytics, no forms. Its hosting provider may process technical data such as your IP address to deliver the pages and protect the site.": "האתר הזה סטטי: בלי עוגיות, בלי ניתוח נתוני שימוש, בלי טפסים. ספק האחסון שלו עשוי לעבד נתונים טכניים כמו כתובת ה־IP שלך כדי להציג את הדפים ולהגן על האתר.",
  "Your choices": "הבחירות שלך",
  "You can delete any moment. It waits in Recently deleted for 30 days, unless you delete it there for good. Settings › Privacy &amp; App Lock › Delete all data removes everything at once. Deleting the app removes all its data from the device. Backups and exports you made stay where you saved them.": "אפשר למחוק כל רגע. הוא נשאר ב״נמחקו לאחרונה״ למשך 30 יום, אלא אם מוחקים אותו משם לצמיתות. הגדרות › פרטיות &amp; נעילת האפליקציה › ״מחיקת כל הנתונים…״ מוחקת את הכול בבת אחת. מחיקת האפליקציה מסירה את כל הנתונים שלה מהמכשיר. הגיבויים והקבצים שייצאת נשארים במקום שבו שמרת אותם.",
  "Children": "ילדים",
@@ -846,5 +843,8 @@
  "<strong>Can I post my photos?</strong><br>Sure, if you want to. But you don’t have to: a challenge just for yourself is often more honest.": "<strong>אפשר לפרסם את התמונות שלי?</strong><br>בטח, אם רוצים. אבל לא חייבים: אתגר רק בשביל עצמך הוא לרוב כנה יותר.",
  "Start your photo a day year.": "להתחיל שנה של תמונה ביום.",
  "How to do a photo a day challenge in 2027: simple rules, 31 prompts for January, where to keep the photos on iPhone, and how to keep going after week two.": "איך לעשות אתגר תמונה ביום ב־2027: כללים פשוטים, 31 רעיונות לינואר, איפה לשמור את התמונות ב־iPhone ואיך להמשיך אחרי השבוע השני.",
- "Every day in its place: the MimoDays calendar for a month with a moment on each day": "לכל יום יש מקום: לוח השנה של MimoDays לחודש עם רגע בכל יום"
+ "Every day in its place: the MimoDays calendar for a month with a moment on each day": "לכל יום יש מקום: לוח השנה של MimoDays לחודש עם רגע בכל יום",
+ "No analytics and no third-party trackers in the app. This site only counts visits, without cookies.": "בלי ניתוח נתוני שימוש ובלי כלי מעקב של צד שלישי באפליקציה. האתר הזה רק סופר ביקורים, בלי עוגיות.",
+ "This site is static: no cookies and no forms. It counts visits with Cloudflare Web Analytics, which sets no cookies and doesn’t follow you to other sites. Its hosting provider may process technical data such as your IP address to deliver the pages and protect the site.": "האתר הזה סטטי: בלי עוגיות ובלי טפסים. הוא סופר ביקורים בעזרת Cloudflare Web Analytics, שלא שומר עוגיות ולא עוקב אחריך באתרים אחרים. ספק האחסון שלו עשוי לעבד נתונים טכניים כמו כתובת ה־IP שלך כדי להציג את הדפים ולהגן על האתר.",
+ "Last updated: December 9, 2026. The short version: your moments stay on your device and never reach me. There is no account and no MimoDays server.": "עדכון אחרון: 9 בדצמבר 2026. בקצרה: הרגעים שלך נשארים במכשיר שלך ולעולם לא מגיעים אליי. אין חשבון ואין שרת של MimoDays."
 }

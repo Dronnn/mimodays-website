@@ -73,7 +73,6 @@
  "Your backups, your files": "Твае копіі, твае файлы",
  "Save a backup to Files or iCloud Drive whenever you like.": "Захоўвай рэзервовую копію ў «Файлы» або iCloud Drive калі заўгодна.",
  "No ads, no tracking": "Без рэкламы і адсочвання",
- "No analytics and no third-party trackers, in the app or on this site.": "Ні ў праграме, ні на гэтым сайце няма аналітыкі і старонніх трэкераў.",
  "Export everything": "Экспартуй усё",
  "Take your photos and videos out, as you see them or as the originals.": "Экспартуй фота і відэа такімі, як бачыш іх у праграме, або ў арыгінале.",
  "Questions": "Пытанні",
@@ -130,7 +129,6 @@
  "Help with MimoDays: moving to a new iPhone, surprises that don’t arrive, the camera or microphone, and how to write to me.": "Дапамога з MimoDays: пераход на новы iPhone, сюрпрызы, якія не прыходзяць, камера ці мікрафон і як напісаць мне.",
  "Privacy Policy · MimoDays": "Палітыка прыватнасці · MimoDays",
  "Privacy Policy": "Палітыка прыватнасці",
- "Last updated: December 4, 2026. The short version: your moments stay on your device and never reach me. There is no account and no MimoDays server.": "Апошняе абнаўленне: 4 снежня 2026 г. Сцісла: твае моманты застаюцца на тваёй прыладзе і ніколі не трапляюць да мяне. Няма ні акаўнта, ні сервера MimoDays.",
  "Who makes MimoDays": "Хто стварае MimoDays",
  "MimoDays is made by Andrew Maier, an independent developer. Questions about this policy: <a href=\"mailto:mimodays@mrmaier.com\">mimodays@mrmaier.com</a>.": "MimoDays стварае незалежны распрацоўшчык Andrew Maier. Пытанні пра гэтую палітыку: <a href=\"mailto:mimodays@mrmaier.com\">mimodays@mrmaier.com</a>.",
  "What stays on your device": "Што застаецца на тваёй прыладзе",
@@ -150,7 +148,6 @@
  "No tracking": "Без адсочвання",
  "MimoDays has no ads, no analytics and no third-party trackers. If you choose to share crash reports with app developers in iOS Settings, Apple may pass anonymous crash data to me.": "У MimoDays няма рэкламы, аналітыкі і старонніх трэкераў. Калі ў Наладах iOS ты дазволіш дзяліцца справаздачамі пра збоі з распрацоўшчыкамі праграм, Apple можа перадаваць мне ананімныя даныя пра збоі.",
  "This website": "Гэты сайт",
- "This site is static: no cookies, no analytics, no forms. Its hosting provider may process technical data such as your IP address to deliver the pages and protect the site.": "Гэты сайт статычны: без файлаў cookie, аналітыкі і форм. Правайдар хостынгу можа апрацоўваць тэхнічныя даныя, напрыклад твой IP-адрас, каб паказваць старонкі і абараняць сайт.",
  "Your choices": "Твой выбар",
  "You can delete any moment. It waits in Recently deleted for 30 days, unless you delete it there for good. Settings › Privacy &amp; App Lock › Delete all data removes everything at once. Deleting the app removes all its data from the device. Backups and exports you made stay where you saved them.": "Ты можаш выдаліць любы момант. Ён застанецца ў раздзеле «Нядаўна выдаленыя» на 30 дзён, калі ты не выдаліш яго адтуль назаўсёды. У раздзеле «Налады › Прыватнасць &amp; блакіроўка › Выдаліць усе даныя…» можна выдаліць усё адразу. Пры выдаленні праграмы ўсе яе даныя выдаляюцца з прылады. Рэзервовыя копіі і экспартаваныя файлы застаюцца там, дзе ты іх захаваў.",
  "Children": "Дзеці",
@@ -846,5 +843,8 @@
  "<strong>Can I post my photos?</strong><br>Sure, if you want to. But you don’t have to: a challenge just for yourself is often more honest.": "<strong>Можна выкладаць свае фота?</strong><br>Вядома, калі хочаш. Але не абавязкова: чэлендж толькі для сябе часта шчырэйшы.",
  "Start your photo a day year.": "Пачні свой год «фота ў дзень».",
  "How to do a photo a day challenge in 2027: simple rules, 31 prompts for January, where to keep the photos on iPhone, and how to keep going after week two.": "Як прайсці чэлендж «фота ў дзень» у 2027 годзе: простыя правілы, 31 падказка на студзень, дзе захоўваць фота на iPhone і як пратрымацца пасля другога тыдня.",
- "Every day in its place: the MimoDays calendar for a month with a moment on each day": "Кожны дзень на сваім месцы: каляндар MimoDays за месяц з момантам на кожны дзень"
+ "Every day in its place: the MimoDays calendar for a month with a moment on each day": "Кожны дзень на сваім месцы: каляндар MimoDays за месяц з момантам на кожны дзень",
+ "No analytics and no third-party trackers in the app. This site only counts visits, without cookies.": "У праграме няма аналітыкі і старонніх трэкераў. Гэты сайт толькі лічыць наведванні, без файлаў cookie.",
+ "This site is static: no cookies and no forms. It counts visits with Cloudflare Web Analytics, which sets no cookies and doesn’t follow you to other sites. Its hosting provider may process technical data such as your IP address to deliver the pages and protect the site.": "Гэты сайт статычны: без файлаў cookie і форм. Ён лічыць наведванні праз Cloudflare Web Analytics, які не ставіць файлы cookie і не сочыць за табой на іншых сайтах. Правайдар хостынгу можа апрацоўваць тэхнічныя даныя, напрыклад твой IP-адрас, каб паказваць старонкі і абараняць сайт.",
+ "Last updated: December 9, 2026. The short version: your moments stay on your device and never reach me. There is no account and no MimoDays server.": "Апошняе абнаўленне: 9 снежня 2026 г. Сцісла: твае моманты застаюцца на тваёй прыладзе і ніколі не трапляюць да мяне. Няма ні акаўнта, ні сервера MimoDays."
 }

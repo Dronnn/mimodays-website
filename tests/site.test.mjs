@@ -164,7 +164,9 @@ test('internal links lead somewhere', () => {
       } else if (value.startsWith('/')) {
         assert.ok(served(value), `${urlPath(file)}: ${value}`);
       } else if (/^https?:/.test(value)) {
-        // Only what a visitor chooses to open; nothing loads from other hosts (the CSP forbids it anyway).
+        // Only what a visitor chooses to open, and the visit counter; nothing else loads from other hosts (the CSP
+        // forbids it anyway).
+        if (value === 'https://static.cloudflareinsights.com/beacon.min.js') continue;
         assert.equal(a.startsWith('<a'), true, `${urlPath(file)} loads ${value} from another host`);
       }
     }

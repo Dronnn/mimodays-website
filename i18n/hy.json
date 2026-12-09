@@ -73,7 +73,6 @@
  "Your backups, your files": "Քո պահուստային պատճենները, քո ֆայլերը",
  "Save a backup to Files or iCloud Drive whenever you like.": "Երբ ուզես, պահուստային պատճեն պահիր Files հավելվածում կամ iCloud Drive-ում։",
  "No ads, no tracking": "Առանց գովազդի ու հետևման",
- "No analytics and no third-party trackers, in the app or on this site.": "Ո՛չ հավելվածում, ո՛չ այս կայքում չկան վերլուծական գործիքներ կամ երրորդ կողմի հետագծիչներ։",
  "Export everything": "Արտահանիր ամեն ինչ",
  "Take your photos and videos out, as you see them or as the originals.": "Արտահանիր լուսանկարներդ ու տեսանյութերդ՝ այնպես, ինչպես տեսնում ես դրանք, կամ որպես բնօրինակներ։",
  "Questions": "Հարցեր",
@@ -130,7 +129,6 @@
  "Help with MimoDays: moving to a new iPhone, surprises that don’t arrive, the camera or microphone, and how to write to me.": "Օգնություն MimoDays-ի հարցերով․ անցում նոր iPhone-ի, չստացված անակնկալներ, տեսախցիկ կամ խոսափող և թե ինչպես գրել ինձ։",
  "Privacy Policy · MimoDays": "Գաղտնիության քաղաքականություն · MimoDays",
  "Privacy Policy": "Գաղտնիության քաղաքականություն",
- "Last updated: December 4, 2026. The short version: your moments stay on your device and never reach me. There is no account and no MimoDays server.": "Վերջին թարմացումը՝ 2026 թ․ դեկտեմբերի 4։ Կարճ ասած՝ քո պահերը մնում են քո սարքում և երբեք չեն հասնում ինձ։ Չկա ո՛չ հաշիվ, ո՛չ MimoDays-ի սերվեր։",
  "Who makes MimoDays": "Ով է ստեղծում MimoDays-ը",
  "MimoDays is made by Andrew Maier, an independent developer. Questions about this policy: <a href=\"mailto:mimodays@mrmaier.com\">mimodays@mrmaier.com</a>.": "MimoDays-ը ստեղծել է անկախ ծրագրավորող Andrew Maier-ը։ Այս քաղաքականության վերաբերյալ հարցերով գրիր <a href=\"mailto:mimodays@mrmaier.com\">mimodays@mrmaier.com</a> հասցեին։",
  "What stays on your device": "Ինչ է մնում քո սարքում",
@@ -150,7 +148,6 @@
  "No tracking": "Առանց հետևման",
  "MimoDays has no ads, no analytics and no third-party trackers. If you choose to share crash reports with app developers in iOS Settings, Apple may pass anonymous crash data to me.": "MimoDays-ը չունի գովազդ, վերլուծական գործիքներ կամ երրորդ կողմի հետագծիչներ։ Եթե iOS-ի Settings հավելվածում ընտրես խափանումների հաշվետվությունները հավելվածների մշակողների հետ կիսվելու տարբերակը, Apple-ը կարող է ինձ փոխանցել խափանումների մասին անանուն տվյալներ։",
  "This website": "Այս կայքը",
- "This site is static: no cookies, no analytics, no forms. Its hosting provider may process technical data such as your IP address to deliver the pages and protect the site.": "Այս կայքը ստատիկ է․ չկան թխուկներ, վերլուծական գործիքներ կամ լրացման ձևեր։ Կայքի հոսթինգի մատակարարը կարող է մշակել տեխնիկական տվյալներ, օրինակ՝ քո IP հասցեն, էջերը մատուցելու և կայքը պաշտպանելու համար։",
  "Your choices": "Քո ընտրությունները",
  "You can delete any moment. It waits in Recently deleted for 30 days, unless you delete it there for good. Settings › Privacy &amp; App Lock › Delete all data removes everything at once. Deleting the app removes all its data from the device. Backups and exports you made stay where you saved them.": "Կարող ես ջնջել ցանկացած պահ։ Այն 30 օր մնում է «Վերջերս ջնջված» բաժնում, եթե այնտեղից վերջնականապես չջնջես։ Կարգավորումներ › Գաղտնիություն &amp; հավելվածի կողպում › Ջնջել բոլոր տվյալները… հրամանը ջնջում է ամեն ինչ միանգամից։ Հավելվածը ջնջելիս սարքից հեռացվում են դրա բոլոր տվյալները։ Ստեղծած պահուստային պատճեններն ու արտահանած ֆայլերը մնում են այնտեղ, որտեղ պահել ես դրանք։",
  "Children": "Երեխաներ",
@@ -846,5 +843,8 @@
  "<strong>Can I post my photos?</strong><br>Sure, if you want to. But you don’t have to: a challenge just for yourself is often more honest.": "<strong>Կարո՞ղ եմ հրապարակել լուսանկարներս։</strong><br>Իհարկե, եթե ուզես։ Բայց պարտադիր չէ․ մարտահրավերը միայն քեզ համար հաճախ ավելի անկեղծ է։",
  "Start your photo a day year.": "Սկսիր քո «օրական մեկ լուսանկար» տարին։",
  "How to do a photo a day challenge in 2027: simple rules, 31 prompts for January, where to keep the photos on iPhone, and how to keep going after week two.": "Ինչպես անցկացնել «օրական մեկ լուսանկար» մարտահրավերը 2027-ին․ պարզ կանոններ, 31 հուշում հունվարի համար, որտեղ պահել լուսանկարները iPhone-ում և ինչպես շարունակել երկրորդ շաբաթից հետո։",
- "Every day in its place: the MimoDays calendar for a month with a moment on each day": "Ամեն օր իր տեղում․ MimoDays-ի օրացույցը՝ մեկ ամսով, ամեն օրվա պահով"
+ "Every day in its place: the MimoDays calendar for a month with a moment on each day": "Ամեն օր իր տեղում․ MimoDays-ի օրացույցը՝ մեկ ամսով, ամեն օրվա պահով",
+ "No analytics and no third-party trackers in the app. This site only counts visits, without cookies.": "Հավելվածում չկան վերլուծական գործիքներ կամ երրորդ կողմի հետագծիչներ։ Այս կայքը միայն հաշվում է այցելությունները՝ առանց թխուկների։",
+ "This site is static: no cookies and no forms. It counts visits with Cloudflare Web Analytics, which sets no cookies and doesn’t follow you to other sites. Its hosting provider may process technical data such as your IP address to deliver the pages and protect the site.": "Այս կայքը ստատիկ է․ չկան թխուկներ կամ լրացման ձևեր։ Այն հաշվում է այցելությունները Cloudflare Web Analytics-ով, որը թխուկներ չի պահում և քեզ չի հետևում այլ կայքերում։ Կայքի հոսթինգի մատակարարը կարող է մշակել տեխնիկական տվյալներ, օրինակ՝ քո IP հասցեն, էջերը մատուցելու և կայքը պաշտպանելու համար։",
+ "Last updated: December 9, 2026. The short version: your moments stay on your device and never reach me. There is no account and no MimoDays server.": "Վերջին թարմացումը՝ 2026 թ․ դեկտեմբերի 9։ Կարճ ասած՝ քո պահերը մնում են քո սարքում և երբեք չեն հասնում ինձ։ Չկա ո՛չ հաշիվ, ո՛չ MimoDays-ի սերվեր։"
 }

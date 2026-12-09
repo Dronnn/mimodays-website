@@ -20,6 +20,9 @@ ROOT = Path(__file__).resolve().parents[1]
 PUBLIC = ROOT / "public"
 I18N = ROOT / "i18n"
 SITE = "https://mimodays.mrmaier.com"
+# Cloudflare Web Analytics (mrmaier.com): counts visits without cookies; public/_headers lets only its beacon in.
+ANALYTICS = ('<!-- i18n:analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" '
+             """data-cf-beacon='{"token": "df7a997f8d8e4215b238029960f60876"}'></script><!-- /i18n:analytics -->""")
 PAGES = ["index.html", "support/index.html", "privacy-policy/index.html", "terms/index.html", "404.html",
          "whats-new/index.html", "compare/index.html", "guides/index.html"] + [
          # One page per compared app and per guide, as tools/pages.py writes them.
@@ -306,7 +309,7 @@ def breadcrumbs(text, path, page):
 
 
 def decorate(text, path, page, words):
-    """The theme script, alternates and breadcrumbs (head), the theme and language buttons (header) and the
+    """The theme script, alternates, breadcrumbs and the visit counter (head), the theme and language buttons (header) and the
     language menu (footer) for one page, replacing earlier ones."""
     label = words["Language"]
     text = BLOCK.sub("", text)
@@ -315,6 +318,7 @@ def decorate(text, path, page, words):
         text = text.replace("</head>", "  " + alternates(page, path == "en") + "\n</head>", 1)
     if hidden(path, page):
         text = text.replace("</head>", '  <!-- i18n:robots --><meta name="robots" content="noindex, follow"><!-- /i18n:robots -->\n</head>', 1)
+    text = text.replace("</head>", "  " + ANALYTICS + "\n</head>", 1)
     crumbs = breadcrumbs(text, path, page)
     if crumbs:
         text = text.replace("</head>", "  " + crumbs + "\n</head>", 1)

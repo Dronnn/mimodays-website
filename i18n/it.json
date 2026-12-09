@@ -73,7 +73,6 @@
  "Your backups, your files": "I tuoi backup, i tuoi file",
  "Save a backup to Files or iCloud Drive whenever you like.": "Salva un backup in File o su iCloud Drive quando vuoi.",
  "No ads, no tracking": "Niente pubblicità né tracciamento",
- "No analytics and no third-party trackers, in the app or on this site.": "Nessuno strumento di analisi o tracciamento di terze parti, né nell’app né su questo sito.",
  "Export everything": "Esporta tutto",
  "Take your photos and videos out, as you see them or as the originals.": "Esporta le tue foto e i tuoi video, così come li vedi o nei file originali.",
  "Questions": "Domande",
@@ -130,7 +129,6 @@
  "Help with MimoDays: moving to a new iPhone, surprises that don’t arrive, the camera or microphone, and how to write to me.": "Assistenza per MimoDays: passaggio a un nuovo iPhone, sorprese che non arrivano, fotocamera o microfono e come scrivermi.",
  "Privacy Policy · MimoDays": "Informativa sulla privacy · MimoDays",
  "Privacy Policy": "Informativa sulla privacy",
- "Last updated: December 4, 2026. The short version: your moments stay on your device and never reach me. There is no account and no MimoDays server.": "Ultimo aggiornamento: 4 dicembre 2026. In breve: i tuoi momenti restano sul tuo dispositivo e non mi arrivano mai. Non ci sono account né server di MimoDays.",
  "Who makes MimoDays": "Chi sviluppa MimoDays",
  "MimoDays is made by Andrew Maier, an independent developer. Questions about this policy: <a href=\"mailto:mimodays@mrmaier.com\">mimodays@mrmaier.com</a>.": "MimoDays è sviluppato da Andrew Maier, uno sviluppatore indipendente. Per domande su questa informativa: <a href=\"mailto:mimodays@mrmaier.com\">mimodays@mrmaier.com</a>.",
  "What stays on your device": "Cosa resta sul tuo dispositivo",
@@ -150,7 +148,6 @@
  "No tracking": "Nessun tracciamento",
  "MimoDays has no ads, no analytics and no third-party trackers. If you choose to share crash reports with app developers in iOS Settings, Apple may pass anonymous crash data to me.": "MimoDays non contiene pubblicità, strumenti di analisi o tracciamento di terze parti. Se scegli di condividere i resoconti sugli arresti anomali con gli sviluppatori di app in Impostazioni di iOS, Apple può trasmettermi dati anonimi sugli arresti anomali.",
  "This website": "Questo sito web",
- "This site is static: no cookies, no analytics, no forms. Its hosting provider may process technical data such as your IP address to deliver the pages and protect the site.": "Questo sito è statico: nessun cookie, strumento di analisi o modulo. Il suo fornitore di hosting può trattare dati tecnici, come il tuo indirizzo IP, per fornire le pagine e proteggere il sito.",
  "Your choices": "Le tue scelte",
  "You can delete any moment. It waits in Recently deleted for 30 days, unless you delete it there for good. Settings › Privacy &amp; App Lock › Delete all data removes everything at once. Deleting the app removes all its data from the device. Backups and exports you made stay where you saved them.": "Puoi eliminare qualsiasi momento. Resta in «Eliminati di recente» per 30 giorni, a meno che tu non lo elimini da lì definitivamente. Impostazioni › Privacy &amp; Blocco app › Elimina tutti i dati… rimuove tutto in una volta. Eliminando l’app, tutti i suoi dati vengono rimossi dal dispositivo. I backup e i file che hai esportato restano dove li hai salvati.",
  "Children": "Bambini",
@@ -846,5 +843,8 @@
  "<strong>Can I post my photos?</strong><br>Sure, if you want to. But you don’t have to: a challenge just for yourself is often more honest.": "<strong>Posso pubblicare le mie foto?</strong><br>Certo, se vuoi. Ma non devi: una sfida solo per te è spesso più sincera.",
  "Start your photo a day year.": "Inizia il tuo anno da una foto al giorno.",
  "How to do a photo a day challenge in 2027: simple rules, 31 prompts for January, where to keep the photos on iPhone, and how to keep going after week two.": "Come fare una sfida «una foto al giorno» nel 2027: regole semplici, 31 spunti per gennaio, dove tenere le foto su iPhone e come continuare dopo la seconda settimana.",
- "Every day in its place: the MimoDays calendar for a month with a moment on each day": "Ogni giorno al suo posto: il calendario di MimoDays per un mese con un momento in ogni giorno"
+ "Every day in its place: the MimoDays calendar for a month with a moment on each day": "Ogni giorno al suo posto: il calendario di MimoDays per un mese con un momento in ogni giorno",
+ "No analytics and no third-party trackers in the app. This site only counts visits, without cookies.": "Nessuno strumento di analisi o tracciamento di terze parti nell’app. Questo sito conta solo le visite, senza cookie.",
+ "This site is static: no cookies and no forms. It counts visits with Cloudflare Web Analytics, which sets no cookies and doesn’t follow you to other sites. Its hosting provider may process technical data such as your IP address to deliver the pages and protect the site.": "Questo sito è statico: nessun cookie e nessun modulo. Conta le visite con Cloudflare Web Analytics, che non usa cookie e non ti segue su altri siti. Il suo fornitore di hosting può trattare dati tecnici, come il tuo indirizzo IP, per fornire le pagine e proteggere il sito.",
+ "Last updated: December 9, 2026. The short version: your moments stay on your device and never reach me. There is no account and no MimoDays server.": "Ultimo aggiornamento: 9 dicembre 2026. In breve: i tuoi momenti restano sul tuo dispositivo e non mi arrivano mai. Non ci sono account né server di MimoDays."
 }
