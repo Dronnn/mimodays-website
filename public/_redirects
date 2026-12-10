@@ -1,0 +1,11 @@
+# Tracked links to the App Store, one per place we post: the 302 happens at Cloudflare, the visitor never sees
+# the site, and each tap shows up in the zone's request analytics under its own path.
+/go/x           https://apps.apple.com/app/id6835025354 302
+/go/threads     https://apps.apple.com/app/id6835025354 302
+/go/reddit      https://apps.apple.com/app/id6835025354 302
+/go/facebook    https://apps.apple.com/app/id6835025354 302
+/go/instagram   https://apps.apple.com/app/id6835025354 302
+/go/telegram    https://apps.apple.com/app/id6835025354 302
+/go/linkedin    https://apps.apple.com/app/id6835025354 302
+/go/producthunt https://apps.apple.com/app/id6835025354 302
+/go/email       https://apps.apple.com/app/id6835025354 302
