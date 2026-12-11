@@ -287,13 +287,13 @@
  "<img src=\"/assets/star.svg\" alt=\"MimoDays\" aria-hidden=\"true\">Guides": {
   "page": "index.html"
  },
+ "<a href=\"/guides/dual-camera-iphone/\">Dual camera on iPhone: front and back at the same time</a>": {
+  "page": "index.html"
+ },
  "<a href=\"/guides/photo-a-day-challenge/\">Photo a day challenge 2027</a>": {
   "page": "index.html"
  },
  "<a href=\"/guides/1-second-a-day-video/\">How to make a 1 second a day video of 2027</a>": {
-  "page": "index.html"
- },
- "<a href=\"/guides/year-in-review-video-iphone/\">How to make a year in review video on iPhone</a>": {
   "page": "index.html"
  },
  "<a href=\"/guides/\">All guides</a>": {
@@ -879,6 +879,9 @@
   "page": "guides/index.html"
  },
  "<a href=\"/guides/everyday-life-video-reels-tiktok/\">An everyday-life video for TikTok, Reels and Stories</a>": {
+  "page": "guides/index.html"
+ },
+ "<a href=\"/guides/year-in-review-video-iphone/\">How to make a year in review video on iPhone</a>": {
   "page": "guides/index.html"
  },
  "How-to guides for a video diary on iPhone: what to film, how to make a movie of your month or year, private alternatives to BeReal and 1 Second Everyday.": {
@@ -1700,6 +1703,135 @@
  "The MimoDays movie editor with a month of clips on the timeline": {
   "page": "guides/1-second-everyday-alternatives/index.html"
  },
+ "Dual camera on iPhone: film with the front and back camera at once": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
+ "Dual camera on iPhone: front and back at the same time": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
+ "You see something worth keeping: a dog in autumn leaves, a sunset from the bus, your kid’s first time on a bike. You film it, and later you remember the scene, but not how you felt that day. Filming with both cameras at once keeps both: what was in front of you, and you.": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
+ "Here’s what the iPhone can do on its own, how to get both views in one shot, and what’s worth filming this way.": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
+ "Can the built-in Camera film with both cameras?": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
+ "Not at the same time. The Camera app uses one camera at a time: you switch between the back and the front with the button next to the shutter. You get two separate clips, filmed one after the other.": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
+ "The iPhone itself can do more. Recent iPhones can run the front and back cameras together, and apps from the App Store use that to record both views in one shot. Whether yours can depends on the model.": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
+ "Two cameras by hand: the workaround": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
+ "If you don’t want a new app:": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
+ "Film the scene with the back camera.": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
+ "Switch to the front camera and record a few seconds of yourself.": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
+ "Later, put the two clips side by side or one after the other in a video editor.": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
+ "It works, but the two halves are filmed at different moments, so your reaction isn’t really to that moment. And the scene is often over by the time you switch.": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
+ "MimoDays: both cameras in one moment": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
+ "<a href=\"/\">MimoDays</a> is a private memory journal, and both cameras are one of its main ideas. You see the scene in front of you, and your own face sits in a small window in the corner, in the same moment. Take a photo or record a video up to a minute.": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
+ "What else it does:": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
+ "<strong>A surprise at a random moment.</strong> Within the hours you choose, a notification arrives: tap it, and the camera opens. You end up with real moments of ordinary days, not just the special ones.": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
+ "<strong>The camera in one press.</strong> Open it from the Lock Screen, Control Center, Siri or the Action button.": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
+ "<strong>A note or a voice note</strong> with every moment.": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
+ "<strong>Your choice afterwards.</strong> Remove the selfie window from a moment if you don’t want it. Export a moment as you see it, with the window, or as two separate files, one per camera.": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
+ "<strong>Movies.</strong> Pick a month, a year or a place, and the built-in editor makes a movie from your moments.": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
+ "<strong>Private.</strong> No account, no feed, no ads. Moments stay on your iPhone.": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
+ "On iPhones that can’t film with both cameras at once, MimoDays uses one camera, and everything else works the same. It’s free, with no subscription.": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
+ "What to film with both cameras": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
+ "Both views work best when your reaction is part of the story.": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
+ "<strong>Pets and kids.</strong> Their antics in front, your laugh in the corner.": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
+ "<strong>Views.</strong> The sea, the mountains, a city at night, and how you feel seeing it.": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
+ "<strong>Concerts and games.</strong> The stage or the pitch, and you singing along or shouting.": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
+ "<strong>Cooking.</strong> The pan in front, you tasting it.": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
+ "<strong>Firsts.</strong> First snow, first steps, first day at a new job.": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
+ "<strong>Ordinary moments.</strong> The morning coffee, the commute, rain on the window. In a year these are the ones you’ll want to see again.": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
+ "Tips for better dual camera shots": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
+ "<strong>Hold the phone a bit lower.</strong> At chest height your face fits in the small window without craning.": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
+ "<strong>Mind the light on your face.</strong> If the sun is behind you, your face will be dark in the selfie window.": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
+ "<strong>Keep it short.</strong> 5–15 seconds is enough for most moments.": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
+ "<strong>Say something.</strong> A sentence about what’s happening makes the moment much better a year later.": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
+ "<strong>Which iPhones can record with both cameras at once?</strong><br>Recent models can. On an iPhone that can’t, MimoDays simply uses one camera.": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
+ "<strong>Does filming with both cameras use more battery?</strong><br>A little more than one camera. For short moments, you won’t notice it.": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
+ "<strong>Can I keep only one of the two views?</strong><br>Yes. In MimoDays you can remove the selfie window from a moment, or export the two cameras as separate files.": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
+ "Keep the moment and how you felt in it.": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
+ "Free, no account, no ads.": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
+ "Can an iPhone film with the front and back cameras at once? What the built-in Camera does, how to film both views in one shot, and what to film.": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
+ "The MimoDays camera with both cameras: a dog in front and a face in the small window": {
+  "page": "guides/dual-camera-iphone/index.html"
+ },
  "An everyday-life video for TikTok, Reels and Stories: how to film and edit it": {
   "page": "guides/everyday-life-video-reels-tiktok/index.html"
  },
@@ -1853,13 +1985,7 @@
  "Start collecting footage for a video of your month.": {
   "page": "guides/everyday-life-video-reels-tiktok/index.html"
  },
- "Free, no account, no ads.": {
-  "page": "guides/everyday-life-video-reels-tiktok/index.html"
- },
  "How to make a “day in my life” or “my month” video for TikTok, Reels and Stories: footage, editing in 9:16, sound, captions and formats people watch.": {
-  "page": "guides/everyday-life-video-reels-tiktok/index.html"
- },
- "The MimoDays camera with both cameras: a dog in front and a face in the small window": {
   "page": "guides/everyday-life-video-reels-tiktok/index.html"
  },
  "A finished movie in MimoDays: save to Photos, share or save to Files": {
@@ -2286,9 +2412,6 @@
   "page": "guides/video-diary-iphone/index.html"
  },
  "<a href=\"/\">MimoDays</a> is made for exactly this: a video diary of ordinary days. The main idea is the surprise: at a random moment within the hours you choose, a notification arrives. You put things aside and film what’s around you, right now. So your diary gets real moments, not staged shots: the queue at the shop, lunch, an evening walk.": {
-  "page": "guides/video-diary-iphone/index.html"
- },
- "What else it does:": {
   "page": "guides/video-diary-iphone/index.html"
  },
  "<strong>Both cameras at once.</strong> What’s in front of you and your face in a small window, in one moment. A year later you’ll see not only where you were, but who you were.": {
