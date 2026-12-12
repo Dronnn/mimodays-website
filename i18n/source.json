@@ -440,7 +440,7 @@
  "Privacy Policy": {
   "page": "privacy-policy/index.html"
  },
- "Last updated: December 9, 2026. The short version: your moments stay on your device and never reach me. There is no account and no MimoDays server.": {
+ "Last updated: December 12, 2026. The short version: your moments stay on your device and never reach me. There is no account and no MimoDays server.": {
   "page": "privacy-policy/index.html"
  },
  "Who makes MimoDays": {
@@ -452,7 +452,10 @@
  "What stays on your device": {
   "page": "privacy-policy/index.html"
  },
- "Your photos, videos, voice notes and their transcripts, notes, places, collections and movie projects are kept in the app’s storage on your iPhone or iPad. MimoDays never sends them to me or to anyone else. The one thing the app sends on its own is a location, to name a place (see Permissions).": {
+ "Your photos, videos, voice notes and their transcripts, notes, places, collections and movie projects are kept in the app’s storage on your iPhone or iPad. MimoDays never sends them to me or to anyone else. The app sends only two things on its own, both to Apple: the coordinates of a place or your search for one, to name it (see Permissions), and a scrambled copy of your lock pattern, if you set one.": {
+  "page": "privacy-policy/index.html"
+ },
+ "If you set a lock pattern, MimoDays keeps a scrambled copy of it (a salted hash, not the pattern itself) in iCloud Keychain, so the same pattern works on your iPhone and iPad. It never reaches me, and turning the pattern off removes it.": {
   "page": "privacy-policy/index.html"
  },
  "If iCloud Backup is on for your device, Apple may include this data in your device backup, under Apple’s privacy policy.": {
@@ -473,7 +476,7 @@
  "<strong>Notifications:</strong> surprises are scheduled on your device; no server sends them.": {
   "page": "privacy-policy/index.html"
  },
- "<strong>Face ID:</strong> App Lock asks iOS to check it; MimoDays never sees your face data.": {
+ "<strong>Face ID:</strong> App Lock and, if you allow it, your locked moments and the vault ask iOS to check it; MimoDays never sees your face data.": {
   "page": "privacy-policy/index.html"
  },
  "<strong>Speech:</strong> on iOS 26 and later, voice notes are transcribed on your device, in the languages it supports. iOS may first download the speech model from Apple.": {
