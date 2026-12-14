@@ -104,10 +104,19 @@ test('the language redirect moves people, not search crawlers', () => {
   ]) assert.equal(visit(bot, ['ru-RU']), null, bot);
 });
 
+// The pages of single features (tools/features.py) are in English only.
+const englishOnly = (file) => /^features\/[^/]+\/index\.html$/.test(relative(pub, file));
+
 test('hreflang links point to every language and exist', () => {
   for (const [file, text] of html) {
     if (is404(file)) continue;
     const alternates = tags(text, 'link').filter((t) => attr(t, 'rel') === 'alternate' && attr(t, 'hreflang'));
+    if (englishOnly(file)) {
+      // One page per feature, in English: no other languages to point to, and no redirect away from it.
+      assert.equal(alternates.length, 0, `${urlPath(file)} has no translations`);
+      assert.doesNotMatch(text, /assets\/lang\.js/, `${urlPath(file)} must not redirect`);
+      continue;
+    }
     const langs = alternates.map((t) => attr(t, 'hreflang'));
     for (const lang of languages) assert.ok(langs.includes(lang), `${urlPath(file)} lacks hreflang ${lang}`);
     assert.ok(langs.includes('x-default'), `${urlPath(file)} lacks x-default`);
@@ -132,23 +141,23 @@ test('images have alt text and media have their files', () => {
 });
 
 test('home pages load only the first screen\'s poster with the page', () => {
-  // The others wait for site.js, so on a slow phone they don't slow the first screen.
+  // The others wait for home.js, so on a slow phone they don't slow the first screen.
   for (const [file, text] of html) {
-    if (!/(^|\/)index\.html$/.test(relative(pub, file)) || !text.includes('class="story"')) continue;
+    if (!/(^|\/)index\.html$/.test(relative(pub, file)) || !text.includes('class="hero"')) continue;
     const eager = new Set(tags(text, 'video').map((v) => attr(v, 'poster')).filter(Boolean));
-    assert.deepEqual([...eager], ['/assets/video/today.jpg'], urlPath(file));
+    assert.deepEqual([...eager], ['/assets/home/hero-poster.webp'], urlPath(file));
     const preload = tags(text, 'link').find((l) => attr(l, 'rel') === 'preload' && attr(l, 'as') === 'image');
-    assert.equal(attr(preload ?? '', 'href'), '/assets/video/today.jpg', `${urlPath(file)} preloads the first poster`);
+    assert.equal(attr(preload ?? '', 'href'), '/assets/home/hero-poster.webp', `${urlPath(file)} preloads the first poster`);
   }
 });
 
 test('the first screen stays light', () => {
   // A speed budget without Lighthouse: each page with its stylesheet, scripts and first poster, before fonts
-  // (19.2). Today: about 60 KB of page, CSS and JS and a 100 KB poster.
+  // (19.2). Today: about 60 KB of page, CSS and JS and a 100 KB poster; the home page's own CSS and JS are 45 KB more.
   const size = (path) => statSync(join(pub, path)).size;
   const shared = size('assets/site.css') + size('assets/site.js') + size('assets/lang.js') + size('assets/theme.js');
   for (const [file, text] of html) {
-    const poster = text.includes('class="story"') ? size('assets/video/today.jpg') : 0;
+    const poster = text.includes('class="home') ? size('assets/home.css') + size('assets/home.js') + (text.includes('class="movie') ? size('assets/home/hero-poster.webp') : 0) : 0;
     const total = statSync(file).size + shared + poster;
     assert.ok(total < 250 * 1024, `${urlPath(file)}: ${Math.round(total / 1024)} KB`);
   }
@@ -195,7 +204,7 @@ test('the sitemap lists every page and only real ones', () => {
 
 test('the stylesheet and scripts kept for a year are always asked for by version', () => {
   const headers = readFileSync(join(pub, '_headers'), 'utf8');
-  for (const name of ['site.css', 'site.js', 'lang.js', 'theme.js']) {
+  for (const name of ['site.css', 'site.js', 'home.css', 'home.js', 'lang.js', 'theme.js']) {
     assert.match(headers, new RegExp(`/assets/${name.replace('.', '\\.')}\\n  ! Cache-Control\\n  Cache-Control: public, max-age=31536000, immutable`), name);
     for (const [file, text] of html) {
       for (const m of text.matchAll(new RegExp(`/assets/${name.replace('.', '\\.')}[^"]*`, 'g'))) {

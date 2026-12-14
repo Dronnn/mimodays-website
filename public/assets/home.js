@@ -4,29 +4,31 @@
   const root = document.documentElement;
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
-  const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)"), reduced = reduce.matches;
   const near = (els, run, margin = "0px", threshold = 0) => {
-    const io = new IntersectionObserver(entries => entries.forEach(e => run(e.target, e.isIntersecting, () => io.unobserve(e.target))), { rootMargin: margin, threshold });
+    const io = new IntersectionObserver(entries => entries.forEach(e => run(e.target, e.isIntersecting && e.intersectionRatio >= threshold, () => io.unobserve(e.target))), { rootMargin: margin, threshold });
     els.forEach(el => io.observe(el));
   };
 
   // Motion: one switch for the whole page. With Reduce Motion it starts off.
   let still = reduced;
-  const videos = $$("video[data-play]"), seen = new Set();
+  const videos = $$("video[data-play]"), seen = new Set(), switches = $$("[data-motion]");
+  const mark = () => { root.classList.toggle("still", still); switches.forEach(b => b.setAttribute("aria-pressed", String(still))); };
   const play = v => {
     if (still || !seen.has(v)) { v.pause(); return; }
     if (v.dataset.src) { v.src = v.dataset.src; v.removeAttribute("data-src"); }
     if (v.dataset.rate) { v.defaultPlaybackRate = v.playbackRate = +v.dataset.rate; }
-    v.play().catch(() => {});
+    // The browser may say no (Low Power Mode): then the switch shows "play", and a tap on it is allowed to start.
+    v.play().catch(e => { if (e.name === "NotAllowedError" && !still) { still = true; mark(); } });
   };
-  const start = () => near(videos, (v, on) => { on ? seen.add(v) : seen.delete(v); play(v); }, "0px", .25);
+  const setStill = on => { still = on; mark(); videos.forEach(play); dispatchEvent(new Event("mimo:motion")); };
+  switches.forEach(b => b.addEventListener("click", () => setStill(!still)));
+  reduce.addEventListener("change", e => setStill(e.matches));
+  mark();
   near(videos.filter(v => v.dataset.poster), (v, on, done) => { if (on) { v.poster = v.dataset.poster; v.removeAttribute("data-poster"); done(); } }, "100% 0px");
   // Videos start once the page has loaded: on a slow connection they'd delay the first screen.
+  const start = () => near(videos, (v, on) => { on ? seen.add(v) : seen.delete(v); play(v); }, "0px", .25);
   document.readyState === "complete" ? start() : addEventListener("load", start, { once: true });
-  const switches = $$("[data-motion]");
-  const mark = () => { root.classList.toggle("still", still); switches.forEach(b => b.setAttribute("aria-pressed", String(still))); };
-  switches.forEach(b => b.addEventListener("click", () => { still = !still; mark(); videos.forEach(play); tick(); }));
-  mark();
 
   // 1. On scroll the pieces gather into the movie.
   const stage = $(".stage"), movie = $(".movie"), pieces = $$(".stage .piece");
@@ -51,7 +53,7 @@
     measure(); gather();
     addEventListener("resize", () => { measure(); ask(); });
     addEventListener("scroll", ask, { passive: true });
-    switches.forEach(b => b.addEventListener("click", ask));
+    addEventListener("mimo:motion", ask);
   }
 
   // 2. The visitor's own time and day; the photo starts soft and opens on a tap, or by itself.
@@ -101,26 +103,42 @@
       if (kind === "snow") Object.assign(b, { x: rnd(0, 1) * w, y: -10, vx: rnd(-14, 14), vy: rnd(.2, .42) * h, g: 0, size: rnd(4, 9), life: 5, spin: 0 });
       bits.push(b);
     }
+    if (still) {
+      // No motion: the effect lies on the video as one picture.
+      bits = bits.slice(-n);
+      bits.forEach(b => Object.assign(b, { age: .6, x: rnd(.06, .94) * w, y: rnd(.06, .8) * h }));
+      fit().clearRect(0, 0, w, h); bits.forEach(stamp); bits = [];
+      return;
+    }
     if (!drawing) { drawing = true; last = performance.now(); requestAnimationFrame(draw); }
   };
-  const draw = t => {
-    const dt = Math.min(.05, (t - last) / 1000), w = canvas.clientWidth, h = canvas.clientHeight, k = Math.min(2, devicePixelRatio || 1);
-    last = t;
+  const fit = () => {
+    const w = canvas.clientWidth, h = canvas.clientHeight, k = Math.min(2, devicePixelRatio || 1);
     if (canvas.width !== Math.round(w * k) || canvas.height !== Math.round(h * k)) { canvas.width = Math.round(w * k); canvas.height = Math.round(h * k); }
     const c = canvas.getContext("2d");
     c.setTransform(k, 0, 0, k, 0, 0);
+    return c;
+  };
+  const stamp = b => {
+    const c = canvas.getContext("2d");
+    c.save();
+    c.globalAlpha = Math.max(0, Math.min(1, (b.life - b.age) / .6));
+    c.translate(b.x, b.y); c.rotate(b.angle);
+    paint[b.kind](c, b);
+    c.restore();
+  };
+  const draw = t => {
+    const dt = Math.min(.05, (t - last) / 1000), w = canvas.clientWidth, h = canvas.clientHeight, c = fit();
+    last = t;
     c.clearRect(0, 0, w, h);
+    if (still) bits = [];
     bits = bits.filter(b => b.age < b.life && b.y < h + 40);
     bits.forEach(b => {
       b.age += dt;
       if (b.age < 0) return;
       b.vy += b.g * dt; if (b.kind === "confetti") { b.vx *= 1 - 1.4 * dt; b.vy = Math.min(b.vy, h * .38); }
       b.x += (b.vx + (b.kind === "snow" || b.kind === "hearts" ? Math.sin(b.age * 2 + b.seed) * 16 : 0)) * dt; b.y += b.vy * dt; b.angle += b.spin * dt;
-      c.save();
-      c.globalAlpha = Math.max(0, Math.min(1, (b.life - b.age) / .6));
-      c.translate(b.x, b.y); c.rotate(b.angle);
-      paint[b.kind](c, b);
-      c.restore();
+      stamp(b);
     });
     if (bits.length) requestAnimationFrame(draw); else { drawing = false; c.clearRect(0, 0, w, h); }
   };
@@ -131,7 +149,7 @@
       const box = preview.getBoundingClientRect();
       if (box.bottom < 160) preview.scrollIntoView({ block: "center", behavior: still ? "auto" : "smooth" });
     }));
-    if (!reduced) near([preview], (el, on, done) => { if (on && !still) { setTimeout(() => launch("confetti"), 500); done(); } }, "0px", .7);
+    if (!reduced && preview) near([preview], (el, on, done) => { if (on && !still) { setTimeout(() => { if (!still) launch("confetti"); }, 500); done(); } }, "0px", .7);
   }
 
   // The lines that follow the videos.
@@ -140,34 +158,26 @@
   let ticking = false;
   const step = () => {
     ticking = false;
-    if (film?.duration && seen.has(film)) {
+    if (film?.duration && !film.paused) {
       line.style.setProperty("--at", (film.currentTime / film.duration).toFixed(3));
       left.textContent = `0:${String(Math.max(0, Math.round(film.duration - film.currentTime))).padStart(2, "0")}`;
     }
-    if (clip?.duration && seen.has(clip)) {
+    if (clip?.duration && !clip.paused) {
       lanes.style.setProperty("--at", (clip.currentTime / clip.duration).toFixed(3));
       time.textContent = `0:${String(5 + Math.floor(clip.currentTime)).padStart(2, "0")}`;
     }
     tick();
   };
-  const tick = () => { if (!ticking && !still && (seen.has(film) || seen.has(clip))) { ticking = true; requestAnimationFrame(step); } };
+  const tick = () => { if (!ticking && [film, clip].some(v => v && !v.paused && v.readyState > 2)) { ticking = true; requestAnimationFrame(step); } };
   [film, clip].forEach(v => v?.addEventListener("playing", tick));
 
-  // 4. Calendar, mosaic, map; the voice note plays its line once.
+  // 4. Calendar, mosaic, map.
   const wall = $(".wall"), views = $$(".views button");
   views.forEach(b => b.addEventListener("click", () => {
     only(views, b);
     wall.dataset.view = b.dataset.view;
-    $$(".wall__phone img").forEach(i => { i.loading = "eager"; i.classList.toggle("is-on", i.dataset.view === b.dataset.view); });
+    $$(".wall__phone img").forEach(i => { i.loading = "eager"; const on = i.dataset.view === b.dataset.view; i.classList.toggle("is-on", on); i.setAttribute("aria-hidden", String(!on)); });
   }));
-  const wave = $(".voice__wave");
-  if (wave && !reduced) near([wave], (el, on, done) => {
-    if (!on || still) return;
-    done();
-    const t0 = performance.now();
-    const go = t => { const p = Math.min(1, (t - t0) / 12000); el.style.setProperty("--heard", `${p * 100}%`); if (p < 1) requestAnimationFrame(go); };
-    requestAnimationFrame(go);
-  }, "0px", 1);
 
   // 5 and 6. The photo slides into the vault; the pattern draws itself.
   const vault = $(".vault"), pattern = $(".tile__pattern");

@@ -26,10 +26,12 @@ UPDATED = "2026-12-14"
 ANALYTICS = ('<!-- i18n:analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" '
              """data-cf-beacon='{"token": "2186fbebbad44d60b2a0423bd4247046"}'></script><!-- /i18n:analytics -->""")
 PAGES = ["index.html", "support/index.html", "privacy-policy/index.html", "terms/index.html", "404.html",
-         "whats-new/index.html", "compare/index.html", "guides/index.html"] + [
+         "whats-new/index.html", "compare/index.html", "guides/index.html", "features/index.html"] + [
          # One page per compared app and per guide, as tools/pages.py writes them.
          p.relative_to(PUBLIC).as_posix() for p in sorted(PUBLIC.glob("compare/*/index.html"))] + [
          p.relative_to(PUBLIC).as_posix() for p in sorted(PUBLIC.glob("guides/*/index.html"))]
+# Pages in English only (one per feature): no translations, no language links, and lang.js never leaves them.
+ENGLISH_ONLY = [p.relative_to(PUBLIC).as_posix() for p in sorted(PUBLIC.glob("features/*/index.html"))]
 # Guides are articles: their publication date for search results (Article), by slug.
 GUIDE_DATES = {}
 for _md in sorted((ROOT / "guides").glob("*.md")):
@@ -204,7 +206,7 @@ OG_LOCALE = {
 
 
 def localized_href(href, path):
-    if not href.startswith("/") or href.startswith(("/assets/", "/apple-touch-icon")):
+    if not href.startswith("/") or href.startswith(("/assets/", "/apple-touch-icon")) or f"{href[1:]}index.html" in ENGLISH_ONLY:
         return href
     return f"/{path}{href}"
 
@@ -218,7 +220,7 @@ def language_menu(current, page, label):
     links = []
     for path, hreflang, name, _ in LANGS:
         # A missing page has no counterpart: its menu leads to each language's home page.
-        target = page_url(path, "index.html" if page == "404.html" else page).removeprefix(SITE)
+        target = page_url(path, "index.html" if page == "404.html" or page in ENGLISH_ONLY else page).removeprefix(SITE)
         mark = ' aria-current="true"' if path == current else ""
         links.append(f'<li><a href="{target}" hreflang="{hreflang}" lang="{hreflang}" data-lang="{path}"{mark}>{name}</a></li>')
     name = next(n for p, _, n, _ in LANGS if p == current)
@@ -239,7 +241,7 @@ def language_switch(current, page, label):
     """The header's language button and its panel: every language by its own name, the current one marked."""
     links = []
     for path, hreflang, name, _ in LANGS:
-        target = page_url(path, "index.html" if page == "404.html" else page).removeprefix(SITE)
+        target = page_url(path, "index.html" if page == "404.html" or page in ENGLISH_ONLY else page).removeprefix(SITE)
         mark = ' aria-current="true"' if path == current else ""
         links.append(f'<li><a href="{target}" hreflang="{hreflang}" lang="{hreflang}" data-lang="{path}"{mark}>{name}</a></li>')
     name = next(n for p, _, n, _ in LANGS if p == current)
@@ -283,12 +285,12 @@ def alternates(page, english):
 def breadcrumbs(text, path, page):
     """Search results show a page's place in the site (BreadcrumbList), in the page's own words: the home page,
     the Compare page as the menu names it, and the page's heading. Only What's new and the comparisons have one."""
-    if not page.startswith(("whats-new/", "compare/", "guides/")):
+    if not page.startswith(("whats-new/", "compare/", "guides/", "features/")):
         return ""
     def plain(fragment):
         return html.unescape(re.sub(r"<[^>]+>", "", fragment)).strip()
     trail = [("MimoDays", page_url(path, "index.html"))]
-    for section in ("compare", "guides"):
+    for section in ("compare", "guides", "features"):
         if page.startswith(f"{section}/") and page != f"{section}/index.html":
             index = page_url(path, f"{section}/index.html")
             name = re.search(rf'<a href="{re.escape(index.removeprefix(SITE))}"[^>]*>(.*?)</a>', text).group(1)
@@ -316,7 +318,7 @@ def decorate(text, path, page, words):
     label = words["Language"]
     text = BLOCK.sub("", text)
     text = text.replace('  <link rel="stylesheet"', '  <!-- i18n:theme -->\n  <script src="/assets/theme.js"></script>\n  <!-- /i18n:theme -->\n  <link rel="stylesheet"', 1)
-    if page != "404.html":
+    if page != "404.html" and page not in ENGLISH_ONLY:
         text = text.replace("</head>", "  " + alternates(page, path == "en") + "\n</head>", 1)
     if hidden(path, page):
         text = text.replace("</head>", '  <!-- i18n:robots --><meta name="robots" content="noindex, follow"><!-- /i18n:robots -->\n</head>', 1)
@@ -407,7 +409,7 @@ def build():
     missing = [p for p, *_ in LANGS[1:] if p not in {r[0] for r in ready}]
     if missing:
         sys.exit(f"not built: incomplete {', '.join(missing)}")
-    for page in PAGES:
+    for page in PAGES + ENGLISH_ONLY:
         english = (PUBLIC / page).read_text()
         (PUBLIC / page).write_text(decorate(english, "en", page, {k: k for k in EXTRA}))
     for path, hreflang, rtl in ready:
@@ -418,12 +420,13 @@ def build():
             out.write_text(translate(page, path, hreflang, rtl, table))
     stamp_assets()
     pages = [(p, page) for page in PAGES if page != "404.html" for p, *_ in LANGS if not hidden(p, page)]
+    pages += [("en", page) for page in ENGLISH_ONLY]
     entries = []
     for p, page in pages:
         # A guide that went out later than the last change of the site carries its own date.
         slug = page.split("/")[1] if page.startswith("guides/") else ""
         links = "".join(f'<xhtml:link rel="alternate" hreflang="{h}" href="{page_url(q, page)}"/>'
-                        for q, h, *_ in LANGS if not hidden(q, page))
+                        for q, h, *_ in LANGS if not hidden(q, page) and page not in ENGLISH_ONLY)
         entries.append(f"  <url><loc>{page_url(p, page)}</loc><lastmod>{max(UPDATED, GUIDE_DATES.get(slug, UPDATED))}</lastmod>{links}</url>\n")
     (PUBLIC / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
