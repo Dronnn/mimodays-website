@@ -27,7 +27,14 @@
   mark();
   near(videos.filter(v => v.dataset.poster), (v, on, done) => { if (on) { v.poster = v.dataset.poster; v.removeAttribute("data-poster"); done(); } }, "100% 0px");
   // Videos start once the page has loaded: on a slow connection they'd delay the first screen.
-  const start = () => near(videos, (v, on) => { on ? seen.add(v) : seen.delete(v); play(v); }, "0px", .25);
+  // The editor's movie also plays while only its timeline is on the screen.
+  const strip = $(".strip"), clip = $(".preview video"), parts = new Set();
+  const start = () => near(strip ? [...videos, strip] : videos, (el, on) => {
+    const v = el === strip ? clip : el;
+    on ? parts.add(el) : parts.delete(el);
+    parts.has(v) || (v === clip && parts.has(strip)) ? seen.add(v) : seen.delete(v);
+    play(v);
+  }, "0px", .25);
   document.readyState === "complete" ? start() : addEventListener("load", start, { once: true });
 
   // 1. On scroll the pieces gather into the movie.
@@ -220,7 +227,7 @@
   }));
 
   // The whole movie plays: eleven moments, with text and effects where their lanes are. Times in seconds.
-  const clip = $(".preview video"), lanes = $(".lanes"), time = $(".timeline__time span"), LENGTH = 24;
+  const lanes = $(".lanes"), time = $(".timeline__time span"), LENGTH = 24;
   const STARTS = [0, 2, 5, 6.5, 9.5, 11, 13.5, 15.5, 17.5, 19.5, 21];
   const shots = $$(".lanes > img"), titles = $$(".preview__title[data-from]"), yours = $(".lanes__yours");
   const NAMES = { confetti: "★", fireworks: "✦", sparklers: "✺", snow: "❄", hearts: "♥" };
@@ -258,7 +265,7 @@
       show(from, clip.paused ? p : null);
       // On a phone the video can be off the screen when an effect is tapped: show where it lands.
       const box = preview.getBoundingClientRect();
-      if (box.bottom < 160) preview.scrollIntoView({ block: "center", behavior: still ? "auto" : "smooth" });
+      if (box.bottom < 260) preview.scrollIntoView({ block: "center", behavior: still ? "auto" : "smooth" });
     }));
     // A tap or a drag on the timeline moves the playhead.
     let held = false;
@@ -270,7 +277,6 @@
     clip.addEventListener("seeked", () => { if (clip.paused) show(clip.currentTime); });
     if ("ResizeObserver" in window) new ResizeObserver(() => { if (clip.paused) show(clip.currentTime); }).observe(canvas);
     show(0);
-    const strip = $(".strip");
     if (strip && !reduced) { strip.classList.add("is-far"); near([strip], (el, on, done) => { if (on) { el.classList.remove("is-far"); done(); } }, "0px", .5); }
   }
 

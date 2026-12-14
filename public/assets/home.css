@@ -37,7 +37,7 @@
 .fhero .hero__free { margin-top: 26px; }
 .hero__scroll { margin-top: 56px; font-size: 22px; color: var(--muted); }
 .hero__scroll::after { content: ""; display: inline-block; width: 26px; height: 30px; margin-inline-start: 10px; vertical-align: -22px; background: var(--coral); -webkit-mask: url("home/arrow.svg") center / contain no-repeat; mask: url("home/arrow.svg") center / contain no-repeat; }
-.stage { position: relative; direction: ltr; width: calc(100% + min(var(--gutter), 64px)); aspect-ratio: 776 / 850; margin-top: -10px; }
+.stage { position: relative; direction: ltr; width: calc(100% + min(var(--gutter), 64px)); aspect-ratio: 776 / 850; margin-top: 12px; }
 .movie { position: absolute; left: 28.3%; top: 4%; width: 47%; aspect-ratio: 9 / 16; z-index: 2; --edge: 9px; filter: drop-shadow(0 22px 34px rgba(74, 39, 52, .28)); }
 .movie__title { position: absolute; inset-inline: 8% 8%; bottom: 17%; font-size: clamp(28px, 3vw, 44px); line-height: 1.1; color: #FFFAF3; text-shadow: 0 1px 12px rgba(42, 27, 33, .55); }
 .player { position: absolute; left: 7%; right: 7%; bottom: 5.5%; display: flex; align-items: center; gap: 14px; padding: 6px 16px 6px 7px; border-radius: 30px; background: rgba(33, 28, 36, .86); }
@@ -107,6 +107,8 @@
 /* 3. The movie editor, always on plum */
 .editor { --ink: #F5EADF; --muted: #BFAEA8; --card: #352C38; --border: #5A4A56; background: var(--plum); color: var(--ink); padding: 76px 0 48px; overflow: clip; }
 :root .editor { background: #211C24; }
+:root[data-theme="dark"] .editor { background: #16121A; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .editor { background: #16121A; } }
 .editor :focus-visible { outline-color: var(--coral); }
 .editor .eyebrow { justify-content: center; color: #F2896A; }
 .editor__head { max-width: 900px; margin: 0 auto; text-align: center; }
@@ -155,7 +157,7 @@
 .ratios button { min-width: 60px; min-height: 36px; padding: 0 12px; border: 1.25px solid #6B5A66; border-radius: 16px 14px 17px 13px; background: none; color: #F5EADF; font: 700 14px/1 var(--sans); cursor: pointer; }
 .ratios button[aria-pressed="true"] { background: #F8D7C3; border-color: #F8D7C3; color: #4A2734; }
 /* 24 seconds, two columns for each; a clip is as wide as it is long. */
-.strip { position: relative; margin: 8px -6px 0; padding: 12px 6px 4px; overflow: hidden; }
+.strip { position: relative; direction: ltr; margin: 8px -6px 0; padding: 12px 6px 4px; overflow: hidden; }
 .lanes { position: relative; direction: ltr; display: grid; grid-template-columns: repeat(48, minmax(0, 1fr)); gap: 8px 0; cursor: pointer; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
 .lanes > * { grid-row: 1; pointer-events: none; }
 .lanes img { width: calc(100% - 5px); height: 62px; object-fit: cover; grid-column: span 4; border: 2px solid #FBF6EF; border-radius: 9px 7px 10px 8px; transition: transform .7s cubic-bezier(.3, 1.3, .5, 1), opacity .4s ease; }
@@ -353,6 +355,7 @@ p + .tile__say:first-of-type { margin-top: 30px; }
   .stage__star { left: 76%; top: -4%; width: 9%; }
   .piece--coffee { left: -18%; top: 4%; width: 44%; } .piece--cake { left: 78%; top: 3%; width: 32%; } .piece--hike { left: -15%; top: 30%; width: 37%; }
   .piece--rain { left: 79%; top: 41%; width: 31%; } .piece--cat { left: -16%; top: 62%; width: 37%; } .piece--baking { left: 77%; top: 74%; width: 33%; } .piece--sea, .piece--snowdog { display: none; }
+  .surprise .h2 { font-size: clamp(30px, 8.7vw, 48px); }
   .surprise__row { padding-top: 52px; padding-bottom: 40px; }
   .surprise__words { order: -1; }
   .surprise__view { margin-top: 34px; padding-bottom: 0; }
@@ -366,15 +369,17 @@ p + .tile__say:first-of-type { margin-top: 30px; }
   .editor > .wrap { display: flex; flex-direction: column; }
   .editor__row { display: contents; }
   .preview { --tall: 392px; margin-top: 28px; }
-  .editor__tools { order: 0; margin-top: 30px; }
-  .editor .timeline { width: 100%; margin-top: 26px; }
+  /* The timeline right under the movie, so both are on the screen; the tools after them. */
+  .editor .timeline { order: 1; width: 100%; margin-top: 18px; }
+  .editor__tools { order: 2; margin-top: 30px; }
+  .editor__save { order: 3; }
   .picks { gap: 8px; margin: 12px 0 26px; }
   .pick { font-size: 13px; }
   .editor__hint { margin-top: -10px; }
   .timeline { padding: 14px 14px 18px; }
   .ratios button { min-width: 50px; padding: 0 8px; min-height: 40px; }
   /* On a phone the strip is wider than the screen and runs under the playhead. */
-  .lanes { width: 270%; transform: translateX(calc(var(--at, 0) * -62.96%)); }
+  .lanes { width: 270%; transform: translateX(calc(-1% * clamp(0, var(--at, 0) * 100 - 18.52, 62.96))); }
   .lanes img { height: 54px; }
   .effects { gap: 9px; margin: 12px 0 26px; } .fx { height: 60px; font-size: 14px; } .fx--confetti, .fx--fireworks { height: 78px; } .fx__name { inset-inline-start: 10px; bottom: 9px; }
   .editor__save { text-align: start; font-size: 15px; }
