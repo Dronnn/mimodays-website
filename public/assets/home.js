@@ -19,7 +19,7 @@
     if (v.dataset.src) { v.src = v.dataset.src; v.removeAttribute("data-src"); }
     if (v.dataset.rate) { v.defaultPlaybackRate = v.playbackRate = +v.dataset.rate; }
     // The browser may say no (Low Power Mode): then the switch shows "play", and a tap on it is allowed to start.
-    v.play().catch(e => { if (e.name === "NotAllowedError" && !still) { still = true; mark(); } });
+    v.play().catch(e => { if (e.name === "NotAllowedError" && !still) setStill(true); });
   };
   const setStill = on => { still = on; mark(); videos.forEach(play); dispatchEvent(new Event("mimo:motion")); };
   switches.forEach(b => b.addEventListener("click", () => setStill(!still)));

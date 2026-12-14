@@ -53,7 +53,7 @@ GROUPS = [
     ]),
     ("No camera needed", "coffee", [
         ("A line or a page", "Write a moment when there’s nothing to film."),
-        ("Your voice", "Record a voice note. On iOS 26 and later it is written down for you."),
+        ("Your voice", "Record a voice note. On iOS 26 and later it is written down for you, in 17 languages."),
         ("A mood", "Five faces and a few words, and the day keeps how it felt."),
         ("Old photos and videos", "Bring in photos, Live Photos and videos, or share them to MimoDays from any app."),
         ("Journaling Suggestions", "Start from a workout, a song, a place or photos that iOS suggests on your iPhone."),
@@ -112,7 +112,7 @@ def hub():
         <div class="fhero__words">
           <p class="eyebrow">Features</p>
           <h1 class="h1" id="page-title">Everything MimoDays does.</h1>
-          <p class="lead">A private video diary for iPhone and iPad, with a camera that surprises you and a movie editor for what you kept. Every feature is free.</p>
+          <p class="lead">A private video diary for iPhone and iPad, with reminders at random times and a movie editor for what you kept. Every feature is free.</p>
           <div class="cta-row">{badge()}</div>
         </div>
         <ul class="deeps">
@@ -123,7 +123,7 @@ def hub():
 
 {chr(10).join(groups)}"""
     page("MimoDays features: video diary, movie maker, lock and map",
-         "Everything in MimoDays: a surprise camera, both cameras at once, voice notes, moods, a memory map, a movie editor, a pattern lock and a hidden vault. All free.",
+         "Everything in MimoDays: random reminders, both cameras at once, voice notes, moods, a memory map, a movie editor, a pattern lock and a hidden vault. All free.",
          "/features/", main)
 
 
@@ -207,7 +207,7 @@ def movie_maker():
               ("/guides/1-second-a-day-video/", "How to make a 1 second a day video"),
               ("/features/memory-map/", "Memory map")]),
     ])
-    page("Video diary movie maker for iPhone, free | MimoDays",
+    page("Free video diary movie maker for iPhone | MimoDays",
          "Turn your video diary into a movie on iPhone: trim, text, stickers, effects, looks, music and voice-over. Vertical, wide or square. Free, with no watermark.",
          "/features/movie-maker/", main)
 
@@ -223,7 +223,7 @@ def diary_lock():
         <h2 class="h2" id="locks-title">Three ways to keep it to yourself</h2>
         <div class="locks__row">
           <article class="tile cut" data-radius="30" data-amp="4"><h3 class="h3">The whole app</h3><p>Choose what opens MimoDays: Face ID, your pattern, or Face ID and then the pattern.</p>{pattern}</article>
-          <article class="tile tile--old-lock cut" data-radius="30" data-amp="4"><h3 class="h3">A day or a moment</h3><p>Hand someone your phone with the diary open. What you locked stays covered until you draw the pattern.</p><div class="covered">{img("rain")}{img("baking")}</div></article>
+          <article class="tile tile--old-lock cut" data-radius="30" data-amp="4"><h3 class="h3">A day or a moment</h3><p>Hand someone your phone with the diary open. What you locked stays covered until you open it with Face ID or your pattern.</p><div class="covered">{img("rain")}{img("baking")}</div></article>
           <article class="tile tile--vault cut" data-radius="30" data-amp="4"><h3 class="h3">The vault</h3><p>Shake your iPhone, draw the pattern, and it opens. Moments in the vault show nowhere else: not in Memories, search, widgets, movies or counts.</p></article>
         </div>
       </div>
@@ -244,7 +244,7 @@ def diary_lock():
               ("/guides/private-bereal-for-yourself/", "A private BeReal, just for yourself"),
               ("/features/movie-maker/", "Movie maker")]),
     ])
-    page("Diary app with lock for iPhone: Face ID, pattern, vault | MimoDays",
+    page("Diary app with lock and Face ID for iPhone | MimoDays",
          "A free diary app with a lock for iPhone: Face ID or a pattern for the app, a day or one moment, and a hidden vault. No account, and your diary stays on your iPhone.",
          "/features/diary-lock/", main)
 
@@ -281,8 +281,8 @@ def memory_map():
               ("/features/movie-maker/", "Movie maker"),
               ("/features/diary-lock/", "Diary lock")]),
     ])
-    page("Journal app with a map of your memories, for iPhone | MimoDays",
-         "See your life on a map: photos, videos and voice notes at the places where they happened. A private, free journal for iPhone. Location is optional and stays with you.",
+    page("Journal app with a map for iPhone | MimoDays",
+         "See your life on a map: photos, videos and voice notes at the places where they happened. A private, free journal for iPhone. Location is optional, and the journal stays on your iPhone.",
          "/features/memory-map/", main)
 
 

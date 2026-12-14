@@ -248,7 +248,7 @@ p + .tile__say:first-of-type { margin-top: 30px; }
 .last { padding: 50px 0 70px; overflow: clip; }
 .last__panel { --cut-fill: var(--peach); display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 20px; align-items: center; min-height: 390px; padding: 48px 44px 48px 60px; }
 [dir="rtl"] .last__panel { padding: 48px 60px 48px 44px; }
-.last__pieces { position: relative; direction: ltr; height: 350px; }
+.last__pieces { position: relative; direction: ltr; aspect-ratio: 470 / 350; }
 .last__pieces img { position: absolute; height: auto; left: 0; top: 4%; width: 36%; transform: rotate(-10deg); }
 .last__pieces img:nth-child(2) { left: 64%; top: 2%; width: 34%; transform: rotate(8deg); }
 .last__pieces img:nth-child(3) { left: 28%; top: -6%; width: 46%; transform: rotate(2deg); }
@@ -261,7 +261,7 @@ p + .tile__say:first-of-type { margin-top: 30px; }
 .motion-link[aria-pressed="true"] { color: var(--link); }
 .motion-link::before { content: ""; display: inline-block; width: 11px; height: 12px; margin-inline-end: 9px; vertical-align: -1px; background: linear-gradient(90deg, currentColor 0 4px, transparent 4px 7px, currentColor 7px); }
 .motion-link[aria-pressed="true"]::before { background: currentColor; clip-path: polygon(0 0, 100% 50%, 0 100%); }
-.still .tile__pattern path, .still .stage .piece, .still .notification { animation: none; }
+.still *, .still *::before, .still *::after { animation: none !important; transition: none !important; }
 
 @media (max-width: 1099px) {
   .editor__row { grid-template-columns: minmax(0, 1fr) minmax(0, 300px); }
