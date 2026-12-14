@@ -29,3 +29,11 @@
 /assets/theme.js
   ! Cache-Control
   Cache-Control: public, max-age=31536000, immutable
+
+/assets/home.css
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/home.js
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable
