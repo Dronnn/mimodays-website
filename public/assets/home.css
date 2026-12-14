@@ -438,6 +438,7 @@ p + .tile__say:first-of-type { margin-top: 30px; }
   .fhero__row { gap: 34px; } .group__row { gap: 36px; grid-template-columns: minmax(0, 220px) minmax(0, 1fr); } .group__list { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 819px) {
+  .tile--old > h3, .tile--old > p { max-width: none; }
   .movie__title { bottom: 20%; font-size: 32px; }
   .faq__row, .memories__row { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .private .vault__hint { display: block; }
