@@ -25,14 +25,16 @@
   <link rel="icon" href="/assets/icon-64.png" type="image/png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta name="apple-itunes-app" content="app-id=6835025354">
-  <link rel="preload" href="/assets/video/today.jpg" as="image" fetchpriority="high">
+  <link rel="preload" href="/assets/home/hero-poster.webp" as="image" fetchpriority="high">
   <link rel="preload" href="/assets/fonts/Fraunces.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/Nunito.woff2" as="font" type="font/woff2" crossorigin>
   <!-- i18n:theme -->
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
-  <link rel="stylesheet" href="/assets/site.css?v=1a5850c32b">
+  <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/">
@@ -60,7 +62,7 @@
   <!-- /i18n:alternates -->
   <!-- i18n:analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "2186fbebbad44d60b2a0423bd4247046"}'></script><!-- /i18n:analytics -->
 </head>
-<body>
+<body class="home">
   <a class="skip" href="#main">Przejdź do treści</a>
 
   <header class="site-header">
@@ -68,14 +70,12 @@
       <a class="wordmark" href="/pl/" aria-label="Strona główna MimoDays">MimoDays<img src="/assets/star.svg" alt="MimoDays" aria-hidden="true"></a>
       <nav class="nav" id="site-nav" aria-label="Nawigacja główna">
         <ul>
-          <li><a href="#surprise">Jak to działa</a></li>
-          <li><a href="#memories">Wspomnienia</a></li>
+          <li><a href="/pl/features/">Funkcje</a></li>
           <li><a href="#movie">Filmy</a></li>
           <li><a href="#privacy">Prywatność</a></li>
-          <li><a href="#faq">Pytania</a></li>
-          <li><a href="/pl/whats-new/">Co nowego</a></li>
-          <li><a href="/pl/compare/">Porównaj</a></li>
           <li><a href="/pl/guides/">Poradniki</a></li>
+          <li><a href="/pl/whats-new/">Co nowego</a></li>
+          <li class="nav__more"><a href="/pl/compare/">Porównaj</a></li>
         </ul>
       </nav>
       <!-- i18n:switch -->
@@ -88,164 +88,204 @@
   </header>
 
   <main id="main">
-    <div class="story">
-      <!-- WCAG 2.2.2: the screen recordings loop, so they can be stopped. -->
-      <button class="motion-toggle" type="button" aria-pressed="false"><span class="motion-toggle__icon" aria-hidden="true"></span>Wstrzymaj filmy</button>
-      <!-- Wide screens: one phone that stays put while the chapters scroll past and swaps to each chapter's screen. -->
-      <div class="rail" aria-hidden="true">
-        <div class="wrap">
-          <div class="rail__track">
-            <div class="phone">
-              <div class="phone__screen">
-                <video data-screen="today" class="is-on" src="/assets/video/today.mp4" poster="/assets/video/today.jpg" width="552" height="1200" muted loop playsinline preload="none"></video>
-                <video data-screen="surprise" src="/assets/video/surprise.mp4" data-poster="/assets/video/surprise.jpg" width="552" height="1200" muted loop playsinline preload="none"></video>
-                <video data-screen="camera" src="/assets/video/camera.mp4" data-poster="/assets/video/camera.jpg" width="552" height="1200" muted loop playsinline preload="none"></video>
-                <video data-screen="note" src="/assets/video/note.mp4" data-poster="/assets/video/note.jpg" width="552" height="1200" muted loop playsinline preload="none"></video>
-                <video data-screen="memories" src="/assets/video/memories.mp4" data-poster="/assets/video/memories.jpg" width="552" height="1200" muted loop playsinline preload="none"></video>
-                <video data-screen="movie" src="/assets/video/movie.mp4" data-poster="/assets/video/movie.jpg" width="552" height="1200" muted loop playsinline preload="none"></video>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <section class="chapter hero" data-screen="today" aria-labelledby="hero-title">
-        <div class="wrap">
-          <div class="chapter__body">
-            <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Życie dzieje się właśnie teraz</p>
-            <h1 class="h1" id="hero-title">Twoje życie.<br>Małe <span class="underlined">chwile.</span></h1>
-            <p class="lead">W losowej chwili MimoDays wysyła powiadomienie. Odrywasz się od tego, co robisz, i od razu uwieczniasz to, co cię otacza. Zatrzymuj zwykłe chwile. Kiedyś zobaczysz, jak układają się w twoją historię.</p>
-            <div class="cta-row">
-              <a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-pl.svg" alt="Pobierz z App Store" width="150" height="50"></a>
-              <a class="link" href="#surprise">Zobacz, jak to działa&nbsp;↓</a>
-            </div>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero__row">
+        <div class="hero__words">
+          <p class="eyebrow">Prywatny dziennik wideo i dziennik zdjęciowy</p>
+          <h1 class="h1" id="hero-title">Twoje życie.<br>Małe <span class="underlined">chwile.</span></h1>
+          <p class="lead">MimoDays to prywatny dziennik wideo. W losowych momentach pyta, co cię otacza. Nagraj kilka sekund, zrób zdjęcie albo to pomiń. Później możesz zamienić te chwile w film.</p>
+          <div class="cta-row">
+            <a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-pl.svg" alt="Pobierz z App Store" width="150" height="50"></a>
             <div class="hero-qr"><a class="hero-qr__code cut" data-radius="12" data-amp="2" href="https://apps.apple.com/app/id6835025354"><img src="/assets/app-store-qr.svg" alt="Kod QR do MimoDays w App Store" width="76" height="76"></a><p>Na komputerze? Zeskanuj go aparatem iPhone’a.</p></div>
-            <p class="small hero__note">Prywatny dziennik wspomnień. Bez strumienia postów. Bez presji.</p>
-            <div class="phone phone--inline"><div class="phone__screen"><video class="is-on" src="/assets/video/today.mp4" poster="/assets/video/today.jpg" width="552" height="1200" muted loop playsinline preload="none" aria-label="Ekran Dziś w MimoDays"></video></div></div>
+            <p class="hero__free">Bezpłatnie na iPhonie i iPadzie. Wszystkie funkcje w zestawie. <br>Bez konta, bez subskrypcji.</p>
           </div>
+          <p class="hand hero__scroll" aria-hidden="true">przewiń, a z kawałków powstanie film</p>
         </div>
-      </section>
-
-      <section class="chapter chapter--soft" id="surprise" data-screen="surprise" aria-labelledby="surprise-title">
-        <div class="wrap">
-          <div class="chapter__body">
-            <p class="eyebrow">Mała niespodzianka</p>
-            <h2 class="h2" id="surprise-title">Życia nie da się <br>zaplanować.</h2>
-            <p class="lead">Właśnie o to chodzi. O losowej porze w wybranych przez ciebie godzinach przychodzi powiadomienie. Oderwij się od tego, co robisz, i gdziekolwiek jesteś, od razu uwiecznij to, co cię otacza. Tak, jak jest. Stuknij powiadomienie, a otworzy się aparat. Nie masz czasu? Pomiń je. Nie ma serii do utrzymania ani wyrzutów sumienia za pominięty dzień.</p>
-            <div class="notification" role="img" aria-label="Powiadomienie: Dzieje się mała chwila. Rozejrzyj się. To może być wspomnienie.">
-              <img src="/assets/icon-64.png" alt="MimoDays" aria-hidden="true">
-              <span class="app">MIMODAYS</span><span class="time">teraz</span>
-              <span class="title">Dzieje się mała chwila.</span>
-              <span class="body">Rozejrzyj się. To może być wspomnienie.</span>
-            </div>
-            <p><span class="ribbon cut" data-amp="2" data-radius="20"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Kolejna niespodzianka już jest w drodze</span></p>
-            <div class="phone phone--inline"><div class="phone__screen"><video class="is-on" src="/assets/video/surprise.mp4" data-poster="/assets/video/surprise.jpg" width="552" height="1200" muted loop playsinline preload="none" aria-label="Niespodzianka MimoDays na ekranie blokady"></video></div></div>
+        <div class="stage">
+          <img class="piece piece--coffee" data-at="4.75" src="/assets/home/coffee.webp" alt="" width="541" height="363">
+          <img class="piece piece--cake" data-at="2" src="/assets/home/cake.webp" alt="" width="401" height="528">
+          <img class="piece piece--hike" data-at="3.5" src="/assets/home/hike.webp" alt="" width="441" height="459">
+          <img class="piece piece--rain" data-at="7.25" src="/assets/home/rain.webp" alt="" width="350" height="477">
+          <img class="piece piece--cat" data-at="8.5" src="/assets/home/cat.webp" alt="" width="441" height="475">
+          <img class="piece piece--baking" data-at="9.75" src="/assets/home/baking.webp" alt="" width="441" height="544">
+          <img class="piece piece--sea" data-at="12.25" src="/assets/home/sea.webp" alt="" width="481" height="348">
+          <img class="piece piece--snowdog" data-at="11" src="/assets/home/snowdog.webp" alt="" width="320" height="441">
+          <div class="movie frame">
+            <div class="frame__in"><video data-play src="/assets/home/hero.mp4" poster="/assets/home/hero-poster.webp" width="576" height="1024" muted loop playsinline preload="none" aria-label="Film złożony z małych chwil: pies w jesiennych liściach, urodziny, wędrówka, kawa, przyjaciele w śniegu, deszcz, kot, pieczenie ciasta, morze"></video></div>
+            <p class="movie__title hand">Nasz rok</p>
+            <div class="player"><button class="player__button" type="button" data-motion aria-pressed="false" aria-label="Zatrzymaj animacje"></button><span class="player__line" aria-hidden="true"><span></span></span><span class="player__time" aria-hidden="true">0:14</span></div>
           </div>
-        </div>
-      </section>
-
-      <section class="chapter" id="cameras" data-screen="camera" aria-labelledby="cameras-title">
-        <div class="wrap">
-          <div class="chapter__body">
-            <p class="eyebrow">Dwa aparaty, jedna chwila</p>
-            <h2 class="h2" id="cameras-title">Ty i świat <br>wokół ciebie.</h2>
-            <p class="lead">To, co widzisz przed sobą, i twoja twarz w jednym wspomnieniu. Zrób zdjęcie lub nagraj krótkie wideo. Później te dwa ujęcia opowiedzą pełniejszą historię.</p>
-            <p class="footnote">Nagrywanie oboma aparatami jednocześnie wymaga iPhone’a lub iPada, który to obsługuje. Na pozostałych urządzeniach działa jeden aparat.</p>
-            <div class="phone phone--inline"><div class="phone__screen"><video class="is-on" src="/assets/video/camera.mp4" data-poster="/assets/video/camera.jpg" width="552" height="1200" muted loop playsinline preload="none" aria-label="Aparat MimoDays z okienkiem selfie"></video></div></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="chapter chapter--soft" id="note" data-screen="note" aria-labelledby="note-title">
-        <div class="wrap">
-          <div class="chapter__body">
-            <p class="eyebrow">Kilka słów, prawdziwy głos</p>
-            <h2 class="h2" id="note-title">Zostaw kilka słów <br>sobie na później.</h2>
-            <p class="lead">Co robisz? Co chodzi ci po głowie? Dopisz zdanie, nagraj notatkę głosową albo zapisz chwilę bez słów. Data i godzina zapisują się automatycznie, a miejsce tylko wtedy, gdy tego chcesz.</p>
-            <figure class="note cut" data-amp="3">
-              <p>Kawa, deszcz i jeden uparty błąd, którego nie mogę naprawić.</p>
-              <span>Środa, 14:37 · Tbilisi</span>
-            </figure>
-            <figure class="voice cut" data-amp="3">
-              <div class="voice__row">
-                <span class="voice__play" aria-hidden="true"></span>
-                <svg class="voice__wave" viewBox="0 0 124 28" preserveAspectRatio="none" aria-hidden="true"><g fill="currentColor">
-                  <rect x="0" y="11" width="2" height="6" rx="1"/><rect x="4" y="8" width="2" height="12" rx="1"/><rect x="8" y="4" width="2" height="20" rx="1"/><rect x="12" y="9" width="2" height="10" rx="1"/><rect x="16" y="2" width="2" height="24" rx="1"/><rect x="20" y="7" width="2" height="14" rx="1"/><rect x="24" y="10" width="2" height="8" rx="1"/><rect x="28" y="5" width="2" height="18" rx="1"/><rect x="32" y="1" width="2" height="26" rx="1"/><rect x="36" y="8" width="2" height="12" rx="1"/><rect x="40" y="11" width="2" height="6" rx="1"/><rect x="44" y="6" width="2" height="16" rx="1"/><rect x="48" y="3" width="2" height="22" rx="1"/><rect x="52" y="9" width="2" height="10" rx="1"/><rect x="56" y="5" width="2" height="18" rx="1"/><rect x="60" y="10" width="2" height="8" rx="1"/><rect x="64" y="2" width="2" height="24" rx="1"/><rect x="68" y="7" width="2" height="14" rx="1"/><rect x="72" y="11" width="2" height="6" rx="1"/><rect x="76" y="4" width="2" height="20" rx="1"/><rect x="80" y="8" width="2" height="12" rx="1"/><rect x="84" y="6" width="2" height="16" rx="1"/><rect x="88" y="10" width="2" height="8" rx="1"/><rect x="92" y="3" width="2" height="22" rx="1"/><rect x="96" y="9" width="2" height="10" rx="1"/><rect x="100" y="7" width="2" height="14" rx="1"/><rect x="104" y="11" width="2" height="6" rx="1"/><rect x="108" y="5" width="2" height="18" rx="1"/><rect x="112" y="9" width="2" height="10" rx="1"/><rect x="116" y="11" width="2" height="6" rx="1"/><rect x="120" y="12" width="2" height="4" rx="1"/>
-                </g></svg>
-                <span class="voice__time">0:12</span>
-              </div>
-              <p>„Udało jej się, naprawdę jej się udało. Patrz, jak sobie radzi…”</p>
-              <small>Transkrypcja na tym iPhonie</small>
-            </figure>
-            <div class="phone phone--inline"><div class="phone__screen"><video class="is-on" src="/assets/video/note.mp4" data-poster="/assets/video/note.jpg" width="552" height="1200" muted loop playsinline preload="none" aria-label="Zapisywanie chwili z podpisem i notatką"></video></div></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="chapter" id="memories" data-screen="memories" aria-labelledby="memories-title">
-        <div class="wrap">
-          <div class="chapter__body">
-            <p class="eyebrow">Kalendarz, mapa, oś czasu</p>
-            <h2 class="h2" id="memories-title">Pamiętnik, który wie, <br>kiedy i gdzie.</h2>
-            <p class="lead">Znajdź tamto popołudnie po dacie. Wróć na znajomą ulicę dzięki zapisanemu miejscu. Albo po prostu przeglądaj wspomnienia po kolei.</p>
-            <div class="cards cards--stack">
-              <div class="feature cut"><h3 class="h3">Każdy dzień ma swoje miejsce</h3><p>Kalendarz zaznacza dni, w których udało ci się coś uchwycić.</p></div>
-              <div class="feature cut"><h3 class="h3">Wróć do znajomych miejsc</h3><p>Mapa miejsc, które chcesz zachować we wspomnieniach.</p></div>
-              <div class="feature cut"><h3 class="h3">Przeglądaj małe chwile</h3><p>Twoje chwile po kolei, z notatkami i głosem.</p></div>
-            </div>
-            <div class="phone phone--inline"><div class="phone__screen"><video class="is-on" src="/assets/video/memories.mp4" data-poster="/assets/video/memories.jpg" width="552" height="1200" muted loop playsinline preload="none" aria-label="Wspomnienia w kalendarzu"></video></div></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="chapter chapter--plum" id="movie" data-screen="movie" aria-labelledby="movie-title">
-        <div class="wrap">
-          <img class="spark" src="/assets/star-apricot.svg" alt="MimoDays" aria-hidden="true">
-          <div class="chapter__body">
-            <p class="eyebrow">Twój film</p>
-            <h2 class="h2" id="movie-title">Kiedyś te małe chwile <br>staną się filmem.</h2>
-            <p class="lead">Wybierz miesiąc, rok albo dowolny okres. MimoDays połączy chwile wraz z ich datami, miejscami i notatkami głosowymi. Zobaczysz, jak zmienia się twoje życie, nawet w najdrobniejszych szczegółach.</p>
-            <p class="lead">Ustaw go w formacie 9:16 i udostępnij na TikToku, w Instagram Reels i Stories lub YouTube Shorts.</p>
-            <div class="cards cards--options">
-              <div class="option cut"><h3 class="h3">Szybkie podsumowanie</h3><p>Do minuty</p></div>
-              <div class="option cut"><h3 class="h3">Cała historia</h3><p>Każda chwila po kolei</p></div>
-              <div class="option cut"><h3 class="h3">Po twojemu</h3><p>Przycinanie, napisy, muzyka</p></div>
-            </div>
-            <ol class="months" aria-label="Miesiące roku, wybrany październik">
-              <li>sty</li><li>lut</li><li>mar</li><li>kwi</li><li>maj</li><li>cze</li><li>lip</li><li>sie</li><li>wrz</li><li class="now">paź</li><li>lis</li><li>gru</li>
-            </ol>
-            <div class="phone phone--inline"><div class="phone__screen"><video class="is-on" src="/assets/video/movie.mp4" data-poster="/assets/video/movie.jpg" width="552" height="1200" muted loop playsinline preload="none" aria-label="Edytor filmu"></video></div></div>
-          </div>
-        </div>
-      </section>
-    </div>
-
-    <section class="privacy" id="privacy" aria-labelledby="privacy-title">
-      <div class="wrap">
-        <p class="eyebrow">Prywatność</p>
-        <h2 class="h2" id="privacy-title">Prywatna historia, <br>bez strumienia postów.</h2>
-        <p class="lead">MimoDays jest dla twoich wspomnień, nie dla obserwujących. Bez publicznej osi czasu, polubień i presji, by się dzielić. Ty decydujesz, co zachować, wyeksportować lub usunąć.</p>
-        <div class="cards cards--facts">
-          <div class="fact cut"><h3 class="h3">Bez konta</h3><p>Otwórz aplikację i zacznij. Nie musisz się rejestrować.</p></div>
-          <div class="fact cut"><h3 class="h3">Zostaje na twoim iPhonie</h3><p>Twoje chwile są na twoim urządzeniu, nie na serwerze MimoDays.</p></div>
-          <div class="fact cut"><h3 class="h3">Miejsce tylko, jeśli chcesz</h3><p>Lokalizacja jest opcjonalna. Ty wybierasz jej dokładność.</p></div>
-          <div class="fact cut"><h3 class="h3">Twoje kopie, twoje pliki</h3><p>Zapisz kopię zapasową w aplikacji Pliki lub na iCloud Drive, kiedy chcesz.</p></div>
-          <div class="fact cut"><h3 class="h3">Bez reklam i śledzenia</h3><p>Bez analityki i narzędzi śledzących innych firm w aplikacji. Ta strona tylko liczy odwiedziny, bez plików cookie.</p></div>
-          <div class="fact cut"><h3 class="h3">Eksportuj wszystko</h3><p>Eksportuj zdjęcia i wideo tak, jak je widzisz, albo jako oryginały.</p></div>
+          <img class="stage__star" src="/assets/star-apricot.svg" alt="" width="40" height="41">
         </div>
       </div>
     </section>
 
-    <section class="faq" id="faq" aria-labelledby="faq-title">
+    <section class="surprise" id="surprise" aria-labelledby="surprise-title">
+      <div class="wrap surprise__row">
+        <div class="surprise__view">
+          <div class="surprise__phone frame" data-cut="card" data-radius="42" data-amp="4" data-seed="3">
+            <div class="frame__in"><video data-play="near" data-src="/assets/home/camera.mp4" data-poster="/assets/home/camera-poster.webp" width="540" height="1170" muted loop playsinline preload="none" aria-label="Aparat MimoDays nagrywający jednocześnie jesienny targ jednym aparatem, a drugim rudowłosą kobietę"></video></div>
+          </div>
+          <button class="notification cut" type="button" data-amp="2" data-radius="24" aria-label="Powiadomienie: Dzieje się mała chwila. Rozejrzyj się. To może być wspomnienie."><img src="/assets/icon-64.png" alt="" width="46" height="46"> <span class="title">Dzieje się mała chwila.</span><span class="time">teraz</span> <span class="body">Rozejrzyj się. To może być wspomnienie.</span></button>
+          <p class="hand surprise__hint" aria-hidden="true">twój prawdziwy czas. dotknij go</p>
+        </div>
+        <div class="surprise__words">
+          <p class="eyebrow">Mała niespodzianka</p>
+          <h2 class="h2" id="surprise-title">Jest <span data-now="time">14:37</span>. Dziś <span data-now="day">poniedziałek</span>.<br>Co cię otacza?</h2>
+          <p class="lead">Od czasu do czasu MimoDays pyta. Nagraj kilka sekund, zrób zdjęcie albo wróć do swoich spraw. Dni i godziny ustalasz tak, jak chcesz. Nie musisz podtrzymywać żadnej serii.</p>
+          <div class="surprise__two">
+            <h3 class="h3">Dwa aparaty, jedna chwila</h3>
+            <p>Targ przed tobą i to, jak to jest tam stać. Na iPhone'ach, które potrafią nagrywać oboma aparatami naraz.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="editor" id="movie" aria-labelledby="movie-title">
       <div class="wrap">
-        <h2 class="h2" id="faq-title">Pytania</h2>
+        <div class="editor__head">
+          <p class="eyebrow">Wypróbuj edytor wideo</p>
+          <h2 class="h2" id="movie-title">Z tych kawałków powstanie film.</h2>
+          <p class="lead">Wybierz miesiąc, rok albo wyjazd. MimoDays układa twoje chwile w kolejności. Przytnij klipy, dodaj tekst i muzykę albo nagraj własny głos.</p>
+        </div>
+        <div class="editor__row">
+          <div class="preview" data-look="none" data-ratio="9:16">
+            <div class="preview__box frame">
+              <div class="frame__in"><video data-play="near" data-src="/assets/home/year.mp4" data-poster="/assets/home/year-poster.webp" width="480" height="854" muted loop playsinline preload="none" aria-label="Film z jedenastu chwil jednego roku, z wybranym wyglądem i efektami"></video><span class="preview__grain" aria-hidden="true"></span><canvas class="preview__effects" aria-hidden="true"></canvas></div>
+              <p class="preview__title hand" data-from="0" data-to="2">Nasz rok</p>
+              <p class="preview__title hand" data-from="2" data-to="5" hidden>Wiosna!</p>
+              <p class="preview__title hand" data-from="11" data-to="13.5" hidden>Dobry piesek.</p>
+            </div>
+          </div>
+          <div class="editor__tools">
+            <h3 class="h3" id="looks-title">Zmień wygląd</h3>
+            <div class="picks" role="group" aria-labelledby="looks-title">
+              <button class="pick" type="button" data-look="none" aria-pressed="true"><span class="frame"><span class="frame__in"><img src="/assets/home/clip-blossom.webp" alt="" width="200" height="124" loading="lazy"></span></span>Oryginalny</button>
+              <button class="pick" type="button" data-look="film" aria-pressed="false"><span class="frame"><span class="frame__in"><img src="/assets/home/clip-blossom.webp" alt="" width="200" height="124" loading="lazy"></span></span>Stary film</button>
+              <button class="pick" type="button" data-look="faded" aria-pressed="false"><span class="frame"><span class="frame__in"><img src="/assets/home/clip-blossom.webp" alt="" width="200" height="124" loading="lazy"></span></span>Wyblakły</button>
+              <button class="pick" type="button" data-look="warm" aria-pressed="false"><span class="frame"><span class="frame__in"><img src="/assets/home/clip-blossom.webp" alt="" width="200" height="124" loading="lazy"></span></span>Ciepły</button>
+            </div>
+            <h3 class="h3" id="effects-title">Dorzuć coś</h3>
+            <div class="effects" role="group" aria-labelledby="effects-title">
+              <button class="fx fx--confetti" type="button" data-effect="confetti"><span class="frame" data-cut="card" data-radius="16" data-amp="2.5" data-seed="3"><span class="frame__in"><canvas aria-hidden="true"></canvas></span></span><span class="fx__name">Konfetti</span></button>
+              <button class="fx fx--fireworks" type="button" data-effect="fireworks"><span class="frame" data-cut="card" data-radius="16" data-amp="2.5" data-seed="7"><span class="frame__in"><canvas aria-hidden="true"></canvas></span></span><span class="fx__name">Fajerwerki</span></button>
+              <button class="fx fx--sparklers" type="button" data-effect="sparklers"><span class="frame" data-cut="card" data-radius="16" data-amp="2.5" data-seed="11"><span class="frame__in"><canvas aria-hidden="true"></canvas></span></span><span class="fx__name">Zimne ognie</span></button>
+              <button class="fx fx--snow" type="button" data-effect="snow"><span class="frame" data-cut="card" data-radius="16" data-amp="2.5" data-seed="15"><span class="frame__in"><canvas aria-hidden="true"></canvas></span></span><span class="fx__name">Śnieg</span></button>
+              <button class="fx fx--hearts" type="button" data-effect="hearts"><span class="frame" data-cut="card" data-radius="16" data-amp="2.5" data-seed="19"><span class="frame__in"><canvas aria-hidden="true"></canvas></span></span><span class="fx__name">Serduszka</span></button>
+            </div>
+            <p class="hand editor__hint" aria-hidden="true">dotknij, a wyląduje w filmie</p>
+          </div>
+          <figure class="editor__app"><img src="/assets/home/screen-editor.webp" alt="Edytor wideo MimoDays na iPhonie: klipy z całego roku z tekstem, naklejkami, efektami i dźwiękiem" width="667" height="1418" loading="lazy"><figcaption class="hand">cały rok, w aplikacji</figcaption></figure>
+        </div>
+        <div class="timeline cut" data-radius="24" data-amp="3">
+          <div class="timeline__bar">
+            <button class="player__button" type="button" data-motion aria-pressed="false" aria-label="Zatrzymaj animacje"></button><span class="timeline__time" aria-hidden="true"><span>0:00</span> / 0:24</span>
+            <div class="ratios" role="group" aria-label="Kształt filmu"><button type="button" data-ratio="9:16" aria-pressed="true">9:16</button><button type="button" data-ratio="16:9" aria-pressed="false">16:9</button><button type="button" data-ratio="1:1" aria-pressed="false">1:1</button></div>
+          </div>
+          <div class="strip"><div class="lanes" aria-hidden="true">
+            <img src="/assets/home/clip-snow.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-blossom.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-train.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-cake.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-market.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-dog.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-hike.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-coffee.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-rain.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-baking.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-sea.webp" alt="" width="200" height="124" loading="lazy">
+            <span class="lane lane--text cut" data-amp="1.5" data-radius="9">Nasz rok</span><span class="lane lane--text lane--spring cut" data-amp="1.5" data-radius="9">Wiosna!</span><span class="lane lane--confetti cut" data-amp="1.5" data-radius="9">★ Konfetti</span><span class="lane lane--hearts cut" data-amp="1.5" data-radius="9">♥ Serduszka</span>
+            <span class="lanes__yours"></span>
+            <span class="lane lane--song cut" data-amp="1.5" data-radius="9">Muzyka</span><span class="lane lane--voice cut" data-amp="1.5" data-radius="9">Twój głos</span><span class="lane lane--song2 cut" data-amp="1.5" data-radius="9">Muzyka</span>
+            <i class="playhead"></i>
+          </div></div>
+        </div>
+        <p class="editor__save">Zapisz film pionowo, poziomo albo jako kwadrat. Pion sprawdzi się w Reels, TikTok i Shorts. Bez znaku wodnego.</p>
+      </div>
+    </section>
+
+    <section class="memories" id="memories" aria-labelledby="memories-title">
+      <div class="wrap memories__row">
+        <div class="memories__words">
+          <h2 class="h2" id="memories-title">Co się działo<br>w zeszłym listopadzie?</h2>
+          <p class="lead">Otwórz dzień w kalendarzu, przewiń mozaikę albo wróć do ulicy na mapie. „Tego dnia” przywraca tę samą datę z wcześniejszych lat.</p>
+          <div class="views" role="group" aria-label="Sposoby na przeglądanie wspomnień">
+            <button class="cut" data-radius="22" data-amp="2" type="button" data-view="calendar" aria-pressed="true">Kalendarz</button>
+            <button class="cut" data-radius="22" data-amp="2" type="button" data-view="mosaic" aria-pressed="false">Mozaika</button>
+            <button class="cut" data-radius="22" data-amp="2" type="button" data-view="map" aria-pressed="false">Mapa</button>
+          </div>
+        </div>
+        <div class="wall" data-view="calendar">
+          <img class="piece piece--w1" src="/assets/home/picnic.webp" alt="" width="381" height="430" loading="lazy">
+          <img class="piece piece--w2" src="/assets/home/rain.webp" alt="" width="350" height="477" loading="lazy">
+          <img class="piece piece--w3" src="/assets/home/baking.webp" alt="" width="441" height="544" loading="lazy">
+          <img class="piece piece--w4" src="/assets/home/snow.webp" alt="" width="350" height="384" loading="lazy">
+          <img class="piece piece--w5" src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy">
+          <img class="piece piece--w6" src="/assets/home/dinner.webp" alt="" width="350" height="384" loading="lazy">
+          <img class="piece piece--w7" src="/assets/home/train.webp" alt="" width="441" height="320" loading="lazy">
+          <div class="wall__phone">
+            <img class="is-on" data-view="calendar" src="/assets/home/screen-calendar.webp" alt="Wspomnienia w MimoDays jako kalendarz: małe zdjęcie na każdy dzień listopada" width="667" height="1418" loading="lazy">
+            <img data-view="mosaic" aria-hidden="true" src="/assets/home/screen-mosaic.webp" alt="Wspomnienia w MimoDays jako mozaika zdjęć i filmów, miesiąc po miesiącu" width="667" height="1418" loading="lazy">
+            <img data-view="map" aria-hidden="true" src="/assets/home/screen-map.webp" alt="Wspomnienia w MimoDays na mapie, ze zdjęciem w każdym miejscu" width="667" height="1418" loading="lazy">
+          </div>
+        </div>
+        <div class="memories__notes">
+          <figure class="note cut" data-amp="3"><p>Pierwszy śnieg z Mią.<br>Spóźnialiśmy się na wszystko.</p><span>Czwartek, 12:16</span></figure>
+          <figure class="voice cut" data-amp="3">
+            <div class="voice__row"><svg class="voice__mic" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20"/><path d="M20 9.5a4 4 0 0 1 4 4v6a4 4 0 0 1-8 0v-6a4 4 0 0 1 4-4zM12.5 19a7.5 7.5 0 0 0 15 0M20 26.5v4M16.5 30.5h7"/></svg><span class="voice__wave" aria-hidden="true"></span><span class="voice__time">0:12</span></div>
+            <p>„Znowu to zrobił. Prosto przez liście…”</p>
+          </figure>
+          <div class="memories__nothing"><h3 class="h3">Nie ma czego nagrywać?</h3><p>Napisz kilka słów, nagraj swój głos albo po prostu wybierz nastrój. W systemie iOS 26 i nowszych MimoDays spisuje twoje notatki głosowe w 17 językach.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="private" id="privacy" aria-labelledby="privacy-title">
+      <div class="wrap private__row">
+        <div class="vault">
+          <div class="vault__phone">
+            <img class="vault__memories" src="/assets/home/screen-mosaic.webp" alt="" width="667" height="1418" loading="lazy">
+            <img class="vault__blur" src="/assets/home/screen-blur.webp" alt="" width="667" height="1418" loading="lazy">
+            <img class="vault__inside" src="/assets/home/screen-vault.webp" alt="Sejf w MimoDays: dwanaście chwil, które są tylko tutaj" width="667" height="1418" loading="lazy">
+            <div class="vault__pad cut" data-radius="26" data-amp="4" aria-hidden="true"><svg viewBox="0 0 240 240"><g><circle cx="40" cy="40" r="5.5"/><circle cx="120" cy="40" r="5.5"/><circle cx="200" cy="40" r="5.5"/><circle cx="40" cy="120" r="5.5"/><circle cx="120" cy="120" r="5.5"/><circle cx="200" cy="120" r="5.5"/><circle cx="40" cy="200" r="5.5"/><circle cx="120" cy="200" r="5.5"/><circle cx="200" cy="200" r="5.5"/></g><path pathLength="1" d="M40 200V40L120 120L200 40V200"/></svg></div>
+          </div>
+          <svg class="vault__marks" viewBox="0 0 400 200" aria-hidden="true"><path d="M34 40C14 80 14 120 34 160M12 62C0 86 0 114 12 138M366 40c20 40 20 80 0 120M388 62c12 24 12 52 0 76"/></svg>
+          <img class="vault__piece" src="/assets/home/cat.webp" alt="" width="441" height="475" loading="lazy">
+          <p class="hand vault__hint" aria-hidden="true"><span>Gdzie jest sejf?</span><span>Potrząśnij iPhone'em…</span><span>Narysuj swój wzór…</span><span>Tylko ty wiesz, że istnieje.</span></p>
+          <button class="vault__again cut" type="button" data-radius="20" data-amp="2" hidden>Potrząśnij jeszcze raz</button>
+        </div>
+        <div class="private__words">
+          <p class="eyebrow">Prywatność</p>
+          <h2 class="h2" id="privacy-title">Niektóre wspomnienia<br>są tylko dla ciebie.</h2>
+          <p class="lead">Twój dziennik mieszka na twoim iPhonie. Nie ma konta ani serwera MimoDays. Zablokuj aplikację, dzień albo pojedynczą chwilę Face ID lub wzorem. Przenieś do sekretnego sejfu wszystko, co chcesz ukryć. Potrząśnij iPhone'em, narysuj swój wzór i sejf się otworzy.</p>
+          <ul class="facts">
+            <li><strong>Bez konta</strong> <span>Otwórz i zacznij.</span></li>
+            <li><strong>Bez reklam, bez śledzenia</strong> <span>Nic w aplikacji cię nie podgląda.</span></li>
+            <li><strong>Twoje pliki</strong> <span>Twórz kopie zapasowe i eksportuj, kiedy tylko chcesz.</span></li>
+          </ul>
+          <p class="more"><a href="/pl/privacy-policy/">Jak MimoDays chroni prywatność twojego dziennika</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="ways" id="features" aria-labelledby="features-title">
+      <div class="wrap">
+        <h2 class="h2" id="features-title">Więcej sposobów na zatrzymanie chwili.</h2>
+        <div class="bento">
+          <article class="tile tile--film cut" data-radius="30" data-amp="4"><h3 class="h3">Nagraj to po swojemu</h3><p>Zwolnione tempo, stabilne wideo, klipy od jednej sekundy do minuty. Przytrzymaj przycisk, a nagrywa.</p><div class="tile__dog frame"><div class="frame__in"><video data-play="near" data-rate=".4" data-src="/assets/home/dog.mp4" data-poster="/assets/home/dog-poster.webp" width="360" height="450" muted loop playsinline preload="none" aria-label="Pies biegnący przez liście w zwolnionym tempie"></video></div></div></article>
+          <article class="tile tile--mood cut" data-radius="30" data-amp="4"><h3 class="h3">Wybierz nastrój</h3><p>Pięć twarzy i kilka słów. Dzień się liczy nawet bez zdjęcia.</p><img class="tile__moods" src="/assets/home/moods.svg" alt="Pięć twarzy nastroju, od ciężkiej do radosnej" width="664" height="120" loading="lazy"></article>
+          <article class="tile tile--widget cut" data-radius="30" data-amp="4"><h3 class="h3">Widżety</h3><p>Na ekranie początkowym, ekranie blokady i w StandBy.</p><div class="tile__widgets"><img src="/assets/home/snow.webp" alt="" width="350" height="384" loading="lazy"><div class="cut" data-amp="2" data-radius="18"><span class="hand">Tego dnia</span><span>rok temu, pierwszy śnieg</span></div></div></article>
+          <article class="tile tile--lock cut" data-radius="30" data-amp="4"><h3 class="h3">Blokada wzorem</h3><p>Narysuj linię albo użyj Face ID.</p><svg class="tile__pattern" viewBox="0 0 220 200" aria-hidden="true"><g class="dots"><circle cx="20" cy="16" r="5"/><circle cx="80" cy="16" r="5"/><circle cx="140" cy="16" r="5"/><circle cx="200" cy="16" r="5"/><circle cx="20" cy="72" r="5"/><circle cx="80" cy="72" r="5"/><circle cx="140" cy="72" r="5"/><circle cx="200" cy="72" r="5"/><circle cx="20" cy="128" r="5"/><circle cx="80" cy="128" r="5"/><circle cx="140" cy="128" r="5"/><circle cx="200" cy="128" r="5"/><circle cx="20" cy="184" r="5"/><circle cx="80" cy="184" r="5"/><circle cx="140" cy="184" r="5"/><circle cx="200" cy="184" r="5"/></g><path pathLength="1" d="M20 184V72L80 16l60 56v112h60"/></svg></article>
+          <article class="tile tile--year cut" data-radius="30" data-amp="4"><h3 class="h3">Jedna sekunda dziennie</h3><p>Jedna sekunda z każdego dnia miesiąca lub roku. Od 31 grudnia twój rok jest gotowy jako film.</p><div class="tile__calendar frame"><div class="frame__in"><img src="/assets/home/crop-calendar.webp" alt="" width="640" height="388" loading="lazy"></div></div></article>
+          <article class="tile tile--then cut" data-radius="30" data-amp="4"><h3 class="h3">Wtedy i teraz</h3><p>Nagraj to samo miejsce jeszcze raz i zobacz oba obok siebie.</p><div class="tile__pair"><img src="/assets/home/dog.webp" alt="" width="320" height="494" loading="lazy"><img src="/assets/home/snowdog.webp" alt="" width="320" height="441" loading="lazy"></div></article>
+          <article class="tile tile--old cut" data-radius="30" data-amp="4"><h3 class="h3">Stare zdjęcia też</h3><p>Zdjęcia, Live Photos i filmy, które już masz, z dowolnej aplikacji.</p><div class="tile__old"><img src="/assets/home/train.webp" alt="" width="441" height="320" loading="lazy"><img src="/assets/home/sea.webp" alt="" width="481" height="348" loading="lazy"><img src="/assets/home/hike.webp" alt="" width="441" height="459" loading="lazy"></div></article>
+          <article class="tile tile--map cut" data-radius="30" data-amp="4"><h3 class="h3">Mapa wspomnień</h3><p>Każde miejsce, które decydujesz się zachować.</p><div class="tile__map frame"><div class="frame__in"><img src="/assets/home/crop-map.webp" alt="" width="640" height="341" loading="lazy"></div></div></article>
+          <article class="tile tile--words cut" data-radius="30" data-amp="4"><h3 class="h3">Mówi w 22 językach</h3><p>Zmień w Ustawieniach w każdej chwili.</p><p class="tile__say hand" lang="de">Dein Leben in kleinen Stücken.</p><p class="tile__say hand" lang="fr">Ta vie, par petits bouts.</p><p class="tile__say tile__say--plain" lang="ja">日々のかけらが、人生になる。</p></article>
+        </div>
+        <p class="more more--two"><a href="/pl/features/">Zobacz wszystkie funkcje</a> <a href="/pl/compare/">Porównaj z innymi aplikacjami dziennikowymi</a></p>
+      </div>
+    </section>
+
+    <section class="faq" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq__row">
+        <div class="faq__side"><h2 class="h2" id="faq-title">Pytania</h2><p>Masz inne pytanie? <a href="/pl/support/">Napisz do mnie</a>. Odpowiem osobiście.</p><p class="hand faq__name">Andrew</p><p class="small">twórca MimoDays</p></div>
         <div class="faq__list">
-          <div class="faq__item cut" data-amp="2"><details open><summary>Czy muszę codziennie coś uwieczniać?</summary><p>Nie. Niespodzianka to zaproszenie, nie zadanie. Jeśli ją pominiesz, nic nie tracisz. Nie ma serii ani powiadomień o tym, co cię ominęło.</p></details></div>
-          <div class="faq__item cut" data-amp="2"><details><summary>Na jakich iPhone’ach działa?</summary><p>Na każdym iPhonie z iOS 18 lub nowszym i na każdym iPadzie z iPadOS 18 lub nowszym.</p></details></div>
-          <div class="faq__item cut" data-amp="2"><details><summary>Czy mogę używać tylko jednego aparatu?</summary><p>Tak. W chwili możesz zostawić tylko jeden widok, usuwając okienko selfie. Na iPhone’ach, które nie mogą nagrywać oboma aparatami jednocześnie, MimoDays używa jednego.</p></details></div>
-          <div class="faq__item cut" data-amp="2"><details><summary>Gdzie są przechowywane moje wspomnienia?</summary><p>Na twoim iPhonie, w MimoDays. Nic nie trafia na serwer MimoDays. Aby zachować kopię, utwórz ją w sekcji Ustawienia › Kopia zapasowa i zapisz w aplikacji Pliki, na iCloud Drive lub na komputerze.</p></details></div>
-          <div class="faq__item cut" data-amp="2"><details><summary>Czy mogę wyeksportować oryginalne zdjęcia i wideo?</summary><p>Tak. Wyeksportuj chwilę tak, jak widzisz ją w MimoDays, z okienkiem selfie, albo jako osobne zdjęcia i filmy, po jednym pliku z każdego aparatu. Możesz też wyeksportować wiele chwil naraz w jednym archiwum.</p></details></div>
-          <div class="faq__item cut" data-amp="2"><details><summary>Czy to coś kosztuje?</summary><p>Nie. Wszystkie funkcje są bezpłatne. Jeśli MimoDays ci pomaga, możesz zostawić dobrowolny napiwek. Nie odblokowuje on żadnych funkcji.</p></details></div>
+          <div class="faq__item cut" data-amp="3"><details open><summary>Czy to coś kosztuje?</summary><p>Nie. Wszystkie funkcje są bezpłatne. Jeśli MimoDays ci pomaga, możesz zostawić dobrowolny napiwek. Nie odblokowuje on żadnych funkcji.</p></details></div>
+          <div class="faq__item cut" data-amp="3"><details><summary>Czy muszę codziennie coś uwieczniać?</summary><p>Nie. Niespodzianka to zaproszenie, nie zadanie. Jeśli ją pominiesz, nic nie tracisz. Nie ma serii ani powiadomień o tym, co cię ominęło.</p></details></div>
+          <div class="faq__item cut" data-amp="3"><details><summary>Na jakich iPhone’ach działa?</summary><p>Na każdym iPhonie z iOS 18 lub nowszym i na każdym iPadzie z iPadOS 18 lub nowszym.</p></details></div>
+          <div class="faq__item cut" data-amp="3"><details><summary>Gdzie są przechowywane moje wspomnienia?</summary><p>Na twoim iPhonie, w MimoDays. Nic nie trafia na serwer MimoDays. Aby zachować kopię, utwórz ją w sekcji Ustawienia › Kopia zapasowa i zapisz w aplikacji Pliki, na iCloud Drive lub na komputerze.</p></details></div>
+          <div class="faq__item cut" data-amp="3"><details><summary>Czy mogę używać tylko jednego aparatu?</summary><p>Tak. W chwili możesz zostawić tylko jeden widok, usuwając okienko selfie. Na iPhone’ach, które nie mogą nagrywać oboma aparatami jednocześnie, MimoDays używa jednego.</p></details></div>
+          <div class="faq__item cut" data-amp="3"><details><summary>Czy mogę wyeksportować oryginalne zdjęcia i wideo?</summary><p>Tak. Wyeksportuj chwilę tak, jak widzisz ją w MimoDays, z okienkiem selfie, albo jako osobne zdjęcia i filmy, po jednym pliku z każdego aparatu. Możesz też wyeksportować wiele chwil naraz w jednym archiwum.</p></details></div>
         </div>
       </div>
     </section>
@@ -264,17 +304,15 @@
     </section>
     <!-- /latest-guides -->
 
-    <section class="final" aria-labelledby="final-title">
+    <section class="last" aria-labelledby="final-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">Zwykły dzień. <br>Historia warta zachowania.</h2>
-          <p class="lead">Zacznij zbierać małe chwile z MimoDays.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-pl.svg" alt="Pobierz z App Store" width="120" height="40"></a>
-            <span class="hand">Dla prawdziwego życia, nie tylko najlepszych ujęć.</span>
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">Co chcesz <br>zapamiętać z dzisiejszego dnia?</h2>
+            <p class="lead">Zacznij od jednego małego kawałka.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-pl.svg" alt="Pobierz z App Store" width="150" height="50" loading="lazy"></a></div>
           </div>
-          <div class="phone final__phone" aria-hidden="true"><div class="phone__screen"><img class="is-on" src="/assets/screens/ready.jpg" alt="MimoDays" aria-hidden="true" width="552" height="1200" loading="lazy"></div></div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>
@@ -289,6 +327,7 @@
         <a class="store footer-store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-pl.svg" alt="Pobierz z App Store" width="120" height="40" loading="lazy"></a>
       </div>
       <ul class="footer-links">
+        <li><a href="/pl/features/">Funkcje</a></li>
         <li><a href="/pl/whats-new/">Co nowego</a></li>
         <li><a href="/pl/compare/">Porównaj</a></li>
         <li><a href="/pl/guides/">Poradniki</a></li>
@@ -296,6 +335,7 @@
         <li><a href="/pl/terms/">Warunki korzystania</a></li>
         <li><a href="/pl/support/">Pomoc</a></li>
       </ul>
+      <div class="footer-big"><span class="mimo" role="img" aria-label="mimo."></span><button class="motion-link" type="button" data-motion aria-pressed="false">Zatrzymaj animacje</button></div>
       <!-- i18n:languages -->
       <details class="languages"><summary aria-label="Język: Polski">Polski</summary><ul><li><a href="/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/it/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/nl/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="/sv/" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="/pl/" hreflang="pl" lang="pl" data-lang="pl" aria-current="true">Polski</a></li><li><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li><li><a href="/ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/uk/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/be/" hreflang="be" lang="be" data-lang="be">Беларуская</a></li><li><a href="/hy/" hreflang="hy" lang="hy" data-lang="hy">Հայերեն</a></li><li><a href="/ka/" hreflang="ka" lang="ka" data-lang="ka">ქართული</a></li><li><a href="/kk/" hreflang="kk" lang="kk" data-lang="kk">Қазақ тілі</a></li><li><a href="/tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/he/" hreflang="he" lang="he" data-lang="he">עברית</a></li><li><a href="/ar/" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li><li><a href="/ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/zh-hans/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-hans">简体中文</a></li><li><a href="/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-hant">繁體中文</a></li></ul></details>
       <!-- /i18n:languages -->

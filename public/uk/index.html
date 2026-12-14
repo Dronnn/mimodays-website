@@ -25,14 +25,16 @@
   <link rel="icon" href="/assets/icon-64.png" type="image/png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta name="apple-itunes-app" content="app-id=6835025354">
-  <link rel="preload" href="/assets/video/today.jpg" as="image" fetchpriority="high">
+  <link rel="preload" href="/assets/home/hero-poster.webp" as="image" fetchpriority="high">
   <link rel="preload" href="/assets/fonts/BalsamiqSans-Bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/Comfortaa.woff2" as="font" type="font/woff2" crossorigin>
   <!-- i18n:theme -->
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
-  <link rel="stylesheet" href="/assets/site.css?v=1a5850c32b">
+  <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/">
@@ -60,7 +62,7 @@
   <!-- /i18n:alternates -->
   <!-- i18n:analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "2186fbebbad44d60b2a0423bd4247046"}'></script><!-- /i18n:analytics -->
 </head>
-<body>
+<body class="home">
   <a class="skip" href="#main">Перейти до вмісту</a>
 
   <header class="site-header">
@@ -68,14 +70,12 @@
       <a class="wordmark" href="/uk/" aria-label="Головна сторінка MimoDays">MimoDays<img src="/assets/star.svg" alt="MimoDays" aria-hidden="true"></a>
       <nav class="nav" id="site-nav" aria-label="Головна навігація">
         <ul>
-          <li><a href="#surprise">Як це працює</a></li>
-          <li><a href="#memories">Спогади</a></li>
+          <li><a href="/uk/features/">Можливості</a></li>
           <li><a href="#movie">Фільми</a></li>
           <li><a href="#privacy">Конфіденційність</a></li>
-          <li><a href="#faq">Поширені запитання</a></li>
-          <li><a href="/uk/whats-new/">Що нового</a></li>
-          <li><a href="/uk/compare/">Порівняння</a></li>
           <li><a href="/uk/guides/">Статті</a></li>
+          <li><a href="/uk/whats-new/">Що нового</a></li>
+          <li class="nav__more"><a href="/uk/compare/">Порівняння</a></li>
         </ul>
       </nav>
       <!-- i18n:switch -->
@@ -88,164 +88,204 @@
   </header>
 
   <main id="main">
-    <div class="story">
-      <!-- WCAG 2.2.2: the screen recordings loop, so they can be stopped. -->
-      <button class="motion-toggle" type="button" aria-pressed="false"><span class="motion-toggle__icon" aria-hidden="true"></span>Призупинити відео</button>
-      <!-- Wide screens: one phone that stays put while the chapters scroll past and swaps to each chapter's screen. -->
-      <div class="rail" aria-hidden="true">
-        <div class="wrap">
-          <div class="rail__track">
-            <div class="phone">
-              <div class="phone__screen">
-                <video data-screen="today" class="is-on" src="/assets/video/today.mp4" poster="/assets/video/today.jpg" width="552" height="1200" muted loop playsinline preload="none"></video>
-                <video data-screen="surprise" src="/assets/video/surprise.mp4" data-poster="/assets/video/surprise.jpg" width="552" height="1200" muted loop playsinline preload="none"></video>
-                <video data-screen="camera" src="/assets/video/camera.mp4" data-poster="/assets/video/camera.jpg" width="552" height="1200" muted loop playsinline preload="none"></video>
-                <video data-screen="note" src="/assets/video/note.mp4" data-poster="/assets/video/note.jpg" width="552" height="1200" muted loop playsinline preload="none"></video>
-                <video data-screen="memories" src="/assets/video/memories.mp4" data-poster="/assets/video/memories.jpg" width="552" height="1200" muted loop playsinline preload="none"></video>
-                <video data-screen="movie" src="/assets/video/movie.mp4" data-poster="/assets/video/movie.jpg" width="552" height="1200" muted loop playsinline preload="none"></video>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <section class="chapter hero" data-screen="today" aria-labelledby="hero-title">
-        <div class="wrap">
-          <div class="chapter__body">
-            <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Життя відбувається просто зараз</p>
-            <h1 class="h1" id="hero-title">Твоє життя —<br>маленькими <span class="underlined">шматочками.</span></h1>
-            <p class="lead">У випадкову мить MimoDays надсилає сповіщення. Ти відкладаєш справи й одразу знімаєш те, що навколо. Зберігай звичайні моменти. Одного дня вони складуться у твою історію.</p>
-            <div class="cta-row">
-              <a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-uk.svg" alt="Завантажте в App Store" width="150" height="50"></a>
-              <a class="link" href="#surprise">Подивись, як це працює&nbsp;↓</a>
-            </div>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero__row">
+        <div class="hero__words">
+          <p class="eyebrow">Приватний відеощоденник і фотоденник</p>
+          <h1 class="h1" id="hero-title">Твоє життя —<br>маленькими <span class="underlined">шматочками.</span></h1>
+          <p class="lead">MimoDays — це приватний відеощоденник. У випадковий час він питає, що навколо тебе. Зніми кілька секунд, зроби фото або пропусти. А потім можеш перетворити ці моменти на фільм.</p>
+          <div class="cta-row">
+            <a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-uk.svg" alt="Завантажте в App Store" width="150" height="50"></a>
             <div class="hero-qr"><a class="hero-qr__code cut" data-radius="12" data-amp="2" href="https://apps.apple.com/app/id6835025354"><img src="/assets/app-store-qr.svg" alt="QR-код MimoDays в App Store" width="76" height="76"></a><p>За комп’ютером? Наведи на код камеру iPhone.</p></div>
-            <p class="small hero__note">Особистий щоденник спогадів. Без стрічки. Без тиску.</p>
-            <div class="phone phone--inline"><div class="phone__screen"><video class="is-on" src="/assets/video/today.mp4" poster="/assets/video/today.jpg" width="552" height="1200" muted loop playsinline preload="none" aria-label="Екран «Сьогодні» в MimoDays"></video></div></div>
+            <p class="hero__free">Безкоштовно на iPhone та iPad. Усі функції доступні. <br>Без акаунта, без підписки.</p>
           </div>
+          <p class="hand hero__scroll" aria-hidden="true">гортай, і шматочки стануть фільмом</p>
         </div>
-      </section>
-
-      <section class="chapter chapter--soft" id="surprise" data-screen="surprise" aria-labelledby="surprise-title">
-        <div class="wrap">
-          <div class="chapter__body">
-            <p class="eyebrow">Маленький сюрприз</p>
-            <h2 class="h2" id="surprise-title">Справжнє життя <br>не сплануєш.</h2>
-            <p class="lead">У цьому й задум. У випадковий час у межах вибраних тобою годин надходить сповіщення. Відклади справи й, де б ти не був, одразу зніми все навколо — як є. Торкнися сповіщення, і відкриється камера. Немає часу? Пропусти: тут немає серій, які треба берегти, і провини за пропущений день.</p>
-            <div class="notification" role="img" aria-label="Сповіщення: Зараз стається маленький момент. Озирнися. Це може стати спогадом.">
-              <img src="/assets/icon-64.png" alt="MimoDays" aria-hidden="true">
-              <span class="app">MIMODAYS</span><span class="time">зараз</span>
-              <span class="title">Зараз стається маленький момент.</span>
-              <span class="body">Озирнися. Це може стати спогадом.</span>
-            </div>
-            <p><span class="ribbon cut" data-amp="2" data-radius="20"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Твій наступний сюрприз уже в дорозі</span></p>
-            <div class="phone phone--inline"><div class="phone__screen"><video class="is-on" src="/assets/video/surprise.mp4" data-poster="/assets/video/surprise.jpg" width="552" height="1200" muted loop playsinline preload="none" aria-label="Сюрприз MimoDays на замкненому екрані"></video></div></div>
+        <div class="stage">
+          <img class="piece piece--coffee" data-at="4.75" src="/assets/home/coffee.webp" alt="" width="541" height="363">
+          <img class="piece piece--cake" data-at="2" src="/assets/home/cake.webp" alt="" width="401" height="528">
+          <img class="piece piece--hike" data-at="3.5" src="/assets/home/hike.webp" alt="" width="441" height="459">
+          <img class="piece piece--rain" data-at="7.25" src="/assets/home/rain.webp" alt="" width="350" height="477">
+          <img class="piece piece--cat" data-at="8.5" src="/assets/home/cat.webp" alt="" width="441" height="475">
+          <img class="piece piece--baking" data-at="9.75" src="/assets/home/baking.webp" alt="" width="441" height="544">
+          <img class="piece piece--sea" data-at="12.25" src="/assets/home/sea.webp" alt="" width="481" height="348">
+          <img class="piece piece--snowdog" data-at="11" src="/assets/home/snowdog.webp" alt="" width="320" height="441">
+          <div class="movie frame">
+            <div class="frame__in"><video data-play src="/assets/home/hero.mp4" poster="/assets/home/hero-poster.webp" width="576" height="1024" muted loop playsinline preload="none" aria-label="Фільм із маленьких моментів: собака в осінньому листі, день народження, похід, кава, друзі в снігу, дощ, кіт, випічка, море"></video></div>
+            <p class="movie__title hand">Наш рік</p>
+            <div class="player"><button class="player__button" type="button" data-motion aria-pressed="false" aria-label="Зупинити анімацію"></button><span class="player__line" aria-hidden="true"><span></span></span><span class="player__time" aria-hidden="true">0:14</span></div>
           </div>
-        </div>
-      </section>
-
-      <section class="chapter" id="cameras" data-screen="camera" aria-labelledby="cameras-title">
-        <div class="wrap">
-          <div class="chapter__body">
-            <p class="eyebrow">Дві камери, один момент</p>
-            <h2 class="h2" id="cameras-title">Ти і світ <br>навколо тебе.</h2>
-            <p class="lead">Те, що перед тобою, і твоє обличчя — в одному спогаді. Зроби фото чи запиши коротке відео. Згодом ці два ракурси розкажуть більше.</p>
-            <p class="footnote">Для одночасного запису відео двома камерами потрібен iPhone чи iPad, який це підтримує. На решті пристроїв працює одна камера.</p>
-            <div class="phone phone--inline"><div class="phone__screen"><video class="is-on" src="/assets/video/camera.mp4" data-poster="/assets/video/camera.jpg" width="552" height="1200" muted loop playsinline preload="none" aria-label="Камера MimoDays із віконцем селфі"></video></div></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="chapter chapter--soft" id="note" data-screen="note" aria-labelledby="note-title">
-        <div class="wrap">
-          <div class="chapter__body">
-            <p class="eyebrow">Кілька слів, живий голос</p>
-            <h2 class="h2" id="note-title">Залиш собі нотатку <br>на майбутнє.</h2>
-            <p class="lead">Що відбувалося? Які думки були в голові? Додай речення, запиши голосову нотатку чи збережи момент без жодного слова. Дата й час зберігаються автоматично, а місце — лише за твоїм бажанням.</p>
-            <figure class="note cut" data-amp="3">
-              <p>Кава, дощ і одна вперта помилка, яку ніяк не вдається виправити.</p>
-              <span>Середа, 14:37 · Тбілісі</span>
-            </figure>
-            <figure class="voice cut" data-amp="3">
-              <div class="voice__row">
-                <span class="voice__play" aria-hidden="true"></span>
-                <svg class="voice__wave" viewBox="0 0 124 28" preserveAspectRatio="none" aria-hidden="true"><g fill="currentColor">
-                  <rect x="0" y="11" width="2" height="6" rx="1"/><rect x="4" y="8" width="2" height="12" rx="1"/><rect x="8" y="4" width="2" height="20" rx="1"/><rect x="12" y="9" width="2" height="10" rx="1"/><rect x="16" y="2" width="2" height="24" rx="1"/><rect x="20" y="7" width="2" height="14" rx="1"/><rect x="24" y="10" width="2" height="8" rx="1"/><rect x="28" y="5" width="2" height="18" rx="1"/><rect x="32" y="1" width="2" height="26" rx="1"/><rect x="36" y="8" width="2" height="12" rx="1"/><rect x="40" y="11" width="2" height="6" rx="1"/><rect x="44" y="6" width="2" height="16" rx="1"/><rect x="48" y="3" width="2" height="22" rx="1"/><rect x="52" y="9" width="2" height="10" rx="1"/><rect x="56" y="5" width="2" height="18" rx="1"/><rect x="60" y="10" width="2" height="8" rx="1"/><rect x="64" y="2" width="2" height="24" rx="1"/><rect x="68" y="7" width="2" height="14" rx="1"/><rect x="72" y="11" width="2" height="6" rx="1"/><rect x="76" y="4" width="2" height="20" rx="1"/><rect x="80" y="8" width="2" height="12" rx="1"/><rect x="84" y="6" width="2" height="16" rx="1"/><rect x="88" y="10" width="2" height="8" rx="1"/><rect x="92" y="3" width="2" height="22" rx="1"/><rect x="96" y="9" width="2" height="10" rx="1"/><rect x="100" y="7" width="2" height="14" rx="1"/><rect x="104" y="11" width="2" height="6" rx="1"/><rect x="108" y="5" width="2" height="18" rx="1"/><rect x="112" y="9" width="2" height="10" rx="1"/><rect x="116" y="11" width="2" height="6" rx="1"/><rect x="120" y="12" width="2" height="4" rx="1"/>
-                </g></svg>
-                <span class="voice__time">0:12</span>
-              </div>
-              <p>«Їй вдалося, їй справді вдалося. Ти тільки поглянь на неї…»</p>
-              <small>Розпізнано на цьому iPhone</small>
-            </figure>
-            <div class="phone phone--inline"><div class="phone__screen"><video class="is-on" src="/assets/video/note.mp4" data-poster="/assets/video/note.jpg" width="552" height="1200" muted loop playsinline preload="none" aria-label="Збереження моменту з підписом і нотаткою"></video></div></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="chapter" id="memories" data-screen="memories" aria-labelledby="memories-title">
-        <div class="wrap">
-          <div class="chapter__body">
-            <p class="eyebrow">Календар, мапа, хронологія</p>
-            <h2 class="h2" id="memories-title">Альбом, що пам’ятає, <br>коли й де.</h2>
-            <p class="lead">Знайди той день за датою. Повернися на знайому вулицю за місцем. Або просто гортай свої спогади один за одним.</p>
-            <div class="cards cards--stack">
-              <div class="feature cut"><h3 class="h3">Кожному дню є місце</h3><p>Календар позначає дні, коли тобі вдалося зловити момент.</p></div>
-              <div class="feature cut"><h3 class="h3">Повернися у знайомі місця</h3><p>Мапа місць, які ти хочеш пам’ятати.</p></div>
-              <div class="feature cut"><h3 class="h3">Гортай маленькі миті</h3><p>Твої моменти по черзі, з нотатками й голосами.</p></div>
-            </div>
-            <div class="phone phone--inline"><div class="phone__screen"><video class="is-on" src="/assets/video/memories.mp4" data-poster="/assets/video/memories.jpg" width="552" height="1200" muted loop playsinline preload="none" aria-label="Спогади в календарі"></video></div></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="chapter chapter--plum" id="movie" data-screen="movie" aria-labelledby="movie-title">
-        <div class="wrap">
-          <img class="spark" src="/assets/star-apricot.svg" alt="MimoDays" aria-hidden="true">
-          <div class="chapter__body">
-            <p class="eyebrow">Твій фільм</p>
-            <h2 class="h2" id="movie-title">Одного дня ці шматочки <br>стануть фільмом.</h2>
-            <p class="lead">Вибери місяць, рік чи будь-який відрізок часу. MimoDays збере моменти разом із їхніми датами, місцями й голосовими нотатками, щоб ти побачив навіть найменші зміни у своєму житті.</p>
-            <p class="lead">Зроби його у форматі 9:16 і поділися ним у TikTok, Instagram Reels та Stories або YouTube Shorts.</p>
-            <div class="cards cards--options">
-              <div class="option cut"><h3 class="h3">Короткий огляд</h3><p>До хвилини</p></div>
-              <div class="option cut"><h3 class="h3">Уся історія</h3><p>Кожен момент по черзі</p></div>
-              <div class="option cut"><h3 class="h3">Додай свого</h3><p>Обрізання, підписи, музика</p></div>
-            </div>
-            <ol class="months" aria-label="Місяці року, вибрано жовтень">
-              <li>січ.</li><li>лют.</li><li>бер.</li><li>квіт.</li><li>трав.</li><li>черв.</li><li>лип.</li><li>серп.</li><li>вер.</li><li class="now">жовт.</li><li>лист.</li><li>груд.</li>
-            </ol>
-            <div class="phone phone--inline"><div class="phone__screen"><video class="is-on" src="/assets/video/movie.mp4" data-poster="/assets/video/movie.jpg" width="552" height="1200" muted loop playsinline preload="none" aria-label="Редактор фільму"></video></div></div>
-          </div>
-        </div>
-      </section>
-    </div>
-
-    <section class="privacy" id="privacy" aria-labelledby="privacy-title">
-      <div class="wrap">
-        <p class="eyebrow">Конфіденційність</p>
-        <h2 class="h2" id="privacy-title">Особиста історія, <br>а не ще одна соцмережа.</h2>
-        <p class="lead">MimoDays — для твоїх спогадів, а не для підписників. Без публічної стрічки, уподобань і тиску щось публікувати. Ти вирішуєш, що зберегти, експортувати чи видалити.</p>
-        <div class="cards cards--facts">
-          <div class="fact cut"><h3 class="h3">Без облікового запису</h3><p>Відкрий застосунок і починай. Реєструватися не потрібно.</p></div>
-          <div class="fact cut"><h3 class="h3">Залишається на твоєму iPhone</h3><p>Твої моменти зберігаються на твоєму пристрої, а не на сервері MimoDays.</p></div>
-          <div class="fact cut"><h3 class="h3">Місце — лише за бажанням</h3><p>Зберігати місце необов’язково. Його точність обираєш ти.</p></div>
-          <div class="fact cut"><h3 class="h3">Твої копії, твої файли</h3><p>Зберігай резервну копію у «Файлах» чи iCloud Drive, коли захочеш.</p></div>
-          <div class="fact cut"><h3 class="h3">Без реклами й відстеження</h3><p>У застосунку немає аналітики та сторонніх засобів відстеження. Сайт лише рахує відвідування, без файлів cookie.</p></div>
-          <div class="fact cut"><h3 class="h3">Експортуй усе</h3><p>Експортуй фото й відео такими, як бачиш їх у застосунку, або в оригіналі.</p></div>
+          <img class="stage__star" src="/assets/star-apricot.svg" alt="" width="40" height="41">
         </div>
       </div>
     </section>
 
-    <section class="faq" id="faq" aria-labelledby="faq-title">
+    <section class="surprise" id="surprise" aria-labelledby="surprise-title">
+      <div class="wrap surprise__row">
+        <div class="surprise__view">
+          <div class="surprise__phone frame" data-cut="card" data-radius="42" data-amp="4" data-seed="3">
+            <div class="frame__in"><video data-play="near" data-src="/assets/home/camera.mp4" data-poster="/assets/home/camera-poster.webp" width="540" height="1170" muted loop playsinline preload="none" aria-label="Камера MimoDays одночасно знімає осінній ринок однією камерою та рудоволосу жінку іншою"></video></div>
+          </div>
+          <button class="notification cut" type="button" data-amp="2" data-radius="24" aria-label="Сповіщення: Зараз стається маленький момент. Озирнися. Це може стати спогадом."><img src="/assets/icon-64.png" alt="" width="46" height="46"> <span class="title">Зараз стається маленький момент.</span><span class="time">зараз</span> <span class="body">Озирнися. Це може стати спогадом.</span></button>
+          <p class="hand surprise__hint" aria-hidden="true">твій справжній час. натисни</p>
+        </div>
+        <div class="surprise__words">
+          <p class="eyebrow">Маленький сюрприз</p>
+          <h2 class="h2" id="surprise-title">Зараз <span data-now="time">14:37</span>, <span data-now="day">понеділок</span>.<br>Що навколо тебе?</h2>
+          <p class="lead">Час від часу MimoDays запитує. Зніми кілька секунд, зроби фото або просто живи собі далі. Дні й години обираєш ти. Тут немає серій, які треба підтримувати.</p>
+          <div class="surprise__two">
+            <h3 class="h3">Дві камери, один момент</h3>
+            <p>Ринок перед тобою і те, що відчуваєш, стоячи там. На iPhone, які вміють знімати одночасно двома камерами.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="editor" id="movie" aria-labelledby="movie-title">
       <div class="wrap">
-        <h2 class="h2" id="faq-title">Запитання</h2>
+        <div class="editor__head">
+          <p class="eyebrow">Спробуй відеоредактор</p>
+          <h2 class="h2" id="movie-title">Ці шматочки стають фільмом.</h2>
+          <p class="lead">Обери місяць, рік або подорож. MimoDays впорядкує твої моменти. Обріж кліпи, додай текст і музику або запиши власний голос.</p>
+        </div>
+        <div class="editor__row">
+          <div class="preview" data-look="none" data-ratio="9:16">
+            <div class="preview__box frame">
+              <div class="frame__in"><video data-play="near" data-src="/assets/home/year.mp4" data-poster="/assets/home/year-poster.webp" width="480" height="854" muted loop playsinline preload="none" aria-label="Фільм з одинадцяти моментів одного року, з виглядом і ефектами, які ти обереш"></video><span class="preview__grain" aria-hidden="true"></span><canvas class="preview__effects" aria-hidden="true"></canvas></div>
+              <p class="preview__title hand" data-from="0" data-to="2">Наш рік</p>
+              <p class="preview__title hand" data-from="2" data-to="5" hidden>Нарешті весна</p>
+              <p class="preview__title hand" data-from="11" data-to="13.5" hidden>Хороший хлопчик.</p>
+            </div>
+          </div>
+          <div class="editor__tools">
+            <h3 class="h3" id="looks-title">Змінити світло</h3>
+            <div class="picks" role="group" aria-labelledby="looks-title">
+              <button class="pick" type="button" data-look="none" aria-pressed="true"><span class="frame"><span class="frame__in"><img src="/assets/home/clip-blossom.webp" alt="" width="200" height="124" loading="lazy"></span></span>Оригінал</button>
+              <button class="pick" type="button" data-look="film" aria-pressed="false"><span class="frame"><span class="frame__in"><img src="/assets/home/clip-blossom.webp" alt="" width="200" height="124" loading="lazy"></span></span>Стара плівка</button>
+              <button class="pick" type="button" data-look="faded" aria-pressed="false"><span class="frame"><span class="frame__in"><img src="/assets/home/clip-blossom.webp" alt="" width="200" height="124" loading="lazy"></span></span>Вицвілий</button>
+              <button class="pick" type="button" data-look="warm" aria-pressed="false"><span class="frame"><span class="frame__in"><img src="/assets/home/clip-blossom.webp" alt="" width="200" height="124" loading="lazy"></span></span>Теплий</button>
+            </div>
+            <h3 class="h3" id="effects-title">Додати ефект</h3>
+            <div class="effects" role="group" aria-labelledby="effects-title">
+              <button class="fx fx--confetti" type="button" data-effect="confetti"><span class="frame" data-cut="card" data-radius="16" data-amp="2.5" data-seed="3"><span class="frame__in"><canvas aria-hidden="true"></canvas></span></span><span class="fx__name">Конфеті</span></button>
+              <button class="fx fx--fireworks" type="button" data-effect="fireworks"><span class="frame" data-cut="card" data-radius="16" data-amp="2.5" data-seed="7"><span class="frame__in"><canvas aria-hidden="true"></canvas></span></span><span class="fx__name">Феєрверк</span></button>
+              <button class="fx fx--sparklers" type="button" data-effect="sparklers"><span class="frame" data-cut="card" data-radius="16" data-amp="2.5" data-seed="11"><span class="frame__in"><canvas aria-hidden="true"></canvas></span></span><span class="fx__name">Бенгальські вогні</span></button>
+              <button class="fx fx--snow" type="button" data-effect="snow"><span class="frame" data-cut="card" data-radius="16" data-amp="2.5" data-seed="15"><span class="frame__in"><canvas aria-hidden="true"></canvas></span></span><span class="fx__name">Сніг</span></button>
+              <button class="fx fx--hearts" type="button" data-effect="hearts"><span class="frame" data-cut="card" data-radius="16" data-amp="2.5" data-seed="19"><span class="frame__in"><canvas aria-hidden="true"></canvas></span></span><span class="fx__name">Сердечка</span></button>
+            </div>
+            <p class="hand editor__hint" aria-hidden="true">натисни, і воно потрапить у фільм</p>
+          </div>
+          <figure class="editor__app"><img src="/assets/home/screen-editor.webp" alt="Відеоредактор MimoDays на iPhone: кліпи за рік із текстом, наліпками, ефектами та звуком" width="667" height="1418" loading="lazy"><figcaption class="hand">цілий рік у застосунку</figcaption></figure>
+        </div>
+        <div class="timeline cut" data-radius="24" data-amp="3">
+          <div class="timeline__bar">
+            <button class="player__button" type="button" data-motion aria-pressed="false" aria-label="Зупинити анімацію"></button><span class="timeline__time" aria-hidden="true"><span>0:00</span> / 0:24</span>
+            <div class="ratios" role="group" aria-label="Форма фільму"><button type="button" data-ratio="9:16" aria-pressed="true">9:16</button><button type="button" data-ratio="16:9" aria-pressed="false">16:9</button><button type="button" data-ratio="1:1" aria-pressed="false">1:1</button></div>
+          </div>
+          <div class="strip"><div class="lanes" aria-hidden="true">
+            <img src="/assets/home/clip-snow.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-blossom.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-train.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-cake.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-market.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-dog.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-hike.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-coffee.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-rain.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-baking.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-sea.webp" alt="" width="200" height="124" loading="lazy">
+            <span class="lane lane--text cut" data-amp="1.5" data-radius="9">Наш рік</span><span class="lane lane--text lane--spring cut" data-amp="1.5" data-radius="9">Нарешті весна</span><span class="lane lane--confetti cut" data-amp="1.5" data-radius="9">★ Конфеті</span><span class="lane lane--hearts cut" data-amp="1.5" data-radius="9">♥ Сердечка</span>
+            <span class="lanes__yours"></span>
+            <span class="lane lane--song cut" data-amp="1.5" data-radius="9">Музика</span><span class="lane lane--voice cut" data-amp="1.5" data-radius="9">Твій голос</span><span class="lane lane--song2 cut" data-amp="1.5" data-radius="9">Музика</span>
+            <i class="playhead"></i>
+          </div></div>
+        </div>
+        <p class="editor__save">Збережи фільм вертикальним, широким або квадратним. Вертикальний добре пасує для Reels, TikTok і Shorts. Без водяного знака.</p>
+      </div>
+    </section>
+
+    <section class="memories" id="memories" aria-labelledby="memories-title">
+      <div class="wrap memories__row">
+        <div class="memories__words">
+          <h2 class="h2" id="memories-title">Де ти<br>минулого листопада?</h2>
+          <p class="lead">Відкрий день у календарі, погортай мозаїку або повернися на вулицю на мапі. «Цього дня» повертає ту саму дату з минулих років.</p>
+          <div class="views" role="group" aria-label="Способи поглянути на свої спогади">
+            <button class="cut" data-radius="22" data-amp="2" type="button" data-view="calendar" aria-pressed="true">Календар</button>
+            <button class="cut" data-radius="22" data-amp="2" type="button" data-view="mosaic" aria-pressed="false">Мозаїка</button>
+            <button class="cut" data-radius="22" data-amp="2" type="button" data-view="map" aria-pressed="false">Мапа</button>
+          </div>
+        </div>
+        <div class="wall" data-view="calendar">
+          <img class="piece piece--w1" src="/assets/home/picnic.webp" alt="" width="381" height="430" loading="lazy">
+          <img class="piece piece--w2" src="/assets/home/rain.webp" alt="" width="350" height="477" loading="lazy">
+          <img class="piece piece--w3" src="/assets/home/baking.webp" alt="" width="441" height="544" loading="lazy">
+          <img class="piece piece--w4" src="/assets/home/snow.webp" alt="" width="350" height="384" loading="lazy">
+          <img class="piece piece--w5" src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy">
+          <img class="piece piece--w6" src="/assets/home/dinner.webp" alt="" width="350" height="384" loading="lazy">
+          <img class="piece piece--w7" src="/assets/home/train.webp" alt="" width="441" height="320" loading="lazy">
+          <div class="wall__phone">
+            <img class="is-on" data-view="calendar" src="/assets/home/screen-calendar.webp" alt="Спогади в MimoDays у вигляді календаря: маленьке зображення на кожному дні листопада" width="667" height="1418" loading="lazy">
+            <img data-view="mosaic" aria-hidden="true" src="/assets/home/screen-mosaic.webp" alt="Спогади в MimoDays як мозаїка фото й відео, місяць за місяцем" width="667" height="1418" loading="lazy">
+            <img data-view="map" aria-hidden="true" src="/assets/home/screen-map.webp" alt="Спогади в MimoDays на мапі, із зображенням у кожному місці" width="667" height="1418" loading="lazy">
+          </div>
+        </div>
+        <div class="memories__notes">
+          <figure class="note cut" data-amp="3"><p>Перший сніг із Мією.<br>Ми спізнювалися на все.</p><span>Четвер, 12:16</span></figure>
+          <figure class="voice cut" data-amp="3">
+            <div class="voice__row"><svg class="voice__mic" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20"/><path d="M20 9.5a4 4 0 0 1 4 4v6a4 4 0 0 1-8 0v-6a4 4 0 0 1 4-4zM12.5 19a7.5 7.5 0 0 0 15 0M20 26.5v4M16.5 30.5h7"/></svg><span class="voice__wave" aria-hidden="true"></span><span class="voice__time">0:12</span></div>
+            <p>«Він знову це зробив. Прямісінько крізь листя…»</p>
+          </figure>
+          <div class="memories__nothing"><h3 class="h3">Немає що знімати?</h3><p>Напиши рядок, запиши голос або просто обери настрій. На iOS 26 або новішій версії MimoDays розшифровує твої голосові нотатки 17 мовами.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="private" id="privacy" aria-labelledby="privacy-title">
+      <div class="wrap private__row">
+        <div class="vault">
+          <div class="vault__phone">
+            <img class="vault__memories" src="/assets/home/screen-mosaic.webp" alt="" width="667" height="1418" loading="lazy">
+            <img class="vault__blur" src="/assets/home/screen-blur.webp" alt="" width="667" height="1418" loading="lazy">
+            <img class="vault__inside" src="/assets/home/screen-vault.webp" alt="Схованка в MimoDays: дванадцять моментів, які є лише тут" width="667" height="1418" loading="lazy">
+            <div class="vault__pad cut" data-radius="26" data-amp="4" aria-hidden="true"><svg viewBox="0 0 240 240"><g><circle cx="40" cy="40" r="5.5"/><circle cx="120" cy="40" r="5.5"/><circle cx="200" cy="40" r="5.5"/><circle cx="40" cy="120" r="5.5"/><circle cx="120" cy="120" r="5.5"/><circle cx="200" cy="120" r="5.5"/><circle cx="40" cy="200" r="5.5"/><circle cx="120" cy="200" r="5.5"/><circle cx="200" cy="200" r="5.5"/></g><path pathLength="1" d="M40 200V40L120 120L200 40V200"/></svg></div>
+          </div>
+          <svg class="vault__marks" viewBox="0 0 400 200" aria-hidden="true"><path d="M34 40C14 80 14 120 34 160M12 62C0 86 0 114 12 138M366 40c20 40 20 80 0 120M388 62c12 24 12 52 0 76"/></svg>
+          <img class="vault__piece" src="/assets/home/cat.webp" alt="" width="441" height="475" loading="lazy">
+          <p class="hand vault__hint" aria-hidden="true"><span>Де схованка?</span><span>Струси…</span><span>Намалюй свій графічний ключ…</span><span>Лише ти знаєш, що вона тут.</span></p>
+          <button class="vault__again cut" type="button" data-radius="20" data-amp="2" hidden>Струси ще раз</button>
+        </div>
+        <div class="private__words">
+          <p class="eyebrow">Приватність</p>
+          <h2 class="h2" id="privacy-title">Деякі спогади<br>лише для тебе.</h2>
+          <p class="lead">Твій щоденник живе на твоєму iPhone. Немає ні акаунта, ні сервера MimoDays. Заблокуй застосунок, день або окремий момент за допомогою Face ID чи графічного ключа. Перенеси все, що хочеш приховати, до таємної схованки. Струси iPhone, намалюй свій графічний ключ, і вона відкриється.</p>
+          <ul class="facts">
+            <li><strong>Без акаунта</strong> <span>Відкрий і починай.</span></li>
+            <li><strong>Без реклами й стеження</strong> <span>У застосунку ніщо не стежить за тобою.</span></li>
+            <li><strong>Твої файли</strong> <span>Створюй резервні копії й експортуй, коли завгодно.</span></li>
+          </ul>
+          <p class="more"><a href="/uk/privacy-policy/">Як MimoDays береже приватність твого щоденника</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="ways" id="features" aria-labelledby="features-title">
+      <div class="wrap">
+        <h2 class="h2" id="features-title">Більше способів зберегти момент.</h2>
+        <div class="bento">
+          <article class="tile tile--film cut" data-radius="30" data-amp="4"><h3 class="h3">Знімай по-своєму</h3><p>Сповільнене відео, стабілізоване відео, кліпи від секунди до хвилини. Затисни кнопку, і запис почнеться.</p><div class="tile__dog frame"><div class="frame__in"><video data-play="near" data-rate=".4" data-src="/assets/home/dog.mp4" data-poster="/assets/home/dog-poster.webp" width="360" height="450" muted loop playsinline preload="none" aria-label="Собака біжить крізь листя в уповільненому відео"></video></div></div></article>
+          <article class="tile tile--mood cut" data-radius="30" data-amp="4"><h3 class="h3">Обери настрій</h3><p>П’ять облич і кілька слів. День зараховується навіть без фото.</p><img class="tile__moods" src="/assets/home/moods.svg" alt="П’ять облич настрою, від важкого до радісного" width="664" height="120" loading="lazy"></article>
+          <article class="tile tile--widget cut" data-radius="30" data-amp="4"><h3 class="h3">Віджети</h3><p>На Початковому екрані, Екрані блокування та в режимі StandBy.</p><div class="tile__widgets"><img src="/assets/home/snow.webp" alt="" width="350" height="384" loading="lazy"><div class="cut" data-amp="2" data-radius="18"><span class="hand">Цього дня</span><span>рік тому, перший сніг</span></div></div></article>
+          <article class="tile tile--lock cut" data-radius="30" data-amp="4"><h3 class="h3">Графічний ключ</h3><p>Намалюй лінію або скористайся Face ID.</p><svg class="tile__pattern" viewBox="0 0 220 200" aria-hidden="true"><g class="dots"><circle cx="20" cy="16" r="5"/><circle cx="80" cy="16" r="5"/><circle cx="140" cy="16" r="5"/><circle cx="200" cy="16" r="5"/><circle cx="20" cy="72" r="5"/><circle cx="80" cy="72" r="5"/><circle cx="140" cy="72" r="5"/><circle cx="200" cy="72" r="5"/><circle cx="20" cy="128" r="5"/><circle cx="80" cy="128" r="5"/><circle cx="140" cy="128" r="5"/><circle cx="200" cy="128" r="5"/><circle cx="20" cy="184" r="5"/><circle cx="80" cy="184" r="5"/><circle cx="140" cy="184" r="5"/><circle cx="200" cy="184" r="5"/></g><path pathLength="1" d="M20 184V72L80 16l60 56v112h60"/></svg></article>
+          <article class="tile tile--year cut" data-radius="30" data-amp="4"><h3 class="h3">Одна секунда на день</h3><p>Одна секунда за кожен день місяця чи року. З 31 грудня твій рік готовий як фільм.</p><div class="tile__calendar frame"><div class="frame__in"><img src="/assets/home/crop-calendar.webp" alt="" width="640" height="388" loading="lazy"></div></div></article>
+          <article class="tile tile--then cut" data-radius="30" data-amp="4"><h3 class="h3">Тоді й тепер</h3><p>Зніми те саме місце ще раз і поглянь на обидва поруч.</p><div class="tile__pair"><img src="/assets/home/dog.webp" alt="" width="320" height="494" loading="lazy"><img src="/assets/home/snowdog.webp" alt="" width="320" height="441" loading="lazy"></div></article>
+          <article class="tile tile--old cut" data-radius="30" data-amp="4"><h3 class="h3">Старі фото теж</h3><p>Фото, Live Photos і відео, уже зняті в будь-якому застосунку.</p><div class="tile__old"><img src="/assets/home/train.webp" alt="" width="441" height="320" loading="lazy"><img src="/assets/home/sea.webp" alt="" width="481" height="348" loading="lazy"><img src="/assets/home/hike.webp" alt="" width="441" height="459" loading="lazy"></div></article>
+          <article class="tile tile--map cut" data-radius="30" data-amp="4"><h3 class="h3">Мапа спогадів</h3><p>Кожне місце, яке ти обираєш зберегти.</p><div class="tile__map frame"><div class="frame__in"><img src="/assets/home/crop-map.webp" alt="" width="640" height="341" loading="lazy"></div></div></article>
+          <article class="tile tile--words cut" data-radius="30" data-amp="4"><h3 class="h3">Розмовляє 22 мовами</h3><p>Мову можна змінити в Налаштуваннях будь-коли.</p><p class="tile__say hand" lang="de">Dein Leben in kleinen Stücken.</p><p class="tile__say hand" lang="fr">Ta vie, par petits bouts.</p><p class="tile__say tile__say--plain" lang="ja">日々のかけらが、人生になる。</p></article>
+        </div>
+        <p class="more more--two"><a href="/uk/features/">Подивитися всі функції</a> <a href="/uk/compare/">Порівняти з іншими щоденниками</a></p>
+      </div>
+    </section>
+
+    <section class="faq" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq__row">
+        <div class="faq__side"><h2 class="h2" id="faq-title">Запитання</h2><p>Є ще питання? <a href="/uk/support/">Напиши мені</a>. Відповім особисто.</p><p class="hand faq__name">Andrew</p><p class="small">розробник MimoDays</p></div>
         <div class="faq__list">
-          <div class="faq__item cut" data-amp="2"><details open><summary>Чи потрібно щось знімати щодня?</summary><p>Ні. Сюрприз — це запрошення, а не завдання. Пропусти його — нічого не втратиш: тут немає серій і сповіщень про пропущене.</p></details></div>
-          <div class="faq__item cut" data-amp="2"><details><summary>На яких iPhone працює застосунок?</summary><p>На будь-якому iPhone з iOS 18 або новішою версією та на будь-якому iPad з iPadOS 18 або новішою версією.</p></details></div>
-          <div class="faq__item cut" data-amp="2"><details><summary>Чи можна користуватися лише однією камерою?</summary><p>Так. У моменті можна залишити лише один ракурс, прибравши віконце селфі. На iPhone, які не підтримують одночасний запис відео двома камерами, MimoDays використовує одну.</p></details></div>
-          <div class="faq__item cut" data-amp="2"><details><summary>Де зберігаються мої спогади?</summary><p>На твоєму iPhone, у MimoDays. Нічого не надсилається на сервер MimoDays. Щоб мати копію, створи її в розділі Налаштування › Резервна копія та збережи у «Файлах», iCloud Drive чи на комп’ютері.</p></details></div>
-          <div class="faq__item cut" data-amp="2"><details><summary>Чи можна експортувати оригінали фото й відео?</summary><p>Так. Експортуй момент таким, як бачиш його в MimoDays, із віконцем селфі, або як окремі фото й відео, по одному файлу з кожної камери. Можна також експортувати багато моментів одразу в одному архіві.</p></details></div>
-          <div class="faq__item cut" data-amp="2"><details><summary>Чи потрібно за щось платити?</summary><p>Ні. Усі функції безкоштовні. Якщо MimoDays тобі допомагає, можеш залишити чайові за бажанням. Вони нічого не відкривають.</p></details></div>
+          <div class="faq__item cut" data-amp="3"><details open><summary>Чи потрібно за щось платити?</summary><p>Ні. Усі функції безкоштовні. Якщо MimoDays тобі допомагає, можеш залишити чайові за бажанням. Вони нічого не відкривають.</p></details></div>
+          <div class="faq__item cut" data-amp="3"><details><summary>Чи потрібно щось знімати щодня?</summary><p>Ні. Сюрприз — це запрошення, а не завдання. Пропусти його — нічого не втратиш: тут немає серій і сповіщень про пропущене.</p></details></div>
+          <div class="faq__item cut" data-amp="3"><details><summary>На яких iPhone працює застосунок?</summary><p>На будь-якому iPhone з iOS 18 або новішою версією та на будь-якому iPad з iPadOS 18 або новішою версією.</p></details></div>
+          <div class="faq__item cut" data-amp="3"><details><summary>Де зберігаються мої спогади?</summary><p>На твоєму iPhone, у MimoDays. Нічого не надсилається на сервер MimoDays. Щоб мати копію, створи її в розділі Налаштування › Резервна копія та збережи у «Файлах», iCloud Drive чи на комп’ютері.</p></details></div>
+          <div class="faq__item cut" data-amp="3"><details><summary>Чи можна користуватися лише однією камерою?</summary><p>Так. У моменті можна залишити лише один ракурс, прибравши віконце селфі. На iPhone, які не підтримують одночасний запис відео двома камерами, MimoDays використовує одну.</p></details></div>
+          <div class="faq__item cut" data-amp="3"><details><summary>Чи можна експортувати оригінали фото й відео?</summary><p>Так. Експортуй момент таким, як бачиш його в MimoDays, із віконцем селфі, або як окремі фото й відео, по одному файлу з кожної камери. Можна також експортувати багато моментів одразу в одному архіві.</p></details></div>
         </div>
       </div>
     </section>
@@ -264,17 +304,15 @@
     </section>
     <!-- /latest-guides -->
 
-    <section class="final" aria-labelledby="final-title">
+    <section class="last" aria-labelledby="final-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">Один звичайний день. <br>Історія, яку варто зберегти.</h2>
-          <p class="lead">Почни збирати маленькі шматочки життя з MimoDays.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-uk.svg" alt="Завантажте в App Store" width="120" height="40"></a>
-            <span class="hand">Для справжнього життя, а не лише найкращих кадрів.</span>
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">Що тобі хочеться <br>запам’ятати про сьогодні?</h2>
+            <p class="lead">Почни з одного маленького шматочка.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-uk.svg" alt="Завантажте в App Store" width="150" height="50" loading="lazy"></a></div>
           </div>
-          <div class="phone final__phone" aria-hidden="true"><div class="phone__screen"><img class="is-on" src="/assets/screens/ready.jpg" alt="MimoDays" aria-hidden="true" width="552" height="1200" loading="lazy"></div></div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>
@@ -289,6 +327,7 @@
         <a class="store footer-store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-uk.svg" alt="Завантажте в App Store" width="120" height="40" loading="lazy"></a>
       </div>
       <ul class="footer-links">
+        <li><a href="/uk/features/">Можливості</a></li>
         <li><a href="/uk/whats-new/">Що нового</a></li>
         <li><a href="/uk/compare/">Порівняння</a></li>
         <li><a href="/uk/guides/">Статті</a></li>
@@ -296,6 +335,7 @@
         <li><a href="/uk/terms/">Умови використання</a></li>
         <li><a href="/uk/support/">Підтримка</a></li>
       </ul>
+      <div class="footer-big"><span class="mimo" role="img" aria-label="mimo."></span><button class="motion-link" type="button" data-motion aria-pressed="false">Зупинити анімацію</button></div>
       <!-- i18n:languages -->
       <details class="languages"><summary aria-label="Мова: Українська">Українська</summary><ul><li><a href="/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/it/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/nl/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="/sv/" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="/pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li><li><a href="/ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/uk/" hreflang="uk" lang="uk" data-lang="uk" aria-current="true">Українська</a></li><li><a href="/be/" hreflang="be" lang="be" data-lang="be">Беларуская</a></li><li><a href="/hy/" hreflang="hy" lang="hy" data-lang="hy">Հայերեն</a></li><li><a href="/ka/" hreflang="ka" lang="ka" data-lang="ka">ქართული</a></li><li><a href="/kk/" hreflang="kk" lang="kk" data-lang="kk">Қазақ тілі</a></li><li><a href="/tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/he/" hreflang="he" lang="he" data-lang="he">עברית</a></li><li><a href="/ar/" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li><li><a href="/ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/zh-hans/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-hans">简体中文</a></li><li><a href="/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-hant">繁體中文</a></li></ul></details>
       <!-- /i18n:languages -->

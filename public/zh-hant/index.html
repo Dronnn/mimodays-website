@@ -25,12 +25,14 @@
   <link rel="icon" href="/assets/icon-64.png" type="image/png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta name="apple-itunes-app" content="app-id=6835025354">
-  <link rel="preload" href="/assets/video/today.jpg" as="image" fetchpriority="high">
+  <link rel="preload" href="/assets/home/hero-poster.webp" as="image" fetchpriority="high">
   <!-- i18n:theme -->
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
-  <link rel="stylesheet" href="/assets/site.css?v=1a5850c32b">
+  <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/">
@@ -58,7 +60,7 @@
   <!-- /i18n:alternates -->
   <!-- i18n:analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "2186fbebbad44d60b2a0423bd4247046"}'></script><!-- /i18n:analytics -->
 </head>
-<body>
+<body class="home">
   <a class="skip" href="#main">跳至主要內容</a>
 
   <header class="site-header">
@@ -66,14 +68,12 @@
       <a class="wordmark" href="/zh-hant/" aria-label="MimoDays 首頁">MimoDays<img src="/assets/star.svg" alt="MimoDays" aria-hidden="true"></a>
       <nav class="nav" id="site-nav" aria-label="主要導覽">
         <ul>
-          <li><a href="#surprise">如何使用</a></li>
-          <li><a href="#memories">回憶</a></li>
+          <li><a href="/zh-hant/features/">功能</a></li>
           <li><a href="#movie">短片</a></li>
           <li><a href="#privacy">隱私權</a></li>
-          <li><a href="#faq">常見問題</a></li>
-          <li><a href="/zh-hant/whats-new/">新功能</a></li>
-          <li><a href="/zh-hant/compare/">比較</a></li>
           <li><a href="/zh-hant/guides/">指南</a></li>
+          <li><a href="/zh-hant/whats-new/">新功能</a></li>
+          <li class="nav__more"><a href="/zh-hant/compare/">比較</a></li>
         </ul>
       </nav>
       <!-- i18n:switch -->
@@ -86,164 +86,204 @@
   </header>
 
   <main id="main">
-    <div class="story">
-      <!-- WCAG 2.2.2: the screen recordings loop, so they can be stopped. -->
-      <button class="motion-toggle" type="button" aria-pressed="false"><span class="motion-toggle__icon" aria-hidden="true"></span>暫停影片</button>
-      <!-- Wide screens: one phone that stays put while the chapters scroll past and swaps to each chapter's screen. -->
-      <div class="rail" aria-hidden="true">
-        <div class="wrap">
-          <div class="rail__track">
-            <div class="phone">
-              <div class="phone__screen">
-                <video data-screen="today" class="is-on" src="/assets/video/today.mp4" poster="/assets/video/today.jpg" width="552" height="1200" muted loop playsinline preload="none"></video>
-                <video data-screen="surprise" src="/assets/video/surprise.mp4" data-poster="/assets/video/surprise.jpg" width="552" height="1200" muted loop playsinline preload="none"></video>
-                <video data-screen="camera" src="/assets/video/camera.mp4" data-poster="/assets/video/camera.jpg" width="552" height="1200" muted loop playsinline preload="none"></video>
-                <video data-screen="note" src="/assets/video/note.mp4" data-poster="/assets/video/note.jpg" width="552" height="1200" muted loop playsinline preload="none"></video>
-                <video data-screen="memories" src="/assets/video/memories.mp4" data-poster="/assets/video/memories.jpg" width="552" height="1200" muted loop playsinline preload="none"></video>
-                <video data-screen="movie" src="/assets/video/movie.mp4" data-poster="/assets/video/movie.jpg" width="552" height="1200" muted loop playsinline preload="none"></video>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <section class="chapter hero" data-screen="today" aria-labelledby="hero-title">
-        <div class="wrap">
-          <div class="chapter__body">
-            <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">生活，就在此刻</p>
-            <h1 class="h1" id="hero-title">生活，<br>盡在<span class="underlined">點滴。</span></h1>
-            <p class="lead">MimoDays 會在隨機時刻送來通知。放下手邊的事，當下就拍下四周的一切。留住這些平凡瞬間，有一天，看著它們串成自己的故事。</p>
-            <div class="cta-row">
-              <a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-zh-hant.svg" alt="在 App Store 下載" width="150" height="50"></a>
-              <a class="link" href="#surprise">看看如何使用&nbsp;↓</a>
-            </div>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero__row">
+        <div class="hero__words">
+          <p class="eyebrow">私密的影片日記與照片日記</p>
+          <h1 class="h1" id="hero-title">生活，<br>盡在<span class="underlined">點滴。</span></h1>
+          <p class="lead">MimoDays 是一款私密的影片日記。它會在隨機的時間問你，四周有什麼。錄幾秒影片、拍張照片，或直接略過。之後，還能把這些瞬間變成一部短片。</p>
+          <div class="cta-row">
+            <a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-zh-hant.svg" alt="在 App Store 下載" width="150" height="50"></a>
             <div class="hero-qr"><a class="hero-qr__code cut" data-radius="12" data-amp="2" href="https://apps.apple.com/app/id6835025354"><img src="/assets/app-store-qr.svg" alt="App Store 上 MimoDays 的 QR 碼" width="76" height="76"></a><p>在電腦上？用 iPhone 相機掃描。</p></div>
-            <p class="small hero__note">私人的回憶日記。沒有動態牆，沒有壓力。</p>
-            <div class="phone phone--inline"><div class="phone__screen"><video class="is-on" src="/assets/video/today.mp4" poster="/assets/video/today.jpg" width="552" height="1200" muted loop playsinline preload="none" aria-label="MimoDays 的「今天」畫面"></video></div></div>
+            <p class="hero__free">iPhone 和 iPad 上免費使用，所有功能全數包含。<br>不用帳號，也不用訂閱。</p>
           </div>
+          <p class="hand hero__scroll" aria-hidden="true">滑動，點滴就成了短片</p>
         </div>
-      </section>
-
-      <section class="chapter chapter--soft" id="surprise" data-screen="surprise" aria-labelledby="surprise-title">
-        <div class="wrap">
-          <div class="chapter__body">
-            <p class="eyebrow">小驚喜</p>
-            <h2 class="h2" id="surprise-title">真實生活，<br>無法事先安排。</h2>
-            <p class="lead">想法就是這麼簡單。通知會在你選定的時段內隨機到來。放下手邊的事，不論身在何處，立刻拍下眼前原本的樣子。點一下通知，相機就會開啟。正在忙？略過就好。沒有連續天數要維持，也不用因為漏了一天而內疚。</p>
-            <div class="notification" role="img" aria-label="通知：一個小小瞬間，正在發生。看看四周，這一刻也許就會成為回憶。">
-              <img src="/assets/icon-64.png" alt="MimoDays" aria-hidden="true">
-              <span class="app">MIMODAYS</span><span class="time">現在</span>
-              <span class="title">一個小小瞬間，正在發生。</span>
-              <span class="body">看看四周，這一刻也許就會成為回憶。</span>
-            </div>
-            <p><span class="ribbon cut" data-amp="2" data-radius="20"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">下一個驚喜，正在路上</span></p>
-            <div class="phone phone--inline"><div class="phone__screen"><video class="is-on" src="/assets/video/surprise.mp4" data-poster="/assets/video/surprise.jpg" width="552" height="1200" muted loop playsinline preload="none" aria-label="鎖定畫面上的 MimoDays 驚喜"></video></div></div>
+        <div class="stage">
+          <img class="piece piece--coffee" data-at="4.75" src="/assets/home/coffee.webp" alt="" width="541" height="363">
+          <img class="piece piece--cake" data-at="2" src="/assets/home/cake.webp" alt="" width="401" height="528">
+          <img class="piece piece--hike" data-at="3.5" src="/assets/home/hike.webp" alt="" width="441" height="459">
+          <img class="piece piece--rain" data-at="7.25" src="/assets/home/rain.webp" alt="" width="350" height="477">
+          <img class="piece piece--cat" data-at="8.5" src="/assets/home/cat.webp" alt="" width="441" height="475">
+          <img class="piece piece--baking" data-at="9.75" src="/assets/home/baking.webp" alt="" width="441" height="544">
+          <img class="piece piece--sea" data-at="12.25" src="/assets/home/sea.webp" alt="" width="481" height="348">
+          <img class="piece piece--snowdog" data-at="11" src="/assets/home/snowdog.webp" alt="" width="320" height="441">
+          <div class="movie frame">
+            <div class="frame__in"><video data-play src="/assets/home/hero.mp4" poster="/assets/home/hero-poster.webp" width="576" height="1024" muted loop playsinline preload="none" aria-label="由小小瞬間組成的短片：秋葉裡的狗狗、生日、健行、咖啡、雪地裡的朋友、雨、貓咪、烘焙、大海"></video></div>
+            <p class="movie__title hand">我們的一年</p>
+            <div class="player"><button class="player__button" type="button" data-motion aria-pressed="false" aria-label="暫停動畫"></button><span class="player__line" aria-hidden="true"><span></span></span><span class="player__time" aria-hidden="true">0:14</span></div>
           </div>
-        </div>
-      </section>
-
-      <section class="chapter" id="cameras" data-screen="camera" aria-labelledby="cameras-title">
-        <div class="wrap">
-          <div class="chapter__body">
-            <p class="eyebrow">兩個鏡頭，一個瞬間</p>
-            <h2 class="h2" id="cameras-title">自己，與<br>身邊的世界。</h2>
-            <p class="lead">把眼前的風景和自己的表情，留在同一段回憶裡。拍張照片，或錄一小段影片。日後回看，兩個視角會說出更完整的故事。</p>
-            <p class="footnote">同時使用兩個鏡頭錄影，需要支援此功能的 iPhone 或 iPad。其他裝置會使用單一鏡頭。</p>
-            <div class="phone phone--inline"><div class="phone__screen"><video class="is-on" src="/assets/video/camera.mp4" data-poster="/assets/video/camera.jpg" width="552" height="1200" muted loop playsinline preload="none" aria-label="含有自拍小視窗的 MimoDays 相機"></video></div></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="chapter chapter--soft" id="note" data-screen="note" aria-labelledby="note-title">
-        <div class="wrap">
-          <div class="chapter__body">
-            <p class="eyebrow">幾句話，真實的聲音</p>
-            <h2 class="h2" id="note-title">留幾句話，<br>給未來的自己。</h2>
-            <p class="lead">當時在做什麼？心裡想著什麼？加一句話、錄製語音筆記，或一個字也不寫，直接儲存瞬間。日期和時間會自動記錄；地點則可自由選擇。</p>
-            <figure class="note cut" data-amp="3">
-              <p>咖啡、雨，還有一個怎麼都修不好的程式錯誤。</p>
-              <span>星期三，下午 2:37・第比利斯</span>
-            </figure>
-            <figure class="voice cut" data-amp="3">
-              <div class="voice__row">
-                <span class="voice__play" aria-hidden="true"></span>
-                <svg class="voice__wave" viewBox="0 0 124 28" preserveAspectRatio="none" aria-hidden="true"><g fill="currentColor">
-                  <rect x="0" y="11" width="2" height="6" rx="1"/><rect x="4" y="8" width="2" height="12" rx="1"/><rect x="8" y="4" width="2" height="20" rx="1"/><rect x="12" y="9" width="2" height="10" rx="1"/><rect x="16" y="2" width="2" height="24" rx="1"/><rect x="20" y="7" width="2" height="14" rx="1"/><rect x="24" y="10" width="2" height="8" rx="1"/><rect x="28" y="5" width="2" height="18" rx="1"/><rect x="32" y="1" width="2" height="26" rx="1"/><rect x="36" y="8" width="2" height="12" rx="1"/><rect x="40" y="11" width="2" height="6" rx="1"/><rect x="44" y="6" width="2" height="16" rx="1"/><rect x="48" y="3" width="2" height="22" rx="1"/><rect x="52" y="9" width="2" height="10" rx="1"/><rect x="56" y="5" width="2" height="18" rx="1"/><rect x="60" y="10" width="2" height="8" rx="1"/><rect x="64" y="2" width="2" height="24" rx="1"/><rect x="68" y="7" width="2" height="14" rx="1"/><rect x="72" y="11" width="2" height="6" rx="1"/><rect x="76" y="4" width="2" height="20" rx="1"/><rect x="80" y="8" width="2" height="12" rx="1"/><rect x="84" y="6" width="2" height="16" rx="1"/><rect x="88" y="10" width="2" height="8" rx="1"/><rect x="92" y="3" width="2" height="22" rx="1"/><rect x="96" y="9" width="2" height="10" rx="1"/><rect x="100" y="7" width="2" height="14" rx="1"/><rect x="104" y="11" width="2" height="6" rx="1"/><rect x="108" y="5" width="2" height="18" rx="1"/><rect x="112" y="9" width="2" height="10" rx="1"/><rect x="116" y="11" width="2" height="6" rx="1"/><rect x="120" y="12" width="2" height="4" rx="1"/>
-                </g></svg>
-                <span class="voice__time">0:12</span>
-              </div>
-              <p>「她做到了，她真的做到了。看她多厲害……」</p>
-              <small>在這部 iPhone 上轉錄</small>
-            </figure>
-            <div class="phone phone--inline"><div class="phone__screen"><video class="is-on" src="/assets/video/note.mp4" data-poster="/assets/video/note.jpg" width="552" height="1200" muted loop playsinline preload="none" aria-label="儲存含有說明文字和筆記的瞬間"></video></div></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="chapter" id="memories" data-screen="memories" aria-labelledby="memories-title">
-        <div class="wrap">
-          <div class="chapter__body">
-            <p class="eyebrow">行事曆、地圖、時間軸</p>
-            <h2 class="h2" id="memories-title">時間、地點，<br>回憶都記得。</h2>
-            <p class="lead">依日期找回某個午後，依地點重訪某條街道。或就順著時間，慢慢翻看回憶。</p>
-            <div class="cards cards--stack">
-              <div class="feature cut"><h3 class="h3">每一天，都有位置</h3><p>有拍下瞬間的日子，都會在行事曆上標記。</p></div>
-              <div class="feature cut"><h3 class="h3">回到曾經去過的地方</h3><p>把選擇留下的地點，放在同一張地圖上。</p></div>
-              <div class="feature cut"><h3 class="h3">慢慢翻看生活點滴</h3><p>瞬間依序排列，連同筆記與聲音一起留下。</p></div>
-            </div>
-            <div class="phone phone--inline"><div class="phone__screen"><video class="is-on" src="/assets/video/memories.mp4" data-poster="/assets/video/memories.jpg" width="552" height="1200" muted loop playsinline preload="none" aria-label="行事曆中的回憶"></video></div></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="chapter chapter--plum" id="movie" data-screen="movie" aria-labelledby="movie-title">
-        <div class="wrap">
-          <img class="spark" src="/assets/star-apricot.svg" alt="MimoDays" aria-hidden="true">
-          <div class="chapter__body">
-            <p class="eyebrow">自己的短片</p>
-            <h2 class="h2" id="movie-title">有一天，這些點滴<br>會成為一部短片。</h2>
-            <p class="lead">選一個月、一年，或任一段時光。MimoDays 會將瞬間連同各自的日期、地點和語音筆記串在一起，讓生活裡再細微的變化，都能看見。</p>
-            <p class="lead">把它設為 9:16，分享到 TikTok、Instagram Reels 和 Stories 或 YouTube Shorts。</p>
-            <div class="cards cards--options">
-              <div class="option cut"><h3 class="h3">快速回顧</h3><p>最長一分鐘</p></div>
-              <div class="option cut"><h3 class="h3">完整故事</h3><p>每個瞬間，依序呈現</p></div>
-              <div class="option cut"><h3 class="h3">做成喜歡的樣子</h3><p>裁剪、說明文字、音樂</p></div>
-            </div>
-            <ol class="months" aria-label="一年中的各月份，已選取 10 月">
-              <li>1月</li><li>2月</li><li>3月</li><li>4月</li><li>5月</li><li>6月</li><li>7月</li><li>8月</li><li>9月</li><li class="now">10月</li><li>11月</li><li>12月</li>
-            </ol>
-            <div class="phone phone--inline"><div class="phone__screen"><video class="is-on" src="/assets/video/movie.mp4" data-poster="/assets/video/movie.jpg" width="552" height="1200" muted loop playsinline preload="none" aria-label="短片編輯器"></video></div></div>
-          </div>
-        </div>
-      </section>
-    </div>
-
-    <section class="privacy" id="privacy" aria-labelledby="privacy-title">
-      <div class="wrap">
-        <p class="eyebrow">隱私權</p>
-        <h2 class="h2" id="privacy-title">私人的故事，<br>沒有社群動態牆。</h2>
-        <p class="lead">MimoDays 為回憶而做，不為追蹤人數。沒有公開時間軸，沒有按讚，也沒有分享的壓力。要保留、匯出或刪除什麼，都由自己決定。</p>
-        <div class="cards cards--facts">
-          <div class="fact cut"><h3 class="h3">不需要帳號</h3><p>開啟 App 就能開始，不用註冊。</p></div>
-          <div class="fact cut"><h3 class="h3">留在自己的 iPhone 上</h3><p>瞬間保存在自己的裝置上，不會存到 MimoDays 伺服器。</p></div>
-          <div class="fact cut"><h3 class="h3">地點，自由選擇</h3><p>是否記錄位置、要多精確，都能自己決定。</p></div>
-          <div class="fact cut"><h3 class="h3">自己的備份，自己的檔案</h3><p>隨時都能將備份儲存到「檔案」或「iCloud 雲碟」。</p></div>
-          <div class="fact cut"><h3 class="h3">沒有廣告，沒有追蹤</h3><p>App 沒有使用情況分析，也沒有第三方追蹤工具。這個網站只計算造訪次數，不使用 Cookie。</p></div>
-          <div class="fact cut"><h3 class="h3">全部匯出</h3><p>將照片和影片匯出，可以保留畫面上的樣子，也可以選擇原始檔。</p></div>
+          <img class="stage__star" src="/assets/star-apricot.svg" alt="" width="40" height="41">
         </div>
       </div>
     </section>
 
-    <section class="faq" id="faq" aria-labelledby="faq-title">
+    <section class="surprise" id="surprise" aria-labelledby="surprise-title">
+      <div class="wrap surprise__row">
+        <div class="surprise__view">
+          <div class="surprise__phone frame" data-cut="card" data-radius="42" data-amp="4" data-seed="3">
+            <div class="frame__in"><video data-play="near" data-src="/assets/home/camera.mp4" data-poster="/assets/home/camera-poster.webp" width="540" height="1170" muted loop playsinline preload="none" aria-label="MimoDays 相機同時錄下秋季市集和一位紅髮女子：一個鏡頭對著市集，另一個對著她"></video></div>
+          </div>
+          <button class="notification cut" type="button" data-amp="2" data-radius="24" aria-label="通知：一個小小瞬間，正在發生。看看四周，這一刻也許就會成為回憶。"><img src="/assets/icon-64.png" alt="" width="46" height="46"> <span class="title">一個小小瞬間，正在發生。</span><span class="time">現在</span> <span class="body">看看四周，這一刻也許就會成為回憶。</span></button>
+          <p class="hand surprise__hint" aria-hidden="true">你當下的時間。點一下</p>
+        </div>
+        <div class="surprise__words">
+          <p class="eyebrow">小驚喜</p>
+          <h2 class="h2" id="surprise-title">現在是<span data-now="time">下午 2:37</span>，<span data-now="day">星期一</span>。<br>你四周有什麼？</h2>
+          <p class="lead">偶爾，MimoDays 會問問你。錄幾秒影片、拍張照片，或繼續過你的日子。哪幾天、哪些時段都由你決定，不必維持連續天數。</p>
+          <div class="surprise__two">
+            <h3 class="h3">兩個鏡頭，一個瞬間</h3>
+            <p>眼前的市集，還有站在那裡的感受。適用於可同時用兩個鏡頭錄影的 iPhone。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="editor" id="movie" aria-labelledby="movie-title">
       <div class="wrap">
-        <h2 class="h2" id="faq-title">常見問題</h2>
+        <div class="editor__head">
+          <p class="eyebrow">試試影片編輯器</p>
+          <h2 class="h2" id="movie-title">這些點滴，會變成一部短片。</h2>
+          <p class="lead">選一個月、一年或一趟旅行。MimoDays 會把你的瞬間依序排好。修剪片段、加上文字和音樂，或錄下自己的聲音。</p>
+        </div>
+        <div class="editor__row">
+          <div class="preview" data-look="none" data-ratio="9:16">
+            <div class="preview__box frame">
+              <div class="frame__in"><video data-play="near" data-src="/assets/home/year.mp4" data-poster="/assets/home/year-poster.webp" width="480" height="854" muted loop playsinline preload="none" aria-label="由一年中十一個瞬間組成的短片，搭配你挑選的樣式和特效"></video><span class="preview__grain" aria-hidden="true"></span><canvas class="preview__effects" aria-hidden="true"></canvas></div>
+              <p class="preview__title hand" data-from="0" data-to="2">我們的一年</p>
+              <p class="preview__title hand" data-from="2" data-to="5" hidden>春天，終於來了。</p>
+              <p class="preview__title hand" data-from="11" data-to="13.5" hidden>乖狗狗。</p>
+            </div>
+          </div>
+          <div class="editor__tools">
+            <h3 class="h3" id="looks-title">換個光線</h3>
+            <div class="picks" role="group" aria-labelledby="looks-title">
+              <button class="pick" type="button" data-look="none" aria-pressed="true"><span class="frame"><span class="frame__in"><img src="/assets/home/clip-blossom.webp" alt="" width="200" height="124" loading="lazy"></span></span>原始</button>
+              <button class="pick" type="button" data-look="film" aria-pressed="false"><span class="frame"><span class="frame__in"><img src="/assets/home/clip-blossom.webp" alt="" width="200" height="124" loading="lazy"></span></span>老電影</button>
+              <button class="pick" type="button" data-look="faded" aria-pressed="false"><span class="frame"><span class="frame__in"><img src="/assets/home/clip-blossom.webp" alt="" width="200" height="124" loading="lazy"></span></span>褪色</button>
+              <button class="pick" type="button" data-look="warm" aria-pressed="false"><span class="frame"><span class="frame__in"><img src="/assets/home/clip-blossom.webp" alt="" width="200" height="124" loading="lazy"></span></span>暖色</button>
+            </div>
+            <h3 class="h3" id="effects-title">加點特效</h3>
+            <div class="effects" role="group" aria-labelledby="effects-title">
+              <button class="fx fx--confetti" type="button" data-effect="confetti"><span class="frame" data-cut="card" data-radius="16" data-amp="2.5" data-seed="3"><span class="frame__in"><canvas aria-hidden="true"></canvas></span></span><span class="fx__name">五彩紙屑</span></button>
+              <button class="fx fx--fireworks" type="button" data-effect="fireworks"><span class="frame" data-cut="card" data-radius="16" data-amp="2.5" data-seed="7"><span class="frame__in"><canvas aria-hidden="true"></canvas></span></span><span class="fx__name">煙火</span></button>
+              <button class="fx fx--sparklers" type="button" data-effect="sparklers"><span class="frame" data-cut="card" data-radius="16" data-amp="2.5" data-seed="11"><span class="frame__in"><canvas aria-hidden="true"></canvas></span></span><span class="fx__name">仙女棒</span></button>
+              <button class="fx fx--snow" type="button" data-effect="snow"><span class="frame" data-cut="card" data-radius="16" data-amp="2.5" data-seed="15"><span class="frame__in"><canvas aria-hidden="true"></canvas></span></span><span class="fx__name">雪花</span></button>
+              <button class="fx fx--hearts" type="button" data-effect="hearts"><span class="frame" data-cut="card" data-radius="16" data-amp="2.5" data-seed="19"><span class="frame__in"><canvas aria-hidden="true"></canvas></span></span><span class="fx__name">愛心</span></button>
+            </div>
+            <p class="hand editor__hint" aria-hidden="true">點一下，就加進短片裡</p>
+          </div>
+          <figure class="editor__app"><img src="/assets/home/screen-editor.webp" alt="iPhone 上的 MimoDays 影片編輯器：一年來的片段，加上文字、貼圖、特效和聲音" width="667" height="1418" loading="lazy"><figcaption class="hand">一整年，都在 App 裡</figcaption></figure>
+        </div>
+        <div class="timeline cut" data-radius="24" data-amp="3">
+          <div class="timeline__bar">
+            <button class="player__button" type="button" data-motion aria-pressed="false" aria-label="暫停動畫"></button><span class="timeline__time" aria-hidden="true"><span>0:00</span> / 0:24</span>
+            <div class="ratios" role="group" aria-label="短片的比例"><button type="button" data-ratio="9:16" aria-pressed="true">9:16</button><button type="button" data-ratio="16:9" aria-pressed="false">16:9</button><button type="button" data-ratio="1:1" aria-pressed="false">1:1</button></div>
+          </div>
+          <div class="strip"><div class="lanes" aria-hidden="true">
+            <img src="/assets/home/clip-snow.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-blossom.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-train.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-cake.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-market.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-dog.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-hike.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-coffee.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-rain.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-baking.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-sea.webp" alt="" width="200" height="124" loading="lazy">
+            <span class="lane lane--text cut" data-amp="1.5" data-radius="9">我們的一年</span><span class="lane lane--text lane--spring cut" data-amp="1.5" data-radius="9">春天，終於來了。</span><span class="lane lane--confetti cut" data-amp="1.5" data-radius="9">★ 五彩紙屑</span><span class="lane lane--hearts cut" data-amp="1.5" data-radius="9">♥ 愛心</span>
+            <span class="lanes__yours"></span>
+            <span class="lane lane--song cut" data-amp="1.5" data-radius="9">音樂</span><span class="lane lane--voice cut" data-amp="1.5" data-radius="9">你的聲音</span><span class="lane lane--song2 cut" data-amp="1.5" data-radius="9">音樂</span>
+            <i class="playhead"></i>
+          </div></div>
+        </div>
+        <p class="editor__save">短片可以存成直式、橫式或方形。直式很適合 Reels、TikTok 和 Shorts。沒有浮水印。</p>
+      </div>
+    </section>
+
+    <section class="memories" id="memories" aria-labelledby="memories-title">
+      <div class="wrap memories__row">
+        <div class="memories__words">
+          <h2 class="h2" id="memories-title">去年十一月，<br>你在哪裡？</h2>
+          <p class="lead">在月曆上點開某一天、滑過拼貼，或在地圖上回到某條街。那年今日會帶你重溫往年同一天。</p>
+          <div class="views" role="group" aria-label="回顧回憶的各種方式">
+            <button class="cut" data-radius="22" data-amp="2" type="button" data-view="calendar" aria-pressed="true">月曆</button>
+            <button class="cut" data-radius="22" data-amp="2" type="button" data-view="mosaic" aria-pressed="false">拼貼</button>
+            <button class="cut" data-radius="22" data-amp="2" type="button" data-view="map" aria-pressed="false">地圖</button>
+          </div>
+        </div>
+        <div class="wall" data-view="calendar">
+          <img class="piece piece--w1" src="/assets/home/picnic.webp" alt="" width="381" height="430" loading="lazy">
+          <img class="piece piece--w2" src="/assets/home/rain.webp" alt="" width="350" height="477" loading="lazy">
+          <img class="piece piece--w3" src="/assets/home/baking.webp" alt="" width="441" height="544" loading="lazy">
+          <img class="piece piece--w4" src="/assets/home/snow.webp" alt="" width="350" height="384" loading="lazy">
+          <img class="piece piece--w5" src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy">
+          <img class="piece piece--w6" src="/assets/home/dinner.webp" alt="" width="350" height="384" loading="lazy">
+          <img class="piece piece--w7" src="/assets/home/train.webp" alt="" width="441" height="320" loading="lazy">
+          <div class="wall__phone">
+            <img class="is-on" data-view="calendar" src="/assets/home/screen-calendar.webp" alt="MimoDays 裡以月曆呈現的回憶：十一月的每一天都有一張小照片" width="667" height="1418" loading="lazy">
+            <img data-view="mosaic" aria-hidden="true" src="/assets/home/screen-mosaic.webp" alt="MimoDays 裡以照片和影片拼貼成的回憶，依月份排列" width="667" height="1418" loading="lazy">
+            <img data-view="map" aria-hidden="true" src="/assets/home/screen-map.webp" alt="MimoDays 裡呈現在地圖上的回憶，每個地點都有一張照片" width="667" height="1418" loading="lazy">
+          </div>
+        </div>
+        <div class="memories__notes">
+          <figure class="note cut" data-amp="3"><p>和 Mia 的第一場雪。<br>那天，我們做什麼都遲了。</p><span>星期四，中午 12:16</span></figure>
+          <figure class="voice cut" data-amp="3">
+            <div class="voice__row"><svg class="voice__mic" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20"/><path d="M20 9.5a4 4 0 0 1 4 4v6a4 4 0 0 1-8 0v-6a4 4 0 0 1 4-4zM12.5 19a7.5 7.5 0 0 0 15 0M20 26.5v4M16.5 30.5h7"/></svg><span class="voice__wave" aria-hidden="true"></span><span class="voice__time">0:12</span></div>
+            <p>「又來了。直接穿過落葉……」</p>
+          </figure>
+          <div class="memories__nothing"><h3 class="h3">沒東西可拍？</h3><p>寫一句話、錄下聲音，或只選個心情。在 iOS 26 或以上版本，MimoDays 能把語音筆記轉成文字，支援 17 種語言。</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="private" id="privacy" aria-labelledby="privacy-title">
+      <div class="wrap private__row">
+        <div class="vault">
+          <div class="vault__phone">
+            <img class="vault__memories" src="/assets/home/screen-mosaic.webp" alt="" width="667" height="1418" loading="lazy">
+            <img class="vault__blur" src="/assets/home/screen-blur.webp" alt="" width="667" height="1418" loading="lazy">
+            <img class="vault__inside" src="/assets/home/screen-vault.webp" alt="MimoDays 的保險箱：十二個只存在這裡的瞬間" width="667" height="1418" loading="lazy">
+            <div class="vault__pad cut" data-radius="26" data-amp="4" aria-hidden="true"><svg viewBox="0 0 240 240"><g><circle cx="40" cy="40" r="5.5"/><circle cx="120" cy="40" r="5.5"/><circle cx="200" cy="40" r="5.5"/><circle cx="40" cy="120" r="5.5"/><circle cx="120" cy="120" r="5.5"/><circle cx="200" cy="120" r="5.5"/><circle cx="40" cy="200" r="5.5"/><circle cx="120" cy="200" r="5.5"/><circle cx="200" cy="200" r="5.5"/></g><path pathLength="1" d="M40 200V40L120 120L200 40V200"/></svg></div>
+          </div>
+          <svg class="vault__marks" viewBox="0 0 400 200" aria-hidden="true"><path d="M34 40C14 80 14 120 34 160M12 62C0 86 0 114 12 138M366 40c20 40 20 80 0 120M388 62c12 24 12 52 0 76"/></svg>
+          <img class="vault__piece" src="/assets/home/cat.webp" alt="" width="441" height="475" loading="lazy">
+          <p class="hand vault__hint" aria-hidden="true"><span>保險箱在哪裡？</span><span>搖一搖……</span><span>畫出你的圖形……</span><span>只有你知道它就在那裡。</span></p>
+          <button class="vault__again cut" type="button" data-radius="20" data-amp="2" hidden>再搖一次</button>
+        </div>
+        <div class="private__words">
+          <p class="eyebrow">私密</p>
+          <h2 class="h2" id="privacy-title">有些回憶<br>只屬於你。</h2>
+          <p class="lead">你的日記就住在你的 iPhone 裡。沒有帳號，也沒有 MimoDays 伺服器。用 Face ID 或圖形，鎖住整個 App、某一天或某個瞬間。想藏起來的內容，都可以收進秘密保險箱。搖一搖 iPhone、畫出你的圖形，保險箱就會打開。</p>
+          <ul class="facts">
+            <li><strong>不用帳號</strong> <span>打開就能開始。</span></li>
+            <li><strong>沒有廣告，也不追蹤</strong> <span>App 裡沒有任何東西會盯著你。</span></li>
+            <li><strong>你的檔案</strong> <span>隨時都能備份和匯出。</span></li>
+          </ul>
+          <p class="more"><a href="/zh-hant/privacy-policy/">MimoDays 如何守住日記的隱私</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="ways" id="features" aria-labelledby="features-title">
+      <div class="wrap">
+        <h2 class="h2" id="features-title">留住瞬間的更多方法。</h2>
+        <div class="bento">
+          <article class="tile tile--film cut" data-radius="30" data-amp="4"><h3 class="h3">用你的方式拍</h3><p>慢動作、穩定錄影，片段長度從一秒到一分鐘。按住按鈕，就會開始錄影。</p><div class="tile__dog frame"><div class="frame__in"><video data-play="near" data-rate=".4" data-src="/assets/home/dog.mp4" data-poster="/assets/home/dog-poster.webp" width="360" height="450" muted loop playsinline preload="none" aria-label="狗狗在落葉間奔跑的慢動作畫面"></video></div></div></article>
+          <article class="tile tile--mood cut" data-radius="30" data-amp="4"><h3 class="h3">選個心情</h3><p>五種表情，加上幾句話。就算沒有照片，這一天也算數。</p><img class="tile__moods" src="/assets/home/moods.svg" alt="五種心情表情，從沉重到開心" width="664" height="120" loading="lazy"></article>
+          <article class="tile tile--widget cut" data-radius="30" data-amp="4"><h3 class="h3">小工具</h3><p>可用於主畫面、鎖定畫面和 StandBy。</p><div class="tile__widgets"><img src="/assets/home/snow.webp" alt="" width="350" height="384" loading="lazy"><div class="cut" data-amp="2" data-radius="18"><span class="hand">那年今日</span><span>一年前，初雪</span></div></div></article>
+          <article class="tile tile--lock cut" data-radius="30" data-amp="4"><h3 class="h3">圖形鎖</h3><p>畫出圖形，或使用 Face ID。</p><svg class="tile__pattern" viewBox="0 0 220 200" aria-hidden="true"><g class="dots"><circle cx="20" cy="16" r="5"/><circle cx="80" cy="16" r="5"/><circle cx="140" cy="16" r="5"/><circle cx="200" cy="16" r="5"/><circle cx="20" cy="72" r="5"/><circle cx="80" cy="72" r="5"/><circle cx="140" cy="72" r="5"/><circle cx="200" cy="72" r="5"/><circle cx="20" cy="128" r="5"/><circle cx="80" cy="128" r="5"/><circle cx="140" cy="128" r="5"/><circle cx="200" cy="128" r="5"/><circle cx="20" cy="184" r="5"/><circle cx="80" cy="184" r="5"/><circle cx="140" cy="184" r="5"/><circle cx="200" cy="184" r="5"/></g><path pathLength="1" d="M20 184V72L80 16l60 56v112h60"/></svg></article>
+          <article class="tile tile--year cut" data-radius="30" data-amp="4"><h3 class="h3">每天一秒</h3><p>每天取一秒，集滿一個月或一整年。到了 12 月 31 日，屬於你的年度短片就完成了。</p><div class="tile__calendar frame"><div class="frame__in"><img src="/assets/home/crop-calendar.webp" alt="" width="640" height="388" loading="lazy"></div></div></article>
+          <article class="tile tile--then cut" data-radius="30" data-amp="4"><h3 class="h3">當時與現在</h3><p>在同一個地方再拍一次，就能並排對照。</p><div class="tile__pair"><img src="/assets/home/dog.webp" alt="" width="320" height="494" loading="lazy"><img src="/assets/home/snowdog.webp" alt="" width="320" height="441" loading="lazy"></div></article>
+          <article class="tile tile--old cut" data-radius="30" data-amp="4"><h3 class="h3">舊照片也行</h3><p>你已經拍好的照片、Live Photos 和影片，不管來自哪個 App 都行。</p><div class="tile__old"><img src="/assets/home/train.webp" alt="" width="441" height="320" loading="lazy"><img src="/assets/home/sea.webp" alt="" width="481" height="348" loading="lazy"><img src="/assets/home/hike.webp" alt="" width="441" height="459" loading="lazy"></div></article>
+          <article class="tile tile--map cut" data-radius="30" data-amp="4"><h3 class="h3">回憶地圖</h3><p>每個你選擇留下的地方。</p><div class="tile__map frame"><div class="frame__in"><img src="/assets/home/crop-map.webp" alt="" width="640" height="341" loading="lazy"></div></div></article>
+          <article class="tile tile--words cut" data-radius="30" data-amp="4"><h3 class="h3">會說 22 種語言</h3><p>隨時都能在「設定」裡切換。</p><p class="tile__say hand" lang="de">Dein Leben in kleinen Stücken.</p><p class="tile__say hand" lang="fr">Ta vie, par petits bouts.</p><p class="tile__say tile__say--plain" lang="ja">日々のかけらが、人生になる。</p></article>
+        </div>
+        <p class="more more--two"><a href="/zh-hant/features/">查看所有功能</a> <a href="/zh-hant/compare/">與其他日記 App 比較</a></p>
+      </div>
+    </section>
+
+    <section class="faq" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq__row">
+        <div class="faq__side"><h2 class="h2" id="faq-title">常見問題</h2><p>還有其他問題嗎？<a href="/zh-hant/support/">寫信給我</a>，我會親自回覆。</p><p class="hand faq__name">Andrew</p><p class="small">MimoDays 的開發者</p></div>
         <div class="faq__list">
-          <div class="faq__item cut" data-amp="2"><details open><summary>每天都一定要拍下瞬間嗎？</summary><p>不用。驚喜是一份邀請，不是作業。略過也不會失去什麼：沒有連續天數，也不會收到錯過哪些瞬間的通知。</p></details></div>
-          <div class="faq__item cut" data-amp="2"><details><summary>哪些 iPhone 可以使用？</summary><p>任何搭載 iOS 18 或以上版本的 iPhone，以及任何搭載 iPadOS 18 或以上版本的 iPad 都可以。</p></details></div>
-          <div class="faq__item cut" data-amp="2"><details><summary>可以只用一個鏡頭嗎？</summary><p>可以。移除自拍小視窗，瞬間就能只保留一個畫面。不支援雙鏡頭同時錄影的 iPhone，MimoDays 會使用單一鏡頭。</p></details></div>
-          <div class="faq__item cut" data-amp="2"><details><summary>回憶儲存在哪裡？</summary><p>就在自己的 iPhone 上，保存在 MimoDays 裡。任何內容都不會傳到 MimoDays 伺服器。若想保留副本，可以在「設定」›「備份」中製作備份，再儲存到「檔案」、「iCloud 雲碟」或電腦。</p></details></div>
-          <div class="faq__item cut" data-amp="2"><details><summary>可以匯出原始照片和影片嗎？</summary><p>可以。匯出瞬間時，可以保留在 MimoDays 中看到的樣子，包含自拍小視窗，也可以分別匯出照片和影片，每個鏡頭各一個檔案。還能一次將多個瞬間匯出成一個封存檔。</p></details></div>
-          <div class="faq__item cut" data-amp="2"><details><summary>需要付費嗎？</summary><p>不用，所有功能都免費。如果 MimoDays 對生活有幫助，可以自願付小費支持；小費不會解鎖任何功能。</p></details></div>
+          <div class="faq__item cut" data-amp="3"><details open><summary>需要付費嗎？</summary><p>不用，所有功能都免費。如果 MimoDays 對生活有幫助，可以自願付小費支持；小費不會解鎖任何功能。</p></details></div>
+          <div class="faq__item cut" data-amp="3"><details><summary>每天都一定要拍下瞬間嗎？</summary><p>不用。驚喜是一份邀請，不是作業。略過也不會失去什麼：沒有連續天數，也不會收到錯過哪些瞬間的通知。</p></details></div>
+          <div class="faq__item cut" data-amp="3"><details><summary>哪些 iPhone 可以使用？</summary><p>任何搭載 iOS 18 或以上版本的 iPhone，以及任何搭載 iPadOS 18 或以上版本的 iPad 都可以。</p></details></div>
+          <div class="faq__item cut" data-amp="3"><details><summary>回憶儲存在哪裡？</summary><p>就在自己的 iPhone 上，保存在 MimoDays 裡。任何內容都不會傳到 MimoDays 伺服器。若想保留副本，可以在「設定」›「備份」中製作備份，再儲存到「檔案」、「iCloud 雲碟」或電腦。</p></details></div>
+          <div class="faq__item cut" data-amp="3"><details><summary>可以只用一個鏡頭嗎？</summary><p>可以。移除自拍小視窗，瞬間就能只保留一個畫面。不支援雙鏡頭同時錄影的 iPhone，MimoDays 會使用單一鏡頭。</p></details></div>
+          <div class="faq__item cut" data-amp="3"><details><summary>可以匯出原始照片和影片嗎？</summary><p>可以。匯出瞬間時，可以保留在 MimoDays 中看到的樣子，包含自拍小視窗，也可以分別匯出照片和影片，每個鏡頭各一個檔案。還能一次將多個瞬間匯出成一個封存檔。</p></details></div>
         </div>
       </div>
     </section>
@@ -262,17 +302,15 @@
     </section>
     <!-- /latest-guides -->
 
-    <section class="final" aria-labelledby="final-title">
+    <section class="last" aria-labelledby="final-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">平凡的一天。<br>值得留下的故事。</h2>
-          <p class="lead">用 MimoDays，開始收集生活點滴。</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-zh-hant.svg" alt="在 App Store 下載" width="120" height="40"></a>
-            <span class="hand">為真實生活而做，不必只挑精彩片段。</span>
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">關於今天，你想<br>記住什麼？</h2>
+            <p class="lead">從一個小點滴開始。</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-zh-hant.svg" alt="在 App Store 下載" width="150" height="50" loading="lazy"></a></div>
           </div>
-          <div class="phone final__phone" aria-hidden="true"><div class="phone__screen"><img class="is-on" src="/assets/screens/ready.jpg" alt="MimoDays" aria-hidden="true" width="552" height="1200" loading="lazy"></div></div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>
@@ -287,6 +325,7 @@
         <a class="store footer-store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-zh-hant.svg" alt="在 App Store 下載" width="120" height="40" loading="lazy"></a>
       </div>
       <ul class="footer-links">
+        <li><a href="/zh-hant/features/">功能</a></li>
         <li><a href="/zh-hant/whats-new/">新功能</a></li>
         <li><a href="/zh-hant/compare/">比較</a></li>
         <li><a href="/zh-hant/guides/">指南</a></li>
@@ -294,6 +333,7 @@
         <li><a href="/zh-hant/terms/">使用條款</a></li>
         <li><a href="/zh-hant/support/">支援</a></li>
       </ul>
+      <div class="footer-big"><span class="mimo" role="img" aria-label="mimo."></span><button class="motion-link" type="button" data-motion aria-pressed="false">暫停動畫</button></div>
       <!-- i18n:languages -->
       <details class="languages"><summary aria-label="語言: 繁體中文">繁體中文</summary><ul><li><a href="/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/it/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/nl/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="/sv/" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="/pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li><li><a href="/ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/uk/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/be/" hreflang="be" lang="be" data-lang="be">Беларуская</a></li><li><a href="/hy/" hreflang="hy" lang="hy" data-lang="hy">Հայերեն</a></li><li><a href="/ka/" hreflang="ka" lang="ka" data-lang="ka">ქართული</a></li><li><a href="/kk/" hreflang="kk" lang="kk" data-lang="kk">Қазақ тілі</a></li><li><a href="/tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/he/" hreflang="he" lang="he" data-lang="he">עברית</a></li><li><a href="/ar/" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li><li><a href="/ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/zh-hans/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-hans">简体中文</a></li><li><a href="/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-hant" aria-current="true">繁體中文</a></li></ul></details>
       <!-- /i18n:languages -->

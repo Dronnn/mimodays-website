@@ -71,7 +71,7 @@ GROUPS = [
         ("Text, stickers, effects", "Confetti, fireworks, sparklers, snow and hearts. Move, turn and resize them with your fingers."),
         ("Looks", "Old film, faded, warm, cold, black and white, punchy."),
         ("Music and your voice", "Several songs and voice-overs in one movie, with smooth fades."),
-        ("One second per day", "One beat for each day of the month or the year."),
+        ("One second per day", "One second for each day of the month or the year."),
         ("Vertical, wide or square", "Save it for Reels, TikTok and Shorts, or just for the family. No watermark."),
     ]),
     ("Keep it yours", "cat", [

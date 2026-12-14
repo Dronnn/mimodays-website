@@ -25,13 +25,15 @@
   <link rel="icon" href="/assets/icon-64.png" type="image/png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta name="apple-itunes-app" content="app-id=6835025354">
-  <link rel="preload" href="/assets/video/today.jpg" as="image" fetchpriority="high">
+  <link rel="preload" href="/assets/home/hero-poster.webp" as="image" fetchpriority="high">
   <link rel="preload" href="/assets/fonts/MPLUSRounded1c-Bold.woff2" as="font" type="font/woff2" crossorigin>
   <!-- i18n:theme -->
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
-  <link rel="stylesheet" href="/assets/site.css?v=1a5850c32b">
+  <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/">
@@ -59,7 +61,7 @@
   <!-- /i18n:alternates -->
   <!-- i18n:analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "2186fbebbad44d60b2a0423bd4247046"}'></script><!-- /i18n:analytics -->
 </head>
-<body>
+<body class="home">
   <a class="skip" href="#main">本文へスキップ</a>
 
   <header class="site-header">
@@ -67,14 +69,12 @@
       <a class="wordmark" href="/ja/" aria-label="MimoDaysのホーム">MimoDays<img src="/assets/star.svg" alt="MimoDays" aria-hidden="true"></a>
       <nav class="nav" id="site-nav" aria-label="メインナビゲーション">
         <ul>
-          <li><a href="#surprise">使い方</a></li>
-          <li><a href="#memories">思い出</a></li>
+          <li><a href="/ja/features/">機能</a></li>
           <li><a href="#movie">ムービー</a></li>
           <li><a href="#privacy">プライバシー</a></li>
-          <li><a href="#faq">よくある質問</a></li>
-          <li><a href="/ja/whats-new/">最新情報</a></li>
-          <li><a href="/ja/compare/">比較</a></li>
           <li><a href="/ja/guides/">ガイド</a></li>
+          <li><a href="/ja/whats-new/">最新情報</a></li>
+          <li class="nav__more"><a href="/ja/compare/">比較</a></li>
         </ul>
       </nav>
       <!-- i18n:switch -->
@@ -87,164 +87,204 @@
   </header>
 
   <main id="main">
-    <div class="story">
-      <!-- WCAG 2.2.2: the screen recordings loop, so they can be stopped. -->
-      <button class="motion-toggle" type="button" aria-pressed="false"><span class="motion-toggle__icon" aria-hidden="true"></span>ビデオを一時停止</button>
-      <!-- Wide screens: one phone that stays put while the chapters scroll past and swaps to each chapter's screen. -->
-      <div class="rail" aria-hidden="true">
-        <div class="wrap">
-          <div class="rail__track">
-            <div class="phone">
-              <div class="phone__screen">
-                <video data-screen="today" class="is-on" src="/assets/video/today.mp4" poster="/assets/video/today.jpg" width="552" height="1200" muted loop playsinline preload="none"></video>
-                <video data-screen="surprise" src="/assets/video/surprise.mp4" data-poster="/assets/video/surprise.jpg" width="552" height="1200" muted loop playsinline preload="none"></video>
-                <video data-screen="camera" src="/assets/video/camera.mp4" data-poster="/assets/video/camera.jpg" width="552" height="1200" muted loop playsinline preload="none"></video>
-                <video data-screen="note" src="/assets/video/note.mp4" data-poster="/assets/video/note.jpg" width="552" height="1200" muted loop playsinline preload="none"></video>
-                <video data-screen="memories" src="/assets/video/memories.mp4" data-poster="/assets/video/memories.jpg" width="552" height="1200" muted loop playsinline preload="none"></video>
-                <video data-screen="movie" src="/assets/video/movie.mp4" data-poster="/assets/video/movie.jpg" width="552" height="1200" muted loop playsinline preload="none"></video>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <section class="chapter hero" data-screen="today" aria-labelledby="hero-title">
-        <div class="wrap">
-          <div class="chapter__body">
-            <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">日々は、今ここに</p>
-            <h1 class="h1" id="hero-title">日々のかけらが、<br><span class="underlined">人生になる。</span></h1>
-            <p class="lead">思いがけないときに、MimoDaysから通知が届きます。手を止めて、その場で目の前の景色を撮ります。何気ないモーメントを残していくと、いつか自分だけの物語が見えてきます。</p>
-            <div class="cta-row">
-              <a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-ja.svg" alt="App Storeからダウンロード" width="150" height="50"></a>
-              <a class="link" href="#surprise">使い方を見る&nbsp;↓</a>
-            </div>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero__row">
+        <div class="hero__words">
+          <p class="eyebrow">プライベートなビデオ日記と写真日記</p>
+          <h1 class="h1" id="hero-title">日々のかけらが、<br><span class="underlined">人生になる。</span></h1>
+          <p class="lead">MimoDaysは、プライベートなビデオ日記です。ランダムな時間に、周りにあるものをたずねてきます。数秒撮影するか、写真を撮るか、スキップするか。あとから、そのモーメントを1本のムービーにできます。</p>
+          <div class="cta-row">
+            <a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-ja.svg" alt="App Storeからダウンロード" width="150" height="50"></a>
             <div class="hero-qr"><a class="hero-qr__code cut" data-radius="12" data-amp="2" href="https://apps.apple.com/app/id6835025354"><img src="/assets/app-store-qr.svg" alt="App StoreのMimoDaysのQRコード" width="76" height="76"></a><p>パソコンで見ていますか？iPhoneのカメラで読み取ってください。</p></div>
-            <p class="small hero__note">自分だけの思い出を残す日記です。フィードも、気負いもありません。</p>
-            <div class="phone phone--inline"><div class="phone__screen"><video class="is-on" src="/assets/video/today.mp4" poster="/assets/video/today.jpg" width="552" height="1200" muted loop playsinline preload="none" aria-label="MimoDaysの「今日」画面"></video></div></div>
+            <p class="hero__free">iPhoneとiPadで無料。すべての機能を使えます。<br>アカウントもサブスクリプションも不要。</p>
           </div>
+          <p class="hand hero__scroll" aria-hidden="true">スクロールすると、かけらがムービーに</p>
         </div>
-      </section>
-
-      <section class="chapter chapter--soft" id="surprise" data-screen="surprise" aria-labelledby="surprise-title">
-        <div class="wrap">
-          <div class="chapter__body">
-            <p class="eyebrow">小さなサプライズ</p>
-            <h2 class="h2" id="surprise-title">日々は、<br>予定どおりにはいきません。</h2>
-            <p class="lead">そこから生まれたのが、MimoDaysです。選んだ時間帯の中でランダムに通知が届いたら、いったん手を止めて。どこにいても、その場の様子をすぐに、ありのままに撮ります。通知をタップするとカメラが開きます。忙しいときはスキップして大丈夫です。連続記録も、撮らなかった日を気にする必要もありません。</p>
-            <div class="notification" role="img" aria-label="通知：小さなひとときが訪れています。周りを見てみましょう。思い出になるかもしれません。">
-              <img src="/assets/icon-64.png" alt="MimoDays" aria-hidden="true">
-              <span class="app">MIMODAYS</span><span class="time">今</span>
-              <span class="title">小さなひとときが訪れています。</span>
-              <span class="body">周りを見てみましょう。思い出になるかもしれません。</span>
-            </div>
-            <p><span class="ribbon cut" data-amp="2" data-radius="20"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">次のサプライズが、もうすぐ届きます</span></p>
-            <div class="phone phone--inline"><div class="phone__screen"><video class="is-on" src="/assets/video/surprise.mp4" data-poster="/assets/video/surprise.jpg" width="552" height="1200" muted loop playsinline preload="none" aria-label="ロック画面に届いたMimoDaysのサプライズ"></video></div></div>
+        <div class="stage">
+          <img class="piece piece--coffee" data-at="4.75" src="/assets/home/coffee.webp" alt="" width="541" height="363">
+          <img class="piece piece--cake" data-at="2" src="/assets/home/cake.webp" alt="" width="401" height="528">
+          <img class="piece piece--hike" data-at="3.5" src="/assets/home/hike.webp" alt="" width="441" height="459">
+          <img class="piece piece--rain" data-at="7.25" src="/assets/home/rain.webp" alt="" width="350" height="477">
+          <img class="piece piece--cat" data-at="8.5" src="/assets/home/cat.webp" alt="" width="441" height="475">
+          <img class="piece piece--baking" data-at="9.75" src="/assets/home/baking.webp" alt="" width="441" height="544">
+          <img class="piece piece--sea" data-at="12.25" src="/assets/home/sea.webp" alt="" width="481" height="348">
+          <img class="piece piece--snowdog" data-at="11" src="/assets/home/snowdog.webp" alt="" width="320" height="441">
+          <div class="movie frame">
+            <div class="frame__in"><video data-play src="/assets/home/hero.mp4" poster="/assets/home/hero-poster.webp" width="576" height="1024" muted loop playsinline preload="none" aria-label="小さなモーメントでできたムービー：秋の落ち葉の中の犬、誕生日、ハイキング、コーヒー、雪の中の友だち、雨、猫、お菓子作り、海"></video></div>
+            <p class="movie__title hand">今年のこと</p>
+            <div class="player"><button class="player__button" type="button" data-motion aria-pressed="false" aria-label="アニメーションを止める"></button><span class="player__line" aria-hidden="true"><span></span></span><span class="player__time" aria-hidden="true">0:14</span></div>
           </div>
-        </div>
-      </section>
-
-      <section class="chapter" id="cameras" data-screen="camera" aria-labelledby="cameras-title">
-        <div class="wrap">
-          <div class="chapter__body">
-            <p class="eyebrow">2つのカメラで、ひとつのモーメント</p>
-            <h2 class="h2" id="cameras-title">目の前の景色も、<br>自分の顔も。</h2>
-            <p class="lead">目の前の景色と自分の顔を、同じ思い出に残せます。写真でも、短いビデオでも。あとで見返すと、2つの視点から、そのときのことがより鮮やかによみがえります。</p>
-            <p class="footnote">2つのカメラでの同時撮影には、対応するiPhoneまたはiPadが必要です。それ以外のデバイスでは、1つのカメラで撮影します。</p>
-            <div class="phone phone--inline"><div class="phone__screen"><video class="is-on" src="/assets/video/camera.mp4" data-poster="/assets/video/camera.jpg" width="552" height="1200" muted loop playsinline preload="none" aria-label="自撮りウインドウ付きのMimoDaysのカメラ"></video></div></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="chapter chapter--soft" id="note" data-screen="note" aria-labelledby="note-title">
-        <div class="wrap">
-          <div class="chapter__body">
-            <p class="eyebrow">ひとことと、そのときの声</p>
-            <h2 class="h2" id="note-title">未来の自分へ、<br>小さなメモを。</h2>
-            <p class="lead">何をしていましたか？何を考えていましたか？ひとこと書いたり、音声メモを録音したり。何も添えずにモーメントを残すこともできます。日時は自動で記録されます。場所の保存は任意です。</p>
-            <figure class="note cut" data-amp="3">
-              <p>コーヒーと雨と、どうしても直せないバグがひとつ。</p>
-              <span>水曜日、午後2時37分・トビリシ</span>
-            </figure>
-            <figure class="voice cut" data-amp="3">
-              <div class="voice__row">
-                <span class="voice__play" aria-hidden="true"></span>
-                <svg class="voice__wave" viewBox="0 0 124 28" preserveAspectRatio="none" aria-hidden="true"><g fill="currentColor">
-                  <rect x="0" y="11" width="2" height="6" rx="1"/><rect x="4" y="8" width="2" height="12" rx="1"/><rect x="8" y="4" width="2" height="20" rx="1"/><rect x="12" y="9" width="2" height="10" rx="1"/><rect x="16" y="2" width="2" height="24" rx="1"/><rect x="20" y="7" width="2" height="14" rx="1"/><rect x="24" y="10" width="2" height="8" rx="1"/><rect x="28" y="5" width="2" height="18" rx="1"/><rect x="32" y="1" width="2" height="26" rx="1"/><rect x="36" y="8" width="2" height="12" rx="1"/><rect x="40" y="11" width="2" height="6" rx="1"/><rect x="44" y="6" width="2" height="16" rx="1"/><rect x="48" y="3" width="2" height="22" rx="1"/><rect x="52" y="9" width="2" height="10" rx="1"/><rect x="56" y="5" width="2" height="18" rx="1"/><rect x="60" y="10" width="2" height="8" rx="1"/><rect x="64" y="2" width="2" height="24" rx="1"/><rect x="68" y="7" width="2" height="14" rx="1"/><rect x="72" y="11" width="2" height="6" rx="1"/><rect x="76" y="4" width="2" height="20" rx="1"/><rect x="80" y="8" width="2" height="12" rx="1"/><rect x="84" y="6" width="2" height="16" rx="1"/><rect x="88" y="10" width="2" height="8" rx="1"/><rect x="92" y="3" width="2" height="22" rx="1"/><rect x="96" y="9" width="2" height="10" rx="1"/><rect x="100" y="7" width="2" height="14" rx="1"/><rect x="104" y="11" width="2" height="6" rx="1"/><rect x="108" y="5" width="2" height="18" rx="1"/><rect x="112" y="9" width="2" height="10" rx="1"/><rect x="116" y="11" width="2" height="6" rx="1"/><rect x="120" y="12" width="2" height="4" rx="1"/>
-                </g></svg>
-                <span class="voice__time">0:12</span>
-              </div>
-              <p>「できた、本当にできた。あの子、すごい…」</p>
-              <small>このiPhoneで文字起こし</small>
-            </figure>
-            <div class="phone phone--inline"><div class="phone__screen"><video class="is-on" src="/assets/video/note.mp4" data-poster="/assets/video/note.jpg" width="552" height="1200" muted loop playsinline preload="none" aria-label="キャプションとメモを添えてモーメントを保存"></video></div></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="chapter" id="memories" data-screen="memories" aria-labelledby="memories-title">
-        <div class="wrap">
-          <div class="chapter__body">
-            <p class="eyebrow">カレンダー、地図、タイムライン</p>
-            <h2 class="h2" id="memories-title">いつ、どこで。<br>思い出をたどる一冊に。</h2>
-            <p class="lead">日付から、あの午後を探せます。場所から、あの通りに戻れます。ただ順番に、思い出をたどってみるのもいいものです。</p>
-            <div class="cards cards--stack">
-              <div class="feature cut"><h3 class="h3">一日一日を、カレンダーに</h3><p>モーメントを撮った日には、カレンダーに印が付きます。</p></div>
-              <div class="feature cut"><h3 class="h3">あの日の場所へ</h3><p>残しておいた場所が、地図に並びます。</p></div>
-              <div class="feature cut"><h3 class="h3">小さな日々をスクロール</h3><p>モーメントが、メモや声とともに順番に並びます。</p></div>
-            </div>
-            <div class="phone phone--inline"><div class="phone__screen"><video class="is-on" src="/assets/video/memories.mp4" data-poster="/assets/video/memories.jpg" width="552" height="1200" muted loop playsinline preload="none" aria-label="カレンダーの「思い出」"></video></div></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="chapter chapter--plum" id="movie" data-screen="movie" aria-labelledby="movie-title">
-        <div class="wrap">
-          <img class="spark" src="/assets/star-apricot.svg" alt="MimoDays" aria-hidden="true">
-          <div class="chapter__body">
-            <p class="eyebrow">自分だけのムービー</p>
-            <h2 class="h2" id="movie-title">いつか、日々のかけらが<br>ムービーになります。</h2>
-            <p class="lead">ひと月でも、一年でも、好きな期間を選べます。MimoDaysがモーメントを日付や場所、音声メモとともにつなぎ、日々の小さな変化を映し出します。</p>
-            <p class="lead">9:16にして、TikTok、Instagram ReelsとStories、またはYouTube Shortsに共有できます。</p>
-            <div class="cards cards--options">
-              <div class="option cut"><h3 class="h3">短く振り返る</h3><p>最大1分</p></div>
-              <div class="option cut"><h3 class="h3">物語をまるごと</h3><p>すべてのモーメントを順番に</p></div>
-              <div class="option cut"><h3 class="h3">自分らしく仕上げる</h3><p>トリミング、キャプション、音楽</p></div>
-            </div>
-            <ol class="months" aria-label="1月から12月までの一覧。10月を選択中">
-              <li>1月</li><li>2月</li><li>3月</li><li>4月</li><li>5月</li><li>6月</li><li>7月</li><li>8月</li><li>9月</li><li class="now">10月</li><li>11月</li><li>12月</li>
-            </ol>
-            <div class="phone phone--inline"><div class="phone__screen"><video class="is-on" src="/assets/video/movie.mp4" data-poster="/assets/video/movie.jpg" width="552" height="1200" muted loop playsinline preload="none" aria-label="ムービーエディタ"></video></div></div>
-          </div>
-        </div>
-      </section>
-    </div>
-
-    <section class="privacy" id="privacy" aria-labelledby="privacy-title">
-      <div class="wrap">
-        <p class="eyebrow">プライバシー</p>
-        <h2 class="h2" id="privacy-title">誰かに見せるフィードより、<br>自分だけの物語を。</h2>
-        <p class="lead">MimoDaysは、フォロワーのためではなく、思い出を残すためのアプリです。公開タイムラインも「いいね」もありません。共有を求められることもありません。何を残し、書き出し、削除するかは、自分で決められます。</p>
-        <div class="cards cards--facts">
-          <div class="fact cut"><h3 class="h3">アカウントは不要</h3><p>アプリを開けば、すぐに始められます。登録は必要ありません。</p></div>
-          <div class="fact cut"><h3 class="h3">iPhoneの中に保存</h3><p>モーメントはデバイス内に保存されます。MimoDaysのサーバには保存されません。</p></div>
-          <div class="fact cut"><h3 class="h3">場所の保存はお好みで</h3><p>位置情報の保存は任意です。どこまで正確に残すかも選べます。</p></div>
-          <div class="fact cut"><h3 class="h3">バックアップは自分のファイルに</h3><p>好きなときに、「ファイル」やiCloud Driveにバックアップを保存できます。</p></div>
-          <div class="fact cut"><h3 class="h3">広告もトラッキングもなし</h3><p>アプリには、解析や第三者のトラッカーはありません。このサイトは Cookie を使わずに訪問数だけを数えています。</p></div>
-          <div class="fact cut"><h3 class="h3">すべて書き出せます</h3><p>写真やビデオは、表示どおりの形でも、オリジナルのままでも書き出せます。</p></div>
+          <img class="stage__star" src="/assets/star-apricot.svg" alt="" width="40" height="41">
         </div>
       </div>
     </section>
 
-    <section class="faq" id="faq" aria-labelledby="faq-title">
+    <section class="surprise" id="surprise" aria-labelledby="surprise-title">
+      <div class="wrap surprise__row">
+        <div class="surprise__view">
+          <div class="surprise__phone frame" data-cut="card" data-radius="42" data-amp="4" data-seed="3">
+            <div class="frame__in"><video data-play="near" data-src="/assets/home/camera.mp4" data-poster="/assets/home/camera-poster.webp" width="540" height="1170" muted loop playsinline preload="none" aria-label="MimoDaysのカメラが、一方のカメラで秋の市場を、もう一方で赤い髪の女性を同時に撮影しているところ"></video></div>
+          </div>
+          <button class="notification cut" type="button" data-amp="2" data-radius="24" aria-label="通知：小さなひとときが訪れています。周りを見てみましょう。思い出になるかもしれません。"><img src="/assets/icon-64.png" alt="" width="46" height="46"> <span class="title">小さなひとときが訪れています。</span><span class="time">今</span> <span class="body">周りを見てみましょう。思い出になるかもしれません。</span></button>
+          <p class="hand surprise__hint" aria-hidden="true">今の時刻です。タップしてみて</p>
+        </div>
+        <div class="surprise__words">
+          <p class="eyebrow">小さなサプライズ</p>
+          <h2 class="h2" id="surprise-title"><span data-now="time">午後2時37分</span>、<span data-now="day">月曜日</span>です。<br>周りには何がありますか？</h2>
+          <p class="lead">ときどき、MimoDaysがたずねてきます。数秒撮影するか、写真を撮るか、そのまま1日を過ごすか。撮る日も時間帯も、あなたが決められます。連続記録を守る必要はありません。</p>
+          <div class="surprise__two">
+            <h3 class="h3">2つのカメラで、ひとつのモーメント</h3>
+            <p>目の前の市場と、そこに立ったときの気持ち。2つのカメラで同時撮影できるiPhoneで。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="editor" id="movie" aria-labelledby="movie-title">
       <div class="wrap">
-        <h2 class="h2" id="faq-title">よくある質問</h2>
+        <div class="editor__head">
+          <p class="eyebrow">ビデオエディタを試す</p>
+          <h2 class="h2" id="movie-title">かけらが、1本のムービーになります。</h2>
+          <p class="lead">1か月、1年、またはひとつの旅を選ぶと、MimoDaysがモーメントを順番に並べてくれます。クリップをカットし、テキストや音楽を加え、自分の声を録音することもできます。</p>
+        </div>
+        <div class="editor__row">
+          <div class="preview" data-look="none" data-ratio="9:16">
+            <div class="preview__box frame">
+              <div class="frame__in"><video data-play="near" data-src="/assets/home/year.mp4" data-poster="/assets/home/year-poster.webp" width="480" height="854" muted loop playsinline preload="none" aria-label="1年の中から選んだ11のモーメントを、選んだスタイルとエフェクトで仕上げたムービー"></video><span class="preview__grain" aria-hidden="true"></span><canvas class="preview__effects" aria-hidden="true"></canvas></div>
+              <p class="preview__title hand" data-from="0" data-to="2">今年のこと</p>
+              <p class="preview__title hand" data-from="2" data-to="5" hidden>やっと、春。</p>
+              <p class="preview__title hand" data-from="11" data-to="13.5" hidden>いい子だね。</p>
+            </div>
+          </div>
+          <div class="editor__tools">
+            <h3 class="h3" id="looks-title">光を変える</h3>
+            <div class="picks" role="group" aria-labelledby="looks-title">
+              <button class="pick" type="button" data-look="none" aria-pressed="true"><span class="frame"><span class="frame__in"><img src="/assets/home/clip-blossom.webp" alt="" width="200" height="124" loading="lazy"></span></span>オリジナル</button>
+              <button class="pick" type="button" data-look="film" aria-pressed="false"><span class="frame"><span class="frame__in"><img src="/assets/home/clip-blossom.webp" alt="" width="200" height="124" loading="lazy"></span></span>古いフィルム</button>
+              <button class="pick" type="button" data-look="faded" aria-pressed="false"><span class="frame"><span class="frame__in"><img src="/assets/home/clip-blossom.webp" alt="" width="200" height="124" loading="lazy"></span></span>色あせ</button>
+              <button class="pick" type="button" data-look="warm" aria-pressed="false"><span class="frame"><span class="frame__in"><img src="/assets/home/clip-blossom.webp" alt="" width="200" height="124" loading="lazy"></span></span>暖色</button>
+            </div>
+            <h3 class="h3" id="effects-title">何か加えてみる</h3>
+            <div class="effects" role="group" aria-labelledby="effects-title">
+              <button class="fx fx--confetti" type="button" data-effect="confetti"><span class="frame" data-cut="card" data-radius="16" data-amp="2.5" data-seed="3"><span class="frame__in"><canvas aria-hidden="true"></canvas></span></span><span class="fx__name">紙吹雪</span></button>
+              <button class="fx fx--fireworks" type="button" data-effect="fireworks"><span class="frame" data-cut="card" data-radius="16" data-amp="2.5" data-seed="7"><span class="frame__in"><canvas aria-hidden="true"></canvas></span></span><span class="fx__name">花火</span></button>
+              <button class="fx fx--sparklers" type="button" data-effect="sparklers"><span class="frame" data-cut="card" data-radius="16" data-amp="2.5" data-seed="11"><span class="frame__in"><canvas aria-hidden="true"></canvas></span></span><span class="fx__name">線香花火</span></button>
+              <button class="fx fx--snow" type="button" data-effect="snow"><span class="frame" data-cut="card" data-radius="16" data-amp="2.5" data-seed="15"><span class="frame__in"><canvas aria-hidden="true"></canvas></span></span><span class="fx__name">雪</span></button>
+              <button class="fx fx--hearts" type="button" data-effect="hearts"><span class="frame" data-cut="card" data-radius="16" data-amp="2.5" data-seed="19"><span class="frame__in"><canvas aria-hidden="true"></canvas></span></span><span class="fx__name">ハート</span></button>
+            </div>
+            <p class="hand editor__hint" aria-hidden="true">タップすると、ムービーに入る</p>
+          </div>
+          <figure class="editor__app"><img src="/assets/home/screen-editor.webp" alt="iPhoneのMimoDaysのビデオエディタ：1年分のクリップに、テキスト、ステッカー、エフェクト、音声を重ねた画面" width="667" height="1418" loading="lazy"><figcaption class="hand">1年まるごと、アプリの中に</figcaption></figure>
+        </div>
+        <div class="timeline cut" data-radius="24" data-amp="3">
+          <div class="timeline__bar">
+            <button class="player__button" type="button" data-motion aria-pressed="false" aria-label="アニメーションを止める"></button><span class="timeline__time" aria-hidden="true"><span>0:00</span> / 0:24</span>
+            <div class="ratios" role="group" aria-label="ムービーの形"><button type="button" data-ratio="9:16" aria-pressed="true">9:16</button><button type="button" data-ratio="16:9" aria-pressed="false">16:9</button><button type="button" data-ratio="1:1" aria-pressed="false">1:1</button></div>
+          </div>
+          <div class="strip"><div class="lanes" aria-hidden="true">
+            <img src="/assets/home/clip-snow.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-blossom.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-train.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-cake.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-market.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-dog.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-hike.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-coffee.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-rain.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-baking.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-sea.webp" alt="" width="200" height="124" loading="lazy">
+            <span class="lane lane--text cut" data-amp="1.5" data-radius="9">今年のこと</span><span class="lane lane--text lane--spring cut" data-amp="1.5" data-radius="9">やっと、春。</span><span class="lane lane--confetti cut" data-amp="1.5" data-radius="9">★ 紙吹雪</span><span class="lane lane--hearts cut" data-amp="1.5" data-radius="9">♥ ハート</span>
+            <span class="lanes__yours"></span>
+            <span class="lane lane--song cut" data-amp="1.5" data-radius="9">音楽</span><span class="lane lane--voice cut" data-amp="1.5" data-radius="9">あなたの声</span><span class="lane lane--song2 cut" data-amp="1.5" data-radius="9">音楽</span>
+            <i class="playhead"></i>
+          </div></div>
+        </div>
+        <p class="editor__save">ムービーは、縦長・横長・正方形から選んで保存できます。縦長は、ReelsやTikTok、Shortsにぴったり。ウォーターマークは入りません。</p>
+      </div>
+    </section>
+
+    <section class="memories" id="memories" aria-labelledby="memories-title">
+      <div class="wrap memories__row">
+        <div class="memories__words">
+          <h2 class="h2" id="memories-title">去年の11月、<br>どこにいましたか？</h2>
+          <p class="lead">カレンダーで日付を開いたり、モザイクをスクロールしたり、地図であの道にもどったり。「この日の思い出」では、過去の同じ日のモーメントを見られます。</p>
+          <div class="views" role="group" aria-label="思い出を眺める方法">
+            <button class="cut" data-radius="22" data-amp="2" type="button" data-view="calendar" aria-pressed="true">カレンダー</button>
+            <button class="cut" data-radius="22" data-amp="2" type="button" data-view="mosaic" aria-pressed="false">モザイク</button>
+            <button class="cut" data-radius="22" data-amp="2" type="button" data-view="map" aria-pressed="false">地図</button>
+          </div>
+        </div>
+        <div class="wall" data-view="calendar">
+          <img class="piece piece--w1" src="/assets/home/picnic.webp" alt="" width="381" height="430" loading="lazy">
+          <img class="piece piece--w2" src="/assets/home/rain.webp" alt="" width="350" height="477" loading="lazy">
+          <img class="piece piece--w3" src="/assets/home/baking.webp" alt="" width="441" height="544" loading="lazy">
+          <img class="piece piece--w4" src="/assets/home/snow.webp" alt="" width="350" height="384" loading="lazy">
+          <img class="piece piece--w5" src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy">
+          <img class="piece piece--w6" src="/assets/home/dinner.webp" alt="" width="350" height="384" loading="lazy">
+          <img class="piece piece--w7" src="/assets/home/train.webp" alt="" width="441" height="320" loading="lazy">
+          <div class="wall__phone">
+            <img class="is-on" data-view="calendar" src="/assets/home/screen-calendar.webp" alt="カレンダーで見るMimoDaysの思い出：11月の毎日に小さな写真が並ぶ" width="667" height="1418" loading="lazy">
+            <img data-view="mosaic" aria-hidden="true" src="/assets/home/screen-mosaic.webp" alt="モザイクで見るMimoDaysの思い出：写真とビデオが月ごとに並ぶ" width="667" height="1418" loading="lazy">
+            <img data-view="map" aria-hidden="true" src="/assets/home/screen-map.webp" alt="地図で見るMimoDaysの思い出：それぞれの場所に写真が付いている" width="667" height="1418" loading="lazy">
+          </div>
+        </div>
+        <div class="memories__notes">
+          <figure class="note cut" data-amp="3"><p>Miaと見た初雪。<br>あの日は、何をするにも遅れてばかりいた。</p><span>木曜日、午後0時16分</span></figure>
+          <figure class="voice cut" data-amp="3">
+            <div class="voice__row"><svg class="voice__mic" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20"/><path d="M20 9.5a4 4 0 0 1 4 4v6a4 4 0 0 1-8 0v-6a4 4 0 0 1 4-4zM12.5 19a7.5 7.5 0 0 0 15 0M20 26.5v4M16.5 30.5h7"/></svg><span class="voice__wave" aria-hidden="true"></span><span class="voice__time">0:12</span></div>
+            <p>「またやった。落ち葉をまっすぐ突っ切っていく…」</p>
+          </figure>
+          <div class="memories__nothing"><h3 class="h3">撮るものがなくても？</h3><p>ひとこと書く、声を録音する、気分を選ぶだけでも。どれでもかまいません。iOS 26以降では、MimoDaysが音声メモを17言語で文字にできます。</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="private" id="privacy" aria-labelledby="privacy-title">
+      <div class="wrap private__row">
+        <div class="vault">
+          <div class="vault__phone">
+            <img class="vault__memories" src="/assets/home/screen-mosaic.webp" alt="" width="667" height="1418" loading="lazy">
+            <img class="vault__blur" src="/assets/home/screen-blur.webp" alt="" width="667" height="1418" loading="lazy">
+            <img class="vault__inside" src="/assets/home/screen-vault.webp" alt="MimoDaysの金庫：ここにしかない12のモーメント" width="667" height="1418" loading="lazy">
+            <div class="vault__pad cut" data-radius="26" data-amp="4" aria-hidden="true"><svg viewBox="0 0 240 240"><g><circle cx="40" cy="40" r="5.5"/><circle cx="120" cy="40" r="5.5"/><circle cx="200" cy="40" r="5.5"/><circle cx="40" cy="120" r="5.5"/><circle cx="120" cy="120" r="5.5"/><circle cx="200" cy="120" r="5.5"/><circle cx="40" cy="200" r="5.5"/><circle cx="120" cy="200" r="5.5"/><circle cx="200" cy="200" r="5.5"/></g><path pathLength="1" d="M40 200V40L120 120L200 40V200"/></svg></div>
+          </div>
+          <svg class="vault__marks" viewBox="0 0 400 200" aria-hidden="true"><path d="M34 40C14 80 14 120 34 160M12 62C0 86 0 114 12 138M366 40c20 40 20 80 0 120M388 62c12 24 12 52 0 76"/></svg>
+          <img class="vault__piece" src="/assets/home/cat.webp" alt="" width="441" height="475" loading="lazy">
+          <p class="hand vault__hint" aria-hidden="true"><span>金庫はどこ？</span><span>振ってみて…</span><span>パターンを描いて…</span><span>知っているのは、あなただけ。</span></p>
+          <button class="vault__again cut" type="button" data-radius="20" data-amp="2" hidden>もう一度振る</button>
+        </div>
+        <div class="private__words">
+          <p class="eyebrow">プライベート</p>
+          <h2 class="h2" id="privacy-title">思い出のなかには、<br>あなただけのものがあってもいい。</h2>
+          <p class="lead">あなたの日記は、iPhoneの中にあります。アカウントもMimoDaysのサーバもありません。アプリ全体、1日、ひとつのモーメントを、Face IDやパターンでロックできます。隠しておきたいものは、秘密の金庫に入れておけます。iPhoneを振って、パターンを描くと、金庫が開きます。</p>
+          <ul class="facts">
+            <li><strong>アカウント不要</strong> <span>開いてすぐに始められます。</span></li>
+            <li><strong>広告なし、トラッキングなし</strong> <span>アプリの中で、あなたを見張るものはありません。</span></li>
+            <li><strong>あなたのファイル</strong> <span>バックアップも書き出しも、好きなときに。</span></li>
+          </ul>
+          <p class="more"><a href="/ja/privacy-policy/">MimoDaysが日記をプライベートに保つしくみ</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="ways" id="features" aria-labelledby="features-title">
+      <div class="wrap">
+        <h2 class="h2" id="features-title">モーメントを残す方法は、ほかにも。</h2>
+        <div class="bento">
+          <article class="tile tile--film cut" data-radius="30" data-amp="4"><h3 class="h3">撮り方は、あなた次第。</h3><p>スローモーション、手ブレを抑えた安定した映像、1秒から1分までのクリップ。ボタンを押し続けるだけで録画できます。</p><div class="tile__dog frame"><div class="frame__in"><video data-play="near" data-rate=".4" data-src="/assets/home/dog.mp4" data-poster="/assets/home/dog-poster.webp" width="360" height="450" muted loop playsinline preload="none" aria-label="落ち葉の中を駆ける犬のスローモーション"></video></div></div></article>
+          <article class="tile tile--mood cut" data-radius="30" data-amp="4"><h3 class="h3">気分を選ぶ</h3><p>5つの顔と、ひとこと。写真がなくても、その日はちゃんと残ります。</p><img class="tile__moods" src="/assets/home/moods.svg" alt="気分を表す5つの顔。重い気分から楽しい気分まで" width="664" height="120" loading="lazy"></article>
+          <article class="tile tile--widget cut" data-radius="30" data-amp="4"><h3 class="h3">ウィジェット</h3><p>ホーム画面、ロック画面、そしてスタンバイで。</p><div class="tile__widgets"><img src="/assets/home/snow.webp" alt="" width="350" height="384" loading="lazy"><div class="cut" data-amp="2" data-radius="18"><span class="hand">この日の思い出</span><span>1年前、初雪</span></div></div></article>
+          <article class="tile tile--lock cut" data-radius="30" data-amp="4"><h3 class="h3">パターンロック</h3><p>線を描くか、Face IDで。</p><svg class="tile__pattern" viewBox="0 0 220 200" aria-hidden="true"><g class="dots"><circle cx="20" cy="16" r="5"/><circle cx="80" cy="16" r="5"/><circle cx="140" cy="16" r="5"/><circle cx="200" cy="16" r="5"/><circle cx="20" cy="72" r="5"/><circle cx="80" cy="72" r="5"/><circle cx="140" cy="72" r="5"/><circle cx="200" cy="72" r="5"/><circle cx="20" cy="128" r="5"/><circle cx="80" cy="128" r="5"/><circle cx="140" cy="128" r="5"/><circle cx="200" cy="128" r="5"/><circle cx="20" cy="184" r="5"/><circle cx="80" cy="184" r="5"/><circle cx="140" cy="184" r="5"/><circle cx="200" cy="184" r="5"/></g><path pathLength="1" d="M20 184V72L80 16l60 56v112h60"/></svg></article>
+          <article class="tile tile--year cut" data-radius="30" data-amp="4"><h3 class="h3">1日1秒</h3><p>1か月、または1年の毎日から1秒ずつ。12月31日には、1年分がムービーになって完成しています。</p><div class="tile__calendar frame"><div class="frame__in"><img src="/assets/home/crop-calendar.webp" alt="" width="640" height="388" loading="lazy"></div></div></article>
+          <article class="tile tile--then cut" data-radius="30" data-amp="4"><h3 class="h3">あのときと、いま</h3><p>同じ場所をもう一度撮ると、2つの映像を並べて見られます。</p><div class="tile__pair"><img src="/assets/home/dog.webp" alt="" width="320" height="494" loading="lazy"><img src="/assets/home/snowdog.webp" alt="" width="320" height="441" loading="lazy"></div></article>
+          <article class="tile tile--old cut" data-radius="30" data-amp="4"><h3 class="h3">昔の写真も</h3><p>これまでに撮った写真、Live Photos、ビデオも。どのアプリのものでもかまいません。</p><div class="tile__old"><img src="/assets/home/train.webp" alt="" width="441" height="320" loading="lazy"><img src="/assets/home/sea.webp" alt="" width="481" height="348" loading="lazy"><img src="/assets/home/hike.webp" alt="" width="441" height="459" loading="lazy"></div></article>
+          <article class="tile tile--map cut" data-radius="30" data-amp="4"><h3 class="h3">思い出の地図</h3><p>残したいと選んだ、すべての場所。</p><div class="tile__map frame"><div class="frame__in"><img src="/assets/home/crop-map.webp" alt="" width="640" height="341" loading="lazy"></div></div></article>
+          <article class="tile tile--words cut" data-radius="30" data-amp="4"><h3 class="h3">22言語に対応</h3><p>設定で、いつでも切り替えられます。</p><p class="tile__say hand" lang="de">Dein Leben in kleinen Stücken.</p><p class="tile__say hand" lang="fr">Ta vie, par petits bouts.</p><p class="tile__say tile__say--plain" lang="ja">日々のかけらが、人生になる。</p></article>
+        </div>
+        <p class="more more--two"><a href="/ja/features/">すべての機能を見る</a> <a href="/ja/compare/">ほかの日記アプリと比べる</a></p>
+      </div>
+    </section>
+
+    <section class="faq" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq__row">
+        <div class="faq__side"><h2 class="h2" id="faq-title">よくある質問</h2><p>ほかに質問がありますか？ <a href="/ja/support/">わたしにメッセージを送ってください</a>。ひとつひとつ、直接お返事します。</p><p class="hand faq__name">Andrew</p><p class="small">MimoDaysの開発者</p></div>
         <div class="faq__list">
-          <div class="faq__item cut" data-amp="2"><details open><summary>毎日何か撮る必要はありますか？</summary><p>いいえ。サプライズは、撮ってみませんかというお誘いです。課題ではありません。スキップしても失うものはありません。連続記録も、撮らなかった日についての通知もありません。</p></details></div>
-          <div class="faq__item cut" data-amp="2"><details><summary>どのiPhoneで使えますか？</summary><p>iOS 18以降を搭載したすべてのiPhoneと、iPadOS 18以降を搭載したすべてのiPadで使えます。</p></details></div>
-          <div class="faq__item cut" data-amp="2"><details><summary>カメラを1つだけ使えますか？</summary><p>はい。自撮りウインドウを取り除いて、モーメントに片方の映像だけを残せます。2つのカメラで同時撮影できないiPhoneでは、MimoDaysは1つのカメラを使います。</p></details></div>
-          <div class="faq__item cut" data-amp="2"><details><summary>思い出はどこに保存されますか？</summary><p>iPhoneのMimoDays内に保存されます。MimoDaysのサーバには何も送信されません。コピーを残すには、「設定」›「バックアップ」でバックアップを作成し、「ファイル」、iCloud Drive、またはコンピュータに保存してください。</p></details></div>
-          <div class="faq__item cut" data-amp="2"><details><summary>元の写真やビデオを書き出せますか？</summary><p>はい。モーメントは、MimoDaysでの表示どおりに自撮りウインドウ付きで書き出すことも、カメラごとに写真やビデオを別々のファイルとして書き出すこともできます。複数のモーメントを、1つのアーカイブにまとめて書き出すこともできます。</p></details></div>
-          <div class="faq__item cut" data-amp="2"><details><summary>料金はかかりますか？</summary><p>いいえ。すべての機能を無料で使えます。MimoDaysが役に立ったら、任意のチップで応援できます。チップによる機能のロック解除はありません。</p></details></div>
+          <div class="faq__item cut" data-amp="3"><details open><summary>料金はかかりますか？</summary><p>いいえ。すべての機能を無料で使えます。MimoDaysが役に立ったら、任意のチップで応援できます。チップによる機能のロック解除はありません。</p></details></div>
+          <div class="faq__item cut" data-amp="3"><details><summary>毎日何か撮る必要はありますか？</summary><p>いいえ。サプライズは、撮ってみませんかというお誘いです。課題ではありません。スキップしても失うものはありません。連続記録も、撮らなかった日についての通知もありません。</p></details></div>
+          <div class="faq__item cut" data-amp="3"><details><summary>どのiPhoneで使えますか？</summary><p>iOS 18以降を搭載したすべてのiPhoneと、iPadOS 18以降を搭載したすべてのiPadで使えます。</p></details></div>
+          <div class="faq__item cut" data-amp="3"><details><summary>思い出はどこに保存されますか？</summary><p>iPhoneのMimoDays内に保存されます。MimoDaysのサーバには何も送信されません。コピーを残すには、「設定」›「バックアップ」でバックアップを作成し、「ファイル」、iCloud Drive、またはコンピュータに保存してください。</p></details></div>
+          <div class="faq__item cut" data-amp="3"><details><summary>カメラを1つだけ使えますか？</summary><p>はい。自撮りウインドウを取り除いて、モーメントに片方の映像だけを残せます。2つのカメラで同時撮影できないiPhoneでは、MimoDaysは1つのカメラを使います。</p></details></div>
+          <div class="faq__item cut" data-amp="3"><details><summary>元の写真やビデオを書き出せますか？</summary><p>はい。モーメントは、MimoDaysでの表示どおりに自撮りウインドウ付きで書き出すことも、カメラごとに写真やビデオを別々のファイルとして書き出すこともできます。複数のモーメントを、1つのアーカイブにまとめて書き出すこともできます。</p></details></div>
         </div>
       </div>
     </section>
@@ -263,17 +303,15 @@
     </section>
     <!-- /latest-guides -->
 
-    <section class="final" aria-labelledby="final-title">
+    <section class="last" aria-labelledby="final-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">何気ない一日が、<br>残しておきたい物語に。</h2>
-          <p class="lead">MimoDaysで、日々の小さなかけらを集めてみませんか。</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-ja.svg" alt="App Storeからダウンロード" width="120" height="40"></a>
-            <span class="hand">とびきりの場面だけでなく、ありのままの日々を。</span>
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">今日のどんなところを、<br>覚えておきたいですか？</h2>
+            <p class="lead">小さなかけらひとつから、始めてみませんか。</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-ja.svg" alt="App Storeからダウンロード" width="150" height="50" loading="lazy"></a></div>
           </div>
-          <div class="phone final__phone" aria-hidden="true"><div class="phone__screen"><img class="is-on" src="/assets/screens/ready.jpg" alt="MimoDays" aria-hidden="true" width="552" height="1200" loading="lazy"></div></div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>
@@ -288,6 +326,7 @@
         <a class="store footer-store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-ja.svg" alt="App Storeからダウンロード" width="120" height="40" loading="lazy"></a>
       </div>
       <ul class="footer-links">
+        <li><a href="/ja/features/">機能</a></li>
         <li><a href="/ja/whats-new/">最新情報</a></li>
         <li><a href="/ja/compare/">比較</a></li>
         <li><a href="/ja/guides/">ガイド</a></li>
@@ -295,6 +334,7 @@
         <li><a href="/ja/terms/">利用規約</a></li>
         <li><a href="/ja/support/">サポート</a></li>
       </ul>
+      <div class="footer-big"><span class="mimo" role="img" aria-label="mimo."></span><button class="motion-link" type="button" data-motion aria-pressed="false">アニメーションを止める</button></div>
       <!-- i18n:languages -->
       <details class="languages"><summary aria-label="言語: 日本語">日本語</summary><ul><li><a href="/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/it/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/nl/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="/sv/" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="/pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li><li><a href="/ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/uk/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/be/" hreflang="be" lang="be" data-lang="be">Беларуская</a></li><li><a href="/hy/" hreflang="hy" lang="hy" data-lang="hy">Հայերեն</a></li><li><a href="/ka/" hreflang="ka" lang="ka" data-lang="ka">ქართული</a></li><li><a href="/kk/" hreflang="kk" lang="kk" data-lang="kk">Қазақ тілі</a></li><li><a href="/tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/he/" hreflang="he" lang="he" data-lang="he">עברית</a></li><li><a href="/ar/" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li><li><a href="/ja/" hreflang="ja" lang="ja" data-lang="ja" aria-current="true">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/zh-hans/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-hans">简体中文</a></li><li><a href="/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-hant">繁體中文</a></li></ul></details>
       <!-- /i18n:languages -->

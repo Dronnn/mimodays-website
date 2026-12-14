@@ -215,6 +215,9 @@
  "On your Home Screen, Lock Screen and in StandBy.": {
   "page": "index.html"
  },
+ "On this day": {
+  "page": "index.html"
+ },
  "a year ago, first snow": {
   "page": "index.html"
  },
@@ -1040,7 +1043,7 @@
  "<h3>Music and your voice</h3><p>Several songs and voice-overs in one movie, with smooth fades.</p>": {
   "page": "features/index.html"
  },
- "<h3>One second per day</h3><p>One beat for each day of the month or the year.</p>": {
+ "<h3>One second per day</h3><p>One second for each day of the month or the year.</p>": {
   "page": "features/index.html"
  },
  "<h3>Vertical, wide or square</h3><p>Save it for Reels, TikTok and Shorts, or just for the family. No watermark.</p>": {
@@ -1155,9 +1158,6 @@
   "page": "compare/1-second-everyday/index.html"
  },
  "Yes": {
-  "page": "compare/1-second-everyday/index.html"
- },
- "On this day": {
   "page": "compare/1-second-everyday/index.html"
  },
  "Map of places": {

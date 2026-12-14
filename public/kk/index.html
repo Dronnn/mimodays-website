@@ -25,14 +25,16 @@
   <link rel="icon" href="/assets/icon-64.png" type="image/png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta name="apple-itunes-app" content="app-id=6835025354">
-  <link rel="preload" href="/assets/video/today.jpg" as="image" fetchpriority="high">
+  <link rel="preload" href="/assets/home/hero-poster.webp" as="image" fetchpriority="high">
   <link rel="preload" href="/assets/fonts/BalsamiqSans-Bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/Comfortaa.woff2" as="font" type="font/woff2" crossorigin>
   <!-- i18n:theme -->
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
-  <link rel="stylesheet" href="/assets/site.css?v=1a5850c32b">
+  <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/">
@@ -60,7 +62,7 @@
   <!-- /i18n:alternates -->
   <!-- i18n:analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "2186fbebbad44d60b2a0423bd4247046"}'></script><!-- /i18n:analytics -->
 </head>
-<body>
+<body class="home">
   <a class="skip" href="#main">Мазмұнға өту</a>
 
   <header class="site-header">
@@ -68,14 +70,12 @@
       <a class="wordmark" href="/kk/" aria-label="MimoDays басты беті">MimoDays<img src="/assets/star.svg" alt="MimoDays" aria-hidden="true"></a>
       <nav class="nav" id="site-nav" aria-label="Негізгі мәзір">
         <ul>
-          <li><a href="#surprise">Қалай жұмыс істейді</a></li>
-          <li><a href="#memories">Естеліктер</a></li>
+          <li><a href="/kk/features/">Мүмкіндіктер</a></li>
           <li><a href="#movie">Фильмдер</a></li>
           <li><a href="#privacy">Құпиялылық</a></li>
-          <li><a href="#faq">Жиі қойылатын сұрақтар</a></li>
-          <li><a href="/kk/whats-new/">Не жаңа</a></li>
-          <li><a href="/kk/compare/">Салыстыру</a></li>
           <li><a href="/kk/guides/">Нұсқаулықтар</a></li>
+          <li><a href="/kk/whats-new/">Не жаңа</a></li>
+          <li class="nav__more"><a href="/kk/compare/">Салыстыру</a></li>
         </ul>
       </nav>
       <!-- i18n:switch -->
@@ -88,164 +88,204 @@
   </header>
 
   <main id="main">
-    <div class="story">
-      <!-- WCAG 2.2.2: the screen recordings loop, so they can be stopped. -->
-      <button class="motion-toggle" type="button" aria-pressed="false"><span class="motion-toggle__icon" aria-hidden="true"></span>Бейнелерді кідірту</button>
-      <!-- Wide screens: one phone that stays put while the chapters scroll past and swaps to each chapter's screen. -->
-      <div class="rail" aria-hidden="true">
-        <div class="wrap">
-          <div class="rail__track">
-            <div class="phone">
-              <div class="phone__screen">
-                <video data-screen="today" class="is-on" src="/assets/video/today.mp4" poster="/assets/video/today.jpg" width="552" height="1200" muted loop playsinline preload="none"></video>
-                <video data-screen="surprise" src="/assets/video/surprise.mp4" data-poster="/assets/video/surprise.jpg" width="552" height="1200" muted loop playsinline preload="none"></video>
-                <video data-screen="camera" src="/assets/video/camera.mp4" data-poster="/assets/video/camera.jpg" width="552" height="1200" muted loop playsinline preload="none"></video>
-                <video data-screen="note" src="/assets/video/note.mp4" data-poster="/assets/video/note.jpg" width="552" height="1200" muted loop playsinline preload="none"></video>
-                <video data-screen="memories" src="/assets/video/memories.mp4" data-poster="/assets/video/memories.jpg" width="552" height="1200" muted loop playsinline preload="none"></video>
-                <video data-screen="movie" src="/assets/video/movie.mp4" data-poster="/assets/video/movie.jpg" width="552" height="1200" muted loop playsinline preload="none"></video>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <section class="chapter hero" data-screen="today" aria-labelledby="hero-title">
-        <div class="wrap">
-          <div class="chapter__body">
-            <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Өмір дәл қазір өтіп жатыр</p>
-            <h1 class="h1" id="hero-title">Өміріңнің<br>шағын <span class="underlined">сәттері.</span></h1>
-            <p class="lead">MimoDays кездейсоқ уақытта хабарландыру жібереді. Қолыңдағы істі қоя тұрып, айналаңдағыны дәл сол сәтте түсіресің. Күнделікті қарапайым сәттерді сақта. Бір күні олардың өз хикаяңа айналғанын көресің.</p>
-            <div class="cta-row">
-              <a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-en.svg" alt="App Store-дан жүктеп алыңыз" width="150" height="50"></a>
-              <a class="link" href="#surprise">Қалай жұмыс істейтінін көр&nbsp;↓</a>
-            </div>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero__row">
+        <div class="hero__words">
+          <p class="eyebrow">Жеке бейнекүнделік пен фотокүнделік</p>
+          <h1 class="h1" id="hero-title">Өміріңнің<br>шағын <span class="underlined">сәттері.</span></h1>
+          <p class="lead">MimoDays — жеке бейнекүнделік. Ол кездейсоқ уақытта айналаңда не бар екенін сұрайды. Бірнеше секунд бейне түсіріп қал, суретке түсір немесе өткізіп жібер. Кейін сол сәттерді фильмге айналдыра аласың.</p>
+          <div class="cta-row">
+            <a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-en.svg" alt="App Store-дан жүктеп алыңыз" width="150" height="50"></a>
             <div class="hero-qr"><a class="hero-qr__code cut" data-radius="12" data-amp="2" href="https://apps.apple.com/app/id6835025354"><img src="/assets/app-store-qr.svg" alt="App Store-дағы MimoDays QR коды" width="76" height="76"></a><p>Компьютер алдындасыз ба? iPhone камерасымен сканерлеңіз.</p></div>
-            <p class="small hero__note">Жеке естелік күнделігі. Лента да, қысым да жоқ.</p>
-            <div class="phone phone--inline"><div class="phone__screen"><video class="is-on" src="/assets/video/today.mp4" poster="/assets/video/today.jpg" width="552" height="1200" muted loop playsinline preload="none" aria-label="MimoDays қолданбасының «Бүгін» экраны"></video></div></div>
+            <p class="hero__free">iPhone мен iPad-қа тегін. Барлық мүмкіндіктер кіреді.<br>Аккаунт та, жазылым да жоқ.</p>
           </div>
+          <p class="hand hero__scroll" aria-hidden="true">Сырғызсаң, сәттер фильмге айналады</p>
         </div>
-      </section>
-
-      <section class="chapter chapter--soft" id="surprise" data-screen="surprise" aria-labelledby="surprise-title">
-        <div class="wrap">
-          <div class="chapter__body">
-            <p class="eyebrow">Кішкентай тосын сый</p>
-            <h2 class="h2" id="surprise-title">Шынайы өмірді <br>жоспарлай алмайсың.</h2>
-            <p class="lead">Бар идея осы. Өзің таңдаған уақыт аралығында кездейсоқ бір мезетте хабарландыру келеді. Қолыңдағы істі қоя тұр да, қайда болсаң да, айналаңдағыны сол күйінде бірден түсір. Хабарландыруды түртсең, камера ашылады. Қолың тимей ме? Өткізіп жібер: қатарынан түсірген күндерді санаудың да, бір күнді өткізіп алғаныңа кінәлі сезінудің де қажеті жоқ.</p>
-            <div class="notification" role="img" aria-label="Хабарландыру: Кішкентай бір сәт болып жатыр. Айналаңа қара. Бұл естелікке айналуы мүмкін.">
-              <img src="/assets/icon-64.png" alt="MimoDays" aria-hidden="true">
-              <span class="app">MIMODAYS</span><span class="time">қазір</span>
-              <span class="title">Кішкентай бір сәт болып жатыр.</span>
-              <span class="body">Айналаңа қара. Бұл естелікке айналуы мүмкін.</span>
-            </div>
-            <p><span class="ribbon cut" data-amp="2" data-radius="20"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Келесі тосын сыйың жолда</span></p>
-            <div class="phone phone--inline"><div class="phone__screen"><video class="is-on" src="/assets/video/surprise.mp4" data-poster="/assets/video/surprise.jpg" width="552" height="1200" muted loop playsinline preload="none" aria-label="Құлыптау экранындағы MimoDays тосын сыйы"></video></div></div>
+        <div class="stage">
+          <img class="piece piece--coffee" data-at="4.75" src="/assets/home/coffee.webp" alt="" width="541" height="363">
+          <img class="piece piece--cake" data-at="2" src="/assets/home/cake.webp" alt="" width="401" height="528">
+          <img class="piece piece--hike" data-at="3.5" src="/assets/home/hike.webp" alt="" width="441" height="459">
+          <img class="piece piece--rain" data-at="7.25" src="/assets/home/rain.webp" alt="" width="350" height="477">
+          <img class="piece piece--cat" data-at="8.5" src="/assets/home/cat.webp" alt="" width="441" height="475">
+          <img class="piece piece--baking" data-at="9.75" src="/assets/home/baking.webp" alt="" width="441" height="544">
+          <img class="piece piece--sea" data-at="12.25" src="/assets/home/sea.webp" alt="" width="481" height="348">
+          <img class="piece piece--snowdog" data-at="11" src="/assets/home/snowdog.webp" alt="" width="320" height="441">
+          <div class="movie frame">
+            <div class="frame__in"><video data-play src="/assets/home/hero.mp4" poster="/assets/home/hero-poster.webp" width="576" height="1024" muted loop playsinline preload="none" aria-label="Кішкентай сәттерден жиналған фильм: күзгі жапырақтардағы ит, туған күн, тауға серуен, кофе, қардағы достар, жаңбыр, мысық, тәтті пісіру, теңіз."></video></div>
+            <p class="movie__title hand">Біздің жыл</p>
+            <div class="player"><button class="player__button" type="button" data-motion aria-pressed="false" aria-label="Анимацияны тоқтату"></button><span class="player__line" aria-hidden="true"><span></span></span><span class="player__time" aria-hidden="true">0:14</span></div>
           </div>
-        </div>
-      </section>
-
-      <section class="chapter" id="cameras" data-screen="camera" aria-labelledby="cameras-title">
-        <div class="wrap">
-          <div class="chapter__body">
-            <p class="eyebrow">Екі камера, бір сәт</p>
-            <h2 class="h2" id="cameras-title">Сен және <br>айналаңдағы әлем.</h2>
-            <p class="lead">Алдыңдағы көрініс пен өз жүзіңді бір естелікте сақта. Фото не қысқа бейне түсір. Кейін осы екі көрініс сол сәттің хикаясын толығырақ жеткізеді.</p>
-            <p class="footnote">Екі камерамен бір уақытта түсіру үшін осы мүмкіндікті қолдайтын iPhone немесе iPad қажет. Басқа құрылғыларда бір камера қолданылады.</p>
-            <div class="phone phone--inline"><div class="phone__screen"><video class="is-on" src="/assets/video/camera.mp4" data-poster="/assets/video/camera.jpg" width="552" height="1200" muted loop playsinline preload="none" aria-label="Селфи терезесі бар MimoDays камерасы"></video></div></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="chapter chapter--soft" id="note" data-screen="note" aria-labelledby="note-title">
-        <div class="wrap">
-          <div class="chapter__body">
-            <p class="eyebrow">Бірнеше сөз, өз дауысың</p>
-            <h2 class="h2" id="note-title">Болашақтағы өзіңе <br>шағын жазба қалдыр.</h2>
-            <p class="lead">Не істеп жаттың? Не ойлап жаттың? Бір сөйлем қос, дауыстық жазба жазып ал немесе сәтті еш сөзсіз сақта. Күні мен уақыты автоматты түрде сақталады, ал орны тек өзің қаласаң қосылады.</p>
-            <figure class="note cut" data-amp="3">
-              <p>Кофе, жаңбыр және түзете алмай жүрген бір қыңыр қате.</p>
-              <span>Сәрсенбі, 14:37 · Тбилиси</span>
-            </figure>
-            <figure class="voice cut" data-amp="3">
-              <div class="voice__row">
-                <span class="voice__play" aria-hidden="true"></span>
-                <svg class="voice__wave" viewBox="0 0 124 28" preserveAspectRatio="none" aria-hidden="true"><g fill="currentColor">
-                  <rect x="0" y="11" width="2" height="6" rx="1"/><rect x="4" y="8" width="2" height="12" rx="1"/><rect x="8" y="4" width="2" height="20" rx="1"/><rect x="12" y="9" width="2" height="10" rx="1"/><rect x="16" y="2" width="2" height="24" rx="1"/><rect x="20" y="7" width="2" height="14" rx="1"/><rect x="24" y="10" width="2" height="8" rx="1"/><rect x="28" y="5" width="2" height="18" rx="1"/><rect x="32" y="1" width="2" height="26" rx="1"/><rect x="36" y="8" width="2" height="12" rx="1"/><rect x="40" y="11" width="2" height="6" rx="1"/><rect x="44" y="6" width="2" height="16" rx="1"/><rect x="48" y="3" width="2" height="22" rx="1"/><rect x="52" y="9" width="2" height="10" rx="1"/><rect x="56" y="5" width="2" height="18" rx="1"/><rect x="60" y="10" width="2" height="8" rx="1"/><rect x="64" y="2" width="2" height="24" rx="1"/><rect x="68" y="7" width="2" height="14" rx="1"/><rect x="72" y="11" width="2" height="6" rx="1"/><rect x="76" y="4" width="2" height="20" rx="1"/><rect x="80" y="8" width="2" height="12" rx="1"/><rect x="84" y="6" width="2" height="16" rx="1"/><rect x="88" y="10" width="2" height="8" rx="1"/><rect x="92" y="3" width="2" height="22" rx="1"/><rect x="96" y="9" width="2" height="10" rx="1"/><rect x="100" y="7" width="2" height="14" rx="1"/><rect x="104" y="11" width="2" height="6" rx="1"/><rect x="108" y="5" width="2" height="18" rx="1"/><rect x="112" y="9" width="2" height="10" rx="1"/><rect x="116" y="11" width="2" height="6" rx="1"/><rect x="120" y="12" width="2" height="4" rx="1"/>
-                </g></svg>
-                <span class="voice__time">0:12</span>
-              </div>
-              <p>«Оның қолынан келді, шынымен келді. Қарашы, қалай кетіп барады…»</p>
-              <small>Осы iPhone-да мәтінге айналдырылған</small>
-            </figure>
-            <div class="phone phone--inline"><div class="phone__screen"><video class="is-on" src="/assets/video/note.mp4" data-poster="/assets/video/note.jpg" width="552" height="1200" muted loop playsinline preload="none" aria-label="Сәтті жазуымен және жазбасымен бірге сақтау"></video></div></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="chapter" id="memories" data-screen="memories" aria-labelledby="memories-title">
-        <div class="wrap">
-          <div class="chapter__body">
-            <p class="eyebrow">Күнтізбе, карта, хронология</p>
-            <h2 class="h2" id="memories-title">Қашан, қайда болғаның <br>естеліктеріңде сақталады.</h2>
-            <p class="lead">Бір түстен кейінгі сәттерді күні бойынша тап. Орны арқылы сол көшеге қайта орал. Немесе естеліктеріңді ретімен ақтарып шық.</p>
-            <div class="cards cards--stack">
-              <div class="feature cut"><h3 class="h3">Әр күннің өз орны бар</h3><p>Күнтізбеде сәт түсірген күндерің белгіленеді.</p></div>
-              <div class="feature cut"><h3 class="h3">Болған жерлеріңе қайта орал</h3><p>Өзің сақтаған орындардың картасы.</p></div>
-              <div class="feature cut"><h3 class="h3">Шағын сәттерді ақтарып шық</h3><p>Сәттерің ретімен, жазбаларымен және дауысыңмен бірге.</p></div>
-            </div>
-            <div class="phone phone--inline"><div class="phone__screen"><video class="is-on" src="/assets/video/memories.mp4" data-poster="/assets/video/memories.jpg" width="552" height="1200" muted loop playsinline preload="none" aria-label="Күнтізбедегі естеліктер"></video></div></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="chapter chapter--plum" id="movie" data-screen="movie" aria-labelledby="movie-title">
-        <div class="wrap">
-          <img class="spark" src="/assets/star-apricot.svg" alt="MimoDays" aria-hidden="true">
-          <div class="chapter__body">
-            <p class="eyebrow">Фильмің</p>
-            <h2 class="h2" id="movie-title">Бір күні осы шағын сәттер <br>фильмге айналады.</h2>
-            <p class="lead">Бір айды, бір жылды немесе кез келген уақыт аралығын таңда. MimoDays сәттерді күндерімен, орындарымен және дауыстық жазбаларымен бірге жинақтайды. Өміріңдегі ең кішкентай өзгерістерге дейін байқайсың.</p>
-            <p class="lead">Оны 9:16 етіп, TikTok, Instagram Reels және Stories немесе YouTube Shorts-та бөліс.</p>
-            <div class="cards cards--options">
-              <div class="option cut"><h3 class="h3">Қысқаша шолу</h3><p>Бір минутқа дейін</p></div>
-              <div class="option cut"><h3 class="h3">Толық хикая</h3><p>Әр сәт ретімен</p></div>
-              <div class="option cut"><h3 class="h3">Өзіңше жаса</h3><p>Қию, жазулар, музыка</p></div>
-            </div>
-            <ol class="months" aria-label="Жыл айлары, қазан таңдалған">
-              <li>қаң.</li><li>ақп.</li><li>нау.</li><li>сәу.</li><li>мам.</li><li>мау.</li><li>шіл.</li><li>там.</li><li>қыр.</li><li class="now">қаз.</li><li>қар.</li><li>жел.</li>
-            </ol>
-            <div class="phone phone--inline"><div class="phone__screen"><video class="is-on" src="/assets/video/movie.mp4" data-poster="/assets/video/movie.jpg" width="552" height="1200" muted loop playsinline preload="none" aria-label="Фильм редакторы"></video></div></div>
-          </div>
-        </div>
-      </section>
-    </div>
-
-    <section class="privacy" id="privacy" aria-labelledby="privacy-title">
-      <div class="wrap">
-        <p class="eyebrow">Құпиялылық</p>
-        <h2 class="h2" id="privacy-title">Өз хикаяң. <br>Әлеуметтік желі лентасы емес.</h2>
-        <p class="lead">MimoDays оқырман жинау үшін емес, естеліктерің үшін жасалған. Бәріне ашық хронология да, лүпілдер де, бөлісуге мәжбүрлеу де жоқ. Нені сақтау, экспорттау не жою керегін өзің шешесің.</p>
-        <div class="cards cards--facts">
-          <div class="fact cut"><h3 class="h3">Аккаунт қажет емес</h3><p>Қолданбаны аш та, бастай бер. Тіркелудің қажеті жоқ.</p></div>
-          <div class="fact cut"><h3 class="h3">Өз iPhone-ыңда қалады</h3><p>Сәттерің MimoDays серверінде емес, өз құрылғыңда сақталады.</p></div>
-          <div class="fact cut"><h3 class="h3">Орынды тек қаласаң қос</h3><p>Геолокация міндетті емес. Оның дәлдігін өзің таңдайсың.</p></div>
-          <div class="fact cut"><h3 class="h3">Өз сақтық көшірмелерің, өз файлдарың</h3><p>Сақтық көшірмені қалаған кезде «Файлдар» қолданбасына немесе iCloud Drive ішіне сақта.</p></div>
-          <div class="fact cut"><h3 class="h3">Жарнама да, бақылау да жоқ</h3><p>Қолданбада аналитика мен үшінші тарап трекерлері жоқ. Бұл сайт cookie файлдарынсыз тек кірулер санын есептейді.</p></div>
-          <div class="fact cut"><h3 class="h3">Бәрін экспортта</h3><p>Фото мен бейнелеріңді өзің көріп тұрған күйінде немесе түпнұсқа түрінде экспортта.</p></div>
+          <img class="stage__star" src="/assets/star-apricot.svg" alt="" width="40" height="41">
         </div>
       </div>
     </section>
 
-    <section class="faq" id="faq" aria-labelledby="faq-title">
+    <section class="surprise" id="surprise" aria-labelledby="surprise-title">
+      <div class="wrap surprise__row">
+        <div class="surprise__view">
+          <div class="surprise__phone frame" data-cut="card" data-radius="42" data-amp="4" data-seed="3">
+            <div class="frame__in"><video data-play="near" data-src="/assets/home/camera.mp4" data-poster="/assets/home/camera-poster.webp" width="540" height="1170" muted loop playsinline preload="none" aria-label="MimoDays камерасы күзгі базарды бір камерамен, ал жирен шашты әйелді екіншісімен бір уақытта түсіріп тұр."></video></div>
+          </div>
+          <button class="notification cut" type="button" data-amp="2" data-radius="24" aria-label="Хабарландыру: Кішкентай бір сәт болып жатыр. Айналаңа қара. Бұл естелікке айналуы мүмкін."><img src="/assets/icon-64.png" alt="" width="46" height="46"> <span class="title">Кішкентай бір сәт болып жатыр.</span><span class="time">қазір</span> <span class="body">Айналаңа қара. Бұл естелікке айналуы мүмкін.</span></button>
+          <p class="hand surprise__hint" aria-hidden="true">нақты уақытың. түртіп көр</p>
+        </div>
+        <div class="surprise__words">
+          <p class="eyebrow">Кішкентай тосын сый</p>
+          <h2 class="h2" id="surprise-title">Қазір <span data-now="time">14:37</span>. Бүгін <span data-now="day">дүйсенбі</span>.<br>Айналаңда не бар?</h2>
+          <p class="lead">Кейде MimoDays сұрап қояды. Бірнеше секунд бейне түсіріп қал, суретке түсір немесе күніңді жалғастыра бер. Күндер мен сағаттарды өзің таңдайсың. Қатарынан түсірілген күндерді санаудың қажеті жоқ.</p>
+          <div class="surprise__two">
+            <h3 class="h3">Екі камера, бір сәт</h3>
+            <p>Алдыңдағы базар және сонда тұрғандағы сезімің. Екі камерамен бір уақытта түсіре алатын iPhone үлгілерінде.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="editor" id="movie" aria-labelledby="movie-title">
       <div class="wrap">
-        <h2 class="h2" id="faq-title">Сұрақтар</h2>
+        <div class="editor__head">
+          <p class="eyebrow">Бейне редакторын байқап көр</p>
+          <h2 class="h2" id="movie-title">Осы бөліктер фильмге айналады.</h2>
+          <p class="lead">Айды, жылды немесе сапарды таңда. MimoDays сәттеріңді ретке келтіреді. Үзінділерді қысқартып, мәтін мен музыка қос немесе өз дауысыңды жаз.</p>
+        </div>
+        <div class="editor__row">
+          <div class="preview" data-look="none" data-ratio="9:16">
+            <div class="preview__box frame">
+              <div class="frame__in"><video data-play="near" data-src="/assets/home/year.mp4" data-poster="/assets/home/year-poster.webp" width="480" height="854" muted loop playsinline preload="none" aria-label="Бір жылдағы он бір сәттен жиналған фильм, өзің таңдаған көрініс пен эффектілермен."></video><span class="preview__grain" aria-hidden="true"></span><canvas class="preview__effects" aria-hidden="true"></canvas></div>
+              <p class="preview__title hand" data-from="0" data-to="2">Біздің жыл</p>
+              <p class="preview__title hand" data-from="2" data-to="5" hidden>Көктем!</p>
+              <p class="preview__title hand" data-from="11" data-to="13.5" hidden>Жарайсың!</p>
+            </div>
+          </div>
+          <div class="editor__tools">
+            <h3 class="h3" id="looks-title">Көріністі өзгерт</h3>
+            <div class="picks" role="group" aria-labelledby="looks-title">
+              <button class="pick" type="button" data-look="none" aria-pressed="true"><span class="frame"><span class="frame__in"><img src="/assets/home/clip-blossom.webp" alt="" width="200" height="124" loading="lazy"></span></span>Түпнұсқа</button>
+              <button class="pick" type="button" data-look="film" aria-pressed="false"><span class="frame"><span class="frame__in"><img src="/assets/home/clip-blossom.webp" alt="" width="200" height="124" loading="lazy"></span></span>Ескі таспа</button>
+              <button class="pick" type="button" data-look="faded" aria-pressed="false"><span class="frame"><span class="frame__in"><img src="/assets/home/clip-blossom.webp" alt="" width="200" height="124" loading="lazy"></span></span>Солғын</button>
+              <button class="pick" type="button" data-look="warm" aria-pressed="false"><span class="frame"><span class="frame__in"><img src="/assets/home/clip-blossom.webp" alt="" width="200" height="124" loading="lazy"></span></span>Жылы</button>
+            </div>
+            <h3 class="h3" id="effects-title">Бірдеңе қосып жібер</h3>
+            <div class="effects" role="group" aria-labelledby="effects-title">
+              <button class="fx fx--confetti" type="button" data-effect="confetti"><span class="frame" data-cut="card" data-radius="16" data-amp="2.5" data-seed="3"><span class="frame__in"><canvas aria-hidden="true"></canvas></span></span><span class="fx__name">Конфетти</span></button>
+              <button class="fx fx--fireworks" type="button" data-effect="fireworks"><span class="frame" data-cut="card" data-radius="16" data-amp="2.5" data-seed="7"><span class="frame__in"><canvas aria-hidden="true"></canvas></span></span><span class="fx__name">Отшашу</span></button>
+              <button class="fx fx--sparklers" type="button" data-effect="sparklers"><span class="frame" data-cut="card" data-radius="16" data-amp="2.5" data-seed="11"><span class="frame__in"><canvas aria-hidden="true"></canvas></span></span><span class="fx__name">Бенгал оттары</span></button>
+              <button class="fx fx--snow" type="button" data-effect="snow"><span class="frame" data-cut="card" data-radius="16" data-amp="2.5" data-seed="15"><span class="frame__in"><canvas aria-hidden="true"></canvas></span></span><span class="fx__name">Қар</span></button>
+              <button class="fx fx--hearts" type="button" data-effect="hearts"><span class="frame" data-cut="card" data-radius="16" data-amp="2.5" data-seed="19"><span class="frame__in"><canvas aria-hidden="true"></canvas></span></span><span class="fx__name">Жүректер</span></button>
+            </div>
+            <p class="hand editor__hint" aria-hidden="true">түртсең, фильмге қонады</p>
+          </div>
+          <figure class="editor__app"><img src="/assets/home/screen-editor.webp" alt="iPhone-дағы MimoDays бейне редакторы: мәтін, стикер, эффект және дыбыс қосылған бір жылдың үзінділері." width="667" height="1418" loading="lazy"><figcaption class="hand">тұтас бір жыл, қолданбада</figcaption></figure>
+        </div>
+        <div class="timeline cut" data-radius="24" data-amp="3">
+          <div class="timeline__bar">
+            <button class="player__button" type="button" data-motion aria-pressed="false" aria-label="Анимацияны тоқтату"></button><span class="timeline__time" aria-hidden="true"><span>0:00</span> / 0:24</span>
+            <div class="ratios" role="group" aria-label="Фильмнің пішіні"><button type="button" data-ratio="9:16" aria-pressed="true">9:16</button><button type="button" data-ratio="16:9" aria-pressed="false">16:9</button><button type="button" data-ratio="1:1" aria-pressed="false">1:1</button></div>
+          </div>
+          <div class="strip"><div class="lanes" aria-hidden="true">
+            <img src="/assets/home/clip-snow.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-blossom.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-train.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-cake.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-market.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-dog.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-hike.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-coffee.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-rain.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-baking.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-sea.webp" alt="" width="200" height="124" loading="lazy">
+            <span class="lane lane--text cut" data-amp="1.5" data-radius="9">Біздің жыл</span><span class="lane lane--text lane--spring cut" data-amp="1.5" data-radius="9">Көктем!</span><span class="lane lane--confetti cut" data-amp="1.5" data-radius="9">★ Конфетти</span><span class="lane lane--hearts cut" data-amp="1.5" data-radius="9">♥ Жүректер</span>
+            <span class="lanes__yours"></span>
+            <span class="lane lane--song cut" data-amp="1.5" data-radius="9">Музыка</span><span class="lane lane--voice cut" data-amp="1.5" data-radius="9">Дауысың</span><span class="lane lane--song2 cut" data-amp="1.5" data-radius="9">Музыка</span>
+            <i class="playhead"></i>
+          </div></div>
+        </div>
+        <p class="editor__save">Фильміңді тік, кең немесе шаршы форматта сақта. Тік формат Reels, TikTok және Shorts үшін жақсы үйлеседі. Сутаңба жоқ.</p>
+      </div>
+    </section>
+
+    <section class="memories" id="memories" aria-labelledby="memories-title">
+      <div class="wrap memories__row">
+        <div class="memories__words">
+          <h2 class="h2" id="memories-title">Былтырғы қарашада<br>қайда болдың?</h2>
+          <p class="lead">Күнтізбеден бір күнді ашып, мозаиканы сырғытып қара немесе картадан бір көшеге орал. «Осы күні» бұрынғы жылдардағы дәл осы күнді қайта әкеледі.</p>
+          <div class="views" role="group" aria-label="Естеліктеріңді көрудің жолдары">
+            <button class="cut" data-radius="22" data-amp="2" type="button" data-view="calendar" aria-pressed="true">Күнтізбе</button>
+            <button class="cut" data-radius="22" data-amp="2" type="button" data-view="mosaic" aria-pressed="false">Мозаика</button>
+            <button class="cut" data-radius="22" data-amp="2" type="button" data-view="map" aria-pressed="false">Карта</button>
+          </div>
+        </div>
+        <div class="wall" data-view="calendar">
+          <img class="piece piece--w1" src="/assets/home/picnic.webp" alt="" width="381" height="430" loading="lazy">
+          <img class="piece piece--w2" src="/assets/home/rain.webp" alt="" width="350" height="477" loading="lazy">
+          <img class="piece piece--w3" src="/assets/home/baking.webp" alt="" width="441" height="544" loading="lazy">
+          <img class="piece piece--w4" src="/assets/home/snow.webp" alt="" width="350" height="384" loading="lazy">
+          <img class="piece piece--w5" src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy">
+          <img class="piece piece--w6" src="/assets/home/dinner.webp" alt="" width="350" height="384" loading="lazy">
+          <img class="piece piece--w7" src="/assets/home/train.webp" alt="" width="441" height="320" loading="lazy">
+          <div class="wall__phone">
+            <img class="is-on" data-view="calendar" src="/assets/home/screen-calendar.webp" alt="MimoDays естеліктері күнтізбе түрінде: қарашаның әр күнінде кішкентай сурет." width="667" height="1418" loading="lazy">
+            <img data-view="mosaic" aria-hidden="true" src="/assets/home/screen-mosaic.webp" alt="MimoDays естеліктері: ай сайынғы фото мен бейне мозаикасы." width="667" height="1418" loading="lazy">
+            <img data-view="map" aria-hidden="true" src="/assets/home/screen-map.webp" alt="MimoDays естеліктері картада: әр жерде бір сурет." width="667" height="1418" loading="lazy">
+          </div>
+        </div>
+        <div class="memories__notes">
+          <figure class="note cut" data-amp="3"><p>Миамен бірге алғашқы қар.<br>Бәріне де кешіктік.</p><span>Бейсенбі, 12:16</span></figure>
+          <figure class="voice cut" data-amp="3">
+            <div class="voice__row"><svg class="voice__mic" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20"/><path d="M20 9.5a4 4 0 0 1 4 4v6a4 4 0 0 1-8 0v-6a4 4 0 0 1 4-4zM12.5 19a7.5 7.5 0 0 0 15 0M20 26.5v4M16.5 30.5h7"/></svg><span class="voice__wave" aria-hidden="true"></span><span class="voice__time">0:12</span></div>
+            <p>«Ол тағы да солай етті. Жапырақтардың дәл ортасынан өтіп кетті…»</p>
+          </figure>
+          <div class="memories__nothing"><h3 class="h3">Түсіретін ештеңе жоқ па?</h3><p>Бір жол жаз, дауысыңды жаз немесе жай ғана көңіл-күй таңда. iOS 26 және одан кейінгі нұсқаларда MimoDays дауыстық жазбаларыңды 17 тілде мәтінге айналдыра алады.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="private" id="privacy" aria-labelledby="privacy-title">
+      <div class="wrap private__row">
+        <div class="vault">
+          <div class="vault__phone">
+            <img class="vault__memories" src="/assets/home/screen-mosaic.webp" alt="" width="667" height="1418" loading="lazy">
+            <img class="vault__blur" src="/assets/home/screen-blur.webp" alt="" width="667" height="1418" loading="lazy">
+            <img class="vault__inside" src="/assets/home/screen-vault.webp" alt="MimoDays ішіндегі Сейф: тек осында ғана бар он екі сәт." width="667" height="1418" loading="lazy">
+            <div class="vault__pad cut" data-radius="26" data-amp="4" aria-hidden="true"><svg viewBox="0 0 240 240"><g><circle cx="40" cy="40" r="5.5"/><circle cx="120" cy="40" r="5.5"/><circle cx="200" cy="40" r="5.5"/><circle cx="40" cy="120" r="5.5"/><circle cx="120" cy="120" r="5.5"/><circle cx="200" cy="120" r="5.5"/><circle cx="40" cy="200" r="5.5"/><circle cx="120" cy="200" r="5.5"/><circle cx="200" cy="200" r="5.5"/></g><path pathLength="1" d="M40 200V40L120 120L200 40V200"/></svg></div>
+          </div>
+          <svg class="vault__marks" viewBox="0 0 400 200" aria-hidden="true"><path d="M34 40C14 80 14 120 34 160M12 62C0 86 0 114 12 138M366 40c20 40 20 80 0 120M388 62c12 24 12 52 0 76"/></svg>
+          <img class="vault__piece" src="/assets/home/cat.webp" alt="" width="441" height="475" loading="lazy">
+          <p class="hand vault__hint" aria-hidden="true"><span>Сейф қайда?</span><span>Телефонды сілк…</span><span>Үлгіңді сыз…</span><span>Оның сонда екенін тек өзің білесің.</span></p>
+          <button class="vault__again cut" type="button" data-radius="20" data-amp="2" hidden>Тағы да сілк</button>
+        </div>
+        <div class="private__words">
+          <p class="eyebrow">Жеке</p>
+          <h2 class="h2" id="privacy-title">Кейбір естеліктер<br>тек саған арналған.</h2>
+          <p class="lead">Күнделігің өз iPhone-ыңда тұрады. Аккаунт та, MimoDays сервері де жоқ. Қолданбаны, бір күнді немесе бір ғана сәтті Face ID немесе үлгі арқылы құлыпта. Жасырып ұстағың келген нәрсенің бәрін құпия сейфке көшір. iPhone-ыңды сілкіп, үлгіңді сыз — сейф ашылады.</p>
+          <ul class="facts">
+            <li><strong>Аккаунт жоқ</strong> <span> Ашып ал да, бірден баста.</span></li>
+            <li><strong>Жарнама жоқ, бақылау жоқ</strong> <span> Қолданба ішінде сені ешнәрсе бақыламайды.</span></li>
+            <li><strong>Өз файлдарың</strong> <span> Қалаған кезде сақтық көшірме жасап, экспорттай аласың.</span></li>
+          </ul>
+          <p class="more"><a href="/kk/privacy-policy/">MimoDays күнделігіңнің құпиялылығын қалай сақтайды</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="ways" id="features" aria-labelledby="features-title">
+      <div class="wrap">
+        <h2 class="h2" id="features-title">Сәтті сақтаудың басқа да жолдары.</h2>
+        <div class="bento">
+          <article class="tile tile--film cut" data-radius="30" data-amp="4"><h3 class="h3">Өз ыңғайыңша түсір</h3><p>Баяу қозғалыс, тұрақты бейне, бір секундтан бір минутқа дейінгі үзінділер. Батырманы басып тұрсаң, жазып алады.</p><div class="tile__dog frame"><div class="frame__in"><video data-play="near" data-rate=".4" data-src="/assets/home/dog.mp4" data-poster="/assets/home/dog-poster.webp" width="360" height="450" muted loop playsinline preload="none" aria-label="Жапырақтардың арасымен баяу қозғалыста жүгіріп келе жатқан ит."></video></div></div></article>
+          <article class="tile tile--mood cut" data-radius="30" data-amp="4"><h3 class="h3">Көңіл-күй таңда</h3><p>Бес бет және бірнеше сөз. Сурет болмаса да, күн есепке жүреді.</p><img class="tile__moods" src="/assets/home/moods.svg" alt="Көңіл-күйдің бес беті: ауыр күйден қуанышқа дейін." width="664" height="120" loading="lazy"></article>
+          <article class="tile tile--widget cut" data-radius="30" data-amp="4"><h3 class="h3">Виджеттер</h3><p>Басты экранда, құлыптау экранында және StandBy режимінде.</p><div class="tile__widgets"><img src="/assets/home/snow.webp" alt="" width="350" height="384" loading="lazy"><div class="cut" data-amp="2" data-radius="18"><span class="hand">Осы күні</span><span>бір жыл бұрын, алғашқы қар</span></div></div></article>
+          <article class="tile tile--lock cut" data-radius="30" data-amp="4"><h3 class="h3">Үлгі құлпы</h3><p>Бір сызық сыз немесе Face ID қолдан.</p><svg class="tile__pattern" viewBox="0 0 220 200" aria-hidden="true"><g class="dots"><circle cx="20" cy="16" r="5"/><circle cx="80" cy="16" r="5"/><circle cx="140" cy="16" r="5"/><circle cx="200" cy="16" r="5"/><circle cx="20" cy="72" r="5"/><circle cx="80" cy="72" r="5"/><circle cx="140" cy="72" r="5"/><circle cx="200" cy="72" r="5"/><circle cx="20" cy="128" r="5"/><circle cx="80" cy="128" r="5"/><circle cx="140" cy="128" r="5"/><circle cx="200" cy="128" r="5"/><circle cx="20" cy="184" r="5"/><circle cx="80" cy="184" r="5"/><circle cx="140" cy="184" r="5"/><circle cx="200" cy="184" r="5"/></g><path pathLength="1" d="M20 184V72L80 16l60 56v112h60"/></svg></article>
+          <article class="tile tile--year cut" data-radius="30" data-amp="4"><h3 class="h3">Күніне бір секунд</h3><p>Айдың немесе жылдың әр күнінен бір секунд. 31 желтоқсаннан бастап жылың фильм болып дайын тұрады.</p><div class="tile__calendar frame"><div class="frame__in"><img src="/assets/home/crop-calendar.webp" alt="" width="640" height="388" loading="lazy"></div></div></article>
+          <article class="tile tile--then cut" data-radius="30" data-amp="4"><h3 class="h3">Бұрын және қазір</h3><p>Сол жерді қайта түсіріп, екеуін қатар көр.</p><div class="tile__pair"><img src="/assets/home/dog.webp" alt="" width="320" height="494" loading="lazy"><img src="/assets/home/snowdog.webp" alt="" width="320" height="441" loading="lazy"></div></article>
+          <article class="tile tile--old cut" data-radius="30" data-amp="4"><h3 class="h3">Ескі фотолар да бар</h3><p>Кез келген қолданбада бұрын түсірген фотоларың, Live Photos және бейнелерің.</p><div class="tile__old"><img src="/assets/home/train.webp" alt="" width="441" height="320" loading="lazy"><img src="/assets/home/sea.webp" alt="" width="481" height="348" loading="lazy"><img src="/assets/home/hike.webp" alt="" width="441" height="459" loading="lazy"></div></article>
+          <article class="tile tile--map cut" data-radius="30" data-amp="4"><h3 class="h3">Естеліктер картасы</h3><p>Сақтауды таңдаған әрбір жерің.</p><div class="tile__map frame"><div class="frame__in"><img src="/assets/home/crop-map.webp" alt="" width="640" height="341" loading="lazy"></div></div></article>
+          <article class="tile tile--words cut" data-radius="30" data-amp="4"><h3 class="h3">22 тілде сөйлейді</h3><p>Оны Параметрлерден кез келген уақытта ауыстыр.</p><p class="tile__say hand" lang="de">Dein Leben in kleinen Stücken.</p><p class="tile__say hand" lang="fr">Ta vie, par petits bouts.</p><p class="tile__say tile__say--plain" lang="ja">日々のかけらが、人生になる。</p></article>
+        </div>
+        <p class="more more--two"><a href="/kk/features/">Барлық мүмкіндікті көр</a> <a href="/kk/compare/"> Басқа күнделік қолданбалармен салыстыр</a></p>
+      </div>
+    </section>
+
+    <section class="faq" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq__row">
+        <div class="faq__side"><h2 class="h2" id="faq-title">Сұрақтар</h2><p>Тағы бір сұрағың бар ма? <a href="/kk/support/">Маған жаз</a>. Өзім жауап беремін.</p><p class="hand faq__name">Andrew</p><p class="small">MimoDays әзірлеушісі</p></div>
         <div class="faq__list">
-          <div class="faq__item cut" data-amp="2"><details open><summary>Күн сайын бірдеңе түсіруім керек пе?</summary><p>Жоқ. Тосын сый — тапсырма емес, шақыру. Өткізіп жіберсең, ештеңе жоғалмайды: қатарынан түсірген күндер саналмайды, өткізіп алғаның туралы хабарландырулар да жоқ.</p></details></div>
-          <div class="faq__item cut" data-amp="2"><details><summary>Қай iPhone үлгілерінде жұмыс істейді?</summary><p>iOS 18 немесе одан кейінгі нұсқасы бар кез келген iPhone-да және iPadOS 18 немесе одан кейінгі нұсқасы бар кез келген iPad-та.</p></details></div>
-          <div class="faq__item cut" data-amp="2"><details><summary>Бір ғана камераны қолдана аламын ба?</summary><p>Иә. Сәтте бір ғана көріністі қалдыра аласың: селфи терезесін алып тастауға болады. Екі камерамен бір уақытта түсіре алмайтын iPhone үлгілерінде MimoDays біреуін пайдаланады.</p></details></div>
-          <div class="faq__item cut" data-amp="2"><details><summary>Естеліктерім қайда сақталады?</summary><p>Өз iPhone-ыңда, MimoDays ішінде. MimoDays серверіне ештеңе жіберілмейді. Көшірмесін сақтау үшін Параметрлер › Сақтық көшірме бөлімінде сақтық көшірме жасап, оны «Файлдар» қолданбасына, iCloud Drive ішіне немесе компьютерге сақта.</p></details></div>
-          <div class="faq__item cut" data-amp="2"><details><summary>Фото мен бейнелерімнің түпнұсқаларын экспорттай аламын ба?</summary><p>Иә. Сәтті MimoDays ішіндегідей селфи терезесімен бірге немесе әр камерадан бір файлдан, бөлек фото мен бейне түрінде экспортта. Бірнеше сәтті бірден бір архивке жинап экспорттауға да болады.</p></details></div>
-          <div class="faq__item cut" data-amp="2"><details><summary>Ақылы ма?</summary><p>Жоқ. Барлық мүмкіндік тегін. MimoDays саған көмектессе, өз еркіңмен демеу бере аласың. Ол қосымша мүмкіндіктерді ашпайды.</p></details></div>
+          <div class="faq__item cut" data-amp="3"><details open><summary>Ақылы ма?</summary><p>Жоқ. Барлық мүмкіндік тегін. MimoDays саған көмектессе, өз еркіңмен демеу бере аласың. Ол қосымша мүмкіндіктерді ашпайды.</p></details></div>
+          <div class="faq__item cut" data-amp="3"><details><summary>Күн сайын бірдеңе түсіруім керек пе?</summary><p>Жоқ. Тосын сый — тапсырма емес, шақыру. Өткізіп жіберсең, ештеңе жоғалмайды: қатарынан түсірген күндер саналмайды, өткізіп алғаның туралы хабарландырулар да жоқ.</p></details></div>
+          <div class="faq__item cut" data-amp="3"><details><summary>Қай iPhone үлгілерінде жұмыс істейді?</summary><p>iOS 18 немесе одан кейінгі нұсқасы бар кез келген iPhone-да және iPadOS 18 немесе одан кейінгі нұсқасы бар кез келген iPad-та.</p></details></div>
+          <div class="faq__item cut" data-amp="3"><details><summary>Естеліктерім қайда сақталады?</summary><p>Өз iPhone-ыңда, MimoDays ішінде. MimoDays серверіне ештеңе жіберілмейді. Көшірмесін сақтау үшін Параметрлер › Сақтық көшірме бөлімінде сақтық көшірме жасап, оны «Файлдар» қолданбасына, iCloud Drive ішіне немесе компьютерге сақта.</p></details></div>
+          <div class="faq__item cut" data-amp="3"><details><summary>Бір ғана камераны қолдана аламын ба?</summary><p>Иә. Сәтте бір ғана көріністі қалдыра аласың: селфи терезесін алып тастауға болады. Екі камерамен бір уақытта түсіре алмайтын iPhone үлгілерінде MimoDays біреуін пайдаланады.</p></details></div>
+          <div class="faq__item cut" data-amp="3"><details><summary>Фото мен бейнелерімнің түпнұсқаларын экспорттай аламын ба?</summary><p>Иә. Сәтті MimoDays ішіндегідей селфи терезесімен бірге немесе әр камерадан бір файлдан, бөлек фото мен бейне түрінде экспортта. Бірнеше сәтті бірден бір архивке жинап экспорттауға да болады.</p></details></div>
         </div>
       </div>
     </section>
@@ -264,17 +304,15 @@
     </section>
     <!-- /latest-guides -->
 
-    <section class="final" aria-labelledby="final-title">
+    <section class="last" aria-labelledby="final-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">Қарапайым бір күн. <br>Сақтауға тұрарлық хикая.</h2>
-          <p class="lead">MimoDays көмегімен өміріңнің шағын сәттерін жинай баста.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-en.svg" alt="App Store-дан жүктеп алыңыз" width="120" height="40"></a>
-            <span class="hand">Тек үздік кадрлар үшін емес, шынайы өмір үшін жасалған.</span>
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">Бүгін туралы <br>нені есте сақтағың келеді?</h2>
+            <p class="lead">Бір кішкентай бөліктен баста.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-en.svg" alt="App Store-дан жүктеп алыңыз" width="150" height="50" loading="lazy"></a></div>
           </div>
-          <div class="phone final__phone" aria-hidden="true"><div class="phone__screen"><img class="is-on" src="/assets/screens/ready.jpg" alt="MimoDays" aria-hidden="true" width="552" height="1200" loading="lazy"></div></div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>
@@ -289,6 +327,7 @@
         <a class="store footer-store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-en.svg" alt="App Store-дан жүктеп алыңыз" width="120" height="40" loading="lazy"></a>
       </div>
       <ul class="footer-links">
+        <li><a href="/kk/features/">Мүмкіндіктер</a></li>
         <li><a href="/kk/whats-new/">Не жаңа</a></li>
         <li><a href="/kk/compare/">Салыстыру</a></li>
         <li><a href="/kk/guides/">Нұсқаулықтар</a></li>
@@ -296,6 +335,7 @@
         <li><a href="/kk/terms/">Пайдалану шарттары</a></li>
         <li><a href="/kk/support/">Қолдау</a></li>
       </ul>
+      <div class="footer-big"><span class="mimo" role="img" aria-label="mimo."></span><button class="motion-link" type="button" data-motion aria-pressed="false">Анимацияны тоқтату</button></div>
       <!-- i18n:languages -->
       <details class="languages"><summary aria-label="Тіл: Қазақ тілі">Қазақ тілі</summary><ul><li><a href="/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/it/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/nl/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="/sv/" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="/pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li><li><a href="/ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/uk/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/be/" hreflang="be" lang="be" data-lang="be">Беларуская</a></li><li><a href="/hy/" hreflang="hy" lang="hy" data-lang="hy">Հայերեն</a></li><li><a href="/ka/" hreflang="ka" lang="ka" data-lang="ka">ქართული</a></li><li><a href="/kk/" hreflang="kk" lang="kk" data-lang="kk" aria-current="true">Қазақ тілі</a></li><li><a href="/tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/he/" hreflang="he" lang="he" data-lang="he">עברית</a></li><li><a href="/ar/" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li><li><a href="/ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/zh-hans/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-hans">简体中文</a></li><li><a href="/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-hant">繁體中文</a></li></ul></details>
       <!-- /i18n:languages -->

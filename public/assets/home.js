@@ -86,8 +86,16 @@
   // 2. The visitor's own time and day; the photo starts soft and opens on a tap, or by itself.
   const lang = root.lang || "en", now = new Date();
   const write = (kind, options) => $$(`[data-now="${kind}"]`).forEach(el => { try { el.textContent = new Intl.DateTimeFormat(lang, options).format(now); } catch (e) { /* the example stays */ } });
-  write("time", { hour: "numeric", minute: "2-digit" });
-  write("day", { weekday: "long" });
+  // Chrome has no dates for these languages and would answer in English: the days are here, the clock has 24 hours.
+  const days = {
+    be: "нядзеля панядзелак аўторак серада чацвер пятніца субота",
+    hy: "կիրակի երկուշաբթի երեքշաբթի չորեքշաբթի հինգշաբթի ուրբաթ շաբաթ",
+    ka: "კვირა ორშაბათი სამშაბათი ოთხშაბათი ხუთშაბათი პარასკევი შაბათი",
+    kk: "жексенбі дүйсенбі сейсенбі сәрсенбі бейсенбі жұма сенбі"
+  }[lang];
+  write("time", { hour: "numeric", minute: "2-digit", ...(days && { hourCycle: "h23" }) });
+  if (days) $$('[data-now="day"]').forEach(el => { el.textContent = days.split(" ")[now.getDay()]; });
+  else write("day", { weekday: "long" });
   const surprise = $(".surprise"), note = $(".surprise .notification");
   if (surprise && note) {
     const open = () => { if (surprise.classList.contains("is-waiting")) { surprise.classList.remove("is-waiting"); surprise.classList.add("is-open"); } };
