@@ -29,7 +29,7 @@ const P = {
   picnic: { src: 'picnic.jpg', crop: [0, .22, 1, .6], w: 360, seed: 29 },
 };
 // App screens, whole, with the Dynamic Island; the same outline, so one can fade into another.
-const S = { calendar: 'calendar-full.png', mosaic: 'mosaic.png', map: 'map.png', vault: 'vault.png', editor: 'editor-2.png' };
+const S = { calendar: 'calendar-full.png', mosaic: 'mosaic.png', map: 'europe', vault: 'vault.png', editor: 'editor-2.png' };
 // Plain pictures (no frame, no transparency): posters, timeline clips, the strip of looks.
 const C = {
   'clip-snow': ['R06-snow.jpg', .3], 'clip-blossom': ['R08-blossom.jpg', .38], 'clip-train': ['R11-train.jpg', .38], 'clip-cake': ['birthday.jpg', .5],
@@ -37,10 +37,16 @@ const C = {
   'clip-rain': ['R04-rain.jpg', .35], 'clip-baking': ['R05-baking.jpg', .48], 'clip-sea': ['R07-sea.jpg', .28],
 };
 
+// The Map screen over Europe: europe.png is Apple's map (MapKit, muted, 402 x 450 points), put into the app's own
+// screenshot; the pins are drawn as the app's markers. x and y are points on the map; n is how many moments are there.
+const PINS = [['cat-window.jpg', 58, 62, .3], ['R06-snow.jpg', 283, 56, .34], ['R04-rain.jpg', 176, 128, .42], ['R02-dog.jpg', 290, 138, .34, 3], ['R01-coffee.jpg', 122, 214, .5, 4],
+  ['R11-train.jpg', 338, 232, .38], ['hike-a.jpg', 222, 262, .3, 2], ['R07-sea.jpg', 120, 352, .3], ['R10-dinner.jpg', 282, 346, .42]];
+const RECENT = [['Berlin', 3, 62, 378], ['Vienna', 1, 441, 752], ['Barcelona', 1, 821, 1128]];
+
 // Parts of app screens for the feature cards: x, y, width, height as parts of the screen; the width in pixels.
-const K = { 'crop-calendar': ['calendar-full.png', [.03, .405, .94, .262], 640], 'crop-map': ['map.png', [0, .43, 1, .245], 640] };
+const K = { 'crop-calendar': ['calendar-full.png', [.03, .405, .94, .262], 640], 'crop-map': ['europe', [0, .352, 1, .245], 640] };
 // First frames left by tools/clips.swift (hero.jpg …), as light posters.
-const F = ['hero', 'blossom', 'market', 'dog'];
+const F = ['hero', 'year', 'camera', 'dog'];
 
 const page = `<script>
 // The app's own outlines (DesignSystem): MemoryCardOutline for photos, CardSelfieBlob for the selfie window, HandCutCard for the phone.
@@ -68,8 +74,24 @@ window.piece=async(src,selfie,o)=>{const i=await load(src);const[a,b,cw,ch]=o.cr
     x.save();x.clip(p);x.drawImage(f,f.width*.05,f.height*(selfie.top??.14),f.width*.9,sh,0,0,fw,fh);x.restore();x.strokeStyle='#FBF6EF';x.lineWidth=Math.max(7,fw*.06);x.lineJoin='round';x.stroke(p);x.restore()}
   return send(c,.74)};
 window.screen=async(src)=>{const i=await load(src);const w=640,h=Math.round(w*i.height/i.width),e=15,m=e/2+6;const[c,x]=canvas(w+2*m,h+2*m);x.translate(m,m);
-  cut(x,handCut(w,h,84,8,[1.1,4.2]),e,()=>{x.drawImage(i,-2,-2,w+4,h+4);x.fillStyle='#000';x.beginPath();x.roundRect(w/2-100/2,18,100,30,15);x.fill()});return send(c,.84)};
+  cut(x,handCut(w,h,84,8,[1.1,4.2]),e,()=>{x.drawImage(i,-2,-2,w+4,h+4);x.fillStyle='#000';x.beginPath();x.roundRect(w/2-75,22,150,58,29);x.fill()});return send(c,.84)};
+window.blurred=async(src)=>{const i=await load(src);const w=640,h=Math.round(w*i.height/i.width),e=15,m=e/2+6;const[c,x]=canvas(w+2*m,h+2*m);x.translate(m,m);cut(x,handCut(w,h,84,8,[1.1,4.2]),e,()=>{x.filter='blur(20px) saturate(.9)';x.drawImage(i,-40,-40,w+80,h+80);x.filter='none';x.fillStyle='rgba(243,232,222,.25)';x.fillRect(-2,-2,w+4,h+4);x.fillStyle='#000';x.beginPath();x.roundRect(w/2-75,22,150,58,29);x.fill()});return send(c,.6)};
 window.crop=async(src,c,w)=>{const i=await load(src);const sw=i.width*c[2],sh=i.height*c[3],h=Math.round(w*sh/sw);const[k,x]=canvas(w,h);x.drawImage(i,i.width*c[0],i.height*c[1],sw,sh,0,0,w,h);return send(k,.82)};
+window.europe=async(screen,map,font,pins,recent)=>{
+  const f=new FontFace('N','url('+font+')',{weight:'200 1000'});await f.load();document.fonts.add(f);
+  const i=await load(screen),m=await load(map);const[c,x]=canvas(1206,2622);x.drawImage(i,0,0);
+  // The map, up to the sheet's rounded top; the location button stays.
+  const X=3,top=641,sheet=1851,r=96;const area=new Path2D();area.moveTo(0,top);area.lineTo(1206,top);area.lineTo(1206,sheet+r);area.quadraticCurveTo(1206,sheet,1206-r,sheet);area.lineTo(r,sheet);area.quadraticCurveTo(0,sheet,0,sheet+r);area.closePath();
+  x.save();x.clip(area);x.drawImage(m,0,top,1206,1350);
+  for(const[src,px,py,y,n]of pins){const p=await load(src);const s=54*X,a=40*X,cx=px*X,cy=top+py*X;x.save();x.translate(cx-s/2,cy-s/2);x.rotate(((px%5)-2)*.012);
+    const o=handCut(s,s,36,3.2,[px,py]);x.save();x.shadowColor='rgba(74,39,52,.3)';x.shadowBlur=18;x.shadowOffsetY=7;x.fillStyle='#FBF6EF';x.fill(o);x.restore();
+    x.translate((s-a)/2,(s-a)/2);x.save();x.clip(handCut(a,a,24,2.6,[py,px]));const q=p.width;x.drawImage(p,0,Math.min(p.height*y,p.height-q),q,q,-4,-4,a+8,a+8);x.restore();
+    if(n){x.beginPath();x.arc(a+4,0,29,0,7);x.fillStyle='#FBF6EF';x.fill();x.beginPath();x.arc(a+4,0,24,0,7);x.fillStyle='#F06E45';x.fill();x.fillStyle='#FFFAF3';x.font='800 33px N';x.textAlign='center';x.fillText(n,a+4,11.5)}
+    x.restore()}
+  x.fillStyle='#FBF6EF';x.beginPath();x.arc(1092,743,65,0,7);x.shadowColor='rgba(74,39,52,.22)';x.shadowBlur=16;x.fill();x.shadowColor='transparent';x.save();x.beginPath();x.arc(1092,743,58,0,7);x.clip();x.drawImage(i,1034,685,116,116,1034,685,116,116);x.restore();x.restore();
+  x.fillStyle='rgb('+[...x.getImageData(20,2340,1,1).data].slice(0,3)+')';x.fillRect(40,2262,1130,80);
+  for(const[t,n,a,b]of recent){x.font='700 41px N';x.fillStyle='#4A2734';x.textAlign='left';x.fillText(t,a,2316);x.font='500 39px N';x.fillStyle='#725C61';x.textAlign='right';x.fillText(n,b+2,2316)}
+  return c.toDataURL('image/png')};
 window.poster=async(src)=>{const i=await load(src);const[k,x]=canvas(i.width,i.height);x.drawImage(i,0,0);return send(k,.62)};
 window.clip=async(src,y,w=200,h=124)=>{const i=await load(src);const[c,x]=canvas(w,h);const sh=i.width*h/w;x.drawImage(i,0,i.height*y,i.width,sh,0,0,w,h);return send(c,.7)};
 </script>`;
@@ -104,9 +126,14 @@ try {
     const s = o.selfie && { src: file(stills, o.selfie[0]), w: o.selfie[1], gap: o.selfie[2], top: o.selfie[3] };
     await save(name, `piece(${JSON.stringify(file(stills, o.src))},${JSON.stringify(s ?? null)},${JSON.stringify(o)})`);
   }
-  for (const [name, f] of Object.entries(S)) await save(`screen-${name}`, `screen(${JSON.stringify(file(screens, f))})`);
-  await save('selfie', `clip(${JSON.stringify(file(stills, 'woman-selfie-autumn-a.jpg'))},.1,224,300)`);
+  // The composed Map screen lives in the page; the rest are files.
+  const pins = PINS.map(([f, ...rest]) => [file(stills, f), ...rest]), font = file(out, '../fonts/Nunito.woff2');
+  const made = await run(`europe(${[file(screens, 'map.png'), file(screens, 'europe.png'), font, pins, RECENT].map((v) => JSON.stringify(v)).join(',')}).then(u=>{window.EUROPE=u})`);
+  if (made.exceptionDetails) throw new Error(JSON.stringify(made.exceptionDetails).slice(0, 300));
+  const shot = (f) => f === 'europe' ? 'EUROPE' : JSON.stringify(file(screens, f));
+  for (const [name, f] of Object.entries(S)) await save(`screen-${name}`, `screen(${shot(f)})`);
+  await save('screen-blur', `blurred(${JSON.stringify(file(screens, 'mosaic.png'))})`);
   for (const [name, [f, y]] of Object.entries(C)) await save(name, `clip(${JSON.stringify(file(stills, f))},${y})`);
-  for (const [name, [f, c, w]] of Object.entries(K)) await save(name, `crop(${JSON.stringify(file(screens, f))},${JSON.stringify(c)},${w})`);
+  for (const [name, [f, c, w]] of Object.entries(K)) await save(name, `crop(${shot(f)},${JSON.stringify(c)},${w})`);
   for (const name of F) if (existsSync(join(out, `${name}.jpg`))) { await save(`${name}-poster`, `poster(${JSON.stringify(file(out, `${name}.jpg`))})`); unlinkSync(join(out, `${name}.jpg`)); }
 } finally { ws.close(); chrome.kill(); }

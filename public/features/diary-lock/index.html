@@ -25,10 +25,10 @@
   <!-- i18n:theme -->
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
-  <link rel="stylesheet" href="/assets/site.css?v=64ff05573f">
-  <link rel="stylesheet" href="/assets/home.css?v=3a40a4d8a2">
+  <link rel="stylesheet" href="/assets/site.css?v=1a5850c32b">
+  <link rel="stylesheet" href="/assets/home.css?v=0e42a6d7af">
   <script src="/assets/site.js?v=805b921281" defer></script>
-  <script src="/assets/home.js?v=5682ef95e3" defer></script>
+  <script src="/assets/home.js?v=9712948d0d" defer></script>
   <!-- i18n:analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "2186fbebbad44d60b2a0423bd4247046"}'></script><!-- /i18n:analytics -->
   <!-- i18n:breadcrumbs -->
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MimoDays", "item": "https://mimodays.com/"}, {"@type": "ListItem", "position": 2, "name": "Features", "item": "https://mimodays.com/features/"}, {"@type": "ListItem", "position": 3, "name": "A diary with a lock, for iPhone.", "item": "https://mimodays.com/features/diary-lock/"}]}</script>
@@ -47,6 +47,7 @@
           <li><a href="/#privacy">Privacy</a></li>
           <li><a href="/guides/">Guides</a></li>
           <li><a href="/whats-new/">What’s new</a></li>
+          <li class="nav__more"><a href="/compare/">Compare</a></li>
         </ul>
       </nav>
       <!-- i18n:switch -->
@@ -70,9 +71,16 @@
         </div>
         <div class="fhero__view">
         <div class="vault">
-          <img class="vault__phone" src="/assets/home/screen-vault.webp" alt="The Vault in MimoDays: twelve moments that are only here" width="667" height="1418">
+          <div class="vault__phone">
+            <img class="vault__memories" src="/assets/home/screen-mosaic.webp" alt="" width="667" height="1418">
+            <img class="vault__blur" src="/assets/home/screen-blur.webp" alt="" width="667" height="1418">
+            <img class="vault__inside" src="/assets/home/screen-vault.webp" alt="The Vault in MimoDays: twelve moments that are only here" width="667" height="1418">
+            <div class="vault__pad cut" data-radius="26" data-amp="4" aria-hidden="true"><svg viewBox="0 0 240 240"><g><circle cx="40" cy="40" r="5.5"/><circle cx="120" cy="40" r="5.5"/><circle cx="200" cy="40" r="5.5"/><circle cx="40" cy="120" r="5.5"/><circle cx="120" cy="120" r="5.5"/><circle cx="200" cy="120" r="5.5"/><circle cx="40" cy="200" r="5.5"/><circle cx="120" cy="200" r="5.5"/><circle cx="200" cy="200" r="5.5"/></g><path pathLength="1" d="M40 200V40L120 120L200 40V200"/></svg></div>
+          </div>
+          <svg class="vault__marks" viewBox="0 0 400 200" aria-hidden="true"><path d="M34 40C14 80 14 120 34 160M12 62C0 86 0 114 12 138M366 40c20 40 20 80 0 120M388 62c12 24 12 52 0 76"/></svg>
           <img class="vault__piece" src="/assets/home/cat.webp" alt="" width="441" height="475">
-          <p class="hand vault__hint" aria-hidden="true">into the vault</p>
+          <p class="hand vault__hint" aria-hidden="true"><span>Where’s the vault?</span><span>Shake it…</span><span>Draw your pattern…</span><span>Only you know it’s there.</span></p>
+          <button class="vault__again cut" type="button" data-radius="20" data-amp="2" hidden>Shake it again</button>
         </div>
         </div>
       </div>

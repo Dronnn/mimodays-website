@@ -121,7 +121,9 @@ def hub():
       </div>
     </section>
 
-{chr(10).join(groups)}"""
+{chr(10).join(groups)}
+
+    <section class="group group--more"><div class="wrap"><h2 class="h2">Not sure yet?</h2><p class="more"><a href="/compare/">Compare MimoDays with other diary apps</a></p></div></section>"""
     page("MimoDays features: video diary, movie maker, lock and map",
          "Everything in MimoDays: random reminders, both cameras at once, voice notes, moods, a memory map, a movie editor, a pattern lock and a hidden vault. All free.",
          "/features/", main)

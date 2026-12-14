@@ -31,10 +31,10 @@
   <!-- i18n:theme -->
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
-  <link rel="stylesheet" href="/assets/site.css?v=64ff05573f">
-  <link rel="stylesheet" href="/assets/home.css?v=3a40a4d8a2">
+  <link rel="stylesheet" href="/assets/site.css?v=1a5850c32b">
+  <link rel="stylesheet" href="/assets/home.css?v=0e42a6d7af">
   <script src="/assets/site.js?v=805b921281" defer></script>
-  <script src="/assets/home.js?v=5682ef95e3" defer></script>
+  <script src="/assets/home.js?v=9712948d0d" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/">
@@ -76,6 +76,7 @@
           <li><a href="#privacy">Privacy</a></li>
           <li><a href="/guides/">Guides</a></li>
           <li><a href="/whats-new/">What’s new</a></li>
+          <li class="nav__more"><a href="/compare/">Compare</a></li>
         </ul>
       </nav>
       <!-- i18n:switch -->
@@ -102,18 +103,18 @@
           <p class="hand hero__scroll" aria-hidden="true">scroll, and the pieces become a movie</p>
         </div>
         <div class="stage">
-          <img class="piece piece--coffee" src="/assets/home/coffee.webp" alt="" width="541" height="363">
-          <img class="piece piece--cake" src="/assets/home/cake.webp" alt="" width="401" height="528">
-          <img class="piece piece--hike" src="/assets/home/hike.webp" alt="" width="441" height="459">
-          <img class="piece piece--rain" src="/assets/home/rain.webp" alt="" width="350" height="477">
-          <img class="piece piece--cat" src="/assets/home/cat.webp" alt="" width="441" height="475">
-          <img class="piece piece--baking" src="/assets/home/baking.webp" alt="" width="441" height="544">
-          <img class="piece piece--sea" src="/assets/home/sea.webp" alt="" width="481" height="348">
-          <img class="piece piece--snowdog" src="/assets/home/snowdog.webp" alt="" width="320" height="441">
+          <img class="piece piece--coffee" data-at="4.75" src="/assets/home/coffee.webp" alt="" width="541" height="363">
+          <img class="piece piece--cake" data-at="2" src="/assets/home/cake.webp" alt="" width="401" height="528">
+          <img class="piece piece--hike" data-at="3.5" src="/assets/home/hike.webp" alt="" width="441" height="459">
+          <img class="piece piece--rain" data-at="7.25" src="/assets/home/rain.webp" alt="" width="350" height="477">
+          <img class="piece piece--cat" data-at="8.5" src="/assets/home/cat.webp" alt="" width="441" height="475">
+          <img class="piece piece--baking" data-at="9.75" src="/assets/home/baking.webp" alt="" width="441" height="544">
+          <img class="piece piece--sea" data-at="12.25" src="/assets/home/sea.webp" alt="" width="481" height="348">
+          <img class="piece piece--snowdog" data-at="11" src="/assets/home/snowdog.webp" alt="" width="320" height="441">
           <div class="movie frame">
-            <div class="frame__in"><video data-play src="/assets/home/hero.mp4" poster="/assets/home/hero-poster.webp" width="576" height="1024" muted loop playsinline preload="none" aria-label="A movie made of small moments: a dog in autumn leaves, coffee, a birthday, a hike, snow, the sea"></video></div>
+            <div class="frame__in"><video data-play src="/assets/home/hero.mp4" poster="/assets/home/hero-poster.webp" width="576" height="1024" muted loop playsinline preload="none" aria-label="A movie made of small moments: a dog in autumn leaves, a birthday, a hike, coffee, friends in the snow, rain, a cat, baking, the sea"></video></div>
             <p class="movie__title hand">Our year</p>
-            <div class="player"><button class="player__button" type="button" data-motion aria-pressed="false" aria-label="Pause motion"></button><span class="player__line" aria-hidden="true"><span></span></span><span class="player__time" aria-hidden="true">0:13</span></div>
+            <div class="player"><button class="player__button" type="button" data-motion aria-pressed="false" aria-label="Pause motion"></button><span class="player__line" aria-hidden="true"><span></span></span><span class="player__time" aria-hidden="true">0:14</span></div>
           </div>
           <img class="stage__star" src="/assets/star-apricot.svg" alt="" width="40" height="41">
         </div>
@@ -123,9 +124,8 @@
     <section class="surprise" id="surprise" aria-labelledby="surprise-title">
       <div class="wrap surprise__row">
         <div class="surprise__view">
-          <div class="surprise__photo frame">
-            <div class="frame__in"><video data-play="near" data-src="/assets/home/market.mp4" data-poster="/assets/home/market-poster.webp" width="720" height="840" muted loop playsinline preload="none" aria-label="A street market with apples, pears and oranges"></video></div>
-            <div class="surprise__selfie frame" data-cut="selfie"><div class="frame__in"><img src="/assets/home/selfie.webp" alt="The second camera: a smiling person at the same moment" width="224" height="300" loading="lazy"></div></div>
+          <div class="surprise__phone frame" data-cut="card" data-radius="42" data-amp="4" data-seed="3">
+            <div class="frame__in"><video data-play="near" data-src="/assets/home/camera.mp4" data-poster="/assets/home/camera-poster.webp" width="540" height="1170" muted loop playsinline preload="none" aria-label="The MimoDays camera filming an autumn market with one camera and a red-haired woman with the other, at the same time"></video></div>
           </div>
           <button class="notification cut" type="button" data-amp="2" data-radius="24" aria-label="A notification: A little moment is happening. Look around. This could be a memory.">
             <img src="/assets/icon-64.png" alt="" width="46" height="46">
@@ -154,42 +154,46 @@
           <p class="lead">Pick a month, a year, a trip. MimoDays puts the moments in order, and you make it yours: trim, words, music, your own voice.</p>
         </div>
         <div class="editor__row">
-          <div class="preview" data-look="film" data-ratio="9:16">
+          <div class="preview" data-look="none" data-ratio="9:16">
             <div class="preview__box frame">
-              <div class="frame__in"><video data-play="near" data-src="/assets/home/blossom.mp4" data-poster="/assets/home/blossom-poster.webp" width="480" height="854" muted loop playsinline preload="none" aria-label="Cherry blossom in the wind, with the effects you pick"></video><span class="preview__grain" aria-hidden="true"></span><canvas class="preview__effects" aria-hidden="true"></canvas></div>
-              <p class="preview__title hand">Spring, finally.</p>
+              <div class="frame__in"><video data-play="near" data-src="/assets/home/year.mp4" data-poster="/assets/home/year-poster.webp" width="480" height="854" muted loop playsinline preload="none" aria-label="A movie of eleven moments from one year, with the look and the effects you pick"></video><span class="preview__grain" aria-hidden="true"></span><canvas class="preview__effects" aria-hidden="true"></canvas></div>
+              <p class="preview__title hand" data-from="0" data-to="2">Our year</p>
+              <p class="preview__title hand" data-from="2" data-to="5" hidden>Spring, finally.</p>
+              <p class="preview__title hand" data-from="11" data-to="13.5" hidden>Good boy.</p>
             </div>
           </div>
           <div class="editor__tools">
             <h3 class="h3" id="looks-title">Change the light</h3>
             <div class="picks" role="group" aria-labelledby="looks-title">
-              <button class="pick" type="button" data-look="none" aria-pressed="false"><span class="frame"><span class="frame__in"><img src="/assets/home/clip-blossom.webp" alt="" width="200" height="124" loading="lazy"></span></span>Original</button>
-              <button class="pick" type="button" data-look="film" aria-pressed="true"><span class="frame"><span class="frame__in"><img src="/assets/home/clip-blossom.webp" alt="" width="200" height="124" loading="lazy"></span></span>Old film</button>
+              <button class="pick" type="button" data-look="none" aria-pressed="true"><span class="frame"><span class="frame__in"><img src="/assets/home/clip-blossom.webp" alt="" width="200" height="124" loading="lazy"></span></span>Original</button>
+              <button class="pick" type="button" data-look="film" aria-pressed="false"><span class="frame"><span class="frame__in"><img src="/assets/home/clip-blossom.webp" alt="" width="200" height="124" loading="lazy"></span></span>Old film</button>
               <button class="pick" type="button" data-look="faded" aria-pressed="false"><span class="frame"><span class="frame__in"><img src="/assets/home/clip-blossom.webp" alt="" width="200" height="124" loading="lazy"></span></span>Faded</button>
               <button class="pick" type="button" data-look="warm" aria-pressed="false"><span class="frame"><span class="frame__in"><img src="/assets/home/clip-blossom.webp" alt="" width="200" height="124" loading="lazy"></span></span>Warm</button>
             </div>
             <h3 class="h3" id="effects-title">Throw something in</h3>
-            <div class="picks" role="group" aria-labelledby="effects-title">
-              <button class="pick pick--effect" type="button" data-effect="confetti"><span class="pick__tile cut" data-amp="2" data-radius="16"><svg viewBox="0 0 80 80" aria-hidden="true"><g stroke="none"><rect x="20" y="16" width="9" height="14" rx="2" fill="#F8D7C3" transform="rotate(40 24 23)"/><rect x="38" y="13" width="8" height="13" rx="2" fill="#F5C542" transform="rotate(70 42 19)"/><rect x="55" y="20" width="9" height="13" rx="2" fill="#8AA06A" transform="rotate(-20 59 26)"/><rect x="17" y="41" width="8" height="12" rx="2" fill="#7B5EA7" transform="rotate(25 21 47)"/><rect x="33" y="34" width="9" height="14" rx="2" fill="#F06E45" transform="rotate(-25 37 41)"/><rect x="52" y="42" width="9" height="13" rx="2" fill="#E0597A" transform="rotate(50 56 48)"/><rect x="28" y="56" width="8" height="12" rx="2" fill="#F5C542" transform="rotate(15 32 62)"/><rect x="47" y="59" width="9" height="11" rx="2" fill="#F8D7C3" transform="rotate(-35 51 64)"/></g></svg></span>Confetti</button>
-              <button class="pick pick--effect" type="button" data-effect="hearts"><span class="pick__tile cut" data-amp="2" data-radius="16"><svg viewBox="0 0 80 80" aria-hidden="true"><path fill="#F06E45" stroke="#4A2734" stroke-width="1.5" transform="rotate(-10 33 35)" d="M33 54C12 40 17 20 33 28c16-8 21 12 0 26z"/><path fill="#E0597A" stroke="#4A2734" stroke-width="1.2" transform="rotate(14 56 56)" d="M56 67C43 59 46 46 56 51c10-5 13 8 0 16z"/></svg></span>Hearts</button>
-              <button class="pick pick--effect" type="button" data-effect="sparklers"><span class="pick__tile cut" data-amp="2" data-radius="16"><svg viewBox="0 0 80 80" aria-hidden="true"><g fill="none" stroke-linecap="round"><path stroke="#F5C542" stroke-width="3.5" d="M36 24v-12M36 46v12M25 35h-12M47 35h12M28 27l-8-8M44 43l8 8M28 43l-8 8M44 27l8-8"/><path stroke="#FFF2C4" stroke-width="2.4" d="M59 54v-7M59 66v7M53 60h-7M65 60h7M55 56l-5-5M63 64l5 5M55 64l-5 5M63 56l5-5"/></g></svg></span>Sparklers</button>
-              <button class="pick pick--effect" type="button" data-effect="snow"><span class="pick__tile cut" data-amp="2" data-radius="16"><svg viewBox="0 0 80 80" aria-hidden="true"><g fill="#fff"><circle cx="20" cy="22" r="4"/><circle cx="40" cy="16" r="3"/><circle cx="60" cy="26" r="4.5"/><circle cx="30" cy="38" r="3"/><circle cx="50" cy="42" r="4"/><circle cx="18" cy="54" r="3.5"/><circle cx="38" cy="60" r="4.5"/><circle cx="62" cy="58" r="3"/></g></svg></span>Snow</button>
+            <div class="effects" role="group" aria-labelledby="effects-title">
+              <button class="fx fx--confetti" type="button" data-effect="confetti"><span class="frame" data-cut="card" data-radius="16" data-amp="2.5" data-seed="3"><span class="frame__in"><canvas aria-hidden="true"></canvas></span></span><span class="fx__name">Confetti</span></button>
+              <button class="fx fx--fireworks" type="button" data-effect="fireworks"><span class="frame" data-cut="card" data-radius="16" data-amp="2.5" data-seed="7"><span class="frame__in"><canvas aria-hidden="true"></canvas></span></span><span class="fx__name">Fireworks</span></button>
+              <button class="fx fx--sparklers" type="button" data-effect="sparklers"><span class="frame" data-cut="card" data-radius="16" data-amp="2.5" data-seed="11"><span class="frame__in"><canvas aria-hidden="true"></canvas></span></span><span class="fx__name">Sparklers</span></button>
+              <button class="fx fx--snow" type="button" data-effect="snow"><span class="frame" data-cut="card" data-radius="16" data-amp="2.5" data-seed="15"><span class="frame__in"><canvas aria-hidden="true"></canvas></span></span><span class="fx__name">Snow</span></button>
+              <button class="fx fx--hearts" type="button" data-effect="hearts"><span class="frame" data-cut="card" data-radius="16" data-amp="2.5" data-seed="19"><span class="frame__in"><canvas aria-hidden="true"></canvas></span></span><span class="fx__name">Hearts</span></button>
             </div>
-            <p class="hand editor__hint" aria-hidden="true">tap, and it lands on the video</p>
+            <p class="hand editor__hint" aria-hidden="true">tap, and it lands in the movie</p>
           </div>
           <figure class="editor__app"><img src="/assets/home/screen-editor.webp" alt="The video editor of MimoDays on iPhone: the clips of a year with text, stickers, effects and sound" width="667" height="1418" loading="lazy"><figcaption class="hand">a whole year, in the app</figcaption></figure>
         </div>
         <div class="timeline cut" data-radius="24" data-amp="3">
           <div class="timeline__bar">
-            <button class="player__button" type="button" data-motion aria-pressed="false" aria-label="Pause motion"></button><span class="timeline__time" aria-hidden="true"><span>0:05</span> / 0:55</span>
+            <button class="player__button" type="button" data-motion aria-pressed="false" aria-label="Pause motion"></button><span class="timeline__time" aria-hidden="true"><span>0:00</span> / 0:24</span>
             <div class="ratios" role="group" aria-label="Shape of the movie"><button type="button" data-ratio="9:16" aria-pressed="true">9:16</button><button type="button" data-ratio="16:9" aria-pressed="false">16:9</button><button type="button" data-ratio="1:1" aria-pressed="false">1:1</button></div>
           </div>
-          <div class="lanes" aria-hidden="true">
-            <img src="/assets/home/clip-snow.webp" alt="" width="200" height="124" loading="lazy"><img class="is-now" src="/assets/home/clip-blossom.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-train.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-cake.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-market.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-dog.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-hike.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-coffee.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-rain.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-baking.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-sea.webp" alt="" width="200" height="124" loading="lazy">
-            <span class="lane lane--text cut" data-amp="1.5" data-radius="9">Spring, finally.</span><span class="lane lane--effect cut" data-amp="1.5" data-radius="9">Confetti</span><span class="lane lane--heart cut" data-amp="1.5" data-radius="9">Hearts</span>
+          <div class="strip"><div class="lanes" aria-hidden="true">
+            <img src="/assets/home/clip-snow.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-blossom.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-train.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-cake.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-market.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-dog.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-hike.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-coffee.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-rain.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-baking.webp" alt="" width="200" height="124" loading="lazy"><img src="/assets/home/clip-sea.webp" alt="" width="200" height="124" loading="lazy">
+            <span class="lane lane--text cut" data-amp="1.5" data-radius="9">Our year</span><span class="lane lane--text lane--spring cut" data-amp="1.5" data-radius="9">Spring, finally.</span><span class="lane lane--confetti cut" data-amp="1.5" data-radius="9">★ Confetti</span><span class="lane lane--hearts cut" data-amp="1.5" data-radius="9">♥ Hearts</span>
+            <span class="lanes__yours"></span>
             <span class="lane lane--song cut" data-amp="1.5" data-radius="9">Music</span><span class="lane lane--voice cut" data-amp="1.5" data-radius="9">Your voice</span><span class="lane lane--song2 cut" data-amp="1.5" data-radius="9">Music</span>
             <i class="playhead"></i>
-          </div>
+          </div></div>
         </div>
         <p class="editor__save">Save it vertical for Reels, TikTok and Shorts, wide or square. The movie is yours, with no watermark.</p>
       </div>
@@ -234,14 +238,21 @@
     <section class="private" id="privacy" aria-labelledby="privacy-title">
       <div class="wrap private__row">
         <div class="vault">
-          <img class="vault__phone" src="/assets/home/screen-vault.webp" alt="The Vault in MimoDays: twelve moments that are only here" width="667" height="1418" loading="lazy">
+          <div class="vault__phone">
+            <img class="vault__memories" src="/assets/home/screen-mosaic.webp" alt="" width="667" height="1418" loading="lazy">
+            <img class="vault__blur" src="/assets/home/screen-blur.webp" alt="" width="667" height="1418" loading="lazy">
+            <img class="vault__inside" src="/assets/home/screen-vault.webp" alt="The Vault in MimoDays: twelve moments that are only here" width="667" height="1418" loading="lazy">
+            <div class="vault__pad cut" data-radius="26" data-amp="4" aria-hidden="true"><svg viewBox="0 0 240 240"><g><circle cx="40" cy="40" r="5.5"/><circle cx="120" cy="40" r="5.5"/><circle cx="200" cy="40" r="5.5"/><circle cx="40" cy="120" r="5.5"/><circle cx="120" cy="120" r="5.5"/><circle cx="200" cy="120" r="5.5"/><circle cx="40" cy="200" r="5.5"/><circle cx="120" cy="200" r="5.5"/><circle cx="200" cy="200" r="5.5"/></g><path pathLength="1" d="M40 200V40L120 120L200 40V200"/></svg></div>
+          </div>
+          <svg class="vault__marks" viewBox="0 0 400 200" aria-hidden="true"><path d="M34 40C14 80 14 120 34 160M12 62C0 86 0 114 12 138M366 40c20 40 20 80 0 120M388 62c12 24 12 52 0 76"/></svg>
           <img class="vault__piece" src="/assets/home/cat.webp" alt="" width="441" height="475" loading="lazy">
-          <p class="hand vault__hint" aria-hidden="true">into the vault</p>
+          <p class="hand vault__hint" aria-hidden="true"><span>Where’s the vault?</span><span>Shake it…</span><span>Draw your pattern…</span><span>Only you know it’s there.</span></p>
+          <button class="vault__again cut" type="button" data-radius="20" data-amp="2" hidden>Shake it again</button>
         </div>
         <div class="private__words">
           <p class="eyebrow">Private</p>
           <h2 class="h2" id="privacy-title">Some memories<br>are just for you.</h2>
-          <p class="lead">Your diary lives on your iPhone. There is no account and no MimoDays server. Lock the app, a day or a single moment with Face ID or a pattern. Hide the rest in a vault that shows nowhere until you open it.</p>
+          <p class="lead">Your diary lives on your iPhone. There is no account and no MimoDays server. Lock the app, a day or a single moment with Face ID or a pattern. Hide the rest in a vault that shows nowhere. Shake your iPhone, draw your pattern, and it opens.</p>
           <ul class="facts">
             <li><strong>No account</strong> <span>Open it and start.</span></li>
             <li><strong>No ads, no tracking</strong> <span>Nothing in the app watches you.</span></li>
@@ -266,7 +277,7 @@
           <article class="tile tile--map cut" data-radius="30" data-amp="4"><h3 class="h3">Map of memories</h3><p>Every place you chose to keep.</p><div class="tile__map frame"><div class="frame__in"><img src="/assets/home/crop-map.webp" alt="" width="640" height="341" loading="lazy"></div></div></article>
           <article class="tile tile--words cut" data-radius="30" data-amp="4"><h3 class="h3">Speaks 22 languages</h3><p>Switch it in Settings, any time.</p><p class="tile__say hand" lang="de">Dein Leben in kleinen Stücken.</p><p class="tile__say hand" lang="fr">Ta vie, par petits bouts.</p><p class="tile__say tile__say--plain" lang="ja">日々のかけらが、人生になる。</p></article>
         </div>
-        <p class="more"><a href="/features/">See every feature</a></p>
+        <p class="more more--two"><a href="/features/">See every feature</a> <a href="/compare/">Compare with other diary apps</a></p>
       </div>
     </section>
 
@@ -329,7 +340,7 @@
         <li><a href="/terms/">Terms of Use</a></li>
         <li><a href="/support/">Support</a></li>
       </ul>
-      <div class="footer-big"><img src="/assets/home/wordmark.svg" alt="mimo." width="405" height="128" loading="lazy"><button class="motion-link" type="button" data-motion aria-pressed="false">Pause motion</button></div>
+      <div class="footer-big"><span class="mimo" role="img" aria-label="mimo."></span><button class="motion-link" type="button" data-motion aria-pressed="false">Pause motion</button></div>
       <!-- i18n:languages -->
       <details class="languages"><summary aria-label="Language: English">English</summary><ul><li><a href="/" hreflang="en" lang="en" data-lang="en" aria-current="true">English</a></li><li><a href="/de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/it/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/nl/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="/sv/" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="/pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li><li><a href="/ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/uk/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/be/" hreflang="be" lang="be" data-lang="be">Беларуская</a></li><li><a href="/hy/" hreflang="hy" lang="hy" data-lang="hy">Հայերեն</a></li><li><a href="/ka/" hreflang="ka" lang="ka" data-lang="ka">ქართული</a></li><li><a href="/kk/" hreflang="kk" lang="kk" data-lang="kk">Қазақ тілі</a></li><li><a href="/tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/he/" hreflang="he" lang="he" data-lang="he">עברית</a></li><li><a href="/ar/" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li><li><a href="/ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/zh-hans/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-hans">简体中文</a></li><li><a href="/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-hant">繁體中文</a></li></ul></details>
       <!-- /i18n:languages -->

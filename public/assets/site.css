@@ -147,6 +147,11 @@ html { scroll-padding-top: 112px; }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 100px; }
 .wordmark { display: inline-flex; align-items: flex-start; gap: 2px; min-height: 24px; font: 600 26px/1 var(--serif); text-decoration: none; } /* 24 px to touch (WCAG 2.2, 2.5.8) */
 .wordmark img { width: 17px; margin-top: -6px; }
+/* In the header the name is the app's handwriting: "mimo." in the text colour, the star in coral. The words stay in the page for search and speech. */
+.site-header .wordmark { position: relative; flex: none; width: 126px; height: 44px; overflow: hidden; font-size: 0; }
+.site-header .wordmark img { display: none; }
+.site-header .wordmark::before, .site-header .wordmark::after { content: ""; position: absolute; left: 0; top: 2px; width: 126px; height: 40px; background: var(--ink); -webkit-mask: url("mimo.svg") center / contain no-repeat; mask: url("mimo.svg") center / contain no-repeat; }
+.site-header .wordmark::after { background: #EE6639; -webkit-mask-image: url("mimo-star.svg"); mask-image: url("mimo-star.svg"); }
 .nav ul { display: flex; gap: clamp(16px, 2.2vw, 36px); list-style: none; margin: 0; padding: 0; }
 .nav a { font-weight: 700; font-size: 16px; text-decoration: none; white-space: nowrap; }
 .nav a:hover { color: var(--link); }
@@ -178,6 +183,7 @@ html { scroll-padding-top: 112px; }
 .theme-switch__panel button:focus-visible { outline: 2.5px solid var(--link); outline-offset: -2px; }
 .theme-switch__panel button[aria-pressed="true"] { background: var(--peach); font-weight: 700; }
 .theme-switch__panel button[aria-pressed="true"]::after { content: ""; width: 13px; height: 13px; margin-inline-start: auto; background: url("star.svg") center / contain no-repeat; }
+.nav .nav__more { display: none; } /* in the menu of small screens only */
 .menu-button { display: none; width: 44px; height: 44px; border: 0; background: none; padding: 10px; color: var(--ink); cursor: pointer; }
 .menu-button span { display: block; height: 2.5px; border-radius: 2px; background: currentColor; margin: 5px 0; }
 
@@ -380,13 +386,14 @@ html { scroll-padding-top: 112px; }
 .site-header.is-folded .menu-button { display: block; }
 .site-header.is-folded .nav { display: none; position: absolute; top: 88px; left: var(--gutter); right: var(--gutter); padding: 14px 22px; border-radius: 18px; background: var(--card); box-shadow: 0 16px 40px -14px rgba(74, 39, 52, .4); }
 .site-header.is-folded .nav.is-open { display: block; }
+.site-header.is-folded .nav .nav__more { display: block; }
 .site-header.is-folded .nav ul { flex-direction: column; gap: 0; }
 .site-header.is-folded .nav a { display: block; padding: 12px 0; font-size: 18px; }
 @media (max-width: 1099px) {
   .site-header .store { display: none; }
   .menu-button { display: block; }
   .nav { display: none; position: absolute; top: 88px; left: var(--gutter); right: var(--gutter); padding: 14px 22px; border-radius: 18px; background: var(--card); box-shadow: 0 16px 40px -14px rgba(74, 39, 52, .4); }
-  .nav.is-open { display: block; }
+  .nav.is-open, .nav .nav__more { display: block; }
   .nav ul { flex-direction: column; gap: 0; }
   .nav a { display: block; padding: 12px 0; font-size: 18px; }
 }
@@ -403,6 +410,7 @@ html { scroll-padding-top: 112px; }
   .site-header .wrap { height: 76px; }
   html { scroll-padding-top: 88px; }
   .wordmark { font-size: 22px; }
+  .site-header .wordmark { width: 108px; } .site-header .wordmark::before, .site-header .wordmark::after { width: 108px; height: 35px; top: 4px; }
   .lang-switch summary { height: 44px; padding-inline: 12px 14px; }
   /* Logo, theme, language and menu share one line on a phone. */
   .site-header .wrap { gap: 10px; }
