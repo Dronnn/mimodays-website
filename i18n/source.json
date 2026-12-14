@@ -5,10 +5,7 @@
  "Skip to content": {
   "page": "index.html"
  },
- "<a href=\"#surprise\">How it works</a>": {
-  "page": "index.html"
- },
- "<a href=\"#memories\">Memories</a>": {
+ "<a href=\"/features/\">Features</a>": {
   "page": "index.html"
  },
  "<a href=\"#movie\">Movies</a>": {
@@ -17,7 +14,7 @@
  "<a href=\"#privacy\">Privacy</a>": {
   "page": "index.html"
  },
- "<a href=\"#faq\">FAQ</a>": {
+ "<a href=\"/guides/\">Guides</a>": {
   "page": "index.html"
  },
  "<a href=\"/whats-new/\">What’s new</a>": {
@@ -26,226 +23,265 @@
  "<a href=\"/compare/\">Compare</a>": {
   "page": "index.html"
  },
- "<a href=\"/guides/\">Guides</a>": {
-  "page": "index.html"
- },
  "<span></span><span></span><span></span><span class=\"visually-hidden\">Menu</span>": {
   "page": "index.html"
  },
- "<span class=\"motion-toggle__icon\" aria-hidden=\"true\"></span>Pause videos": {
-  "page": "index.html"
- },
- "<img src=\"/assets/star.svg\" alt=\"MimoDays\" aria-hidden=\"true\">Life is happening right now": {
+ "Private video diary and photo journal": {
   "page": "index.html"
  },
  "Your life,<br>in little <span class=\"underlined\">pieces.</span>": {
   "page": "index.html"
  },
- "At a random moment, MimoDays sends a notification. You drop what you’re doing and capture what’s around you, right then. Keep the ordinary moments. One day, watch them become your story.": {
-  "page": "index.html"
- },
- "See how it works&nbsp;↓": {
+ "MimoDays is a private video diary. At random times, it asks what’s around you. Film a few seconds, take a photo or skip it. Later, you can turn those moments into a movie.": {
   "page": "index.html"
  },
  "On a computer? Scan it with your iPhone camera.": {
   "page": "index.html"
  },
- "A private memory journal. No feed. No pressure.": {
+ "Free on iPhone and iPad. Every feature included. <br>No account, no subscription.": {
+  "page": "index.html"
+ },
+ "scroll, and the pieces become a movie": {
+  "page": "index.html"
+ },
+ "Our year": {
+  "page": "index.html"
+ },
+ "<img src=\"/assets/icon-64.png\" alt=\"\" width=\"46\" height=\"46\"> <span class=\"title\">A little moment is happening.</span><span class=\"time\">now</span> <span class=\"body\">Look around. This could be a memory.</span>": {
+  "page": "index.html"
+ },
+ "your real time. tap it": {
   "page": "index.html"
  },
  "A little surprise": {
   "page": "index.html"
  },
- "You can’t plan <br>real life.": {
+ "It’s <span data-now=\"time\">2:37 PM</span> on <span data-now=\"day\">Monday</span>.<br>What’s around you?": {
   "page": "index.html"
  },
- "That’s the whole idea. At a random time in the hours you choose, a notification arrives. Drop what you’re doing and, wherever you are, capture what’s around you right away, just as it is. Tap it and the camera opens. Busy? Skip it: no streaks to protect, no missed-day guilt.": {
-  "page": "index.html"
- },
- "now": {
-  "page": "index.html"
- },
- "A little moment is happening.": {
-  "page": "index.html"
- },
- "Look around. This could be a memory.": {
-  "page": "index.html"
- },
- "<span class=\"ribbon cut\" data-amp=\"2\" data-radius=\"20\"><img src=\"/assets/star.svg\" alt=\"MimoDays\" aria-hidden=\"true\">Your next surprise is on its way</span>": {
+ "Once in a while, MimoDays asks. Film a few seconds, take a photo or carry on with your day. You choose the days and the hours. There is no streak to keep.": {
   "page": "index.html"
  },
  "Two cameras, one moment": {
   "page": "index.html"
  },
- "You, and the world <br>around you.": {
+ "The market in front of you, and how it felt to stand there. On iPhones that can film with both cameras at once.": {
   "page": "index.html"
  },
- "See the scene in front of you and your own face in the same memory. Snap a photo or record a short video. Later, the two views tell a fuller story.": {
+ "Try the video editor": {
   "page": "index.html"
  },
- "Filming with both cameras at once needs an iPhone or iPad that supports it. Others use one camera.": {
+ "These pieces become a movie.": {
   "page": "index.html"
  },
- "A few words, a real voice": {
+ "Pick a month, a year or a trip. MimoDays puts your moments in order. Trim the clips, add text and music, or record your own voice.": {
   "page": "index.html"
  },
- "Leave a little note <br>for future you.": {
+ "Spring, finally.": {
   "page": "index.html"
  },
- "What were you doing? What were you thinking? Add a sentence, record a voice note, or save the moment without a word. Date and time are kept automatically; the place only if you want it.": {
+ "Good boy.": {
   "page": "index.html"
  },
- "Coffee, rain, and one stubborn bug I can’t fix.": {
+ "Change the light": {
   "page": "index.html"
  },
- "Wednesday, 2:37 PM · Tbilisi": {
+ "<span class=\"frame\"><span class=\"frame__in\"><img src=\"/assets/home/clip-blossom.webp\" alt=\"\" width=\"200\" height=\"124\" loading=\"lazy\"></span></span>Original": {
   "page": "index.html"
  },
- "“She did it, she actually did it. Look at her go…”": {
+ "<span class=\"frame\"><span class=\"frame__in\"><img src=\"/assets/home/clip-blossom.webp\" alt=\"\" width=\"200\" height=\"124\" loading=\"lazy\"></span></span>Old film": {
   "page": "index.html"
  },
- "Transcribed on this iPhone": {
+ "<span class=\"frame\"><span class=\"frame__in\"><img src=\"/assets/home/clip-blossom.webp\" alt=\"\" width=\"200\" height=\"124\" loading=\"lazy\"></span></span>Faded": {
   "page": "index.html"
  },
- "Calendar, map, timeline": {
+ "<span class=\"frame\"><span class=\"frame__in\"><img src=\"/assets/home/clip-blossom.webp\" alt=\"\" width=\"200\" height=\"124\" loading=\"lazy\"></span></span>Warm": {
   "page": "index.html"
  },
- "A scrapbook that knows <br>when and where.": {
+ "Throw something in": {
   "page": "index.html"
  },
- "Find an afternoon by its date. Go back to a street by its place. Or simply wander through your memories in order.": {
+ "<span class=\"frame\" data-cut=\"card\" data-radius=\"16\" data-amp=\"2.5\" data-seed=\"3\"><span class=\"frame__in\"><canvas aria-hidden=\"true\"></canvas></span></span><span class=\"fx__name\">Confetti</span>": {
   "page": "index.html"
  },
- "Every day has a place": {
+ "<span class=\"frame\" data-cut=\"card\" data-radius=\"16\" data-amp=\"2.5\" data-seed=\"7\"><span class=\"frame__in\"><canvas aria-hidden=\"true\"></canvas></span></span><span class=\"fx__name\">Fireworks</span>": {
   "page": "index.html"
  },
- "The calendar marks the days you caught something.": {
+ "<span class=\"frame\" data-cut=\"card\" data-radius=\"16\" data-amp=\"2.5\" data-seed=\"11\"><span class=\"frame__in\"><canvas aria-hidden=\"true\"></canvas></span></span><span class=\"fx__name\">Sparklers</span>": {
   "page": "index.html"
  },
- "Go back to where you were": {
+ "<span class=\"frame\" data-cut=\"card\" data-radius=\"16\" data-amp=\"2.5\" data-seed=\"15\"><span class=\"frame__in\"><canvas aria-hidden=\"true\"></canvas></span></span><span class=\"fx__name\">Snow</span>": {
   "page": "index.html"
  },
- "A map of the places you chose to keep.": {
+ "<span class=\"frame\" data-cut=\"card\" data-radius=\"16\" data-amp=\"2.5\" data-seed=\"19\"><span class=\"frame__in\"><canvas aria-hidden=\"true\"></canvas></span></span><span class=\"fx__name\">Hearts</span>": {
   "page": "index.html"
  },
- "Scroll through the little things": {
+ "tap, and it lands in the movie": {
   "page": "index.html"
  },
- "Your moments in order, with notes and voices.": {
+ "a whole year, in the app": {
   "page": "index.html"
  },
- "Your movie": {
+ "★ Confetti": {
   "page": "index.html"
  },
- "One day, these little <br>pieces become a movie.": {
+ "♥ Hearts": {
   "page": "index.html"
  },
- "Pick a month, a year, or any stretch of time. MimoDays brings the moments together, with their dates, places and voice notes, so you can see your life change in the smallest ways.": {
+ "Music": {
   "page": "index.html"
  },
- "Make it 9:16 and share it to TikTok, Instagram Reels and Stories or YouTube Shorts.": {
+ "Your voice": {
   "page": "index.html"
  },
- "Quick recap": {
+ "Save your movie vertical, wide or square. Vertical works well for Reels, TikTok and Shorts. There is no watermark.": {
   "page": "index.html"
  },
- "Up to a minute": {
+ "Where were you<br>last November?": {
   "page": "index.html"
  },
- "The whole story": {
+ "Open a day on the calendar, scroll through the mosaic or go back to a street on the map. On this day brings back the same date from earlier years.": {
   "page": "index.html"
  },
- "Every moment, in order": {
+ "Calendar": {
   "page": "index.html"
  },
- "Make it yours": {
+ "Mosaic": {
   "page": "index.html"
  },
- "Trim, captions, music": {
+ "Map": {
   "page": "index.html"
  },
- "Jan": {
+ "First snow with Mia.<br>We were late for everything.": {
   "page": "index.html"
  },
- "Feb": {
+ "Thursday, 12:16 PM": {
   "page": "index.html"
  },
- "Mar": {
+ "“He did it again. Right through the leaves…”": {
   "page": "index.html"
  },
- "Apr": {
+ "Nothing to film?": {
   "page": "index.html"
  },
- "May": {
+ "Write a line, record your voice or just pick a mood. On iOS 26 and later, MimoDays can write down your voice notes in 17 languages.": {
   "page": "index.html"
  },
- "Jun": {
+ "<span>Where’s the vault?</span><span>Shake it…</span><span>Draw your pattern…</span><span>Only you know it’s there.</span>": {
   "page": "index.html"
  },
- "Jul": {
+ "Shake it again": {
   "page": "index.html"
  },
- "Aug": {
+ "Private": {
   "page": "index.html"
  },
- "Sep": {
+ "Some memories<br>are just for you.": {
   "page": "index.html"
  },
- "Oct": {
+ "Your diary lives on your iPhone. There is no account and no MimoDays server. Lock the app, a day or a single moment with Face ID or a pattern. Move anything you want to keep hidden into a secret vault. Shake your iPhone, draw your pattern, and it opens.": {
   "page": "index.html"
  },
- "Nov": {
+ "<strong>No account</strong> <span>Open it and start.</span>": {
   "page": "index.html"
  },
- "Dec": {
+ "<strong>No ads, no tracking</strong> <span>Nothing in the app watches you.</span>": {
   "page": "index.html"
  },
- "Privacy": {
+ "<strong>Your files</strong> <span>Back up and export whenever you like.</span>": {
   "page": "index.html"
  },
- "A private story, <br>not another social feed.": {
+ "<a href=\"/privacy-policy/\">How MimoDays keeps your diary private</a>": {
   "page": "index.html"
  },
- "MimoDays is made for your memories, not for followers. No public timeline, no likes, no pressure to share. You decide what to keep, export or delete.": {
+ "More ways to keep a moment.": {
   "page": "index.html"
  },
- "No account": {
+ "Film it your way": {
   "page": "index.html"
  },
- "Open the app and start. There is nothing to sign up for.": {
+ "Slow motion, steady video, clips from one second to a minute. Hold the button and it records.": {
   "page": "index.html"
  },
- "Stays on your iPhone": {
+ "Pick a mood": {
   "page": "index.html"
  },
- "Your moments live on your device, not on a MimoDays server.": {
+ "Five faces and a few words. A day counts even without a picture.": {
   "page": "index.html"
  },
- "Place only if you want it": {
+ "Widgets": {
   "page": "index.html"
  },
- "Location is optional, and you choose how precise it is.": {
+ "On your Home Screen, Lock Screen and in StandBy.": {
   "page": "index.html"
  },
- "Your backups, your files": {
+ "a year ago, first snow": {
   "page": "index.html"
  },
- "Save a backup to Files or iCloud Drive whenever you like.": {
+ "Pattern lock": {
   "page": "index.html"
  },
- "No ads, no tracking": {
+ "Draw a line, or use Face ID.": {
   "page": "index.html"
  },
- "No analytics and no third-party trackers in the app. This site only counts visits, without cookies.": {
+ "One second per day": {
   "page": "index.html"
  },
- "Export everything": {
+ "One second from each day of the month or the year. From December 31, your year is ready as a movie.": {
   "page": "index.html"
  },
- "Take your photos and videos out, as you see them or as the originals.": {
+ "Then and now": {
+  "page": "index.html"
+ },
+ "Film the same place again and see both side by side.": {
+  "page": "index.html"
+ },
+ "Old photos too": {
+  "page": "index.html"
+ },
+ "Photos, Live Photos and videos you already took, from any app.": {
+  "page": "index.html"
+ },
+ "Map of memories": {
+  "page": "index.html"
+ },
+ "Every place you chose to keep.": {
+  "page": "index.html"
+ },
+ "Speaks 22 languages": {
+  "page": "index.html"
+ },
+ "Switch it in Settings, any time.": {
+  "page": "index.html"
+ },
+ "Dein Leben in kleinen Stücken.": {
+  "page": "index.html"
+ },
+ "Ta vie, par petits bouts.": {
+  "page": "index.html"
+ },
+ "日々のかけらが、人生になる。": {
+  "page": "index.html"
+ },
+ "<a href=\"/features/\">See every feature</a> <a href=\"/compare/\">Compare with other diary apps</a>": {
   "page": "index.html"
  },
  "Questions": {
+  "page": "index.html"
+ },
+ "Another question? <a href=\"/support/\">Write to me</a>. I’ll reply personally.": {
+  "page": "index.html"
+ },
+ "Andrew": {
+  "page": "index.html"
+ },
+ "the developer of MimoDays": {
+  "page": "index.html"
+ },
+ "Does it cost anything?": {
+  "page": "index.html"
+ },
+ "No. Every feature is free. If MimoDays helps you, you can leave an optional tip; it doesn’t unlock anything.": {
   "page": "index.html"
  },
  "Do I need to capture something every day?": {
@@ -260,28 +296,22 @@
  "Any iPhone with iOS 18 or later, and any iPad with iPadOS 18 or later.": {
   "page": "index.html"
  },
- "Can I use only one camera?": {
-  "page": "index.html"
- },
- "Yes. A moment can keep just one view: its selfie window can be removed. On iPhones that can’t film with both cameras at once, MimoDays uses one.": {
-  "page": "index.html"
- },
  "Where are my memories stored?": {
   "page": "index.html"
  },
  "On your iPhone, in MimoDays. Nothing goes to a MimoDays server. To keep a copy, make a backup in Settings › Backup and save it to Files, iCloud Drive or a computer.": {
   "page": "index.html"
  },
+ "Can I use only one camera?": {
+  "page": "index.html"
+ },
+ "Yes. A moment can keep just one view: its selfie window can be removed. On iPhones that can’t film with both cameras at once, MimoDays uses one.": {
+  "page": "index.html"
+ },
  "Can I get my original photos and videos out?": {
   "page": "index.html"
  },
  "Yes. Export a moment as you see it in MimoDays, with the selfie window, or as separate photos and videos, one per camera. You can also export many moments at once as one archive.": {
-  "page": "index.html"
- },
- "Does it cost anything?": {
-  "page": "index.html"
- },
- "No. Every feature is free. If MimoDays helps you, you can leave an optional tip; it doesn’t unlock anything.": {
   "page": "index.html"
  },
  "<img src=\"/assets/star.svg\" alt=\"MimoDays\" aria-hidden=\"true\">Guides": {
@@ -299,13 +329,10 @@
  "<a href=\"/guides/\">All guides</a>": {
   "page": "index.html"
  },
- "One ordinary day. <br>A story worth keeping.": {
+ "What would you like <br>to remember about today?": {
   "page": "index.html"
  },
- "Start collecting life’s little pieces with MimoDays.": {
-  "page": "index.html"
- },
- "Made for real life, not a highlight reel.": {
+ "Start with one small piece.": {
   "page": "index.html"
  },
  "Your life, in little pieces. A private memory journal for iPhone and iPad.": {
@@ -321,6 +348,9 @@
   "page": "index.html"
  },
  "<a href=\"/support/\">Support</a>": {
+  "page": "index.html"
+ },
+ "Pause motion": {
   "page": "index.html"
  },
  "<span>© 2026 Andrew Maier</span><span>Apple, the Apple logo and iPhone are trademarks of Apple Inc.</span>": {
@@ -350,46 +380,55 @@
  "QR code for MimoDays on the App Store": {
   "page": "index.html"
  },
- "The Today screen of MimoDays": {
+ "A movie made of small moments: a dog in autumn leaves, a birthday, a hike, coffee, friends in the snow, rain, a cat, baking, the sea": {
+  "page": "index.html"
+ },
+ "The MimoDays camera filming an autumn market with one camera and a red-haired woman with the other, at the same time": {
   "page": "index.html"
  },
  "A notification: A little moment is happening. Look around. This could be a memory.": {
   "page": "index.html"
  },
- "A MimoDays surprise on the lock screen": {
+ "A movie of eleven moments from one year, with the look and the effects you pick": {
   "page": "index.html"
  },
- "The MimoDays camera with the selfie window": {
+ "The video editor of MimoDays on iPhone: the clips of a year with text, stickers, effects and sound": {
   "page": "index.html"
  },
- "Saving a moment with a caption and a note": {
+ "Shape of the movie": {
   "page": "index.html"
  },
- "Memories in the calendar": {
+ "Ways to look at your memories": {
   "page": "index.html"
  },
- "Months of the year, October picked": {
+ "Memories in MimoDays as a calendar: a small picture on every day of November": {
   "page": "index.html"
  },
- "The movie editor": {
+ "Memories in MimoDays as a mosaic of photos and videos, month by month": {
+  "page": "index.html"
+ },
+ "Memories in MimoDays on a map, with a picture at each place": {
+  "page": "index.html"
+ },
+ "The Vault in MimoDays: twelve moments that are only here": {
+  "page": "index.html"
+ },
+ "A dog running through leaves in slow motion": {
+  "page": "index.html"
+ },
+ "Five mood faces, from heavy to joyful": {
+  "page": "index.html"
+ },
+ "mimo.": {
   "page": "index.html"
  },
  "Support · MimoDays": {
-  "page": "support/index.html"
- },
- "<a href=\"/#surprise\">How it works</a>": {
-  "page": "support/index.html"
- },
- "<a href=\"/#memories\">Memories</a>": {
   "page": "support/index.html"
  },
  "<a href=\"/#movie\">Movies</a>": {
   "page": "support/index.html"
  },
  "<a href=\"/#privacy\">Privacy</a>": {
-  "page": "support/index.html"
- },
- "<a href=\"/#faq\">FAQ</a>": {
   "page": "support/index.html"
  },
  "Support": {
@@ -815,6 +854,15 @@
  "22 languages, and you can switch the language in Settings.": {
   "page": "whats-new/index.html"
  },
+ "One ordinary day. <br>A story worth keeping.": {
+  "page": "whats-new/index.html"
+ },
+ "Start collecting life’s little pieces with MimoDays.": {
+  "page": "whats-new/index.html"
+ },
+ "Made for real life, not a highlight reel.": {
+  "page": "whats-new/index.html"
+ },
  "Every MimoDays version and what it brought, from the first release, and what’s coming next. Every update is free.": {
   "page": "whats-new/index.html"
  },
@@ -893,6 +941,141 @@
  "How-to guides for a video diary on iPhone: what to film, how to make a movie of your month or year, private alternatives to BeReal and 1 Second Everyday.": {
   "page": "guides/index.html"
  },
+ "MimoDays features: video diary, movie maker, lock and map": {
+  "page": "features/index.html"
+ },
+ "<a href=\"/features/\" aria-current=\"page\">Features</a>": {
+  "page": "features/index.html"
+ },
+ "Features": {
+  "page": "features/index.html"
+ },
+ "Everything MimoDays does.": {
+  "page": "features/index.html"
+ },
+ "A private video diary for iPhone and iPad, with reminders at random times and a movie editor for what you kept. Every feature is free.": {
+  "page": "features/index.html"
+ },
+ "<a class=\"deep cut\" data-radius=\"28\" data-amp=\"4\" href=\"/features/movie-maker/\"><img src=\"/assets/home/market.webp\" alt=\"\" width=\"380\" height=\"442\"><strong>Movie maker</strong><span>Turn a month or a year into a movie.</span></a>": {
+  "page": "features/index.html"
+ },
+ "<a class=\"deep cut\" data-radius=\"28\" data-amp=\"4\" href=\"/features/diary-lock/\"><img src=\"/assets/home/cat.webp\" alt=\"\" width=\"441\" height=\"475\"><strong>Diary lock</strong><span>Face ID, a pattern and a hidden vault.</span></a>": {
+  "page": "features/index.html"
+ },
+ "<a class=\"deep cut\" data-radius=\"28\" data-amp=\"4\" href=\"/features/memory-map/\"><img src=\"/assets/home/train.webp\" alt=\"\" width=\"441\" height=\"320\"><strong>Memory map</strong><span>Every place you chose to keep.</span></a>": {
+  "page": "features/index.html"
+ },
+ "Film it": {
+  "page": "features/index.html"
+ },
+ "<h3>A surprise at a random time</h3><p>You choose how often, on which days and between which hours. Skip it and nothing is lost.</p>": {
+  "page": "features/index.html"
+ },
+ "<h3>Both cameras at once</h3><p>What was in front of you and how it felt, on iPhones that can use both cameras together.</p>": {
+  "page": "features/index.html"
+ },
+ "<h3>One press away</h3><p>Open the camera from the Lock Screen, Control Center, Siri or the Action button.</p>": {
+  "page": "features/index.html"
+ },
+ "<h3>Hold to record</h3><p>Clips from one second to a minute, slow motion at 120 or 240 fps, steady video.</p>": {
+  "page": "features/index.html"
+ },
+ "<h3>Stickers and effects on the camera</h3><p>Put them in before you film, or while you do.</p>": {
+  "page": "features/index.html"
+ },
+ "<h3>Trim the ends</h3><p>Cut a video’s beginning and end right after you take it.</p>": {
+  "page": "features/index.html"
+ },
+ "No camera needed": {
+  "page": "features/index.html"
+ },
+ "<h3>A line or a page</h3><p>Write a moment when there’s nothing to film.</p>": {
+  "page": "features/index.html"
+ },
+ "<h3>Your voice</h3><p>Record a voice note. On iOS 26 and later it is written down for you, in 17 languages.</p>": {
+  "page": "features/index.html"
+ },
+ "<h3>A mood</h3><p>Choose one of five faces and add a few words about how you felt.</p>": {
+  "page": "features/index.html"
+ },
+ "<h3>Old photos and videos</h3><p>Bring in photos, Live Photos and videos, or share them to MimoDays from any app.</p>": {
+  "page": "features/index.html"
+ },
+ "<h3>Journaling Suggestions</h3><p>Start from a workout, a song, a place or photos that iOS suggests on your iPhone.</p>": {
+  "page": "features/index.html"
+ },
+ "Find it again": {
+  "page": "features/index.html"
+ },
+ "<h3>Calendar, mosaic, map, timeline</h3><p>Four ways to look at the same life.</p>": {
+  "page": "features/index.html"
+ },
+ "<h3>On this day</h3><p>The same date in earlier years, also as a widget.</p>": {
+  "page": "features/index.html"
+ },
+ "<h3>Then and now</h3><p>Film the same place again and see both side by side.</p>": {
+  "page": "features/index.html"
+ },
+ "<h3>Search</h3><p>It looks at notes, places, tags, moods and the words of your voice notes.</p>": {
+  "page": "features/index.html"
+ },
+ "<h3>Collections</h3><p>Keep a trip, a person or a summer together.</p>": {
+  "page": "features/index.html"
+ },
+ "<h3>Widgets</h3><p>On the Home Screen, the Lock Screen and in StandBy.</p>": {
+  "page": "features/index.html"
+ },
+ "Make a movie": {
+  "page": "features/index.html"
+ },
+ "<h3>A month, a year, a trip</h3><p>Pick the time and MimoDays puts the moments in order.</p>": {
+  "page": "features/index.html"
+ },
+ "<h3>Text, stickers, effects</h3><p>Confetti, fireworks, sparklers, snow and hearts. Move, turn and resize them with your fingers.</p>": {
+  "page": "features/index.html"
+ },
+ "<h3>Looks</h3><p>Old film, faded, warm, cold, black and white, punchy.</p>": {
+  "page": "features/index.html"
+ },
+ "<h3>Music and your voice</h3><p>Several songs and voice-overs in one movie, with smooth fades.</p>": {
+  "page": "features/index.html"
+ },
+ "<h3>One second per day</h3><p>One beat for each day of the month or the year.</p>": {
+  "page": "features/index.html"
+ },
+ "<h3>Vertical, wide or square</h3><p>Save it for Reels, TikTok and Shorts, or just for the family. No watermark.</p>": {
+  "page": "features/index.html"
+ },
+ "Keep it yours": {
+  "page": "features/index.html"
+ },
+ "<h3>No account</h3><p>Your diary lives on your iPhone. There is no MimoDays server.</p>": {
+  "page": "features/index.html"
+ },
+ "<h3>Face ID or a pattern</h3><p>For the whole app, a day, a collection or a single moment.</p>": {
+  "page": "features/index.html"
+ },
+ "<h3>A hidden vault</h3><p>It shows nowhere until you open it.</p>": {
+  "page": "features/index.html"
+ },
+ "<h3>Backups you hold</h3><p>One file in Files, iCloud Drive or on a computer.</p>": {
+  "page": "features/index.html"
+ },
+ "<h3>Export</h3><p>Moments as you see them, or the separate photos and videos.</p>": {
+  "page": "features/index.html"
+ },
+ "<h3>Free</h3><p>Every feature. An optional tip doesn’t unlock anything.</p>": {
+  "page": "features/index.html"
+ },
+ "Not sure yet?": {
+  "page": "features/index.html"
+ },
+ "<a href=\"/compare/\">Compare MimoDays with other diary apps</a>": {
+  "page": "features/index.html"
+ },
+ "Everything in MimoDays: random reminders, both cameras at once, voice notes, moods, a memory map, a movie editor, a pattern lock and a hidden vault. All free.": {
+  "page": "features/index.html"
+ },
  "1 Second Everyday alternative: MimoDays vs 1 Second Everyday": {
   "page": "compare/1-second-everyday/index.html"
  },
@@ -969,9 +1152,6 @@
   "page": "compare/1-second-everyday/index.html"
  },
  "Yes, it’s the core of the app": {
-  "page": "compare/1-second-everyday/index.html"
- },
- "One second per day": {
   "page": "compare/1-second-everyday/index.html"
  },
  "Yes": {

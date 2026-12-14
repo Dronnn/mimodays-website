@@ -54,7 +54,7 @@ GROUPS = [
     ("No camera needed", "coffee", [
         ("A line or a page", "Write a moment when there’s nothing to film."),
         ("Your voice", "Record a voice note. On iOS 26 and later it is written down for you, in 17 languages."),
-        ("A mood", "Five faces and a few words, and the day keeps how it felt."),
+        ("A mood", "Choose one of five faces and add a few words about how you felt."),
         ("Old photos and videos", "Bring in photos, Live Photos and videos, or share them to MimoDays from any app."),
         ("Journaling Suggestions", "Start from a workout, a song, a place or photos that iOS suggests on your iPhone."),
     ]),
@@ -148,7 +148,7 @@ def questions(items):
                     for n, (q, a) in enumerate(items))
     return f"""    <section class="faq" id="faq" aria-labelledby="faq-title">
       <div class="wrap faq__row">
-        <div class="faq__side"><h2 class="h2" id="faq-title">Questions</h2><p>Something else? <a href="/support/">Write to me</a>, I answer myself.</p></div>
+        <div class="faq__side"><h2 class="h2" id="faq-title">Questions</h2><p>Another question? <a href="/support/">Write to me</a>. I’ll reply personally.</p></div>
         <div class="faq__list">
 {lis}
         </div>
@@ -190,7 +190,7 @@ def movie_maker():
     editor = section("editor")
     main = "\n\n".join([
         fhero("Movie maker", "A movie maker for your video diary.",
-              "Pick a month, a year or a trip. MimoDays puts your moments in order, and you change what you like: trim, words, music, your own voice.", film),
+              "Pick a month, a year or a trip. MimoDays puts your moments in order. You can trim clips, add text and music, or record your own voice.", film),
         editor,
         steps("From a month to a movie", [
             ("Pick the time", "A month, a year, a place or any stretch of days. Or tap the moments yourself. One moment is enough."),
@@ -219,7 +219,7 @@ def diary_lock():
     pattern = re.search(r'<svg class="tile__pattern".*?</svg>', HOME, re.S).group(0)
     main = "\n\n".join([
         fhero("Diary lock", "A diary with a lock, for iPhone.",
-              "Lock the whole app, a day or a single moment with Face ID or a pattern. Put the rest in a vault that shows nowhere until you open it.", vault),
+              "Lock the whole app, a day or a single moment with Face ID or a pattern. Keep your most private moments in a vault that stays hidden until you open it.", vault),
         f"""    <section class="locks" aria-labelledby="locks-title">
       <div class="wrap">
         <h2 class="h2" id="locks-title">Three ways to keep it to yourself</h2>
@@ -237,7 +237,7 @@ def diary_lock():
         ]),
         questions([
             ("What if I forget the pattern?", "It can’t be reset. There is no account and no server, so nobody can do it for you, me included. Choose one you’ll remember."),
-            ("Is the diary encrypted?", "The pattern keeps moments from a casual look; it isn’t encryption. It doesn’t lock the backups you save outside the app, so keep those somewhere safe."),
+            ("Is the diary encrypted?", "The pattern keeps others from browsing your diary. It doesn’t encrypt your entries or protect backups saved outside the app, so keep those somewhere safe."),
             ("Where is my diary stored?", "On your iPhone, in MimoDays. There is no account and no MimoDays server, no ads and no tracking in the app."),
             ("Does the lock cost anything?", "No. The lock, the pattern and the vault are free, like everything in MimoDays."),
             ("What happens to the vault in a backup?", "A backup keeps the vault’s moments too. That’s why it’s worth saving it where only you can open it."),
@@ -261,7 +261,7 @@ def memory_map():
       <div class="wrap places__row">
         <div>
           <h2 class="h2" id="places-title">Go back to a street, not a file name.</h2>
-          <p class="lead">Places gather their moments: photos, videos, voice notes, a line you wrote. Pick a city and watch what happened there, or make a movie from just that place.</p>
+          <p class="lead">See the photos, videos, voice notes and lines you saved in each place. Pick a city and watch what happened there, or make a movie from just that place.</p>
         </div>
         <div class="places__map frame"><div class="frame__in">{img("crop-map", "A part of the map with two memories on it")}</div></div>
       </div>
@@ -270,10 +270,10 @@ def memory_map():
             ("It’s optional", "MimoDays looks for a place only while you’re saving a moment or using the map, never in the background. You can turn it off."),
             ("As precise as you like", "Choose how exact the places are in Settings. A city is enough to remember a trip."),
             ("Add one by hand", "No location for an old photo? Pick the moments and give them a place yourself."),
-            ("Imported photos know", "Photos you bring in with a place land on the map by themselves."),
+            ("Imported photos", "Photos with location data appear on the map automatically."),
         ]),
         questions([
-            ("Who can see my places?", "Nobody but you. Places are stored on your iPhone. To name one, MimoDays asks Apple’s map service, and that’s all that is sent."),
+            ("Who can see my places?", "Nobody but you. Places are stored on your iPhone. To look up a place’s name, MimoDays sends its coordinates to Apple’s map service, and nothing else."),
             ("Do I have to share my location?", "No. MimoDays works without it. Moments without a place are still in the calendar, the mosaic and the timeline."),
             ("Is the place in the photos I share?", "Exports leave out the exact place unless you include it."),
             ("Can I remove all places?", "Yes. You can turn places off or remove them all, and the moments stay. Imported photos and videos keep any location saved in their files."),
