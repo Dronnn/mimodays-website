@@ -1,7 +1,7 @@
 ---
 slug: mood-journal-iphone
 order: 15
-published: 2026-12-25
+published: 2099-12-31
 title: Mood journal on iPhone: how to track your mood without a spreadsheet
 description: Three ways to keep a mood journal on iPhone: the built-in Health app, a few words a day, and moods attached to real moments. What to log, and how to see patterns.
 ---

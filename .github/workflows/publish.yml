@@ -44,8 +44,8 @@ jobs:
           urls = [u.strip() for u in open("new-urls.txt") if u.strip()]
           if urls:
               key = "c686ae19717a56cd76f1d080b746cb44"
-              body = json.dumps({"host": "mimodays.mrmaier.com", "key": key,
-                                 "keyLocation": f"https://mimodays.mrmaier.com/{key}.txt", "urlList": urls}).encode()
+              body = json.dumps({"host": "mimodays.com", "key": key,
+                                 "keyLocation": f"https://mimodays.com/{key}.txt", "urlList": urls}).encode()
               for endpoint in ("https://api.indexnow.org/indexnow", "https://www.bing.com/indexnow", "https://yandex.com/indexnow"):
                   request = urllib.request.Request(endpoint, body, {"Content-Type": "application/json; charset=utf-8"})
                   try:

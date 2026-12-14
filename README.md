@@ -81,7 +81,7 @@ Then open http://127.0.0.1:8765.
 
 ## Deploy
 
-https://mimodays.mrmaier.com is a Cloudflare Worker that serves `public/` as static files (`wrangler.jsonc`; `_headers` sets the security headers, `404.html` is the not-found page). Cloudflare Workers Builds deploys `main` on every push. Work happens on `develop`, is merged into `main` and pushed; each change is checked on the live site once it is deployed.
+https://mimodays.com is a Cloudflare Worker that serves `public/` as static files (`wrangler.jsonc`; `_headers` sets the security headers, `404.html` is the not-found page). Cloudflare Workers Builds deploys `main` on every push. Work happens on `develop`, is merged into `main` and pushed; each change is checked on the live site once it is deployed.
 
 ## Checks
 

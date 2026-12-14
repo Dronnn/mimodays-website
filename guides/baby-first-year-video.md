@@ -1,7 +1,7 @@
 ---
 slug: baby-first-year-video
 order: 12
-published: 2026-12-23
+published: 2099-12-31
 title: Baby’s first year video: what to film and how to put it together
 description: How to make a baby’s first year video on iPhone: what to film month by month, how to make the montage, and how to keep the videos private.
 ---

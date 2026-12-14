@@ -1,7 +1,7 @@
 ---
 slug: memory-journal-ideas
 order: 10
-published: 2026-12-19
+published: 2099-12-31
 title: Memory journal ideas: 25 prompts to remember an ordinary year
 description: What a memory journal is, why we forget ordinary days, and 25 simple prompts to keep them. Paper or phone, and a habit without pressure.
 ---

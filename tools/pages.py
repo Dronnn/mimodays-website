@@ -16,7 +16,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 PUBLIC = ROOT / "public"
-SITE = "https://mimodays.mrmaier.com"
+SITE = "https://mimodays.com"
 STORE = "https://apps.apple.com/app/id6835025354"
 CHECKED = "1 December 2026"
 

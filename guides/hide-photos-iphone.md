@@ -1,7 +1,7 @@
 ---
 slug: hide-photos-iphone
 order: 16
-published: 2026-12-27
+published: 2099-12-31
 title: How to hide photos and videos on iPhone: 4 ways, from Hidden album to a secret vault
 description: Hide photos and videos on iPhone with the Hidden album, Face ID on the Photos app, a locked note, or a hidden vault that opens with a pattern. What each one really hides.
 ---

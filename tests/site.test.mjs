@@ -8,7 +8,7 @@ import { runInNewContext } from 'node:vm';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const pub = join(root, 'public');
-const origin = 'https://mimodays.mrmaier.com';
+const origin = 'https://mimodays.com';
 const languages = ['en', 'de', 'fr', 'es', 'it', 'nl', 'sv', 'pl', 'pt-BR', 'ru', 'uk', 'be', 'hy', 'ka', 'kk', 'tr', 'he', 'ar', 'zh-Hans', 'zh-Hant', 'ja', 'ko'];
 const folder = (lang) => (lang === 'en' ? '' : lang.toLowerCase());
 

@@ -1,7 +1,7 @@
 ---
 slug: pattern-lock-iphone
 order: 17
-published: 2026-12-29
+published: 2099-12-31
 title: Pattern lock on iPhone: how to lock a diary, a day or a single entry
 description: iPhone has no pattern lock of its own, but a diary can. How to lock your whole diary, one day or one entry with a pattern or Face ID, and how to pick a pattern that’s hard to guess.
 ---

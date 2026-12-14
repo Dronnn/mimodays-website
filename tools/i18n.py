@@ -19,10 +19,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 PUBLIC = ROOT / "public"
 I18N = ROOT / "i18n"
-SITE = "https://mimodays.mrmaier.com"
-# Cloudflare Web Analytics (its own site for mimodays.mrmaier.com): counts visits without cookies; public/_headers lets only its beacon in.
+SITE = "https://mimodays.com"
+# The day the pages last changed for readers or search (sitemap lastmod): set it when their texts change.
+UPDATED = "2026-12-14"
+# Cloudflare Web Analytics (the site mimodays.com, added by hand: no-transform keeps Cloudflare from adding it): counts visits without cookies; public/_headers lets only its beacon in.
 ANALYTICS = ('<!-- i18n:analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" '
-             """data-cf-beacon='{"token": "e688ac67ae40460e9e1d348ebefde781"}'></script><!-- /i18n:analytics -->""")
+             """data-cf-beacon='{"token": "2186fbebbad44d60b2a0423bd4247046"}'></script><!-- /i18n:analytics -->""")
 PAGES = ["index.html", "support/index.html", "privacy-policy/index.html", "terms/index.html", "404.html",
          "whats-new/index.html", "compare/index.html", "guides/index.html"] + [
          # One page per compared app and per guide, as tools/pages.py writes them.
@@ -415,11 +417,18 @@ def build():
             out.parent.mkdir(parents=True, exist_ok=True)
             out.write_text(translate(page, path, hreflang, rtl, table))
     stamp_assets()
-    urls = [page_url(p, page) for page in PAGES if page != "404.html" for p, *_ in LANGS if not hidden(p, page)]
+    pages = [(p, page) for page in PAGES if page != "404.html" for p, *_ in LANGS if not hidden(p, page)]
+    entries = []
+    for p, page in pages:
+        # A guide that went out later than the last change of the site carries its own date.
+        slug = page.split("/")[1] if page.startswith("guides/") else ""
+        links = "".join(f'<xhtml:link rel="alternate" hreflang="{h}" href="{page_url(q, page)}"/>'
+                        for q, h, *_ in LANGS if not hidden(q, page))
+        entries.append(f"  <url><loc>{page_url(p, page)}</loc><lastmod>{max(UPDATED, GUIDE_DATES.get(slug, UPDATED))}</lastmod>{links}</url>\n")
     (PUBLIC / "sitemap.xml").write_text(
-        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        + "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n")
-    print(f"built {len(ready)} languages, {len(urls)} sitemap URLs")
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+        'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "".join(entries) + "</urlset>\n")
+    print(f"built {len(ready)} languages, {len(pages)} sitemap URLs")
 
 
 if __name__ == "__main__":

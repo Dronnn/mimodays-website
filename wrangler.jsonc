@@ -8,6 +8,9 @@
     "not_found_handling": "404-page"
   },
   "routes": [
+    { "pattern": "mimodays.com", "custom_domain": true },
+    // Both only forward to mimodays.com (redirect rules in the two zones, they run before the Worker).
+    { "pattern": "www.mimodays.com", "custom_domain": true },
     { "pattern": "mimodays.mrmaier.com", "custom_domain": true }
   ],
   "workers_dev": false,
