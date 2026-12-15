@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/compare/diarium/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/compare/diarium/">
@@ -57,7 +60,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MimoDays", "item": "https://mimodays.com/tr/"}, {"@type": "ListItem", "position": 2, "name": "Karşılaştır", "item": "https://mimodays.com/tr/compare/"}, {"@type": "ListItem", "position": 3, "name": "MimoDays vs Diarium", "item": "https://mimodays.com/tr/compare/diarium/"}]}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">İçeriğe geç</a>
 
   <header class="site-header">
@@ -83,63 +86,97 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Karşılaştır</p>
-      <h1>MimoDays vs Diarium</h1>
-      <p class="intro">Diarium; hesap ve abonelik gerektirmeyen, birçok platformda çalışan özel bir günlük. MimoDays bu gizliliği paylaşır ve üstüne rastgele bir anda sürpriz, iki kamera ve filmler ekler.</p>
-      <h2>Yan yana</h2>
-      <div class="compare-table cut" data-radius="24" data-amp="3" role="region" tabindex="0" aria-labelledby="compare-caption">
-        <table>
-          <caption class="visually-hidden" id="compare-caption">MimoDays ve Diarium yan yana</caption>
-          <thead>
-            <tr><td></td><th scope="col">MimoDays</th><th scope="col">Diarium</th></tr>
-          </thead>
-          <tbody>
-              <tr><th scope="row">Fiyat</th><td>Ücretsiz, tüm özellikler. İsteğe bağlı bahşiş hiçbir şeyin kilidini açmaz.</td><td>Ücretsiz. Pro tek seferlik $14.99, abonelik yok.</td></tr>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/tr/compare/">Karşılaştır</a></p>
+          <h1 class="h1" id="page-title">MimoDays vs Diarium</h1>
+          <p class="lead">Diarium, telefonunda ya da bilgisayarında özel bir günlük tutmanı sağlar. Hesaba ya da aboneliğe ihtiyacın yok. MimoDays, iPhone ve iPad için özel bir video günlüğü. Gününden birazcık kaydetmen için seni sürpriz bir hatırlatmayla dürtüyor.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/blossom.webp" alt="" width="349" height="383"><img src="/assets/home/market.webp" alt="" width="380" height="443"><img src="/assets/home/cat.webp" alt="" width="440" height="475"></div></div>
+      </div>
+    </section>
+
+    <section class="cmp" aria-labelledby="side-title">
+      <div class="wrap">
+        <h2 class="h2" id="side-title">Yan yana</h2>
+        <div class="compare-table cut" data-radius="28" data-amp="4" role="region" tabindex="0" aria-labelledby="compare-caption">
+          <table>
+            <caption class="visually-hidden" id="compare-caption">MimoDays ve Diarium yan yana</caption>
+            <thead>
+              <tr><td></td><th scope="col">MimoDays</th><th scope="col">Diarium</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Fiyat</th><td>Her özellik ücretsiz. Bahşiş isteğe bağlıdır ve hiçbir şeyin kilidini açmaz.</td><td>Ücretsiz. Pro, tek seferlik satın alımla $14.99. Abonelik yok.</td></tr>
               <tr><th scope="row">Hesap gerekir mi</th><td>Hayır</td><td>Hayır</td></tr>
               <tr><th scope="row">Anların nerede saklanır</th><td>iPhone'unda. Yedekler senin sakladığın dosyalardır.</td><td>Aygıtında; Pro ile kendi bulutuna eşzamanlama</td></tr>
-              <tr><th scope="row">Rastgele bir anda hatırlatma</th><td>Evet, bütün fikir bu: rastgele bir anda bir sürpriz</td><td>Seçtiğin saatte günlük hatırlatma</td></tr>
+              <tr><th scope="row">Rastgele bir anda hatırlatma</th><td>Evet, seçtiğin saatler içinde rastgele bir zamanda</td><td>Seçtiğin saatte günlük hatırlatma</td></tr>
               <tr><th scope="row">Aynı anda iki kamera</th><td>Evet, ikisini birlikte kullanabilen iPhone modellerinde</td><td>Belirtilmemiş</td></tr>
-              <tr><th scope="row">Neleri saklayabilirsin</th><td>Notlu ve sesli notlu fotoğraf, video ve kelimelerle anlar</td><td>Metin, fotoğraf, video ve ses</td></tr>
-              <tr><th scope="row">Anlarından filmler</th><td>Evet: bir ay, bir yıl, bir yer veya herhangi bir zaman aralığı</td><td>Belirtilmemiş</td></tr>
+              <tr><th scope="row">Neleri saklayabilirsin</th><td>Fotoğraflar, videolar, kelimelerle anlar, sesli notlar ve ruh halleri</td><td>Metin, fotoğraf, video ve ses</td></tr>
+              <tr><th scope="row">Anlarından filmler</th><td>Evet: bir ay, bir yıl, bir gezi ya da bir yer; müzik, metin, efektler ve seslendirmeyle. Filigran yok.</td><td>Belirtilmemiş</td></tr>
               <tr><th scope="row">Günde bir saniye</th><td>Evet</td><td>Belirtilmemiş</td></tr>
               <tr><th scope="row">Tarihte bugün</th><td>Evet</td><td>Evet</td></tr>
               <tr><th scope="row">Yer haritası</th><td>Evet</td><td>Evet</td></tr>
-              <tr><th scope="row">Sosyal akış</th><td>Yok</td><td>Akış yok. Dışarıya paylaşabilirsin.</td></tr>
+              <tr><th scope="row">Sosyal akış</th><td>Yok</td><td>Akış yok. Kayıtlarını başkalarıyla paylaşabilirsin.</td></tr>
               <tr><th scope="row">Reklam ve takip</th><td>Yok</td><td>Reklam yok</td></tr>
               <tr><th scope="row">Aygıtlar</th><td>iPhone ve iPad</td><td>iPhone, iPad, Mac, Android ve Windows</td></tr>
               <tr><th scope="row">Diller</th><td>22</td><td>36</td></tr>
-          </tbody>
-        </table>
+            </tbody>
+          </table>
+        </div>
+        <p class="compare-note">Her uygulamanın App Store sayfasını ve web sitesini 1 Aralık 2026'da kontrol ettim. Fiyatlar ABD doları cinsindendir. “Belirtilmemiş” ise bunu ikisinde de bulamadığım anlamına gelir.</p>
       </div>
-      <p class="compare-note">Her uygulamanın App Store sayfasında ve web sitesinde 1 Aralık 2026'da kontrol edildi. Fiyatlar ABD doları cinsindendir. “Belirtilmemiş”, ikisinde de bu konuda bir şey söylenmediği anlamına gelir.</p>
-      <h2>Diarium'un güçlü yanları</h2>
-      <ul>
-        <li>Apple aygıtlarının yanı sıra Windows ve Android'de de çalışır.</li>
-        <li>Pro ile zaten kullandığın bir bulut üzerinden eşzamanlanır.</li>
-      </ul>
-      <h2>MimoDays neyi farklı yapar</h2>
-      <ul>
-        <li>Belirli bir saatteki hatırlatma yerine rastgele bir anda sürpriz.</li>
-        <li>Aynı anda iki kamera: manzara ve yüzün tek bir anda.</li>
-        <li>Anlarından filmler.</li>
-        <li>Tüm özellikler ücretsiz, kilidi açılacak bir şey yok.</li>
-      </ul>
-      <h2>Hangisi sana göre</h2>
-      <p>Windows bilgisayarda ya da Android telefonda yazıyorsan Diarium oralarda da var. Günlerin iPhone'unda geçiyorsa ve onları sürprizle yakalayıp bir filme dönüştürmek istiyorsan MimoDays'i dene.</p>
-      <p class="compare-note">Diarium, sahibinin ticari markasıdır. MimoDays'in onunla bir bağlantısı yoktur. Güncel olmayan bir şey mi var? <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a> adresine yaz.</p>
-      <p><a href="/tr/compare/">Tüm karşılaştırmalar</a></p>
-    </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    </section>
+
+    <section class="cmp-two">
+      <div class="wrap cmp-two__row">
+        <div class="cmp-card cmp-card--them cut" data-radius="30" data-amp="4">
+          <h2 class="h3">Diarium'un güçlü yanları</h2>
+          <ul>
+            <li>Apple aygıtlarının yanı sıra Windows ve Android'de de çalışır.</li>
+            <li>Pro ile günlüğünü zaten kullandığın bir bulut hizmeti üzerinden eşzamanlayabilirsin.</li>
+          </ul>
+        </div>
+        <div class="cmp-card cmp-card--us cut" data-radius="30" data-amp="4">
+          <h2 class="h3">MimoDays neyi farklı yapar</h2>
+          <ul>
+            <li>Saatleri sen seçersin. MimoDays sana hatırlatma göndermek için rastgele bir zaman seçer. Meşgul müsün? Geç gitsin. Hiçbir şey kaybetmezsin.</li>
+            <li>Aynı anda iki kamera: önündekiler ve bunun sana ne hissettirdiği, tek bir anda.</li>
+            <li>Bir ayı ya da bir geziyi filme dönüştür. Sevdiğin şarkıları ekle, hikâyeyi kendi sesinle anlat ya da son sahnenin üzerine kar yağdır.</li>
+            <li>Tüm özellikler ücretsiz, kilidi açılacak bir şey yok.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="prose cmp-which">
+      <div class="wrap prose__col">
+        <h2>Hangisi sana göre</h2>
+        <p>Telefonunda yazıp bir kaydı Windows bilgisayarında tamamlamayı seviyorsan Diarium sana uyar. iPhone'unda küçük anlar çekip ayının filmini yapmayı tercih ediyorsan MimoDays'i dene.</p>
+        <p class="compare-note">Diarium, sahibinin ticari markasıdır. MimoDays'in onunla bir bağlantısı yoktur. Güncel olmayan bir şey mi var? <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a> adresine yaz.</p>
+      </div>
+    </section>
+
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">Sıradan bir gün. <br>Saklamaya değer bir hikâye.</h2>
-          <p class="lead">MimoDays ile hayatın küçük parçalarını biriktirmeye başla.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-tr.svg" alt="App Store’dan İndirin" width="120" height="40"></a>
-            <span class="hand">En iyi anları sergilemek için değil, hayatın kendisi için.</span>
+        <h2 class="h2" id="cards-title">Sonraki yazı</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/picnic.webp" alt="" width="380" height="413" loading="lazy"><h3><a href="/tr/compare/apple-journal/">MimoDays vs Apple Journal</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/snow.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/tr/compare/1-second-everyday/">MimoDays vs 1 Second Everyday</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dinner.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/tr/compare/bereal/">MimoDays vs BeReal</a></h3></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">Bugünle ilgili <br>neyi hatırlamak istersin?</h2>
+            <p class="lead">Küçük bir parçayla başla.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-tr.svg" alt="App Store’dan İndirin" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/compare/journey/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/compare/journey/">
@@ -57,7 +60,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MimoDays", "item": "https://mimodays.com/es/"}, {"@type": "ListItem", "position": 2, "name": "Comparativas", "item": "https://mimodays.com/es/compare/"}, {"@type": "ListItem", "position": 3, "name": "MimoDays vs. Journey", "item": "https://mimodays.com/es/compare/journey/"}]}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">Saltar al contenido</a>
 
   <header class="site-header">
@@ -83,25 +86,34 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Comparativas</p>
-      <h1>MimoDays vs. Journey</h1>
-      <p class="intro">Journey es un diario que funciona en casi cualquier dispositivo y se sincroniza con su propia nube o con tu Google Drive. MimoDays se queda en tu iPhone y empieza con una sorpresa, con las dos cámaras y una película al final.</p>
-      <h2>Lado a lado</h2>
-      <div class="compare-table cut" data-radius="24" data-amp="3" role="region" tabindex="0" aria-labelledby="compare-caption">
-        <table>
-          <caption class="visually-hidden" id="compare-caption">MimoDays y Journey, lado a lado</caption>
-          <thead>
-            <tr><td></td><th scope="col">MimoDays</th><th scope="col">Journey</th></tr>
-          </thead>
-          <tbody>
-              <tr><th scope="row">Precio</th><td>Gratis, todas las funciones. Una propina opcional no desbloquea nada.</td><td>Gratis. La membresía cuesta $6.99 al mes o $49.99 al año, o $199 de por vida.</td></tr>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/es/compare/">Comparativas</a></p>
+          <h1 class="h1" id="page-title">MimoDays vs. Journey</h1>
+          <p class="lead">Journey te deja escribir en el mismo diario en el teléfono y en el ordenador. Se sincroniza a través de Journey Cloud Sync o de tu Google Drive. MimoDays guarda tu diario en tu iPhone. Te sorprende con un recordatorio y puedes grabar con las dos cámaras en los iPhone compatibles. Después, puedes convertir esos momentos en una película.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/train.webp" alt="" width="440" height="319"><img src="/assets/home/sea.webp" alt="" width="480" height="347"><img src="/assets/home/picnic.webp" alt="" width="380" height="413"></div></div>
+      </div>
+    </section>
+
+    <section class="cmp" aria-labelledby="side-title">
+      <div class="wrap">
+        <h2 class="h2" id="side-title">Lado a lado</h2>
+        <div class="compare-table cut" data-radius="28" data-amp="4" role="region" tabindex="0" aria-labelledby="compare-caption">
+          <table>
+            <caption class="visually-hidden" id="compare-caption">MimoDays y Journey, lado a lado</caption>
+            <thead>
+              <tr><td></td><th scope="col">MimoDays</th><th scope="col">Journey</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Precio</th><td>Todas las funciones son gratis. La propina es opcional y no desbloquea nada.</td><td>Gratis. La membresía cuesta $6.99 al mes, $49.99 al año o $199 de por vida.</td></tr>
               <tr><th scope="row">Requiere cuenta</th><td>No</td><td>Inicio de sesión para funciones en la nube</td></tr>
               <tr><th scope="row">Dónde viven tus momentos</th><td>En tu iPhone. Las copias de seguridad son archivos que guardas tú.</td><td>Journey Cloud Sync o tu Google Drive</td></tr>
-              <tr><th scope="row">Un aviso en un momento al azar</th><td>Sí, esa es la idea: una sorpresa en un momento al azar</td><td>Un recordatorio diario; no se menciona un horario al azar</td></tr>
+              <tr><th scope="row">Un aviso en un momento al azar</th><td>Sí, en un momento al azar dentro de las horas que elijas</td><td>Un recordatorio diario; no se menciona un horario al azar</td></tr>
               <tr><th scope="row">Las dos cámaras a la vez</th><td>Sí, en los iPhone que pueden usar las dos juntas</td><td>No se menciona</td></tr>
-              <tr><th scope="row">Qué puedes guardar</th><td>Fotos, videos y momentos con palabras, con notas y notas de voz</td><td>Texto, fotos, videos y audio</td></tr>
-              <tr><th scope="row">Películas con tus momentos</th><td>Sí: un mes, un año, un lugar o cualquier periodo</td><td>No se menciona</td></tr>
+              <tr><th scope="row">Qué puedes guardar</th><td>Fotos, videos, momentos con palabras, notas de voz y estados de ánimo</td><td>Texto, fotos, videos y audio</td></tr>
+              <tr><th scope="row">Películas con tus momentos</th><td>Sí: un mes, un año, un viaje o un lugar, con música, texto, efectos y voz en off. Sin marca de agua.</td><td>No se menciona</td></tr>
               <tr><th scope="row">Un segundo al día</th><td>Sí</td><td>No se menciona</td></tr>
               <tr><th scope="row">Un día como hoy</th><td>Sí</td><td>Recordatorios de recuerdos pasados</td></tr>
               <tr><th scope="row">Mapa de lugares</th><td>Sí</td><td>Sí</td></tr>
@@ -109,37 +121,62 @@
               <tr><th scope="row">Anuncios y seguimiento</th><td>Ninguno</td><td>Sin etiqueta de seguimiento en su página del App Store</td></tr>
               <tr><th scope="row">Dispositivos</th><td>iPhone y iPad</td><td>iPhone, iPad, Mac, Android, Windows y la web</td></tr>
               <tr><th scope="row">Idiomas</th><td>22</td><td>16</td></tr>
-          </tbody>
-        </table>
+            </tbody>
+          </table>
+        </div>
+        <p class="compare-note">Comprobado el 1 de diciembre de 2026 en la página del App Store y en el sitio web de cada app. Precios en dólares estadounidenses. «No se menciona» significa que no lo encontré en ninguna de las dos fuentes.</p>
       </div>
-      <p class="compare-note">Comprobado el 1 de diciembre de 2026 en la página del App Store y en el sitio web de cada app. Precios en dólares estadounidenses. «No se menciona» significa que ninguna de las dos fuentes dice nada al respecto.</p>
-      <h2>Los puntos fuertes de Journey</h2>
-      <ul>
-        <li>Funciona en casi todo, incluidos Windows y la web.</li>
-        <li>Diarios compartidos y enlaces que puedes enviar.</li>
-      </ul>
-      <h2>Qué hace distinto MimoDays</h2>
-      <ul>
-        <li>Una sorpresa en un momento al azar en lugar de un recordatorio fijo.</li>
-        <li>Las dos cámaras a la vez, y películas con tus momentos.</li>
-        <li>Todas las funciones son gratis, sin cuenta.</li>
-        <li>22 idiomas.</li>
-      </ul>
-      <h2>Cuál es para ti</h2>
-      <p>Si necesitas tu diario en Windows o en la web, Journey lo cubre. Si vives en tu iPhone y quieres pequeñas sorpresas que se convierten en una película, prueba MimoDays.</p>
-      <p class="compare-note">Journey es una marca comercial de su titular. MimoDays no tiene relación con ella. ¿Algo está desactualizado? Escribe a <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>.</p>
-      <p><a href="/es/compare/">Todas las comparativas</a></p>
-    </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    </section>
+
+    <section class="cmp-two">
+      <div class="wrap cmp-two__row">
+        <div class="cmp-card cmp-card--them cut" data-radius="30" data-amp="4">
+          <h2 class="h3">Los puntos fuertes de Journey</h2>
+          <ul>
+            <li>Puedes usar Journey en iPhone, iPad, Mac, Android y Windows, o en el navegador.</li>
+            <li>Puedes llevar un diario juntos o enviar a alguien un enlace a una entrada.</li>
+          </ul>
+        </div>
+        <div class="cmp-card cmp-card--us cut" data-radius="30" data-amp="4">
+          <h2 class="h3">Qué hace distinto MimoDays</h2>
+          <ul>
+            <li>Tú eliges las horas. MimoDays elige un momento al azar para recordártelo. ¿Ocupado? Sáltatelo. No pierdes nada.</li>
+            <li>En los iPhone compatibles, puedes usar las dos cámaras a la vez para capturar lo que tenías delante y cómo te sentiste. Después, puedes hacer una película de un viaje y añadir música o grabar tu propia voz en off.</li>
+            <li>Todas las funciones son gratis. No necesitas cuenta.</li>
+            <li>22 idiomas.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="prose cmp-which">
+      <div class="wrap prose__col">
+        <h2>Cuál es para ti</h2>
+        <p>Si te gusta escribir en el teléfono y terminar una entrada en tu ordenador con Windows o en el navegador, Journey encaja. Si te gustaría filmar pequeños momentos en tu iPhone y hacer una película de tu mes, prueba MimoDays.</p>
+        <p class="compare-note">Journey es una marca comercial de su titular. MimoDays no tiene relación con ella. ¿Algo está desactualizado? Escribe a <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>.</p>
+      </div>
+    </section>
+
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">Un día cualquiera. <br>Una historia que vale la pena guardar.</h2>
-          <p class="lead">Empieza a reunir los pedacitos de tu vida con MimoDays.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-es.svg" alt="Descargar en el App Store" width="120" height="40"></a>
-            <span class="hand">Para la vida real, no solo para sus mejores momentos.</span>
+        <h2 class="h2" id="cards-title">Lee a continuación</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/rain.webp" alt="" width="349" height="476" loading="lazy"><h3><a href="/es/compare/daylio/">MimoDays vs. Daylio</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/blossom.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/es/compare/diarium/">MimoDays vs. Diarium</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/picnic.webp" alt="" width="380" height="413" loading="lazy"><h3><a href="/es/compare/apple-journal/">MimoDays vs. Apple Journal</a></h3></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">¿Qué te gustaría <br>recordar de hoy?</h2>
+            <p class="lead">Empieza con un pedacito.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-es.svg" alt="Descargar en el App Store" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

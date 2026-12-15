@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/guides/private-bereal-for-yourself/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/guides/private-bereal-for-yourself/">
@@ -58,7 +61,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "沒有好友的 BeReal：只屬於自己的私密 BeReal", "inLanguage": "zh-Hant", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Person", "name": "Andrew Maier"}, "publisher": {"@type": "Organization", "name": "MimoDays", "logo": "https://mimodays.com/assets/icon-512.png"}, "image": "https://mimodays.com/assets/social-card.jpg", "mainEntityOfPage": "https://mimodays.com/zh-hant/guides/private-bereal-for-yourself/"}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">跳至主要內容</a>
 
   <header class="site-header">
@@ -84,13 +87,22 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide guide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">指南</p>
-      <h1>沒有好友的 BeReal：只屬於自己的私密 BeReal</h1>
-      <p>BeReal 吸引人的地方是這個點子本身。每天一次通知到來，你放下一切，立刻拍下正在發生的事，前後鏡頭同時工作。沒有濾鏡，沒有擺拍 —— 只有當天真實的樣子。</p>
-      <p>但很多人不喜歡其餘部分：朋友能看到每張照片，有動態和廣告，發布只有兩分鐘，註冊還要電話號碼、姓名、電子郵件和出生日期。你想要同樣的驚喜，但只想留給自己。下面是做法。</p>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/zh-hant/guides/">指南</a></p>
+          <h1 class="h1" id="page-title">沒有好友的 BeReal：只屬於自己的私密 BeReal</h1>
+          <p class="lead">BeReal 每天會發送一次通知，時間事先不會知道。不管你在哪裡，都要用雙鏡頭拍張照片。也許你還賴在床上，也許你正在等公車。</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/dinner.webp" alt="" width="349" height="383"><img src="/assets/home/coffee.webp" alt="" width="540" height="362"><img src="/assets/home/hike.webp" alt="" width="440" height="458"></div></div>
+      </div>
+    </section>
+
+    <article class="prose guide">
+      <div class="wrap prose__col">
+      <p>你可能喜歡這種驚喜，卻仍想把照片留給自己。在 BeReal 上，朋友看得到你發的內容；那裡有動態牆、有廣告，還得在兩分鐘內發布才算準時。註冊時，你需要提供電話號碼、名字、電子郵件和出生日期。</p>
       <h2>BeReal 能不用好友嗎？</h2>
-      <p>技術上註冊後可以不加任何人。但 BeReal 是圍繞好友構建的：動態、反應、聊天、推薦。沒有這些，剩下的是一個照片保存在 BeReal 伺服器上的 App，免費版有廣告，而且必須註冊帳戶。這作為個人日記是個奇怪的選擇。</p>
+      <p>可以。你不加任何人也能註冊，但會錯過 BeReal 大部分的樂趣，例如看朋友的貼文、回應他們和聊天。你仍然需要一個帳號，照片會存在 BeReal 的伺服器上，免費版也還是會有廣告。</p>
       <h2>選項 1. 用 iPhone 自帶 App 製作「BeReal」</h2>
       <p>不用任何新 App，也能重現這個點子的一部分。</p>
       <ol>
@@ -98,25 +110,25 @@
         <li><strong>照片。</strong>用一般相機拍一張，然後切換到前置鏡頭給自己拍一張。</li>
         <li><strong>保存。</strong>把所有內容放進「照片」裡的單獨相簿。</li>
       </ol>
-      <p><strong>行不通的地方：</strong>iPhone 的一般相機不能同時用兩個鏡頭拍攝，所以你得到的不是一個瞬間，而是兩張分開的照片。而且「驚喜」的時間是提前知道的。</p>
+      <p><strong>行不通的地方：</strong>除非你用的是 iPhone 17 或 iPhone Air，否則一般的相機 App 無法同時用兩個鏡頭錄影，你得到的不是同一個瞬間，而是分開的兩段畫面。而且，「驚喜」的時間你事先就知道了。</p>
       <h2>選項 2. MimoDays —— 同樣的驚喜，只留給自己</h2>
-      <p><a href="/zh-hant/">MimoDays</a> 取了 BeReal 最好的兩個點子 —— 驚喜和兩個鏡頭 —— 並去掉所有社交元素。</p>
+      <p>有了 <a href="/zh-hant/">MimoDays</a>，你一樣會收到驚喜通知，也能使用雙鏡頭。錄下的內容會直接存進你的私人日記。</p>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/both-cameras-02-lock.jpg" alt="鎖定畫面上 MimoDays 的驚喜通知" width="552" height="1200" loading="lazy"></figure>
       <p><strong>與 BeReal 相同之處：</strong></p>
       <ul>
-        <li><strong>隨機時刻的驚喜。</strong>通知在你選定的時段和日期內意外到來。輕點它，相機已經打開。</li>
-        <li><strong>兩個鏡頭同時拍。</strong>眼前的畫面，加上小窗裡自己的臉，全在一個鏡頭裡。不能同時使用兩個鏡頭的 iPhone 會使用一個。</li>
+        <li><strong>一份驚喜通知。</strong>你選擇日期和時段，MimoDays 隨機挑一個時間。點一下通知，就能打開相機。</li>
+        <li><strong>雙鏡頭同時拍攝。</strong>你可以把眼前的景象和當時的感受錄在同一段影片裡。不支援的 iPhone，也還是可以用單一鏡頭錄影。</li>
       </ul>
       <p><strong>不同之處：</strong></p>
       <ul>
         <li><strong>只留給自己。</strong>沒有好友，沒有動態，沒有關注者，沒有按讚。</li>
         <li><strong>沒有帳戶、廣告或追蹤。</strong>你不用提供電話號碼或電子郵件。瞬間保存在自己的 iPhone 上，而不是別人的伺服器。</li>
-        <li><strong>不用趕時間。</strong>沒有兩分鐘限制。正忙著？跳過就好，什麼也不失去：沒有連續打卡，也沒有關於錯過某天的提醒。</li>
-        <li><strong>不只是照片。</strong>最長一分鐘的影片、用文字記錄的瞬間、筆記和語音筆記。</li>
-        <li><strong>用瞬間生成影片。</strong>內建影片編輯器把一個月或一年變成一部影片：影片、說明文字、筆記和聲音都在一起。可以修剪、調整順序和加入音樂。</li>
+        <li><strong>不用趕。</strong>沒有兩分鐘的限制。正在忙？略過就好，什麼也不會失去，App 也不會提醒你漏了哪一天。</li>
+        <li><strong>自己決定要留下什麼。</strong>拍張照片、錄一段 1 秒到 1 分鐘的影片、寫幾句話，或留一則語音筆記。</li>
+        <li><strong>製作短片。</strong>挑一個月、一年或一趟旅行。在短片編輯器裡，你可以修剪片段、調整順序，加上說明文字、貼圖或特效。可以使用好幾首歌，也能錄一段配音。完成後的短片沒有浮水印。</li>
         <li><strong>回憶。</strong>行事曆、地點地圖和「那年今日」 —— 恰好一年前發生了什麼。</li>
       </ul>
-      <p>MimoDays 免費，所有功能都開放，無訂閱。iPhone 和 iPad 搭載 iOS 18 或更新版本，支援 22 種語言。</p>
+      <p>所有功能都免費，沒有訂閱。MimoDays 可在執行 iOS 18 或以上版本的 iPhone 和 iPad 上使用，支援 22 種語言。</p>
       <p class="guide-store"><a class="store" href="https://apps.apple.com/app/id6835025354?ppid=a064a816-59cc-43c4-8bac-7dff49a8e47d"><img src="/assets/badges/app-store-zh-hant.svg" alt="在 App Store 下載" width="120" height="40"></a></p>
       <h2>並排比較</h2>
       <div class="compare-table cut" data-radius="24" data-amp="3" role="region" tabindex="0">
@@ -138,9 +150,9 @@
       </div>
       <p>於 2026 年 12 月 1 日在 BeReal 的 App Store 頁面和官網上核對。更多內容：<a href="/zh-hant/compare/bereal/">MimoDays vs BeReal</a>。</p>
       <h2>為什麼私密的「BeReal」更適合做日記</h2>
-      <p>當朋友能看到你的照片時，你難免會為他們拍：尋找更有趣的視角，或周圍乏味時乾脆不拍。只有自己能看到時，留下的才是真實的一天：沒洗的杯子、灰濛濛的天空、疲憊的臉。一年後，這些恰恰是最值得回看的鏡頭 —— 它們真實。</p>
-      <p>兩個鏡頭讓日記活起來：每張照片不僅顯示你在哪裡，還顯示你的臉當時是什麼樣。</p>
-      <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/both-cameras-01-camera.jpg" alt="顯示兩個鏡頭的 MimoDays 相機：前方是一隻狗，小窗裡是一張臉" width="552" height="1200" loading="lazy"></figure>
+      <p>當你知道朋友會看到照片，可能會一直等更有趣的事發生。但如果只是拍給自己看，你可能會拍下平常上班走的那條路。一年後，你也許會慶幸自己拍了，尤其是如果那之後你搬了家。</p>
+      <p>開啟雙鏡頭，你可以看見狗狗朝你跑來，聽見自己的笑聲，也記住了當時的感受。</p>
+      <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/both-cameras-01-camera.jpg" alt="MimoDays 錄下狗狗，以及小視窗裡主人的反應" width="552" height="1200" loading="lazy"></figure>
       <h2>如何開始</h2>
       <ol>
         <li>安裝 MimoDays 並選擇可能到來驚喜的時段和日期 —— 例如工作日的上午 9 點到晚上 9 點。</li>
@@ -151,17 +163,28 @@
       <p><strong>能從 BeReal 把照片轉移到 MimoDays 嗎？</strong><br>如果把它們儲存到「照片」，就可以從照片資料庫添加到 MimoDays。</p>
       <p><strong>能從 MimoDays 分享瞬間嗎？</strong><br>可以，但只在自己選擇分享時：可以匯出一個瞬間或一部完成的影片，傳送到任何地方。App 內沒有動態。</p>
       <p class="compare-note"><em>BeReal 是其所有者的商標。MimoDays 與其沒有關聯。</em></p>
-      <p><a href="/zh-hant/guides/">所有指南</a></p>
+      </div>
     </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">只屬於自己的 BeReal。</h2>
-          <p class="lead">免費，無帳戶，無廣告。</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354?ppid=a064a816-59cc-43c4-8bac-7dff49a8e47d"><img src="/assets/badges/app-store-zh-hant.svg" alt="在 App Store 下載" width="120" height="40"></a>
+        <h2 class="h2" id="cards-title">延伸閱讀</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/market.webp" alt="" width="380" height="443" loading="lazy"><h3><a href="/zh-hant/guides/everyday-life-video-reels-tiktok/">TikTok、Reels 與 Stories 的日常生活影片</a></h3><p>如何為 TikTok、Reels 和 Stories 製作「我的一個月」或「我的一天」影片：從哪裡取得素材、如何拼成 9:16、聲音、說明文字與人們愛看的格式。</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/snow.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/zh-hant/guides/year-in-review-video-iphone/">如何在 iPhone 上製作年度回顧影片</a></h3><p>三種在 iPhone 上製作「我的這一年」影片的方法：「照片」裡的回憶、手動用 iMovie，以及 MimoDays。去哪裡找片段、長度、音樂和說明文字。</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/hike.webp" alt="" width="440" height="458" loading="lazy"><h3><a href="/zh-hant/guides/dual-camera-iphone/">iPhone 雙鏡頭：前後鏡頭同時拍攝</a></h3><p>iPhone 能同時用前後鏡頭錄影嗎？內建「相機」能做到什麼、如何用一個畫面拍下兩個視角，以及適合拍什麼。</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">只屬於自己的 BeReal。</h2>
+            <p class="lead">免費，無帳戶，無廣告。</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354?ppid=a064a816-59cc-43c4-8bac-7dff49a8e47d"><img src="/assets/badges/app-store-zh-hant.svg" alt="在 App Store 下載" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

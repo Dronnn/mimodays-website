@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/guides/1-second-everyday-alternatives/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/guides/1-second-everyday-alternatives/">
@@ -58,7 +61,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Альтернативы 1 Second Everyday", "inLanguage": "ru", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Person", "name": "Andrew Maier"}, "publisher": {"@type": "Organization", "name": "MimoDays", "logo": "https://mimodays.com/assets/icon-512.png"}, "image": "https://mimodays.com/assets/social-card.jpg", "mainEntityOfPage": "https://mimodays.com/ru/guides/1-second-everyday-alternatives/"}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">Перейти к содержимому</a>
 
   <header class="site-header">
@@ -84,11 +87,20 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide guide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Статья</p>
-      <h1>Альтернативы 1 Second Everyday</h1>
-      <p><strong>1 Second Everyday</strong> (1SE) прославило простую идею: снимай по секунде каждый день, а в конце года получишь фильм о своей жизни. Идея отличная, и у приложения 4,8 звезды по 49 тысячам оценок в США.</p>
-      <p>Но люди ищут замену по понятным причинам: часть функций в подписке 1SE Pro ($9.99 в месяц или $49.99 в год), приложение только на английском, а снимать каждый день по расписанию получается не у всех. Вот что есть на iPhone вместо него.</p>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/ru/guides/">Статьи</a></p>
+          <h1 class="h1" id="page-title">Альтернативы 1 Second Everyday</h1>
+          <p class="lead"><strong>1 Second Everyday</strong> (1SE) прославило простую идею. Снимай по одной секунде каждый день. В конце года у тебя готов фильм о твоём годе примерно на шесть минут. У приложения 4,8 звезды по 49 тысячам оценок в США.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/train.webp" alt="" width="440" height="319"><img src="/assets/home/coffee.webp" alt="" width="540" height="362"><img src="/assets/home/blossom.webp" alt="" width="349" height="383"></div></div>
+      </div>
+    </section>
+
+    <article class="prose guide">
+      <div class="wrap prose__col">
+      <p>Часть функций доступна только в 1SE Pro ($9.99 в месяц или $49.99 в год). Приложение есть только на английском. А ещё, может быть, тебе больше нравится снимать тогда, когда захочется. Вот что можно использовать на iPhone вместо него.</p>
       <h2>Коротко</h2>
       <div class="compare-table cut" data-radius="24" data-amp="3" role="region" tabindex="0">
         <table>
@@ -107,23 +119,23 @@
       <p>Проверено 1 декабря 2026 года на странице каждого приложения в App Store и на его сайте.</p>
       <h2>1. Фото и iMovie — бесплатно и вручную</h2>
       <p>Можно повторить идею 1SE без отдельного приложения: каждый день снимай короткое видео обычной Камерой и складывай в альбом в Фото. В конце года открой iMovie, добавь все ролики и обрежь каждый до секунды-двух.</p>
-      <p><strong>Подойдёт, если</strong> ты дисциплинирован и не против потратить вечер на монтаж.<br><strong>Минус:</strong> никто не напомнит снять, а обрезать 365 роликов вручную — долго.</p>
+      <p><strong>Подойдёт, если</strong> тебе нравится монтировать и ты не против сам собрать все клипы.<br><strong>Минус:</strong> никто не напомнит снять, а обрезать 365 роликов вручную долго.</p>
       <h2>2. Дневник от Apple — встроенный, но не про видео</h2>
       <p>Приложение <strong>Дневник</strong> (Journal) есть на iPhone с iOS 17.2. В запись можно добавить текст, фото, видео и аудио, а «Предложения для Дневника» подсказывают идеи по твоему дню. Записи синхронизируются через iCloud.</p>
-      <p><strong>Подойдёт, если</strong> ты в основном пишешь и хочешь, чтобы всё было встроено.<br><strong>Минус:</strong> фильма из записей не будет, а это главное, ради чего люди ставят 1SE.</p>
+      <p><strong>Подойдёт, если</strong> ты в основном пишешь и хочешь, чтобы всё было встроено.<br><strong>Минус:</strong> «Дневник» не умеет превращать записи в фильм.</p>
       <h2>3. Day One — известный дневник с синхронизацией</h2>
-      <p><strong>Day One</strong> — один из самых популярных дневников: 4,8 звезды по 119 тысячам оценок. Синхронизация между iPhone, iPad, Mac, Android и вебом, общие дневники с близкими.</p>
+      <p><strong>Day One</strong> собрал 4,8 звезды по 119 тысячам оценок. Он синхронизируется между iPhone, iPad, Mac, Android и вебом. А ещё дневником можно делиться с семьёй или друзьями.</p>
       <p><strong>Подойдёт, если</strong> нужен полноценный дневник на всех устройствах.<br><strong>Минус:</strong> видео и аудио только в платном плане (Silver $49.99 в год), фильмов из записей нет.</p>
       <h2>4. MimoDays — бесплатный видеодневник с фильмами</h2>
-      <p><a href="/ru/">MimoDays</a> берёт лучшее от идеи 1SE — фильм о твоей жизни из коротких моментов — и подходит к ней с другой стороны.</p>
+      <p><a href="/ru/">MimoDays</a> помогает превратить короткие клипы в фильм о твоём годе, даже если ты снимаешь всего несколько раз в неделю.</p>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/year-movie-02-pick.jpg" alt="Выбор моментов для фильма о месяце в MimoDays" width="552" height="1200" loading="lazy"></figure>
       <ul>
-        <li><strong>Ты не выбираешь момент, он выбирает тебя.</strong> В случайное время в выбранные тобой часы приходит уведомление-сюрприз. Ты снимаешь то, что вокруг, прямо сейчас. Получаются не постановочные кадры, а настоящие кусочки обычного дня.</li>
-        <li><strong>Две камеры сразу.</strong> То, что перед тобой, и твоё лицо в маленьком окне. В фильме ты есть в каждом дне.</li>
-        <li><strong>Не только видео.</strong> Видео до минуты, фото, моменты словами, заметки и голосовые заметки.</li>
-        <li><strong>Встроенный видеоредактор.</strong> Выбери месяц, год, место или любой отрезок времени, и MimoDays соберёт фильм из видео, подписей, заметок и голосов. Обрежь, поменяй порядок, добавь музыку, экспортируй в 9:16, 16:9 или квадрат.</li>
-        <li><strong>Режим «Одна секунда в день»,</strong> если хочется классический фильм как в 1SE: по мгновению на каждый день месяца или года. Мгновение для любого дня можно заменить вручную.</li>
-        <li><strong>Бесплатно и приватно.</strong> Все функции открыты, подписки нет. Без аккаунта, ленты, рекламы и отслеживания, моменты хранятся на твоём iPhone. 22 языка, включая русский.</li>
+        <li><strong>Неожиданное напоминание.</strong> Ты выбираешь часы. MimoDays выбирает случайное время и напоминает, что пора снимать. Возможно, ты как раз варишь кофе или ждёшь автобус. Занят? Пропусти.</li>
+        <li><strong>Обе камеры сразу.</strong> На iPhone, которые это поддерживают, можно одновременно снять то, что было перед тобой, и то, что ты чувствовал.</li>
+        <li><strong>Сохрани момент по-своему.</strong> Снимай видео от секунды до минуты, делай фото, пиши пару слов или записывай голосовую заметку.</li>
+        <li><strong>Собери свой фильм.</strong> Выбери месяц, год, поездку или место. MimoDays соберёт твои моменты вместе. В редакторе можно обрезать клипы, менять их местами, добавлять текст и стикеры, смешивать несколько песен и записывать голос за кадром. Попробуй вид «Старая плёнка» или добавь немного снега. Сохрани фильм в формате 9:16, 16:9 или квадрат, без водяного знака.</li>
+        <li><strong>Одна секунда в день.</strong> Если тебе нравится формат 1SE, можно собрать фильм по секунде из каждого дня месяца или года. Для любого дня можно выбрать другой клип.</li>
+        <li><strong>Бесплатно и приватно.</strong> Все функции бесплатны. Аккаунт и подписка не нужны. Твой дневник остаётся на твоём iPhone. В приложении нет ленты, рекламы и отслеживания. MimoDays доступен на 22 языках.</li>
       </ul>
       <p><strong>Подойдёт, если</strong> хочется дневник, который сам напомнит в неожиданный момент, и фильм о годе без подписки.<br><strong>Минус:</strong> только iPhone и iPad, версии для Android нет. Совместные проекты с друзьями, как в 1SE Pro, MimoDays не делает — это личный дневник.</p>
       <p class="guide-store"><a class="store" href="https://apps.apple.com/app/id6835025354?ppid=dd16ece4-ff06-403b-9c75-1f901cbbc951"><img src="/assets/badges/app-store-ru.svg" alt="Загрузите в App Store" width="120" height="40"></a></p>
@@ -134,23 +146,34 @@
         <li><strong>Хочешь фильм о годе, бесплатно, приватно и без строгой ежедневной привычки</strong> — попробуй MimoDays.</li>
       </ul>
       <h2>Как сделать фильм о годе к 31 декабря</h2>
-      <p>Если начать сегодня, к Новому году получится фильм хотя бы о декабре, а через год — о целом годе. В MimoDays: «Фильмы» › «Новый фильм» › выбери год или месяц, и фильм собирается из твоих моментов. Дальше правишь его в редакторе и сохраняешь в Фото.</p>
+      <p>Фильм об этом годе можно собрать, даже если начать в декабре. Импортируй фото и видео, которые снял раньше в этом году. Потом открой в MimoDays «Фильмы» › «Новый фильм» и выбери год или месяц. MimoDays соберёт твои моменты вместе. Внеси любые изменения в редакторе и сохрани фильм в «Фото».</p>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/year-movie-01-editor.jpg" alt="Редактор фильмов MimoDays: клипы месяца на шкале времени" width="552" height="1200" loading="lazy"></figure>
       <h2>Частые вопросы</h2>
       <p><strong>MimoDays может импортировать видео из 1 Second Everyday?</strong><br>Отдельного импорта из 1SE нет. Но если сохранить видео в Фото, их можно добавить в MimoDays из медиатеки — фото, видео и Live Photos с движением.</p>
-      <p><strong>Обязательно снимать каждый день?</strong><br>Нет. Пропущенный сюрприз ничего не ломает: серий и упрёков здесь нет. В фильм попадают те дни, которые есть.</p>
+      <p><strong>Обязательно снимать каждый день?</strong><br>Нет. Если занят, пропусти напоминание. Серий поддерживать не нужно. В фильм попадут дни, когда ты снимал.</p>
       <p class="compare-note"><em>1 Second Everyday, Day One и Дневник — товарные знаки своих владельцев. MimoDays с ними не связан.</em></p>
-      <p><a href="/ru/guides/">Все статьи</a></p>
+      </div>
     </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">Сделай свой фильм о годе.</h2>
-          <p class="lead">Бесплатно, без подписки и аккаунта.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354?ppid=dd16ece4-ff06-403b-9c75-1f901cbbc951"><img src="/assets/badges/app-store-ru.svg" alt="Загрузите в App Store" width="120" height="40"></a>
+        <h2 class="h2" id="cards-title">Читать дальше</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dinner.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/ru/guides/private-bereal-for-yourself/">BeReal без друзей: личный BeReal только для себя</a></h3><p>Нравится идея BeReal, но не хочется показывать день друзьям? Как сохранить сюрприз и фото с двух камер, но оставить моменты только себе.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/market.webp" alt="" width="380" height="443" loading="lazy"><h3><a href="/ru/guides/everyday-life-video-reels-tiktok/">Видео об обычной жизни для TikTok, Reels и Stories</a></h3><p>Ролик «мой месяц» или «день из жизни» для TikTok, Reels и Stories: где взять кадры, как собрать их в 9:16, звук, подписи и форматы, которые смотрят.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/snow.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/ru/guides/year-in-review-video-iphone/">Как сделать видео с итогами года на iPhone</a></h3><p>Три способа сделать видео «мой год» на iPhone: воспоминание в Фото, iMovie вручную и MimoDays. Где найти клипы, какой длины делать, музыка и подписи.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">Сделай свой фильм о годе.</h2>
+            <p class="lead">Бесплатно, без подписки и аккаунта.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354?ppid=dd16ece4-ff06-403b-9c75-1f901cbbc951"><img src="/assets/badges/app-store-ru.svg" alt="Загрузите в App Store" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/compare/journey/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/compare/journey/">
@@ -57,7 +60,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MimoDays", "item": "https://mimodays.com/ka/"}, {"@type": "ListItem", "position": 2, "name": "შედარება", "item": "https://mimodays.com/ka/compare/"}, {"@type": "ListItem", "position": 3, "name": "MimoDays vs Journey", "item": "https://mimodays.com/ka/compare/journey/"}]}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">შინაარსზე გადასვლა</a>
 
   <header class="site-header">
@@ -83,25 +86,34 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">შედარება</p>
-      <h1>MimoDays vs Journey</h1>
-      <p class="intro">Journey დღიურია, რომელიც თითქმის ნებისმიერ მოწყობილობაზე მუშაობს და საკუთარი ღრუბლით ან შენი Google Drive-ით სინქრონიზდება. MimoDays შენს iPhone-ზე რჩება: დასაწყისში სიურპრიზი და ორივე კამერაა, ბოლოს კი ფილმი.</p>
-      <h2>გვერდიგვერდ</h2>
-      <div class="compare-table cut" data-radius="24" data-amp="3" role="region" tabindex="0" aria-labelledby="compare-caption">
-        <table>
-          <caption class="visually-hidden" id="compare-caption">MimoDays და Journey გვერდიგვერდ</caption>
-          <thead>
-            <tr><td></td><th scope="col">MimoDays</th><th scope="col">Journey</th></tr>
-          </thead>
-          <tbody>
-              <tr><th scope="row">ფასი</th><td>უფასოა ყველა ფუნქცია. სურვილისამებრ შემოწირულობა არაფერს ხსნის.</td><td>უფასო. წევრობა ღირს $6.99 თვეში ან $49.99 წელიწადში, ან $199 სამუდამოდ.</td></tr>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/ka/compare/">შედარება</a></p>
+          <h1 class="h1" id="page-title">MimoDays vs Journey</h1>
+          <p class="lead">Journey საშუალებას გაძლევს, ერთი და იგივე დღიური ტელეფონზეც აწარმოო და კომპიუტერზეც. ის Journey Cloud Sync-ით ან შენი Google Drive-ით სინქრონიზდება. MimoDays შენს დღიურს iPhone-ზე ინახავს. სიურპრიზ-შეხსენებას გიგზავნის და მხარდაჭერილ iPhone-ებზე ორივე კამერით გადაღება შეგიძლია. მოგვიანებით კი ამ მომენტებიდან ფილმს გააკეთებ.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/train.webp" alt="" width="440" height="319"><img src="/assets/home/sea.webp" alt="" width="480" height="347"><img src="/assets/home/picnic.webp" alt="" width="380" height="413"></div></div>
+      </div>
+    </section>
+
+    <section class="cmp" aria-labelledby="side-title">
+      <div class="wrap">
+        <h2 class="h2" id="side-title">გვერდიგვერდ</h2>
+        <div class="compare-table cut" data-radius="28" data-amp="4" role="region" tabindex="0" aria-labelledby="compare-caption">
+          <table>
+            <caption class="visually-hidden" id="compare-caption">MimoDays და Journey გვერდიგვერდ</caption>
+            <thead>
+              <tr><td></td><th scope="col">MimoDays</th><th scope="col">Journey</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">ფასი</th><td>ყველა ფუნქცია უფასოა. შემოწირულობა სურვილისამებრაა და არაფერს ხსნის.</td><td>უფასო. წევრობა ღირს $6.99 თვეში, $49.99 წელიწადში ან $199 სამუდამოდ.</td></tr>
               <tr><th scope="row">საჭიროა ანგარიში</th><td>არა</td><td>შესვლა ღრუბლოვანი ფუნქციებისთვის</td></tr>
               <tr><th scope="row">სად ინახება მომენტები</th><td>შენს iPhone-ზე. სარეზერვო ასლები ფაილებია, რომლებსაც თავად ინახავ.</td><td>Journey Cloud Sync ან შენი Google Drive</td></tr>
-              <tr><th scope="row">შეხსენება შემთხვევით დროს</th><td>კი, იდეაც ესაა: სიურპრიზი შემთხვევით დროს</td><td>ყოველდღიური შეხსენება; შემთხვევითი დრო არ არის ნახსენები</td></tr>
+              <tr><th scope="row">შეხსენება შემთხვევით დროს</th><td>კი, შენ მიერ არჩეულ საათებში, შემთხვევით დროს</td><td>ყოველდღიური შეხსენება; შემთხვევითი დრო არ არის ნახსენები</td></tr>
               <tr><th scope="row">ორივე კამერა ერთდროულად</th><td>კი, იმ iPhone-ებზე, რომლებსაც ორივეს ერთად გამოყენება შეუძლიათ</td><td>არ არის ნახსენები</td></tr>
-              <tr><th scope="row">რისი შენახვა შეგიძლია</th><td>ფოტოები, ვიდეოები და მომენტები სიტყვებით, ჩანიშვნებითა და ხმოვანი ჩანაწერებით</td><td>ტექსტი, ფოტოები, ვიდეოები და აუდიო</td></tr>
-              <tr><th scope="row">ფილმები შენი მომენტებისგან</th><td>კი: თვე, წელი, ადგილი ან დროის ნებისმიერი მონაკვეთი</td><td>არ არის ნახსენები</td></tr>
+              <tr><th scope="row">რისი შენახვა შეგიძლია</th><td>ფოტოები, ვიდეოები, მომენტები სიტყვებით, ხმოვანი ჩანაწერები და განწყობები</td><td>ტექსტი, ფოტოები, ვიდეოები და აუდიო</td></tr>
+              <tr><th scope="row">ფილმები შენი მომენტებისგან</th><td>კი: თვე, წელი, მოგზაურობა ან ადგილი, მუსიკით, ტექსტით, ეფექტებითა და გახმოვანებით. წყლის ნიშნის გარეშე.</td><td>არ არის ნახსენები</td></tr>
               <tr><th scope="row">დღეში ერთი წამი</th><td>კი</td><td>არ არის ნახსენები</td></tr>
               <tr><th scope="row">ამ დღეს</th><td>კი</td><td>შეხსენებები წარსულის ჩანაწერებზე</td></tr>
               <tr><th scope="row">ადგილების რუკა</th><td>კი</td><td>კი</td></tr>
@@ -109,37 +121,62 @@
               <tr><th scope="row">რეკლამა და თვალთვალი</th><td>არ არის</td><td>App Store-ის გვერდზე თვალთვალის ნიშნული არ არის</td></tr>
               <tr><th scope="row">მოწყობილობები</th><td>iPhone და iPad</td><td>iPhone, iPad, Mac, Android, Windows და ვები</td></tr>
               <tr><th scope="row">ენები</th><td>22</td><td>16</td></tr>
-          </tbody>
-        </table>
+            </tbody>
+          </table>
+        </div>
+        <p class="compare-note">თითოეული აპის App Store-ის გვერდი და ვებსაიტი 2026 წლის 1 დეკემბერს შევამოწმე. ფასები აშშ დოლარშია. „არ არის ნახსენები“ ნიშნავს, რომ არც ერთ ადგილას ვერ ვიპოვე.</p>
       </div>
-      <p class="compare-note">შემოწმებულია 2026 წლის 1 დეკემბერს, თითოეული აპის App Store-ის გვერდსა და ვებსაიტზე. ფასები აშშ დოლარშია. „არ არის ნახსენები“ ნიშნავს, რომ ამის შესახებ არც App Store-ის გვერდზე და არც ვებსაიტზე არაფერი წერია.</p>
-      <h2>რაში ძლიერია Journey</h2>
-      <ul>
-        <li>ის თითქმის ყველაფერზე მუშაობს, Windows-ისა და ვების ჩათვლით.</li>
-        <li>საერთო დღიურები და ბმულები, რომელთა გაგზავნაც შეგიძლია.</li>
-      </ul>
-      <h2>რით განსხვავდება MimoDays</h2>
-      <ul>
-        <li>სიურპრიზი შემთხვევით დროს, ფიქსირებული შეხსენების ნაცვლად.</li>
-        <li>ორივე კამერა ერთდროულად და ფილმები შენი მომენტებისგან.</li>
-        <li>ყველა ფუნქცია უფასოა, ანგარიშის გარეშე.</li>
-        <li>22 ენა.</li>
-      </ul>
-      <h2>რომელია შენთვის</h2>
-      <p>თუ შენი დღიური Windows-ზე ან ვებში გჭირდება, Journey ამას უზრუნველყოფს. თუ შენი ცხოვრება iPhone-ზეა და გინდა პატარა სიურპრიზები, რომლებიც ფილმად იქცევა, სცადე MimoDays.</p>
-      <p class="compare-note">Journey მისი მფლობელის სავაჭრო ნიშანია. MimoDays მასთან დაკავშირებული არ არის. რამე მოძველდა? მომწერე: <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>.</p>
-      <p><a href="/ka/compare/">ყველა შედარება</a></p>
-    </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    </section>
+
+    <section class="cmp-two">
+      <div class="wrap cmp-two__row">
+        <div class="cmp-card cmp-card--them cut" data-radius="30" data-amp="4">
+          <h2 class="h3">რაში ძლიერია Journey</h2>
+          <ul>
+            <li>Journey-ს გამოყენება iPhone-ზე, iPad-ზე, Mac-ზე, Android-სა და Windows-ზე ან ბრაუზერში შეგიძლია.</li>
+            <li>დღიური ერთადაც შეგიძლია აწარმოო ან ვინმეს ჩანაწერის ბმული გაუგზავნო.</li>
+          </ul>
+        </div>
+        <div class="cmp-card cmp-card--us cut" data-radius="30" data-amp="4">
+          <h2 class="h3">რით განსხვავდება MimoDays</h2>
+          <ul>
+            <li>საათებს შენ ირჩევ. MimoDays შემთხვევით დროს ირჩევს, რომ შეგახსენოს. დაკავებული ხარ? გამოტოვე. არაფერს დაკარგავ.</li>
+            <li>მხარდაჭერილ iPhone-ებზე ორივე კამერის ერთდროულად გამოყენება შეგიძლია, რომ დაიჭირო ის, რაც წინ ხედავდი, და ის, რასაც გრძნობდი. მოგვიანებით კი მოგზაურობის ფილმს გააკეთებ, მუსიკას დაამატებ ან საკუთარ გახმოვანებას ჩაწერ.</li>
+            <li>ყველა ფუნქცია უფასოა. ანგარიში არ გჭირდება.</li>
+            <li>22 ენა.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="prose cmp-which">
+      <div class="wrap prose__col">
+        <h2>რომელია შენთვის</h2>
+        <p>თუ გიყვარს ტელეფონზე წერა და ჩანაწერის Windows-ის კომპიუტერზე ან ბრაუზერში დამთავრება, Journey მოგერგება. თუ გირჩევნია iPhone-ზე პატარა მომენტები გადაიღო და შენი თვის ფილმი გააკეთო, სცადე MimoDays.</p>
+        <p class="compare-note">Journey მისი მფლობელის სავაჭრო ნიშანია. MimoDays მასთან დაკავშირებული არ არის. რამე მოძველდა? მომწერე: <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>.</p>
+      </div>
+    </section>
+
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">ერთი ჩვეულებრივი დღე. <br>ამბავი, რომლის შენახვაც ღირს.</h2>
-          <p class="lead">დაიწყე ცხოვრების პატარა ნაწილების შეგროვება MimoDays-ით.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-en.svg" alt="ჩამოტვირთეთ App Store-დან" width="120" height="40"></a>
-            <span class="hand">ნამდვილი ცხოვრებისთვის, არა მხოლოდ საუკეთესო კადრებისთვის.</span>
+        <h2 class="h2" id="cards-title">შემდეგ წაიკითხე</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/rain.webp" alt="" width="349" height="476" loading="lazy"><h3><a href="/ka/compare/daylio/">MimoDays vs Daylio</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/blossom.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/ka/compare/diarium/">MimoDays vs Diarium</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/picnic.webp" alt="" width="380" height="413" loading="lazy"><h3><a href="/ka/compare/apple-journal/">MimoDays vs Apple Journal</a></h3></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">რა გინდა, რომ <br>დაიმახსოვრო დღევანდელი დღის შესახებ?</h2>
+            <p class="lead">დაიწყე ერთი პატარა ნაწილით.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-en.svg" alt="ჩამოტვირთეთ App Store-დან" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

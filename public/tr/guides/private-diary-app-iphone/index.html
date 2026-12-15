@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/guides/private-diary-app-iphone/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/guides/private-diary-app-iphone/">
@@ -58,7 +61,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "iPhone'da özel bir günlük nasıl tutulur", "inLanguage": "tr", "datePublished": "2026-12-15", "dateModified": "2026-12-15", "author": {"@type": "Person", "name": "Andrew Maier"}, "publisher": {"@type": "Organization", "name": "MimoDays", "logo": "https://mimodays.com/assets/icon-512.png"}, "image": "https://mimodays.com/assets/social-card.jpg", "mainEntityOfPage": "https://mimodays.com/tr/guides/private-diary-app-iphone/"}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">İçeriğe geç</a>
 
   <header class="site-header">
@@ -84,20 +87,29 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide guide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Rehber</p>
-      <h1>iPhone'da özel bir günlük nasıl tutulur</h1>
-      <p>Bir günlük ancak içinde dürüst olabiliyorsan işe yarar. Ama başka kimin okuyabileceğinden emin değilsen dürüst olmak zordur: telefonunu eline alan biri, kayıtlarını sunucularında tutan bir şirket, ne hakkında yazdığını bilen bir reklam ağı.</p>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/tr/guides/">Rehberler</a></p>
+          <h1 class="h1" id="page-title">iPhone'da özel bir günlük nasıl tutulur</h1>
+          <p class="lead">Bir günlük ancak içinde dürüst olabiliyorsan işe yarar. Ama başka kimin okuyabileceğinden emin değilsen dürüst olmak zordur: telefonunu eline alan biri, kayıtlarını sunucularında tutan bir şirket, ne hakkında yazdığını bilen bir reklam ağı.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/cat.webp" alt="" width="440" height="475"><img src="/assets/home/coffee.webp" alt="" width="540" height="362"><img src="/assets/home/rain.webp" alt="" width="349" height="476"></div></div>
+      </div>
+    </section>
+
+    <article class="prose guide">
+      <div class="wrap prose__col">
       <p>İşte iPhone'da bir günlük için “özel”in gerçekten ne anlama geldiği, elindeki uygulamalarla neler yapabileceğin ve her günlük uygulaması için kısa bir kontrol listesi.</p>
       <h2>Bir günlüğü özel yapan ne</h2>
       <p>App Store sayfasındaki “özel” çok farklı anlamlara gelebilir. Dört soru konuyu netleştirir:</p>
       <ol>
         <li><strong>Kayıtlar nerede yaşıyor?</strong> iPhone'unda mı, yoksa uygulamayı yapanın sunucularında mı?</li>
-        <li><strong>Hesap gerekiyor mu?</strong> Hesap, kayıtlarının bir yerde e-posta ya da telefon numaranla ilişkilendirilmesi demek.</li>
-        <li><strong>Reklam ya da takip araçları var mı?</strong> Reklamlar ve analizler, kullanımına dair verilerin telefondan çıktığı anlamına gelir.</li>
+        <li><strong>Hesap gerekiyor mu?</strong> Yazmaya başlamadan önce hangi kişisel bilgileri vermen gerektiğine bak.</li>
+        <li><strong>Reklam ya da takip aracı var mı?</strong> Uygulamanın, onu nasıl kullandığınla ilgili reklamverenlere ya da analiz hizmetlerine neler söylediğine bak.</li>
         <li><strong>Kilitleyebiliyor musun?</strong> Kilitli olmayan telefonunu eline alan biri günlüğünü açamamalı.</li>
       </ol>
-      <p>Dördüne de iyi bir yanıt şu: iPhone'unda, hesap yok, takip yok, Face ID'li bir kilit.</p>
+      <p>Günlüğünü iPhone'unda tutmak istiyorsan hesapsız çalışan, takip aracı olmayan ve Face ID ile kilitlemene izin veren bir uygulama ara.</p>
       <h2>Seçenek 1. Notlar'da kilitli bir not</h2>
       <p>En basit özel günlük zaten iPhone'unda.</p>
       <ol>
@@ -110,49 +122,60 @@
       <p>iOS 18'den beri neredeyse her uygulamayı kilitleyebilirsin. Simgesine basılı tut, sonra Face ID İste'yi seç. Bu, Apple'ın <strong>Journal</strong> uygulaması ve kullandığın herhangi bir günlük uygulaması için de çalışır.</p>
       <p>İyi bir ek katman ama diğer soruları yanıtlamaz: kayıtların nerede saklandığı ve hesap olup olmadığı.</p>
       <h2>Seçenek 3. MimoDays: telefonunda kalan bir günlük</h2>
-      <p><a href="/tr/">MimoDays</a> gizlilik üzerine kurulmuş bir anı günlüğü ve dört sorunun hepsine aynı şekilde yanıt veriyor:</p>
+      <p><a href="/tr/">MimoDays</a> 'in dört soruya verdiği yanıtlar şöyle:</p>
       <ul>
         <li><strong>iPhone'unda.</strong> Anlar bir MimoDays sunucusunda değil, aygıtında yaşar.</li>
         <li><strong>Hesap yok.</strong> Uygulamayı aç ve başla. Kaydolacak bir şey yok, e-posta yok, telefon numarası yok.</li>
         <li><strong>Uygulamada reklam yok, analiz yok, üçüncü taraf takip araçları yok.</strong> Web sitesi yalnızca ziyaretleri sayar, çerez kullanmadan.</li>
-        <li><strong>Uygulama Kilidi</strong> her şeyi Face ID'nin arkasında tutar.</li>
+        <li><strong>Uygulama Kilidi.</strong> Bütün uygulamayı Face ID ya da bir desenle kilitleyebilirsin. Tek bir anı, bir günü ya da bir koleksiyonu da kilitleyebilirsin.</li>
       </ul>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/diary-05-viewer.jpg" alt="Özel. Akış yok. Baskı yok: MimoDays&#x27;te bir anı izlemek" width="552" height="1200" loading="lazy"></figure>
-      <p>Aynı zamanda farklı bir günlük türü. Seçtiğin saatler içinde rastgele bir anda bir sürpriz bildirimi gelir ve etrafındakileri yakalarsın: bir fotoğraf, bir dakikaya kadar video ya da kelimelerle bir an. Bir not ya da sesli not ekle. Yer yalnızca istersen saklanır ve ne kadar hassas olacağını sen seçersin.</p>
-      <p>Yedekler de aynı gizlilik anlayışıyla çalışır: Ayarlar › Yedekleme bölümünde bir yedek dosyası oluşturur ve seçtiğin yere, Dosyalar'a, iCloud Drive'a veya bir bilgisayara kaydedersin. Başka kimsenin elinde bir kopya olmaz.</p>
+      <p>MimoDays'in sana sürpriz bir bildirim gönderebileceği saatleri sen seçersin. Bildirim rastgele bir zamanda gelir. Meşgul müsün? Geç gitsin, hiçbir şey kaybolmaz. Bir dakikan olduğunda fotoğraf çek, bir dakikaya kadar video kaydet ya da birkaç kelime yaz; istersen bir sesli not ekle. Konum yalnızca sen istersen saklanır, ne kadar kesin olacağını da sen seçersin.</p>
+      <p>Günlüğünü tek bir dosya olarak kaydetmek için Ayarlar › Yedekleme bölümüne git. Dosyayı nerede saklayacağını sen seçersin: Dosyalar'da, iCloud Drive'da ya da bir bilgisayarda.</p>
       <p>MimoDays ücretsiz, tüm özellikler açık ve abonelik yok.</p>
       <p class="guide-store"><a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-tr.svg" alt="App Store’dan İndirin" width="120" height="40"></a></p>
       <h2>Her günlük uygulaması için kontrol listesi</h2>
       <p>Bir uygulamaya günlüğünü emanet etmeden önce şunları kontrol et:</p>
       <ul>
-        <li>App Store sayfasındaki <strong>Uygulama Gizliliği bölümü.</strong> Görmek istediğin şey “Veri Toplanmıyor”. “Seninle İlişkilendirilen Veriler” ise tam tersi anlamına gelir.</li>
+        <li><strong>Uygulama Gizliliği.</strong> App Store sayfasında “Veri Toplanmıyor” ifadesini ara. “Seninle İlişkilendirilen Veriler” yazıyorsa uygulamanın hangi verileri, neden topladığına bak.</li>
         <li><strong>Kayıt.</strong> Tek kelime yazmadan önce e-posta ya da telefon numarası istiyorsa, kayıtların bir hesaba bağlı demektir.</li>
-        <li><strong>Dışa aktarma.</strong> Tüm kayıtlarını saklayacağın bir dosya olarak çıkarabiliyor musun? Çıkaramıyorsan günlüğün uygulamaya ait demektir.</li>
+        <li><strong>Dışa aktarma.</strong> Uygulamayı bıraksan bile saklayabileceğin bir dosyaya bütün kayıtlarını kaydedebiliyor musun?</li>
         <li><strong>Bir kilit.</strong> Dahili bir kilit ya da en azından iOS'un Face ID İste özelliği.</li>
         <li><strong>Bildirimler.</strong> Kayıtlarını Kilitli Ekran'da göstermediklerinden emin ol.</li>
       </ul>
       <h2>İşe yarayan küçük alışkanlıklar</h2>
       <ul>
         <li>iPhone'unu bıraktığında hızlıca kilitlenecek şekilde ayarla.</li>
-        <li>Yedeği olmadan kaybetmek istemeyeceğin şeyler yazma. Bir iki ayda bir yedek al.</li>
+        <li>Günlüğünü her ay ya da iki ayda bir yedekle. Bir kopyasını, telefonunu kaybetsen bile ulaşabileceğin bir yerde tut.</li>
         <li>Ailenle bir iPad paylaşıyorsan oradaki günlüğü de kilitle.</li>
       </ul>
       <h2>Sık sorulan sorular</h2>
       <p><strong>Apple'ın Journal uygulaması özel mi?</strong><br>Journal gizlilik düşünülerek yapıldı ve kilitlenebilir. iCloud üzerinden eşzamanlanır, yani kayıtların Apple Hesabına bağlıdır.</p>
-      <p><strong>Telefonumu kaybedersem MimoDays günlüğüme ne olur?</strong><br>Son yedeğinde ne varsa güvende. Yeni bir iPhone'da MimoDays'i yükle, Ayarlar › Yedekleme bölümünü aç ve yedek dosyasından geri yükle.</p>
+      <p><strong>Telefonumu kaybedersem MimoDays günlüğüme ne olur?</strong><br>Kaybettiğin telefonun dışında bir yere yedek kaydettiysen o dosyadaki her şeyi geri alabilirsin. Yeni iPhone'una MimoDays'i yükle, Ayarlar › Yedekleme bölümünü aç ve dosyadan geri yükle.</p>
       <p><strong>Yazmadan günlük tutabilir miyim?</strong><br>Evet. MimoDays'te bir an yalnızca bir fotoğraf ya da video olabilir; yazı yerine sesli notla.</p>
       <p class="compare-note"><em>Journal, Apple Inc. şirketinin ticari markasıdır. MimoDays'in Apple ile bir bağlantısı yoktur.</em></p>
-      <p><a href="/tr/guides/">Tüm rehberler</a></p>
+      </div>
     </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">Günlüğün senin kalsın.</h2>
-          <p class="lead">Ücretsiz, hesap yok, reklam yok.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-tr.svg" alt="App Store’dan İndirin" width="120" height="40"></a>
+        <h2 class="h2" id="cards-title">Sonraki yazı</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/blossom.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/tr/guides/photo-a-day-challenge/">Günde bir fotoğraf challenge'i 2027</a></h3><p>2027'de günde bir fotoğraf challenge'i nasıl yapılır: basit kurallar, ocak için 31 öneri, fotoğrafları iPhone'da nerede saklayacağın ve ikinci haftadan sonra nasıl devam edeceğin.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dog.webp" alt="" width="319" height="464" loading="lazy"><h3><a href="/tr/guides/1-second-a-day-video/">2027'nin günde bir saniye videosu nasıl yapılır</a></h3><p>1 Ocak'tan itibaren “günde bir saniye” videosu nasıl yapılır: Kamera, Fotoğraflar ve iMovie ile elle ya da MimoDays'te. Bir de ilk hafta için ipuçları.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/coffee.webp" alt="" width="540" height="362" loading="lazy"><h3><a href="/tr/guides/video-diary-iphone/">iPhone'da video günlük nasıl tutulur</a></h3><p>iPhone'da kolayca video günlük: Kamera ve Fotoğraflar, Apple Journal ve MimoDays. Ne çekileceği, ne kadar çekileceği ve filme nasıl dönüştürüleceği.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">Günlüğün senin kalsın.</h2>
+            <p class="lead">Ücretsiz, hesap yok, reklam yok.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-tr.svg" alt="App Store’dan İndirin" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

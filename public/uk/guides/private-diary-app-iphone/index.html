@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/guides/private-diary-app-iphone/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/guides/private-diary-app-iphone/">
@@ -58,7 +61,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Як вести особистий щоденник на iPhone", "inLanguage": "uk", "datePublished": "2026-12-15", "dateModified": "2026-12-15", "author": {"@type": "Person", "name": "Andrew Maier"}, "publisher": {"@type": "Organization", "name": "MimoDays", "logo": "https://mimodays.com/assets/icon-512.png"}, "image": "https://mimodays.com/assets/social-card.jpg", "mainEntityOfPage": "https://mimodays.com/uk/guides/private-diary-app-iphone/"}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">Перейти до вмісту</a>
 
   <header class="site-header">
@@ -84,20 +87,29 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide guide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Стаття</p>
-      <h1>Як вести особистий щоденник на iPhone</h1>
-      <p>Щоденник працює, лише якщо можеш бути в ньому чесним. А бути чесним важко, коли не знаєш, хто ще може його прочитати: людина, яка візьме твій телефон, компанія, на серверах якої лежать твої записи, рекламна мережа, яка знає, про що ти пишеш.</p>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/uk/guides/">Статті</a></p>
+          <h1 class="h1" id="page-title">Як вести особистий щоденник на iPhone</h1>
+          <p class="lead">Щоденник працює, лише якщо можеш бути в ньому чесним. А бути чесним важко, коли не знаєш, хто ще може його прочитати: людина, яка візьме твій телефон, компанія, на серверах якої лежать твої записи, рекламна мережа, яка знає, про що ти пишеш.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/cat.webp" alt="" width="440" height="475"><img src="/assets/home/coffee.webp" alt="" width="540" height="362"><img src="/assets/home/rain.webp" alt="" width="349" height="476"></div></div>
+      </div>
+    </section>
+
+    <article class="prose guide">
+      <div class="wrap prose__col">
       <p>Ось що насправді означає «приватний» для щоденника на iPhone, що можна зробити із застосунками, які вже є, і короткий чекліст для будь-якого щоденника.</p>
       <h2>Що робить щоденник приватним</h2>
       <p>«Приватний» на сторінці App Store може означати дуже різні речі. Чотири запитання все прояснюють:</p>
       <ol>
         <li><strong>Де зберігаються записи?</strong> На твоєму iPhone чи на серверах розробника?</li>
-        <li><strong>Чи потрібен обліковий запис?</strong> Обліковий запис означає, що твої записи десь прив’язані до електронної пошти чи номера телефону.</li>
-        <li><strong>Чи є реклама або трекери?</strong> Реклама й аналітика означають, що дані про твоє користування залишають телефон.</li>
+        <li><strong>Чи потрібен обліковий запис?</strong> Перевір, які особисті дані треба надати, перш ніж почати писати.</li>
+        <li><strong>Чи є реклама або трекери?</strong> Перевір, що застосунок повідомляє рекламодавцям чи сервісам аналітики про те, як ти ним користуєшся.</li>
         <li><strong>Чи можна його заблокувати?</strong> Будь-хто, хто візьме твій розблокований телефон, не повинен мати змоги відкрити щоденник.</li>
       </ol>
-      <p>Хороша відповідь на всі чотири: на твоєму iPhone, без облікового запису, без трекерів, блокування за допомогою Face ID.</p>
+      <p>Якщо хочеш тримати щоденник на своєму iPhone, шукай застосунок, який працює без облікового запису, не має трекерів і дозволяє блокувати його за допомогою Face ID.</p>
       <h2>Варіант 1. Заблокована нотатка в Нотатках</h2>
       <p>Найпростіший особистий щоденник уже є на твоєму iPhone.</p>
       <ol>
@@ -110,49 +122,60 @@
       <p>Починаючи з iOS 18 можна заблокувати майже будь-який застосунок. Натисни й утримуй його іконку, потім вибери «Потрібен Face ID». Це працює і для застосунку Apple <strong>Дневник</strong> (Journal), і для будь-якого щоденника, яким ти користуєшся.</p>
       <p>Це хороший додатковий шар, але він не відповідає на інші запитання: де зберігаються записи й чи є обліковий запис.</p>
       <h2>Варіант 3. MimoDays: щоденник, який залишається на твоєму телефоні</h2>
-      <p><a href="/uk/">MimoDays</a> — щоденник спогадів, побудований навколо приватності, і він відповідає на всі чотири запитання однаково:</p>
+      <p>Ось як <a href="/uk/">MimoDays</a> відповідає на ці чотири запитання:</p>
       <ul>
         <li><strong>На твоєму iPhone.</strong> Моменти зберігаються на твоєму пристрої, а не на сервері MimoDays.</li>
         <li><strong>Без облікового запису.</strong> Відкрий застосунок і починай. Реєструватися не потрібно: ні пошти, ні номера телефону.</li>
         <li><strong>Без реклами, аналітики й сторонніх трекерів</strong> у застосунку. Сайт лише рахує відвідування, без cookie.</li>
-        <li><strong>Блокування застосунку</strong> ховає все за Face ID.</li>
+        <li><strong>Блокування застосунку.</strong> Використовуй Face ID або графічний ключ, щоб заблокувати весь застосунок. Також можна заблокувати окремий момент, день або колекцію.</li>
       </ul>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/diary-05-viewer.jpg" alt="Приватно. Без стрічки. Без тиску: перегляд моменту в MimoDays" width="552" height="1200" loading="lazy"></figure>
-      <p>Це ще й інший різновид щоденника. У випадкову мить у вибрані тобою години приходить сповіщення-сюрприз, і ти знімаєш те, що навколо: фото, відео до хвилини або момент словами. Додай нотатку чи голосову нотатку. Місце зберігається лише за твоїм бажанням, і точність обираєш ти.</p>
-      <p>Резервні копії теж приватні: у Налаштування › Резервна копія ти створюєш файл копії й зберігаєш його там, де вибереш: у «Файлах», iCloud Drive чи на комп’ютері. Більше ні в кого немає копії.</p>
+      <p>Ти обираєш години, коли MimoDays може здивувати тебе сповіщенням. Воно приходить у випадковий час. Зайнятий? Пропусти, нічого не втрачено. Коли маєш хвилину, зроби фото, запиши відео до хвилини або напиши кілька слів, а за бажанням додай голосову нотатку. Місце зберігається лише за твоїм бажанням, і ти обираєш, наскільки точним воно буде.</p>
+      <p>Перейди в Налаштування › Резервна копія, щоб зберегти свій щоденник одним файлом. Ти сам обираєш, де його тримати: у «Файлах», на iCloud Drive чи на комп’ютері.</p>
       <p>MimoDays безкоштовний: усі функції відкриті, підписки немає.</p>
       <p class="guide-store"><a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-uk.svg" alt="Завантажте в App Store" width="120" height="40"></a></p>
       <h2>Чекліст для будь-якого щоденника</h2>
       <p>Перш ніж довірити застосунку свій щоденник, перевір:</p>
       <ul>
-        <li><strong>Розділ «Конфіденційність застосунку»</strong> на його сторінці в App Store. Хочеться побачити «Дані не збираються». «Дані, пов’язані з вами» означає протилежне.</li>
+        <li><strong>Конфіденційність застосунку.</strong> Шукай на сторінці в App Store позначку «Дані не збираються». Якщо бачиш «Дані, пов’язані з вами», перевір, які саме дані збирає застосунок і навіщо.</li>
         <li><strong>Реєстрація.</strong> Якщо застосунок просить пошту чи номер телефону, перш ніж ти напишеш хоч слово, твої записи прив’язані до облікового запису.</li>
-        <li><strong>Експорт.</strong> Чи можна витягти всі записи у файл, який залишиться в тебе? Якщо ні, твій щоденник належить застосунку.</li>
+        <li><strong>Експорт.</strong> Чи можна зберегти всі свої записи в файл, який залишиться в тебе, навіть якщо ти перестанеш користуватися застосунком?</li>
         <li><strong>Блокування.</strong> Вбудоване або принаймні «Потрібен Face ID» в iOS.</li>
         <li><strong>Сповіщення.</strong> Переконайся, що вони не показують твої записи на екрані блокування.</li>
       </ul>
       <h2>Маленькі звички, які допомагають</h2>
       <ul>
         <li>Налаштуй iPhone так, щоб він швидко блокувався, коли кладеш його.</li>
-        <li>Не пиши те, що боляче втратити, без резервної копії. Роби її раз на місяць-два.</li>
+        <li>Роби резервну копію щоденника раз на місяць-два. Тримай копію там, куди зможеш дістатися, навіть якщо загубиш телефон.</li>
         <li>Якщо ти ділиш iPad із родиною, заблокуй щоденник і там.</li>
       </ul>
       <h2>Поширені запитання</h2>
       <p><strong>Чи приватний застосунок Дневник від Apple?</strong><br>Дневник створений з урахуванням приватності й може бути заблокований. Він синхронізується через iCloud, тобто твої записи прив’язані до облікового запису Apple.</p>
-      <p><strong>Що буде з моїм щоденником MimoDays, якщо я загублю телефон?</strong><br>Усе, що є в останній резервній копії, у безпеці. На новому iPhone встанови MimoDays, відкрий Налаштування › Резервна копія й віднови дані з файлу резервної копії.</p>
+      <p><strong>Що буде з моїм щоденником MimoDays, якщо я загублю телефон?</strong><br>Якщо ти зберіг резервну копію не на загубленому телефоні, то зможеш відновити все, що є в цьому файлі. Встанови MimoDays на новий iPhone, відкрий Налаштування › Резервна копія й віднови дані з файлу.</p>
       <p><strong>Чи можна вести щоденник без письма?</strong><br>Так. У MimoDays момент може бути просто фото чи відео, а замість тексту — голосова нотатка.</p>
       <p class="compare-note"><em>Journal є торговельною маркою Apple Inc. MimoDays не пов’язаний із Apple.</em></p>
-      <p><a href="/uk/guides/">Усі статті</a></p>
+      </div>
     </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">Веди щоденник, який залишається твоїм.</h2>
-          <p class="lead">Безкоштовно, без облікового запису та реклами.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-uk.svg" alt="Завантажте в App Store" width="120" height="40"></a>
+        <h2 class="h2" id="cards-title">Читати далі</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/blossom.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/uk/guides/photo-a-day-challenge/">Челендж «Фото щодня» 2027</a></h3><p>Як провести челендж «Фото щодня» у 2027 році: прості правила, 31 підказка на січень, де зберігати фото на iPhone і як не зупинитися після другого тижня.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dog.webp" alt="" width="319" height="464" loading="lazy"><h3><a href="/uk/guides/1-second-a-day-video/">Як зробити відео «одна секунда на день» за 2027 рік</a></h3><p>Як зробити відео «одна секунда на день» з 1 січня: вручну в Камері, Фото та iMovie або в MimoDays. А ще поради на перший тиждень.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/coffee.webp" alt="" width="540" height="362" loading="lazy"><h3><a href="/uk/guides/video-diary-iphone/">Як вести відеощоденник на iPhone</a></h3><p>Відеощоденник на iPhone без зайвих зусиль: Камера і Фото, Apple Journal та MimoDays. Що знімати, скільки і як усе перетворити на фільм.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">Веди щоденник, який залишається твоїм.</h2>
+            <p class="lead">Безкоштовно, без облікового запису та реклами.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-uk.svg" alt="Завантажте в App Store" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

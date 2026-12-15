@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/guides/private-bereal-for-yourself/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/guides/private-bereal-for-yourself/">
@@ -58,7 +61,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "BeReal достарсыз: тек өзің үшін жеке BeReal", "inLanguage": "kk", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Person", "name": "Andrew Maier"}, "publisher": {"@type": "Organization", "name": "MimoDays", "logo": "https://mimodays.com/assets/icon-512.png"}, "image": "https://mimodays.com/assets/social-card.jpg", "mainEntityOfPage": "https://mimodays.com/kk/guides/private-bereal-for-yourself/"}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">Мазмұнға өту</a>
 
   <header class="site-header">
@@ -84,13 +87,22 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide guide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Нұсқаулық</p>
-      <h1>BeReal достарсыз: тек өзің үшін жеке BeReal</h1>
-      <p>BeReal-дің өзіндегі идея баурап алады. Күніне бір рет хабарландыру келеді, барлығын тастап, дәл қазір не болып жатқанын артқы және алдыңғы камерамен бірге түсіресің. Сүзгі де, қойылым да жоқ — күнің қалай болса, солай.</p>
-      <p>Бірақ көп адамға қалғаны ұнамайды: достар әр фотоны көреді, лента және жарнама бар, жариялауға екі минут беріледі, тіркелу үшін телефон нөмірі, аты, email және туған күні керек. Сол тосын сыйды, бірақ тек өзің үшін қалайды. Қалай жасау керектігін қарастырайық.</p>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/kk/guides/">Нұсқаулықтар</a></p>
+          <h1 class="h1" id="page-title">BeReal достарсыз: тек өзің үшін жеке BeReal</h1>
+          <p class="lead">BeReal күніне бір рет хабарлама жібереді, оның уақытын алдын ала білмейсің. Қай жерде болсаң да, екі камерамен фото түсіресің. Мүмкін төсекте әлі жатқан шығарсың. Мүмкін автобус күтіп тұрған шығарсың.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/dinner.webp" alt="" width="349" height="383"><img src="/assets/home/coffee.webp" alt="" width="540" height="362"><img src="/assets/home/hike.webp" alt="" width="440" height="458"></div></div>
+      </div>
+    </section>
+
+    <article class="prose guide">
+      <div class="wrap prose__col">
+      <p>Тосынсый ұнаса да, фотоларыңды өзіңде ғана сақтағың келуі мүмкін. BeReal-да достарың сенің жариялағаныңды көреді. Лента бар, жарнама бар, әрі уақытында жариялауға екі минут қана беріледі. Тіркелу үшін телефон нөмірі, атың, email және туған күнің қажет.</p>
       <h2>BeReal-ді достарсыз қолдануға бола ма?</h2>
-      <p>Техникалық тұрғыдан тіркеліп, ешкімді қоспауға болады. Бірақ BeReal достар айналасында құрылған: лента, реакциялар, чат, ұсыныстар. Оларсыз фотоларың BeReal серверлерінде сақталатын, тегін нұсқада жарнамасы бар және міндетті аккаунты бар қолданба қалады. Жеке күнделік үшін бұл ыңғайсыз таңдау.</p>
+      <p>Иә. Ешкімді қоспай-ақ тіркеле аласың. Бірақ BeReal ұсынатын көп нәрседен құр қаласың: достарыңның жазбаларын көрмейсің, оларға реакция жасамайсың, чаттаспайсың. Аккаунт бәрібір керек, фотоларың BeReal серверлерінде сақталады, ал тегін нұсқада жарнама көріне береді.</p>
       <h2>1-нұсқа. iPhone-ның кірістірілген қолданбаларынан «BeReal» жасау</h2>
       <p>Жаңа қолданбаларсыз идеяның бір бөлігін қайталауға болады.</p>
       <ol>
@@ -98,25 +110,25 @@
         <li><strong>Фото.</strong> Қарапайым Камерамен кадр түсір, сосын фронтальды камераны қосып, өзіңді түсір.</li>
         <li><strong>Сақтау.</strong> Бәрін Фотолардағы бөлек альбомға сал.</li>
       </ol>
-      <p><strong>Не істемейді:</strong> iPhone-ның қарапайым Камерасы екі камерамен бір уақытта түсірмейді, сондықтан бір сәттің орнына екі бөлек кадр шығады. Және «тосын сыйдың» уақытын алдын ала білесің.</p>
+      <p><strong>Не істемейді:</strong> iPhone 17 не iPhone Air болмаса, қарапайым Камера екі камерамен бір уақытта түсірмейді, сондықтан бір сәттің орнына екі бөлек кадр аласың. Оның үстіне, «тосынсыйдың» уақытын алдын ала біліп аласың.</p>
       <h2>2-нұсқа. MimoDays — сол тосын сый, бірақ тек өзің үшін</h2>
-      <p><a href="/kk/">MimoDays</a> BeReal-дің екі үздік идеясын — тосын сый мен екі камераны — алып, барлық әлеуметтік элементті алып тастайды.</p>
+      <p><a href="/kk/">MimoDays</a> қолданбасында тосынсый хабарлама да келеді, екі камераны да пайдалана аласың. Жазба тікелей жеке күнделігіңе түседі.</p>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/both-cameras-02-lock.jpg" alt="Құлыптау экранындағы MimoDays тосын сый хабарландыруы" width="552" height="1200" loading="lazy"></figure>
       <p><strong>BeReal-мен бірдейі:</strong></p>
       <ul>
-        <li><strong>Кездейсоқ сәттегі тосын сый.</strong> Хабарландыру күтпеген жерден, өзің таңдаған сағаттар мен күндері келеді. Түртсең, камера бұрыннан ашық.</li>
-        <li><strong>Екі камера бір уақытта.</strong> Алдыңдағы көрініс пен кішкентай терезеде өз жүзің, бір кадрда. Екі камерамен бір уақытта түсіре алмайтын iPhone үлгілері біреуін пайдаланады.</li>
+        <li><strong>Тосынсый хабарлама.</strong> Күндер мен сағаттарды өзің таңдайсың. MimoDays кездейсоқ уақыт таңдайды. Камераны ашу үшін хабарламаны түрт.</li>
+        <li><strong>Екі камера бір уақытта.</strong> Алдыңдағыны және соның қалай сезілгенін бір клипке түсіріп аласың. Мұны қолдамайтын iPhone үлгілерінде бір камераны пайдалана бересің.</li>
       </ul>
       <p><strong>Басқаша:</strong></p>
       <ul>
         <li><strong>Тек өзің үшін.</strong> Достар да, лента да, оқырмандар да, лүпілдер де жоқ.</li>
         <li><strong>Аккаунт, жарнама және бақылау жоқ.</strong> Телефон нөмірін не email беруің қажет емес. Сәттерің iPhone-ыңда қалады, бөтен серверде емес.</li>
-        <li><strong>Асығудың қажеті жоқ.</strong> Екі минут жоқ. Қолың тимей ме? Өткізіп жібер, ештеңе жоғалтпайсың: қатарынан түсірген күндер де, өткізіп алған күн туралы еске салулар да жоқ.</li>
-        <li><strong>Тек фото емес.</strong> Бір минутқа дейінгі бейнелер, сөзбен жазылған сәттер, жазбалар және дауыстық жазбалар.</li>
-        <li><strong>Сәттеріңнен фильмдер.</strong> Кірістірілген бейне редакторы ай немесе жылды фильмге айналдырады: бейне, жазу, жазба және дауыс бірге. Қиып, ретін өзгертіп, музыка қоса аласың.</li>
+        <li><strong>Асығудың қажеті жоқ.</strong> Екі минуттық шектеу жоқ. Қолың тимей ме? Өткізіп жібер. Ештеңе жоғалтпайсың, әрі қолданба күнді өткізіп алғаныңды еске салмайды.</li>
+        <li><strong>Не сақтайтыныңды таңда.</strong> Фото түсір, бір секундтан бір минутқа дейін бейне жаз, бірнеше сөз жаз немесе дауыстық жазба қалдыр.</li>
+        <li><strong>Фильм жаса.</strong> Айды, жылды не саяхатты таңда. Фильм редакторында клиптерді қиып, ретін өзгертіп, жазулар, стикерлер не эффектілер қоса аласың. Бірнеше ән пайдаланып, дауыс үстінен сөйлей аласың. Дайын фильмде су белгісі жоқ.</li>
         <li><strong>Естеліктер.</strong> Күнтізбе, орындар картасы және «Осы күні» — дәл бір жыл бұрын не болғаны.</li>
       </ul>
-      <p>MimoDays тегін, барлық мүмкіндік ашық, жазылым жоқ. iOS 18 және одан кейінгі нұсқасы бар iPhone мен iPad, 22 тіл.</p>
+      <p>Барлық мүмкіндік тегін. Жазылым жоқ. MimoDays iOS 18 және одан кейінгі нұсқасы бар iPhone мен iPad-та жұмыс істейді және 22 тілде қолжетімді.</p>
       <p class="guide-store"><a class="store" href="https://apps.apple.com/app/id6835025354?ppid=a064a816-59cc-43c4-8bac-7dff49a8e47d"><img src="/assets/badges/app-store-en.svg" alt="App Store-дан жүктеп алыңыз" width="120" height="40"></a></p>
       <h2>Қатар салыстыру</h2>
       <div class="compare-table cut" data-radius="24" data-amp="3" role="region" tabindex="0">
@@ -138,9 +150,9 @@
       </div>
       <p>2026 жылғы 1 желтоқсанда BeReal-дің App Store беті мен сайтында тексерілді. Толығырақ: <a href="/kk/compare/bereal/">MimoDays vs BeReal</a>.</p>
       <h2>Неге жеке «BeReal» күнделік ретінде жақсырақ жұмыс істейді</h2>
-      <p>Достарың фотоларыңды көргенде, өзің де олар үшін түсіресің: қызықтырақ ракурс іздейсің немесе айналаңдағы ештеңе болмаса, кейінге қалдырасың. Тек өзің көргенде, шынайы күн қалады: жуылмаған кружка, сұр аспан, шаршаған жүз. Бір жылдан кейін дәл осы кадрларды қайта көру ең қызықты — олар шынайы.</p>
-      <p>Ал екі камера күнделікті тірілтеді: әр кадрда қайда болғаның ғана емес, жүзің қандай болғаны да көрінеді.</p>
-      <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/both-cameras-01-camera.jpg" alt="Екі камералы MimoDays камерасы: алдында ит, кішкентай терезеде жүз" width="552" height="1200" loading="lazy"></figure>
+      <p>Достарың фотолы көретінін білсең, қызықтырақ бірдеңе болғанын күтіп жүруің мүмкін. Ал фото тек өзіңе арналса, жұмысқа баратын әдеттегі жолыңды түсіріп алуың ықтимал. Бір жылдан кейін, әсіресе сол уақыттан бері басқа жерге көшсең, түсіргеніңе қуанып қалуың мүмкін.</p>
+      <p>Екі камера қосулы болса, итіңнің өзіңе қарай жүгіріп келе жатқанын көріп, өз күлкіңді де естисің. Сол сәттің қалай сезілгенін де есте сақтайсың.</p>
+      <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/both-cameras-01-camera.jpg" alt="MimoDays итті және кішкентай терезедегі иесінің реакциясын жазып жатыр" width="552" height="1200" loading="lazy"></figure>
       <h2>Қалай бастау керек</h2>
       <ol>
         <li>MimoDays орнатып, тосын сыйлар келетін сағаттар мен күндерді таңда — мысалы, жұмыс күндері 9:00-ден 21:00-ге дейін.</li>
@@ -151,17 +163,28 @@
       <p><strong>BeReal-ден фотоларды MimoDays-қа көшіруге бола ма?</strong><br>Оларды Фотоларға сақтасаң, кітапханаңнан MimoDays-қа қоса аласың.</p>
       <p><strong>MimoDays-тан сәттерді бөлісуге бола ма?</strong><br>Иә, бірақ тек өзің қалағанда: сәтті немесе дайын фильмді экспорттап, кез келген жерге жібере аласың. Қолданба ішінде лента жоқ.</p>
       <p class="compare-note"><em>BeReal — өз иесінің сауда белгісі. MimoDays онымен байланысты емес.</em></p>
-      <p><a href="/kk/guides/">Барлық нұсқаулықтар</a></p>
+      </div>
     </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">Тек өзің көретін өз BeReal-ің.</h2>
-          <p class="lead">Тегін, аккаунтсыз, жарнамасыз.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354?ppid=a064a816-59cc-43c4-8bac-7dff49a8e47d"><img src="/assets/badges/app-store-en.svg" alt="App Store-дан жүктеп алыңыз" width="120" height="40"></a>
+        <h2 class="h2" id="cards-title">Әрі қарай оқу</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/market.webp" alt="" width="380" height="443" loading="lazy"><h3><a href="/kk/guides/everyday-life-video-reels-tiktok/">TikTok, Reels және Stories үшін күнделікті өмір бейнесі</a></h3><p>TikTok, Reels және Stories үшін «менің айым» немесе «өмірімдегі бір күн» бейнесі: материал, 9:16 монтажы, дыбыс, жазулар, адамдар көретін форматтар.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/snow.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/kk/guides/year-in-review-video-iphone/">iPhone-да жылды қорытындылайтын бейне қалай жасалады</a></h3><p>iPhone-да «менің жылым» бейнесін жасаудың үш жолы: Фотолардағы «Естелік», iMovie-да қолмен және MimoDays. Клиптерді қайдан табу, ұзақтық, музыка және жазулар.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/hike.webp" alt="" width="440" height="458" loading="lazy"><h3><a href="/kk/guides/dual-camera-iphone/">iPhone-да қос камера: алдыңғы және артқы камера бір уақытта</a></h3><p>iPhone алдыңғы және артқы камерамен бір уақытта түсіре ала ма? Кірістірілген Камера не істейді, екі көріністі бір кадрға қалай түсіруге болады және не түсіруге тұрарлық.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">Тек өзің көретін өз BeReal-ің.</h2>
+            <p class="lead">Тегін, аккаунтсыз, жарнамасыз.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354?ppid=a064a816-59cc-43c4-8bac-7dff49a8e47d"><img src="/assets/badges/app-store-en.svg" alt="App Store-дан жүктеп алыңыз" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

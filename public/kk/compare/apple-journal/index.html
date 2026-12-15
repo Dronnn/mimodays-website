@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/compare/apple-journal/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/compare/apple-journal/">
@@ -57,7 +60,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MimoDays", "item": "https://mimodays.com/kk/"}, {"@type": "ListItem", "position": 2, "name": "Салыстыру", "item": "https://mimodays.com/kk/compare/"}, {"@type": "ListItem", "position": 3, "name": "MimoDays vs Apple Journal", "item": "https://mimodays.com/kk/compare/apple-journal/"}]}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">Мазмұнға өту</a>
 
   <header class="site-header">
@@ -83,25 +86,34 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Салыстыру</p>
-      <h1>MimoDays vs Apple Journal</h1>
-      <p class="intro">Apple-дің Journal қолданбасы iPhone-мен бірге келеді және күніңе қарап не туралы жазуға болатынын ұсынады. MimoDays оның орнына кездейсоқ сәтте сұрайды және көріністі екі камерамен сақтайды.</p>
-      <h2>Қатар салыстыру</h2>
-      <div class="compare-table cut" data-radius="24" data-amp="3" role="region" tabindex="0" aria-labelledby="compare-caption">
-        <table>
-          <caption class="visually-hidden" id="compare-caption">MimoDays және Apple Journal қатар</caption>
-          <thead>
-            <tr><td></td><th scope="col">MimoDays</th><th scope="col">Apple Journal</th></tr>
-          </thead>
-          <tbody>
-              <tr><th scope="row">Бағасы</th><td>Барлық мүмкіндік тегін. Ерікті демеу ештеңені ашпайды.</td><td>Тегін, iPhone құрамында</td></tr>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/kk/compare/">Салыстыру</a></p>
+          <h1 class="h1" id="page-title">MimoDays vs Apple Journal</h1>
+          <p class="lead">Apple-дің Күнделік қолданбасы iPhone-ыңмен бірге келеді және күніңнен не туралы жазуға болатынын ұсынады. MimoDays осы ұсыныстарды да пайдалана алады. Ол сондай-ақ кездейсоқ уақытта еске салу жібереді. Қолдайтын iPhone үлгілерінде екі камера көргеніңді және соның қалай сезілгенін түсіре алады.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/picnic.webp" alt="" width="380" height="413"><img src="/assets/home/snowdog.webp" alt="" width="319" height="439"><img src="/assets/home/coffee.webp" alt="" width="540" height="362"></div></div>
+      </div>
+    </section>
+
+    <section class="cmp" aria-labelledby="side-title">
+      <div class="wrap">
+        <h2 class="h2" id="side-title">Қатар салыстыру</h2>
+        <div class="compare-table cut" data-radius="28" data-amp="4" role="region" tabindex="0" aria-labelledby="compare-caption">
+          <table>
+            <caption class="visually-hidden" id="compare-caption">MimoDays және Apple Journal қатар</caption>
+            <thead>
+              <tr><td></td><th scope="col">MimoDays</th><th scope="col">Apple Journal</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Бағасы</th><td>Барлық мүмкіндік тегін. Демеу ерікті және ол ештеңені ашпайды.</td><td>Тегін, iPhone құрамында</td></tr>
               <tr><th scope="row">Аккаунт қажет пе</th><td>Жоқ</td><td>iCloud синхрондауы үшін Apple аккаунты</td></tr>
-              <tr><th scope="row">Сәттер қайда сақталады</th><td>iPhone-ыңда. Сақтық көшірмелер — өзің сақтайтын файлдар.</td><td>iCloud</td></tr>
-              <tr><th scope="row">Кездейсоқ сәтте еске салу</th><td>Иә, бар идея осы: кездейсоқ сәттегі тосын сый</td><td>Кесте бойынша немесе күн тәртібіңнен таңдалған уақытта еске салу; кездейсоқ емес</td></tr>
+              <tr><th scope="row">Сәттер қайда сақталады</th><td>iPhone-ыңда. Сақтық көшірмелер — өзің сақтайтын файлдар.</td><td>iPhone-ыңда, iCloud арқылы синхрондау міндетті емес</td></tr>
+              <tr><th scope="row">Кездейсоқ сәтте еске салу</th><td>Иә, өзің таңдаған сағаттар аралығында кездейсоқ уақытта</td><td>Кесте бойынша еске салулар немесе күн тәртібіңе негізделген еске салулар. Уақыты кездейсоқ емес.</td></tr>
               <tr><th scope="row">Екі камера бір уақытта</th><td>Иә, екеуін бірге қолдана алатын iPhone үлгілерінде</td><td>Айтылмаған</td></tr>
-              <tr><th scope="row">Нені сақтауға болады</th><td>Жазбалары мен дауыстық жазбалары бар фото, бейнелер және сөзбен жазылған сәттер</td><td>Мәтін, фото, бейне және аудио</td></tr>
-              <tr><th scope="row">Сәттеріңнен жасалған фильмдер</th><td>Иә: ай, жыл, орын немесе кез келген уақыт аралығы</td><td>Айтылмаған</td></tr>
+              <tr><th scope="row">Нені сақтауға болады</th><td>Фото, бейне, сөзбен жазылған сәттер, дауыстық жазбалар және көңіл-күй</td><td>Мәтін, фото, бейне және аудио</td></tr>
+              <tr><th scope="row">Сәттеріңнен жасалған фильмдер</th><td>Иә: ай, жыл, саяхат не орын, оған музыка, мәтін, эффектілер және дауыс үстінен сөйлеу қосылады. Су белгісі жоқ.</td><td>Айтылмаған</td></tr>
               <tr><th scope="row">Күніне бір секунд</th><td>Иә</td><td>Айтылмаған</td></tr>
               <tr><th scope="row">Осы күні</th><td>Иә</td><td>Айтылмаған</td></tr>
               <tr><th scope="row">Орындар картасы</th><td>Иә</td><td>Иә</td></tr>
@@ -109,38 +121,63 @@
               <tr><th scope="row">Жарнама және бақылау</th><td>Жоқ</td><td>App Store бетінде бақылау белгісі жоқ</td></tr>
               <tr><th scope="row">Құрылғылар</th><td>iPhone және iPad</td><td>iPhone, iPad және Mac</td></tr>
               <tr><th scope="row">Тілдер</th><td>22</td><td>Тексерілмеген</td></tr>
-          </tbody>
-        </table>
+            </tbody>
+          </table>
+        </div>
+        <p class="compare-note">Мен әр қолданбаның App Store беті мен сайтын 2026 жылғы 1 желтоқсанда тексердім. Бағалар АҚШ долларымен берілген. «Айтылмаған» дегені екі жердің бірінен де таба алмағанымды білдіреді.</p>
       </div>
-      <p class="compare-note">2026 жылғы 1 желтоқсанда әр қолданбаның App Store беті мен сайтында тексерілді. Бағалар АҚШ долларымен берілген. «Айтылмаған» дегені App Store бетінде де, сайтта да бұл туралы ештеңе айтылмағанын білдіреді.</p>
-      <h2>Apple Journal несімен күшті</h2>
-      <ul>
-        <li>Ол iPhone-ыңда бұрыннан бар және тегін.</li>
-        <li>Оның күнделік ұсыныстары күніңді жазуға арналған идеяларға айналдырады.</li>
-        <li>Жазбалар iCloud арқылы синхрондалады.</li>
-      </ul>
-      <h2>MimoDays несімен ерекшеленеді</h2>
-      <ul>
-        <li>Кездейсоқ сәттегі тосын сый, сондықтан сәт алдын ала жоспарланбайды.</li>
-        <li>Екі камера бір уақытта және сәттеріңнен жасалған фильмдер.</li>
-        <li>«Осы күні», күнтізбе және Жинақтар.</li>
-        <li>MimoDays та күнделік ұсынысынан сәт бастай алады.</li>
-      </ul>
-      <h2>Қайсысы саған лайық</h2>
-      <p>Көбіне жазатын болсаң және бәрі кірістірілген болғанын қаласаң, Apple Journal дайын тұр. Сәттің өзін ұстап, жылыңды фильм ретінде көргің келсе, MimoDays қолданбасын байқап көр.</p>
-      <p class="compare-note">Apple Journal — өз иесінің сауда белгісі. MimoDays онымен байланысты емес. Бірдеңе ескірді ме? <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a> мекенжайына жаз.</p>
-      <p><a href="/kk/compare/">Барлық салыстырулар</a></p>
-    </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    </section>
+
+    <section class="cmp-two">
+      <div class="wrap cmp-two__row">
+        <div class="cmp-card cmp-card--them cut" data-radius="30" data-amp="4">
+          <h2 class="h3">Apple Journal несімен күшті</h2>
+          <ul>
+            <li>Ол тегін және iPhone-ыңмен бірге келеді.</li>
+            <li>Күнделік ұсыныстары жазуға тақырып ұсынады, мысалы, өзің барған жер.</li>
+            <li>Жазбалар iCloud арқылы синхрондала алады.</li>
+          </ul>
+        </div>
+        <div class="cmp-card cmp-card--us cut" data-radius="30" data-amp="4">
+          <h2 class="h3">MimoDays несімен ерекшеленеді</h2>
+          <ul>
+            <li>Сағаттарды өзің таңдайсың. MimoDays еске салу үшін кездейсоқ уақыт таңдайды. Қолың тимей ме? Өткізіп жібер.</li>
+            <li>Қолдайтын iPhone үлгілерінде екі камераны бір уақытта пайдаланып, алдыңдағыны және соның қалай сезілгенін түсіре аласың. Кейін саяхаттан фильм жасап, музыка қосуға немесе өз дауысыңмен дауыс үстінен сөйлеуге болады.</li>
+            <li>Айды не саяхатты фильмге айналдыр. Бірнеше ән қос, дауыс үстінен сөйле немесе оған ескі таспа көрінісін бер.</li>
+            <li>MimoDays-та жазба бастау үшін Apple-дің Күнделік ұсыныстарын да пайдалана аласың.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="prose cmp-which">
+      <div class="wrap prose__col">
+        <h2>Қайсысы саған лайық</h2>
+        <p>Күнің туралы жазуды ұнатсаң, Apple Күнделігі iPhone-ыңда әлдеқашан бар. Шағын сәттерді түсіріп, оларды музыкамен және өз дауысыңмен фильмге айналдырғың келсе, MimoDays қолданбасын байқап көр.</p>
+        <p class="compare-note">Apple Journal — өз иесінің сауда белгісі. MimoDays онымен байланысты емес. Бірдеңе ескірді ме? <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a> мекенжайына жаз.</p>
+      </div>
+    </section>
+
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">Қарапайым бір күн. <br>Сақтауға тұрарлық хикая.</h2>
-          <p class="lead">MimoDays көмегімен өміріңнің шағын сәттерін жинай баста.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-en.svg" alt="App Store-дан жүктеп алыңыз" width="120" height="40"></a>
-            <span class="hand">Тек үздік кадрлар үшін емес, шынайы өмір үшін жасалған.</span>
+        <h2 class="h2" id="cards-title">Әрі қарай оқу</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/snow.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/kk/compare/1-second-everyday/">MimoDays vs 1 Second Everyday</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dinner.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/kk/compare/bereal/">MimoDays vs BeReal</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/coffee.webp" alt="" width="540" height="362" loading="lazy"><h3><a href="/kk/compare/day-one/">MimoDays vs Day One</a></h3></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">Бүгін туралы <br>нені есте сақтағың келеді?</h2>
+            <p class="lead">Бір кішкентай бөліктен баста.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-en.svg" alt="App Store-дан жүктеп алыңыз" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

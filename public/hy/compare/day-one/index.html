@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/compare/day-one/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/compare/day-one/">
@@ -57,7 +60,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MimoDays", "item": "https://mimodays.com/hy/"}, {"@type": "ListItem", "position": 2, "name": "Համեմատություն", "item": "https://mimodays.com/hy/compare/"}, {"@type": "ListItem", "position": 3, "name": "MimoDays vs Day One", "item": "https://mimodays.com/hy/compare/day-one/"}]}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">Անցնել բովանդակությանը</a>
 
   <header class="site-header">
@@ -83,25 +86,34 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Համեմատություն</p>
-      <h1>MimoDays vs Day One</h1>
-      <p class="intro">Day One-ը գրելու հայտնի օրագիր է՝ բազմաթիվ սարքերի միջև համաժամացմամբ։ MimoDays-ը տեսախցիկով սկսվող օրագիր է․ անակնկալը խնդրում է արագ նկարել, իսկ պահերը դառնում են ֆիլմեր։</p>
-      <h2>Կողք կողքի</h2>
-      <div class="compare-table cut" data-radius="24" data-amp="3" role="region" tabindex="0" aria-labelledby="compare-caption">
-        <table>
-          <caption class="visually-hidden" id="compare-caption">MimoDays-ն և Day One-ը կողք կողքի</caption>
-          <thead>
-            <tr><td></td><th scope="col">MimoDays</th><th scope="col">Day One</th></tr>
-          </thead>
-          <tbody>
-              <tr><th scope="row">Գին</th><td>Անվճար են բոլոր հնարավորությունները։ Կամավոր նվիրատվությունն ոչինչ չի բացում։</td><td>Անվճար Basic պլան։ Silver-ը՝ $49.99 տարեկան, Gold-ը՝ $74.99 տարեկան։</td></tr>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/hy/compare/">Համեմատություն</a></p>
+          <h1 class="h1" id="page-title">MimoDays vs Day One</h1>
+          <p class="lead">Day One-ը գրելու համար նախատեսված օրագիր է։ Կարող ես գրառում սկսել հեռախոսում և ավարտել Mac-ում։ MimoDays-ը տեսաօրագիր է։ Այն քեզ անակնկալ հիշեցում է ուղարկում՝ մի փոքր նկարելու քո օրվանից։ Հետո այդ տեսահոլովակներից կարող ես ֆիլմ սարքել։</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/coffee.webp" alt="" width="540" height="362"><img src="/assets/home/train.webp" alt="" width="440" height="319"><img src="/assets/home/blossom.webp" alt="" width="349" height="383"></div></div>
+      </div>
+    </section>
+
+    <section class="cmp" aria-labelledby="side-title">
+      <div class="wrap">
+        <h2 class="h2" id="side-title">Կողք կողքի</h2>
+        <div class="compare-table cut" data-radius="28" data-amp="4" role="region" tabindex="0" aria-labelledby="compare-caption">
+          <table>
+            <caption class="visually-hidden" id="compare-caption">MimoDays-ն և Day One-ը կողք կողքի</caption>
+            <thead>
+              <tr><td></td><th scope="col">MimoDays</th><th scope="col">Day One</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Գին</th><td>Բոլոր հնարավորություններն անվճար են։ Կամավոր նվիրատվությունը պարտադիր չէ և ոչինչ չի բացում։</td><td>Անվճար Basic պլան։ Silver-ը՝ $49.99 տարեկան, Gold-ը՝ $74.99 տարեկան։</td></tr>
               <tr><th scope="row">Անհրաժեշտ է հաշիվ</th><td>Ոչ</td><td>Համաժամացման և պահուստավորման համար</td></tr>
               <tr><th scope="row">Որտեղ են պահվում պահերը</th><td>Քո iPhone-ում։ Պահուստային պատճենները ֆայլեր են, որոնք դու ես պահում։</td><td>Day One-ի ամպում՝ ծայրից ծայր գաղտնագրված</td></tr>
-              <tr><th scope="row">Հիշեցում պատահական պահի</th><td>Այո, հենց դա է գաղափարը․ անակնկալ պատահական պահի</td><td>Հիշեցումներ․ պատահական ժամանակը նշված չէ</td></tr>
+              <tr><th scope="row">Հիշեցում պատահական պահի</th><td>Այո, պատահական ժամանակ՝ քո ընտրած ժամերի ընթացքում</td><td>Հիշեցումներ, բայց պատահական ժամանակը նշված չէ</td></tr>
               <tr><th scope="row">Երկու տեսախցիկ միաժամանակ</th><td>Այո, այն iPhone-ներում, որոնք կարող են երկուսն էլ միասին օգտագործել</td><td>Նշված չէ</td></tr>
-              <tr><th scope="row">Ինչ կարող ես պահել</th><td>Լուսանկարներ, տեսանյութեր և պահեր բառերով՝ գրառումներով և ձայնային գրառումներով</td><td>Տեքստ և լուսանկարներ․ տեսանյութ և աուդիո՝ վճարովի պլանով</td></tr>
-              <tr><th scope="row">Ֆիլմեր քո պահերից</th><td>Այո․ ամիս, տարի, վայր կամ ցանկացած ժամանակահատված</td><td>Նշված չէ</td></tr>
+              <tr><th scope="row">Ինչ կարող ես պահել</th><td>Լուսանկարներ, տեսանյութեր, բառերով պահեր, ձայնային գրառումներ և տրամադրություններ</td><td>Տեքստ և լուսանկարներ․ տեսանյութ և աուդիո՝ վճարովի պլանով</td></tr>
+              <tr><th scope="row">Ֆիլմեր քո պահերից</th><td>Այո․ ամիս, տարի, ճանապարհորդություն կամ վայր՝ երաժշտությամբ, տեքստով, էֆեկտներով և ձայնադրումներով։ Առանց ջրանիշի։</td><td>Նշված չէ</td></tr>
               <tr><th scope="row">Մեկ վայրկյան օրական</th><td>Այո</td><td>Նշված չէ</td></tr>
               <tr><th scope="row">Այս օրը</th><td>Այո</td><td>Այո</td></tr>
               <tr><th scope="row">Վայրերի քարտեզ</th><td>Այո</td><td>Այո</td></tr>
@@ -109,38 +121,63 @@
               <tr><th scope="row">Գովազդ և հետևում</th><td>Չկա</td><td>App Store-ի էջում հետևման նշում չկա</td></tr>
               <tr><th scope="row">Սարքեր</th><td>iPhone և iPad</td><td>iPhone, iPad, Mac, Android, վեբ և այլն</td></tr>
               <tr><th scope="row">Լեզուներ</th><td>22</td><td>26</td></tr>
-          </tbody>
-        </table>
+            </tbody>
+          </table>
+        </div>
+        <p class="compare-note">Ստուգել եմ յուրաքանչյուր հավելվածի App Store-ի էջը և կայքը 2026 թ․ դեկտեմբերի 1-ին։ Գները ԱՄՆ դոլարով են։ «Նշված չէ» նշանակում է, որ ո՛չ App Store-ի էջում, ո՛չ կայքում դրա մասին ոչինչ չեմ գտել։</p>
       </div>
-      <p class="compare-note">Ստուգված է 2026 թ․ դեկտեմբերի 1-ին՝ յուրաքանչյուր հավելվածի App Store-ի էջում և կայքում։ Գները ԱՄՆ դոլարով են։ «Նշված չէ» նշանակում է, որ ո՛չ App Store-ի էջում, ո՛չ կայքում դրա մասին ոչինչ չի ասվում։</p>
-      <h2>Ինչում է ուժեղ Day One-ը</h2>
-      <ul>
-        <li>Այն ամենահայտնի օրագրերից է․ ԱՄՆ-ում ունի 4.8 աստղ՝ 119 հազար գնահատականից։</li>
-        <li>Այն համաժամացվում է iPhone-ի, iPad-ի, Mac-ի, Android-ի և վեբի միջև։</li>
-        <li>Օրագիրը կարող ես կիսել քո ընտրած մարդկանց հետ։</li>
-      </ul>
-      <h2>Ինչով է MimoDays-ը տարբերվում</h2>
-      <ul>
-        <li>Պետք չէ նստել ու գրել։ Անակնկալը խնդրում է արագ նկարել այն, ինչ շուրջդ է։</li>
-        <li>Երկու տեսախցիկ միաժամանակ․ տեսարանն և քո դեմքը՝ մեկ պահում։</li>
-        <li>Ֆիլմեր քո պահերից։</li>
-        <li>Տեսանյութերն ու ձայնային գրառումներն անվճար են, ինչպես բոլոր հնարավորությունները։ Առանց հաշվի։</li>
-      </ul>
-      <h2>Որն է քեզ համար</h2>
-      <p>Եթե երկար գրառումներ ես գրում և ուզում ես դրանք ունենալ բոլոր սարքերում, Day One-ը քեզ կհամապատասխանի։ Եթե նախընտրում ես որսալ փոքրիկ պահերը հենց այն ժամանակ, երբ դրանք լինում են, և հետո դիտել որպես ֆիլմ, փորձիր MimoDays-ը։</p>
-      <p class="compare-note">Day One-ն իր սեփականատիրոջ ապրանքային նշանն է։ MimoDays-ը դրա հետ կապված չէ։ Ինչ-որ բան հնացե՞լ է։ Գրիր <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a> հասցեին։</p>
-      <p><a href="/hy/compare/">Բոլոր համեմատությունները</a></p>
-    </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    </section>
+
+    <section class="cmp-two">
+      <div class="wrap cmp-two__row">
+        <div class="cmp-card cmp-card--them cut" data-radius="30" data-amp="4">
+          <h2 class="h3">Ինչում է ուժեղ Day One-ը</h2>
+          <ul>
+            <li>Day One-ը ԱՄՆ-ի App Store-ում ունի 4.8 աստղ՝ 119 հազար գնահատականից։</li>
+            <li>Այն համաժամացվում է iPhone-ի, iPad-ի, Mac-ի, Android-ի և վեբի միջև։</li>
+            <li>Օրագիրը կարող ես կիսել քո ընտրած մարդկանց հետ։</li>
+          </ul>
+        </div>
+        <div class="cmp-card cmp-card--us cut" data-radius="30" data-amp="4">
+          <h2 class="h3">Ինչով է MimoDays-ը տարբերվում</h2>
+          <ul>
+            <li>Դու ընտրիր ժամերը։ MimoDays-ը պատահական ժամանակ է ընտրում՝ հիշեցնելու, որ նկարես այն, ինչ շուրջդ է։ Զբաղվա՞ծ ես։ Բաց թող։ Ոչինչ չես կորցնի։</li>
+            <li>Երկու տեսախցիկ միաժամանակ․ այն, ինչ դիմացդ էր, և այն, թե ինչպես էիր զգում՝ մեկ պահում։</li>
+            <li>Ամիսը կամ ճանապարհորդությունը ֆիլմի վերածիր։ Ավելացրու սիրելի երգերդ, պատմիր պատմությունը քո իսկ ձայնով կամ թող ձյուն գա վերջին տեսարանի վրա։</li>
+            <li>Կարող ես անվճար տեսանյութեր նկարել և ձայնային գրառումներ անել։ Հաշիվ պետք չէ։</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="prose cmp-which">
+      <div class="wrap prose__col">
+        <h2>Որն է քեզ համար</h2>
+        <p>Եթե սիրում ես երկար գրառումներ գրել և կարդալ դրանք տարբեր սարքերում, Day One-ը քեզ լավ կհամապատասխանի։ Իսկ եթե նախընտրում ես մի քանի վայրկյան նկարել տուն գնալու ճանապարհիցդ և հետո միասին դիտել այդ ճանապարհների ամբողջ ամիսը, փորձիր MimoDays-ը։</p>
+        <p class="compare-note">Day One-ն իր սեփականատիրոջ ապրանքային նշանն է։ MimoDays-ը դրա հետ կապված չէ։ Ինչ-որ բան հնացե՞լ է։ Գրիր <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a> հասցեին։</p>
+      </div>
+    </section>
+
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">Մի սովորական օր։ <br>Պահելու արժանի պատմություն։</h2>
-          <p class="lead">Սկսիր MimoDays-ի հետ հավաքել կյանքիդ փոքրիկ պատառները։</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-en.svg" alt="Ներբեռնեք App Store-ից" width="120" height="40"></a>
-            <span class="hand">Իրական կյանքի համար, ոչ միայն լավագույն կադրերի։</span>
+        <h2 class="h2" id="cards-title">Կարդա նաև</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/train.webp" alt="" width="440" height="319" loading="lazy"><h3><a href="/hy/compare/journey/">MimoDays vs Journey</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/rain.webp" alt="" width="349" height="476" loading="lazy"><h3><a href="/hy/compare/daylio/">MimoDays vs Daylio</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/blossom.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/hy/compare/diarium/">MimoDays vs Diarium</a></h3></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">Ի՞նչ կուզենաս<br>հիշել այսօրվա մասին։</h2>
+            <p class="lead">Սկսիր մեկ փոքրիկ պատառից։</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-en.svg" alt="Ներբեռնեք App Store-ից" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

@@ -33,6 +33,9 @@
 /assets/home.css
   ! Cache-Control
   Cache-Control: public, max-age=31536000, immutable
+/assets/pages.css
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable
 
 /assets/home.js
   ! Cache-Control

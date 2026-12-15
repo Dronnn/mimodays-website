@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/compare/1-second-everyday/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/compare/1-second-everyday/">
@@ -57,7 +60,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MimoDays", "item": "https://mimodays.com/sv/"}, {"@type": "ListItem", "position": 2, "name": "Jämför", "item": "https://mimodays.com/sv/compare/"}, {"@type": "ListItem", "position": 3, "name": "MimoDays vs 1 Second Everyday", "item": "https://mimodays.com/sv/compare/1-second-everyday/"}]}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">Hoppa till innehållet</a>
 
   <header class="site-header">
@@ -83,25 +86,34 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Jämför</p>
-      <h1>MimoDays vs 1 Second Everyday</h1>
-      <p class="intro">1 Second Everyday är appen bakom idén med en sekund om dagen: filma lite varje dag, så sätter appen ihop sekunderna. MimoDays närmar sig vardagens minnen från ett annat håll: en överraskning vid en slumpmässig tidpunkt, båda kamerorna, och bilder, anteckningar och röst bredvid video.</p>
-      <h2>Sida vid sida</h2>
-      <div class="compare-table cut" data-radius="24" data-amp="3" role="region" tabindex="0" aria-labelledby="compare-caption">
-        <table>
-          <caption class="visually-hidden" id="compare-caption">MimoDays och 1 Second Everyday sida vid sida</caption>
-          <thead>
-            <tr><td></td><th scope="col">MimoDays</th><th scope="col">1 Second Everyday</th></tr>
-          </thead>
-          <tbody>
-              <tr><th scope="row">Pris</th><td>Gratis, alla funktioner. Frivillig dricks låser inte upp något.</td><td>Gratis app. 1SE Pro kostar $9.99 i månaden eller $49.99 om året, och finns även för livstid.</td></tr>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/sv/compare/">Jämför</a></p>
+          <h1 class="h1" id="page-title">MimoDays vs 1 Second Everyday</h1>
+          <p class="lead">1 Second Everyday gjorde idén med att filma en sekund om dagen känd. Appen sätter ihop sekunderna till en film. MimoDays skickar en överraskningspåminnelse under de timmar du väljer. Du kan filma det som händer, ta ett foto eller lämna en röstanteckning till dig själv.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/snow.webp" alt="" width="349" height="383"><img src="/assets/home/dog.webp" alt="" width="319" height="464"><img src="/assets/home/sea.webp" alt="" width="480" height="347"></div></div>
+      </div>
+    </section>
+
+    <section class="cmp" aria-labelledby="side-title">
+      <div class="wrap">
+        <h2 class="h2" id="side-title">Sida vid sida</h2>
+        <div class="compare-table cut" data-radius="28" data-amp="4" role="region" tabindex="0" aria-labelledby="compare-caption">
+          <table>
+            <caption class="visually-hidden" id="compare-caption">MimoDays och 1 Second Everyday sida vid sida</caption>
+            <thead>
+              <tr><td></td><th scope="col">MimoDays</th><th scope="col">1 Second Everyday</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Pris</th><td>Alla funktioner är gratis. Dricks är frivilligt och låser inte upp något.</td><td>Gratis app. 1SE Pro kostar $9.99 i månaden eller $49.99 om året, och finns även för livstid.</td></tr>
               <tr><th scope="row">Konto krävs</th><td>Nej</td><td>Nämns inte</td></tr>
               <tr><th scope="row">Var dina ögonblick finns</th><td>På din iPhone. Säkerhetskopior är filer som du själv sparar.</td><td>Säkerhetskopia i molnet med Pro</td></tr>
-              <tr><th scope="row">En påminnelse vid en slumpmässig tidpunkt</th><td>Ja, det är hela idén: en överraskning vid en slumpmässig tidpunkt</td><td>Påminnelser; slumpmässig tid nämns inte</td></tr>
+              <tr><th scope="row">En påminnelse vid en slumpmässig tidpunkt</th><td>Ja, vid en slumpmässig tidpunkt inom de timmar du väljer</td><td>Påminnelser, men slumpmässig tid nämns inte</td></tr>
               <tr><th scope="row">Båda kamerorna samtidigt</th><td>Ja, på iPhone-modeller som kan använda båda samtidigt</td><td>Nämns inte</td></tr>
-              <tr><th scope="row">Vad du kan spara</th><td>Bilder, videor och ögonblick i ord, med anteckningar och röstanteckningar</td><td>Videoklipp med anteckningar</td></tr>
-              <tr><th scope="row">Filmer av dina ögonblick</th><td>Ja: en månad, ett år, en plats eller vilken period du vill</td><td>Ja, det är kärnan i appen</td></tr>
+              <tr><th scope="row">Vad du kan spara</th><td>Bilder, videor, ögonblick i ord, röstanteckningar och humör</td><td>Videoklipp med anteckningar</td></tr>
+              <tr><th scope="row">Filmer av dina ögonblick</th><td>Ja: en månad, ett år, en resa eller en plats, med musik, text, effekter och voice-over. Ingen vattenstämpel.</td><td>Ja, det är kärnan i appen</td></tr>
               <tr><th scope="row">En sekund om dagen</th><td>Ja</td><td>Ja, det är kärnan i appen</td></tr>
               <tr><th scope="row">Den här dagen</th><td>Ja</td><td>Nämns inte</td></tr>
               <tr><th scope="row">Karta över platser</th><td>Ja</td><td>Nämns inte</td></tr>
@@ -109,39 +121,64 @@
               <tr><th scope="row">Reklam och spårning</th><td>Inget</td><td>Ingen spårningsetikett på appens App Store-sida</td></tr>
               <tr><th scope="row">Enheter</th><td>iPhone och iPad</td><td>iPhone och Android</td></tr>
               <tr><th scope="row">Språk</th><td>22</td><td>1 (engelska)</td></tr>
-          </tbody>
-        </table>
+            </tbody>
+          </table>
+        </div>
+        <p class="compare-note">Jag kontrollerade varje apps App Store-sida och webbplats den 1 december 2026. Priserna anges i amerikanska dollar. ”Nämns inte” betyder att jag inte hittade det på någon av platserna.</p>
       </div>
-      <p class="compare-note">Kontrollerat den 1 december 2026 på varje apps App Store-sida och webbplats. Priserna anges i amerikanska dollar. ”Nämns inte” betyder att ingen av dem säger något om det.</p>
-      <h2>Det här gör 1 Second Everyday bra</h2>
-      <ul>
-        <li>Appen gjorde en sekund om dagen känt och har hållit idén vid liv i flera år, med 4,8 stjärnor från 49 000 betyg i USA.</li>
-        <li>Den finns även för Android.</li>
-        <li>Med Pro kan vänner bidra till ett projekt tillsammans.</li>
-      </ul>
-      <h2>Det här gör MimoDays annorlunda</h2>
-      <ul>
-        <li>Du väljer inte din sekund själv. En överraskning kommer vid en slumpmässig tidpunkt, så du sparar en äkta bit av en vanlig dag.</li>
-        <li>Båda kamerorna samtidigt: scenen och ditt ansikte i ett och samma ögonblick.</li>
-        <li>Bilder, anteckningar och röstanteckningar, inte bara video.</li>
-        <li>Alla funktioner är gratis. Det finns inget abonnemang.</li>
-        <li>22 språk.</li>
-      </ul>
-      <h2>Vilken passar dig</h2>
-      <p>Om du vill ha en strikt videovana med en sekund varje dag, eller använder Android, är 1 Second Everyday gjort för det. Om du hellre vill bli överraskad och spara bilder, videor och ord gratis och privat, prova MimoDays.</p>
-      <p class="compare-note">1 Second Everyday är ett varumärke som tillhör sin ägare. MimoDays är inte anslutet till det. Är något inaktuellt? Skriv till <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>.</p>
-      <p><a href="/sv/compare/">Alla jämförelser</a></p>
-    </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    </section>
+
+    <section class="cmp-two">
+      <div class="wrap cmp-two__row">
+        <div class="cmp-card cmp-card--them cut" data-radius="30" data-amp="4">
+          <h2 class="h3">Det här gör 1 Second Everyday bra</h2>
+          <ul>
+            <li>Appen har funnits i flera år och har 4,8 stjärnor från 49 000 betyg i USA.</li>
+            <li>Den finns även för Android.</li>
+            <li>Med Pro kan du och dina vänner lägga till klipp i samma projekt.</li>
+          </ul>
+        </div>
+        <div class="cmp-card cmp-card--us cut" data-radius="30" data-amp="4">
+          <h2 class="h3">Det här gör MimoDays annorlunda</h2>
+          <ul>
+            <li>Du väljer timmarna. MimoDays väljer en slumpmässig tid att påminna dig. Upptagen? Hoppa över. Du förlorar ingenting.</li>
+            <li>Båda kamerorna samtidigt: det som var framför dig och hur det kändes, i ett och samma ögonblick.</li>
+            <li>Vissa dagar räcker ett foto eller några ord. Du kan också spela in en röstanteckning.</li>
+            <li>Alla funktioner är gratis. Det finns inget abonnemang.</li>
+            <li>22 språk.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="prose cmp-which">
+      <div class="wrap prose__col">
+        <h2>Vilken passar dig</h2>
+        <p>Om du gillar idén att filma en sekund varje dag eller använder Android passar 1 Second Everyday bra. Prova MimoDays om du vill ha en gratis, privat dagbok med överraskningspåminnelser. Du kan också förvandla en hel resa till en film, lägga till dina favoritlåtar och spela in en voice-over.</p>
+        <p class="compare-note">1 Second Everyday är ett varumärke som tillhör sin ägare. MimoDays är inte anslutet till det. Är något inaktuellt? Skriv till <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>.</p>
+      </div>
+    </section>
+
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">En alldeles vanlig dag. <br>En berättelse att spara.</h2>
-          <p class="lead">Börja samla livets små bitar med MimoDays.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-sv.svg" alt="Hämta i App Store" width="120" height="40"></a>
-            <span class="hand">För det verkliga livet, inte bara höjdpunkterna.</span>
+        <h2 class="h2" id="cards-title">Läs härnäst</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dinner.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/sv/compare/bereal/">MimoDays vs BeReal</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/coffee.webp" alt="" width="540" height="362" loading="lazy"><h3><a href="/sv/compare/day-one/">MimoDays vs Day One</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/train.webp" alt="" width="440" height="319" loading="lazy"><h3><a href="/sv/compare/journey/">MimoDays vs Journey</a></h3></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">Vad vill du <br>minnas från idag?</h2>
+            <p class="lead">Börja med en liten bit.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-sv.svg" alt="Hämta i App Store" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

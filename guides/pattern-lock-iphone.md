@@ -1,50 +1,50 @@
 ---
 slug: pattern-lock-iphone
 order: 17
-published: 2099-12-31
+published: 2026-12-29
 title: Pattern lock on iPhone: how to lock a diary, a day or a single entry
 description: iPhone has no pattern lock of its own, but a diary can. How to lock your whole diary, one day or one entry with a pattern or Face ID, and how to pick a pattern that’s hard to guess.
 ---
 
 # Pattern lock on iPhone: lock a diary, a day or one entry
 
-Many people who move from Android miss the pattern lock: a grid of dots, one quick swipe, and the phone opens. The iPhone doesn’t have one. It opens with a passcode, Face ID or Touch ID.
+If you’ve switched from Android, you might miss drawing a pattern to open your phone. The iPhone doesn’t have a pattern lock. You use a passcode, Face ID or Touch ID instead.
 
-But a pattern lock isn’t only for the whole phone. It works just as well for the private things inside it, like a diary. Here’s how to lock a diary on iPhone, whole or one entry at a time, and how to choose a pattern nobody will guess.
+But a pattern lock isn’t only for the whole phone. You can lock your diary with one too, whole or one entry at a time. Here’s how, and how to choose a pattern nobody will guess.
 
 ## Why lock single entries, not just the app
 
 Locking the whole app with Face ID is a good start. Since iOS 18 you can do it for almost any app: touch and hold its icon and choose Require Face ID.
 
-But a diary isn’t all equally private. Most days are fine to show: a trip, a dinner, the dog. A few aren’t. If the whole diary is behind one lock, you either keep everything closed, or you open everything to show one photo.
+Say you want to show a friend a video of your dog. Right next to it is a diary entry you’d rather keep to yourself. Once you open the app, your friend can see both.
 
-Locking single entries solves that. You can show your diary to a friend, and the days that are yours alone stay closed.
+Lock that entry and you can show your friend the video without worrying about what’s next to it.
 
 ## Pattern lock in MimoDays
 
-**MimoDays** is a private photo and video diary for iPhone and iPad, and it has a pattern lock with three levels:
+**MimoDays** is a private photo and video diary for iPhone and iPad, and its pattern lock works for the whole diary, a day, a collection or a single moment:
 
-1. **The whole diary.** In Settings › Privacy & App Lock, choose what unlocks MimoDays: Face ID, the pattern, or Face ID, then the pattern.
+1. **The whole diary.** Go to Settings › Privacy & App Lock. Choose Face ID alone, a pattern alone, or Face ID followed by a pattern.
 2. **One day.** In the calendar, touch and hold a day and choose Lock this day.
 3. **One moment.** On a moment’s card, tap the More button and choose Lock this moment.
 
-A locked moment shows a cover with a lock wherever it appears: in Today, the calendar, Memories and search, where its text stays hidden too. It stays out of On this day, widgets and automatic movies. To open it, draw your pattern.
+In Today, the calendar, Memories and search, you’ll see a lock instead of the moment. Search also hides its text. Locked moments don’t appear in On this day, widgets or automatic movies. To open a locked moment, draw your pattern.
 
-You set the pattern in Settings › Privacy & App Lock › Set pattern. Pick the grid, 3×3, 4×4 or 5×5, connect at least four dots, and draw it twice. A bigger grid means far more possible patterns. After five wrong tries, MimoDays makes you wait a little longer each time.
+Go to Settings › Privacy & App Lock › Set pattern. Choose a 3×3, 4×4 or 5×5 grid. Connect at least four dots, then draw the same pattern again to confirm it. After five wrong tries, you’ll have to wait a little longer after each wrong guess.
 
-And for things that shouldn’t even look locked, there’s the Vault: shake your iPhone in MimoDays, draw your pattern, and it opens. Moments in the Vault don’t appear in Today, the calendar, search, widgets or movies at all. More about it in [how to hide photos and videos on iPhone](/guides/hide-photos-iphone/).
+If you’d rather hide a moment completely, put it in the Vault. To open the Vault, shake your iPhone while MimoDays is open, then draw your pattern. Moments in the Vault don’t appear in Today, the calendar, search, widgets or movies. Read more about [how to hide photos and videos on iPhone](/guides/hide-photos-iphone/).
 
-Nothing leaves your phone: there’s no account, no server and no trackers. That also means **a forgotten pattern can’t be reset**, so choose one you’ll remember. MimoDays is free, with every feature open and no subscription.
+Your diary stays on your phone. MimoDays has no accounts, servers or trackers. **If you forget your pattern, there’s no way to reset it.** Pick one you’ll remember. Every feature is free, and there’s no subscription.
 
 [[store]]
 
 ## How to choose a pattern that’s hard to guess
 
-- **Avoid letters and shapes.** An L, a Z, a square or your initial are the first things anyone tries.
+- **Avoid familiar shapes.** An L, a Z, a square or the first letter of your name are easy to guess.
 - **Don’t start in a corner.** Most people do, so it’s the first guess.
 - **Use more dots.** Five or more, with at least one change of direction.
 - **Cross your own line.** Patterns that double back are much harder to read over your shoulder.
-- **Take a bigger grid.** A 4×4 or 5×5 grid is far harder to guess than 3×3.
+- **Try a bigger grid.** A 4×4 or 5×5 grid gives you more possible patterns than a 3×3 grid.
 - **Wipe the screen now and then.** A greasy trace can give a pattern away.
 
 ## Frequently asked questions
@@ -53,10 +53,10 @@ Nothing leaves your phone: there’s no account, no server and no trackers. That
 No. iOS only offers a passcode, Face ID and Touch ID for the phone. A pattern lock is possible inside apps that offer one.
 
 **Can Face ID open my locked entries instead of the pattern?**
-In MimoDays, if you choose so: turn on Locked moments open with Face ID. The pattern stays the main key.
+Yes. Turn on **Locked moments open with Face ID** in MimoDays. You can still use your pattern.
 
 **Is a pattern safer than a passcode?**
-A 3×3 pattern is easier to guess than a six-digit passcode. A longer pattern on a bigger grid is much harder. What matters most is not using an obvious shape.
+A 3×3 pattern is generally easier to guess than a six-digit passcode. A longer pattern on a bigger grid can help, but an L is still easy to guess even on a 5×5 grid.
 
 ---
 

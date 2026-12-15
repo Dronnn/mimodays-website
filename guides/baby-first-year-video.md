@@ -1,14 +1,14 @@
 ---
 slug: baby-first-year-video
 order: 12
-published: 2099-12-31
+published: 2026-12-23
 title: Baby’s first year video: what to film and how to put it together
 description: How to make a baby’s first year video on iPhone: what to film month by month, how to make the montage, and how to keep the videos private.
 ---
 
 # How to make a baby’s first year video
 
-The first year goes by in a blur. You take hundreds of photos, and still, when your child turns one, it’s hard to believe they were ever that small. A first year video brings it back: twelve months in a few minutes, from the first days at home to the first steps.
+You might have hundreds of photos of your baby and still forget what their first laugh sounded like. A video lets you hear it again. In a few minutes, you can watch twelve months go by, from those first days at home to the first steps.
 
 Here’s how to collect the footage without turning parenthood into a film shoot, what to film month by month, and how to put the video together.
 
@@ -17,9 +17,9 @@ Here’s how to collect the footage without turning parenthood into a film shoot
 You don’t need long videos. You need many short ones.
 
 - **5–15 seconds is enough.** Short clips are easy to film with one hand and easy to edit later.
-- **A few a week beats one a month.** Babies change fast. Weekly clips show it.
-- **Keep the sound.** The first laugh, the first “mama”, the babbling. Years later, the sound gets you more than the picture.
-- **Get in the frame yourself.** Most parents are missing from their child’s first year. Hand the phone over sometimes, or film with both cameras at once.
+- **Try a few clips a week.** It’s easier to see how a wobble turns into a steady step.
+- **Keep the sound.** The first laugh, the first “mama”, the babbling. Years later, you’ll want to hear them as much as see them.
+- **Get in the frame yourself.** Hand someone the phone while you sing to your baby or read them a bedtime story, or film with both cameras at once.
 
 ## What to film, month by month
 
@@ -30,13 +30,13 @@ You don’t need long videos. You need many short ones.
 - **Months 9–10:** standing up holding the sofa, waving, clapping, first words or almost-words.
 - **Months 11–12:** first steps, the first birthday, the cake.
 
-One more idea that always works: the same shot every month. The same chair, the same teddy bear, the same corner. Put together, it shows how they grew better than anything else.
+Try filming your baby next to the same teddy bear every month. By their first birthday, you’ll be surprised how small the bear looks.
 
 ## Putting the video together
 
-**By hand in iMovie.** Collect the clips in an album in Photos, add them to a new iMovie project, put them in order, trim each to the best few seconds, add month captions and music. It works, but with a year of clips it takes a few evenings.
+**By hand in iMovie.** Start with an album in Photos. Add the clips to a new iMovie project and put them in order. Trim each one to the best few seconds, then add month captions and music. With a year of clips, this can take a few evenings.
 
-**In MimoDays, in a few minutes.** If you keep the moments in [MimoDays](/), each one already has its date and, if you want, a note or a voice note. Open Movies › New movie, pick the span from their birth to their first birthday, and MimoDays makes a movie from your moments, with captions and voices. Then fine-tune it in the editor: trim the clips, change the order, add music.
+**In MimoDays, in a few minutes.** Each moment you save in [MimoDays](/) already has a date. You can also add a note or a voice note. Open Movies › New movie and choose the dates from birth to the first birthday. MimoDays puts the movie together with captions and voices. In the editor, you can trim and rearrange clips, add a different song for each season or record a voice-over.
 
 ![The MimoDays movie editor with a month of clips on the timeline](/assets/guides/year-movie-01-editor.jpg)
 
@@ -44,19 +44,19 @@ Already have a year of videos in Photos? You can bring photos, Live Photos and v
 
 ## Why parents use MimoDays for this
 
-- **A surprise at a random moment.** Within the hours you choose, a notification reminds you to capture what’s happening right now. Not the posed photo, the real day: the messy breakfast, the nap, the tantrum.
-- **Both cameras at once.** Your baby in front, your face in a small window. You’re finally in the story too.
-- **Voice notes.** Say what happened today in one sentence. Your child will love hearing it when they’re older.
+- **A surprise reminder.** Pick the hours that suit you. MimoDays sends a notification at a random time within those hours. Maybe your baby is trying to eat a banana with both hands. Busy? Skip it.
+- **Both cameras at once.** On iPhones that support it, you can film your baby taking their first steps and how it felt to watch them.
+- **Voice notes.** Record a little detail the video misses. “That was the third time today we’ve read that book.”
 - **Calendar and On This Day.** See which days you caught something, and what happened exactly a year ago.
 - **Private.** No account, no feed, no ads. The videos stay on your iPhone, behind Face ID if you turn on App Lock.
 
-MimoDays is free, with every feature open and no subscription.
+Every feature is free. There’s no subscription, and a tip is optional.
 
 [[store]]
 
 ## Keep your child’s videos private
 
-A first year video is a family thing. Before you post it anywhere, think about who will see it.
+Before you post the video, think about who you’d like to share it with.
 
 - **Share with family directly** rather than on public feeds.
 - **Leave out details** like your address, the name of the nursery or documents in the background.

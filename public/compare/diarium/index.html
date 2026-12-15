@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/compare/diarium/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/compare/diarium/">
@@ -58,7 +61,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MimoDays", "item": "https://mimodays.com/"}, {"@type": "ListItem", "position": 2, "name": "Compare", "item": "https://mimodays.com/compare/"}, {"@type": "ListItem", "position": 3, "name": "MimoDays vs Diarium", "item": "https://mimodays.com/compare/diarium/"}]}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="site-header">
@@ -84,63 +87,97 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Compare</p>
-      <h1>MimoDays vs Diarium</h1>
-      <p class="intro">Diarium is a private journal on many platforms, with no account and no subscription. MimoDays shares that privacy and adds a surprise at a random moment, both cameras and movies.</p>
-      <h2>Side by side</h2>
-      <div class="compare-table cut" data-radius="24" data-amp="3" role="region" tabindex="0" aria-labelledby="compare-caption">
-        <table>
-          <caption class="visually-hidden" id="compare-caption">MimoDays and Diarium side by side</caption>
-          <thead>
-            <tr><td></td><th scope="col">MimoDays</th><th scope="col">Diarium</th></tr>
-          </thead>
-          <tbody>
-              <tr><th scope="row">Price</th><td>Free, every feature. An optional tip unlocks nothing.</td><td>Free. Pro is $14.99 once, no subscription.</td></tr>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/compare/">Compare</a></p>
+          <h1 class="h1" id="page-title">MimoDays vs Diarium</h1>
+          <p class="lead">Diarium lets you keep a private journal on your phone or computer. You don’t need an account or a subscription. MimoDays is a private video diary for iPhone and iPad. It surprises you with a reminder to record a little of your day.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/blossom.webp" alt="" width="349" height="383"><img src="/assets/home/market.webp" alt="" width="380" height="443"><img src="/assets/home/cat.webp" alt="" width="440" height="475"></div></div>
+      </div>
+    </section>
+
+    <section class="cmp" aria-labelledby="side-title">
+      <div class="wrap">
+        <h2 class="h2" id="side-title">Side by side</h2>
+        <div class="compare-table cut" data-radius="28" data-amp="4" role="region" tabindex="0" aria-labelledby="compare-caption">
+          <table>
+            <caption class="visually-hidden" id="compare-caption">MimoDays and Diarium side by side</caption>
+            <thead>
+              <tr><td></td><th scope="col">MimoDays</th><th scope="col">Diarium</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Price</th><td>Every feature is free. A tip is optional and unlocks nothing.</td><td>Free. Pro costs $14.99 as a one-time purchase. No subscription.</td></tr>
               <tr><th scope="row">Account needed</th><td>No</td><td>No</td></tr>
               <tr><th scope="row">Where your moments live</th><td>On your iPhone. Backups are files you keep.</td><td>On your device; sync to your own cloud with Pro</td></tr>
-              <tr><th scope="row">A reminder at a random moment</th><td>Yes, that’s the idea: a surprise at a random moment</td><td>A daily reminder at a time you choose</td></tr>
+              <tr><th scope="row">A reminder at a random moment</th><td>Yes, at a random time within the hours you choose</td><td>A daily reminder at a time you choose</td></tr>
               <tr><th scope="row">Both cameras at once</th><td>Yes, on iPhones that can use both together</td><td>Not mentioned</td></tr>
-              <tr><th scope="row">What you can keep</th><td>Photos, videos and moments in words, with notes and voice notes</td><td>Text, photos, videos and audio</td></tr>
-              <tr><th scope="row">Movies made from your moments</th><td>Yes: a month, a year, a place or any stretch of time</td><td>Not mentioned</td></tr>
+              <tr><th scope="row">What you can keep</th><td>Photos, videos, moments in words, voice notes and moods</td><td>Text, photos, videos and audio</td></tr>
+              <tr><th scope="row">Movies made from your moments</th><td>Yes: a month, a year, a trip or a place, with music, text, effects and voice-overs. No watermark.</td><td>Not mentioned</td></tr>
               <tr><th scope="row">One second per day</th><td>Yes</td><td>Not mentioned</td></tr>
               <tr><th scope="row">On this day</th><td>Yes</td><td>Yes</td></tr>
               <tr><th scope="row">Map of places</th><td>Yes</td><td>Yes</td></tr>
-              <tr><th scope="row">Social feed</th><td>None</td><td>No feed. You can share out.</td></tr>
+              <tr><th scope="row">Social feed</th><td>None</td><td>No feed. You can share entries with others.</td></tr>
               <tr><th scope="row">Ads and tracking</th><td>None</td><td>No ads</td></tr>
               <tr><th scope="row">Devices</th><td>iPhone and iPad</td><td>iPhone, iPad, Mac, Android and Windows</td></tr>
               <tr><th scope="row">Languages</th><td>22</td><td>36</td></tr>
-          </tbody>
-        </table>
+            </tbody>
+          </table>
+        </div>
+        <p class="compare-note">I checked each app’s App Store page and website on 1 December 2026. Prices are in US dollars. “Not mentioned” means I couldn’t find it in either place.</p>
       </div>
-      <p class="compare-note">Checked on 1 December 2026 on each app’s App Store page and website. Prices are in US dollars. “Not mentioned” means neither said anything about it.</p>
-      <h2>Where Diarium is strong</h2>
-      <ul>
-        <li>It runs on Windows and Android as well as Apple devices.</li>
-        <li>With Pro it syncs through a cloud you already use.</li>
-      </ul>
-      <h2>What MimoDays does differently</h2>
-      <ul>
-        <li>A surprise at a random moment instead of a reminder at a set time.</li>
-        <li>Both cameras at once: the scene and your face in one moment.</li>
-        <li>Movies made from your moments.</li>
-        <li>Every feature is free, with nothing to unlock.</li>
-      </ul>
-      <h2>Which one is for you</h2>
-      <p>If you write on a Windows PC or an Android phone, Diarium goes there. If your days happen on your iPhone and you want them captured by surprise and turned into a movie, try MimoDays.</p>
-      <p class="compare-note">Diarium is a trademark of its owner. MimoDays isn’t affiliated with it. Something out of date? Write to <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>.</p>
-      <p><a href="/compare/">All comparisons</a></p>
-    </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    </section>
+
+    <section class="cmp-two">
+      <div class="wrap cmp-two__row">
+        <div class="cmp-card cmp-card--them cut" data-radius="30" data-amp="4">
+          <h2 class="h3">Where Diarium is strong</h2>
+          <ul>
+            <li>It runs on Windows and Android as well as Apple devices.</li>
+            <li>With Pro, you can sync your journal through a cloud service you already use.</li>
+          </ul>
+        </div>
+        <div class="cmp-card cmp-card--us cut" data-radius="30" data-amp="4">
+          <h2 class="h3">What MimoDays does differently</h2>
+          <ul>
+            <li>You choose the hours. MimoDays picks a random time to send you a reminder. Busy? Skip it. You won’t lose anything.</li>
+            <li>Both cameras at once: what was in front of you and how it felt, in one moment.</li>
+            <li>Turn a month or a trip into a movie. Add your favorite songs, tell the story in your own voice or let it snow over the last scene.</li>
+            <li>Every feature is free, with nothing to unlock.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="prose cmp-which">
+      <div class="wrap prose__col">
+        <h2>Which one is for you</h2>
+        <p>If you like to write on your phone and finish an entry on your Windows PC, Diarium is a good fit. If you’d rather film little moments on your iPhone and make a movie of your month, try MimoDays.</p>
+        <p class="compare-note">Diarium is a trademark of its owner. MimoDays isn’t affiliated with it. Something out of date? Write to <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>.</p>
+      </div>
+    </section>
+
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">One ordinary day. <br>A story worth keeping.</h2>
-          <p class="lead">Start collecting life’s little pieces with MimoDays.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-en.svg" alt="Download on the App Store" width="120" height="40"></a>
-            <span class="hand">Made for real life, not a highlight reel.</span>
+        <h2 class="h2" id="cards-title">Read next</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/picnic.webp" alt="" width="380" height="413" loading="lazy"><h3><a href="/compare/apple-journal/">MimoDays vs Apple Journal</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/snow.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/compare/1-second-everyday/">MimoDays vs 1 Second Everyday</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dinner.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/compare/bereal/">MimoDays vs BeReal</a></h3></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">What would you like <br>to remember about today?</h2>
+            <p class="lead">Start with one small piece.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-en.svg" alt="Download on the App Store" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

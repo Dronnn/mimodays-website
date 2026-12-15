@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/guides/private-diary-app-iphone/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/guides/private-diary-app-iphone/">
@@ -58,7 +61,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "如何在 iPhone 上写私密日记", "inLanguage": "zh-Hans", "datePublished": "2026-12-15", "dateModified": "2026-12-15", "author": {"@type": "Person", "name": "Andrew Maier"}, "publisher": {"@type": "Organization", "name": "MimoDays", "logo": "https://mimodays.com/assets/icon-512.png"}, "image": "https://mimodays.com/assets/social-card.jpg", "mainEntityOfPage": "https://mimodays.com/zh-hans/guides/private-diary-app-iphone/"}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">跳至正文</a>
 
   <header class="site-header">
@@ -84,20 +87,29 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide guide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">指南</p>
-      <h1>如何在 iPhone 上写私密日记</h1>
-      <p>日记只有写得坦诚才有用。可当你不知道还有谁会看到时，就很难坦诚：拿起你手机的人、把日记存在自己服务器上的公司、知道你写些什么的广告网络。</p>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/zh-hans/guides/">指南</a></p>
+          <h1 class="h1" id="page-title">如何在 iPhone 上写私密日记</h1>
+          <p class="lead">日记只有写得坦诚才有用。可当你不知道还有谁会看到时，就很难坦诚：拿起你手机的人、把日记存在自己服务器上的公司、知道你写些什么的广告网络。</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/cat.webp" alt="" width="440" height="475"><img src="/assets/home/coffee.webp" alt="" width="540" height="362"><img src="/assets/home/rain.webp" alt="" width="349" height="476"></div></div>
+      </div>
+    </section>
+
+    <article class="prose guide">
+      <div class="wrap prose__col">
       <p>下面说说在 iPhone 上，“私密”对日记到底意味着什么，用现有 App 能做到什么，以及一份适用于任何日记 App 的简短清单。</p>
       <h2>什么让日记变得私密</h2>
       <p>App Store 页面上的“私密”，含义可能大不相同。四个问题就能分清：</p>
       <ol>
         <li><strong>日记条目存在哪里？</strong>在自己的 iPhone 上，还是 App 开发者的服务器上？</li>
-        <li><strong>需要账户吗？</strong>需要账户，就意味着你的条目在某处和邮箱或手机号绑在一起。</li>
-        <li><strong>有广告或跟踪器吗？</strong>有广告或分析工具，就意味着你的使用数据会离开手机。</li>
+        <li><strong>需要账户吗？</strong>看看开始写日记之前，你必须交出哪些个人信息。</li>
+        <li><strong>有广告或跟踪器吗？</strong>看看这款 App 会向广告商或数据分析服务透露哪些关于你使用情况的信息。</li>
         <li><strong>能上锁吗？</strong>拿到你已解锁手机的人，不应该能打开你的日记。</li>
       </ol>
-      <p>这四个问题，理想的答案就是：存在自己的 iPhone 上、无需账户、没有跟踪器、用 Face ID 上锁。</p>
+      <p>如果你想把日记保存在自己的 iPhone 上，就找一款无需账户、没有跟踪器，还能用 Face ID 上锁的 App。</p>
       <h2>选项 1. 用“备忘录”锁定单条备忘录</h2>
       <p>最简单的私密日记，其实就在你的 iPhone 上。</p>
       <ol>
@@ -110,49 +122,60 @@
       <p>从 iOS 18 起，几乎任何 App 都能上锁。长按它的图标，选择“需要 Face ID”。Apple 的 <strong>Journal</strong> App 也适用，你在用的任何日记 App 都可以。</p>
       <p>这是一层不错的额外保护，但没有回答另外几个问题：条目存在哪里，以及有没有账户。</p>
       <h2>选项 3. MimoDays：留在手机上的日记</h2>
-      <p><a href="/zh-hans/">MimoDays</a> 是一款围绕隐私打造的回忆日记，四个问题，答案都很清楚：</p>
+      <p><a href="/zh-hans/">MimoDays</a>是这样回答这四个问题的：</p>
       <ul>
         <li><strong>在自己的 iPhone 上。</strong>瞬间保存在你的设备上，不在 MimoDays 服务器上。</li>
         <li><strong>无需账户。</strong>打开 App 就能开始。不用注册，不用邮箱，不用手机号。</li>
         <li><strong>App 里没有广告、没有分析工具、没有第三方跟踪器。</strong>网站只统计访问次数，不使用 Cookie。</li>
-        <li><strong>应用锁</strong>把所有内容锁在 Face ID 后面。</li>
+        <li><strong>应用锁。</strong>用 Face ID 或图案锁住整个 App。你也可以单独锁住某一个瞬间、某一天或某个合集。</li>
       </ul>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/diary-05-viewer.jpg" alt="私密。没有动态。没有压力：在 MimoDays 中观看一个瞬间" width="552" height="1200" loading="lazy"></figure>
-      <p>它也是一种不同的日记。在你选定的时段内，一条惊喜通知会在某个随机时刻到来，你拍下身边的一切：一张照片、一段最长一分钟的视频，或用文字记下一个瞬间。可以加上备注或语音备注。地点只在你愿意时保存，精确程度也由你决定。</p>
-      <p>备份也同样私密：在“设置 › 备份”中创建一个备份文件，保存到你选择的地方：“文件”、iCloud 云盘或电脑。不会有人另外存一份。</p>
+      <p>由你选择时段，MimoDays 会在这些时段里给你发来惊喜通知。时间随机。正忙着？跳过就好，什么也不会失去。有空的时候，拍张照片，录一段最长一分钟的视频，或者写几句话，愿意的话再加一条语音备注。地点只有你想留的时候才会保存，精确到什么程度也由你决定。</p>
+      <p>前往“设置 › 备份”，把日记保存为一个文件。保存到哪里由你选：“文件”、iCloud Drive 或电脑。</p>
       <p>MimoDays 免费，所有功能都开放，没有订阅。</p>
       <p class="guide-store"><a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-zh-hans.svg" alt="在 App Store 下载" width="120" height="40"></a></p>
       <h2>任何日记 App 都适用的清单</h2>
       <p>把日记交给一个 App 之前，先看看：</p>
       <ul>
-        <li><strong>App Store 页面上的 App 隐私部分。</strong>最想看到的是“未收集数据”。“与你关联的数据”则恰恰相反。</li>
+        <li><strong>App 隐私。</strong>在 App Store 页面上找“未收集数据”。如果看到“与你关联的数据”，就查查这款 App 收集了哪些数据，以及为什么收集。</li>
         <li><strong>注册。</strong>如果还没写一个字就要邮箱或手机号，那你的条目已经和账户绑在一起了。</li>
-        <li><strong>导出。</strong>能不能把所有条目导出成一个自己保管的文件？如果不能，你的日记就属于这个 App。</li>
+        <li><strong>导出。</strong>不再用这款 App 的时候，你能不能把所有日记条目保存成一个属于自己的文件？</li>
         <li><strong>锁。</strong>App 自带的锁，或者至少用 iOS 的“需要 Face ID”。</li>
         <li><strong>通知。</strong>确认通知不会在锁定屏幕上显示日记内容。</li>
       </ul>
       <h2>有用的小习惯</h2>
       <ul>
         <li>把 iPhone 设置成放下后很快锁定。</li>
-        <li>没有备份时，别写下丢了会心疼的内容。每一两个月做一次备份。</li>
+        <li>每隔一两个月备份一次日记。把副本放在就算手机丢了也能拿到的地方。</li>
         <li>如果和家人共用 iPad，那边的日记也要上锁。</li>
       </ul>
       <h2>常见问题</h2>
       <p><strong>Apple 的 Journal App 私密吗？</strong><br>Journal 在设计时考虑了隐私，也可以上锁。它通过 iCloud 同步，也就是说你的条目和 Apple 账户绑在一起。</p>
-      <p><strong>手机丢了，我的 MimoDays 日记会怎样？</strong><br>最后一次备份里的内容都安全。在新 iPhone 上安装 MimoDays，打开“设置 › 备份”，从备份文件恢复即可。</p>
+      <p><strong>手机丢了，我的 MimoDays 日记会怎么样？</strong><br>只要你把备份存在了丢失的手机以外的地方，就能找回那个文件里的全部内容。在新 iPhone 上安装 MimoDays，打开“设置 › 备份”，从这个文件恢复即可。</p>
       <p><strong>可以不写字写日记吗？</strong><br>可以。在 MimoDays 中，一个瞬间可以只是一张照片或一段视频，用语音备注代替文字。</p>
       <p class="compare-note"><em>Journal 是 Apple Inc. 的商标。MimoDays 与 Apple 没有关联。</em></p>
-      <p><a href="/zh-hans/guides/">所有指南</a></p>
+      </div>
     </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">写一本始终属于自己的日记。</h2>
-          <p class="lead">免费，无账户，无广告。</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-zh-hans.svg" alt="在 App Store 下载" width="120" height="40"></a>
+        <h2 class="h2" id="cards-title">接下来读</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/blossom.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/zh-hans/guides/photo-a-day-challenge/">2027 年每天一张照片挑战</a></h3><p>如何在 2027 年进行每天一张照片挑战：简单的规则、1 月的 31 个提示、照片在 iPhone 上放在哪里，以及第二周之后如何坚持。</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dog.webp" alt="" width="319" height="464" loading="lazy"><h3><a href="/zh-hans/guides/1-second-a-day-video/">如何制作 2027 年的“每天一秒”影片</a></h3><p>如何从 1 月 1 日开始制作“每天一秒”影片：用相机、照片和 iMovie 手动完成，或在 MimoDays 中制作。还有第一周的小建议。</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/coffee.webp" alt="" width="540" height="362" loading="lazy"><h3><a href="/zh-hans/guides/video-diary-iphone/">如何在 iPhone 上记录视频日记</a></h3><p>iPhone 上轻松的视频日记：自带的相机与照片、Apple Journal 和 MimoDays。拍什么、拍多少，以及如何变成影片。</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">写一本始终属于自己的日记。</h2>
+            <p class="lead">免费，无账户，无广告。</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-zh-hans.svg" alt="在 App Store 下载" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

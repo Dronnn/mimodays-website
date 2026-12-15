@@ -1,27 +1,27 @@
 ---
 slug: movie-from-iphone-videos-voice-notes
 order: 8
-published: 2099-12-31
+published: 2026-12-17
 title: How to make a movie from iPhone videos, voice notes and notes
 description: How to turn iPhone clips, photos, notes and voice notes into one movie: by hand in iMovie, or in minutes in MimoDays. Pacing, sound and captions.
 ---
 
 # How to make a movie from your iPhone videos, voice notes and notes
 
-A month of life on an iPhone looks like this: a few dozen short clips, some photos, a note you wrote on the train, a voice message you recorded to yourself. Each piece is small. Put together, they’re a story.
+Look through the past month on your iPhone. You might find a few dozen short clips, some photos, a note you wrote on the train and a voice note you recorded on the way home.
 
-Here’s how to make one movie out of all of it: by hand in iMovie, and in MimoDays, where it takes a few minutes. Plus a few tips that make the difference between a slideshow and something you actually want to watch.
+You can put these together by hand in iMovie or make a movie in a few minutes with MimoDays. Here’s how to do both, plus a few tips for a movie you’ll actually want to watch.
 
 ## What makes a good personal movie
 
-- **Short clips.** 1–3 seconds each keeps the pace. Long shots only for the moments that matter.
-- **Real sound.** A laugh, a voice, the street. Music over everything sounds like an ad.
-- **Words.** A date, a place, a line from your note. They tell the viewer, and future you, what was going on.
-- **Your voice.** One sentence from a voice note says more than any caption.
+- **Keep most clips short.** Try 1–3 seconds each. Leave a clip longer if you want to see what happens next.
+- **Keep some of the original sound.** Turn the music down so you can hear the laughter or the traffic outside.
+- **Add a little context.** A date or a place helps. So does a line from your notes, like “Our first morning in Lisbon.”
+- **Include your voice.** Years later, you might like hearing how excited you sounded that day.
 
 ## Way 1. iMovie, by hand
 
-iMovie is Apple’s free video editor. It can do all of the above, but you do each step yourself.
+iMovie is Apple’s free video editor. Its Magic Movie can make a first cut for you, but notes and voice notes from other apps you still add by hand.
 
 1. Collect the pieces. Put the clips and photos you want in an album in Photos.
 2. Create a new movie in iMovie and add everything from the album.
@@ -32,22 +32,22 @@ iMovie is Apple’s free video editor. It can do all of the above, but you do ea
 7. Add music, lower it where someone speaks, and export.
 
 **Pros:** full control, free.
-**Cons:** it’s slow. Notes and voice notes live in other apps, and you have to bring each one in and line it up by hand. For a month of material, that’s an evening.
+**Cons:** if you keep your notes and voice notes in other apps, you’ll need to match them to the clips yourself. A month’s worth of material can take an evening.
 
 ## Way 2. MimoDays: the notes and voices are already attached
 
-In [MimoDays](/), every moment is one piece: a photo or a video up to a minute, with its caption, note and voice note attached, and its date and place. So when you make a movie, nothing needs to be matched up.
+In [MimoDays](/), a photo or a video up to a minute long stays together with its caption, note, voice note, date and place. When you make a movie, you don’t have to remember which voice note goes with which clip.
 
 1. Open Movies › New movie.
 2. Pick a month, a year, a place or any span of time.
 3. MimoDays makes a movie from your moments: videos, photos, captions, notes and voice notes together, with dates and places.
-4. In the editor, trim the clips, change the order, adjust the captions and add music.
+4. In the editor, trim the clips, move them around and edit the captions. You can add several songs, record a voice-over or give the movie an old film look.
 5. Choose the shape: 9:16 for TikTok, Reels, Stories and Shorts, 16:9 for a TV or YouTube, or square.
 6. Save it to Photos, share it, or save it to Files.
 
 ![The MimoDays movie editor with a month of clips on the timeline](/assets/guides/year-movie-01-editor.jpg)
 
-Where do the moments come from? You capture them in MimoDays as you go, often when a surprise notification arrives at a random moment in the hours you choose. You can also bring in photos, Live Photos and videos from your library, and write a moment in words when there’s nothing to film.
+You can record moments in MimoDays whenever you like. It also sends a surprise notification at a random time within the hours you choose. Busy? Skip it. You can import photos, Live Photos and videos from your library too. When there’s nothing to film, you can write about it instead.
 
 ![A finished movie in MimoDays: save to Photos, share or save to Files](/assets/guides/year-movie-03-ready.jpg)
 
@@ -57,11 +57,11 @@ MimoDays is free, with every feature open and no subscription. No account, no ad
 
 ## Tips for the edit
 
-- **Open with your best clip.** The first seconds decide whether anyone keeps watching.
-- **Let one moment breathe.** A single longer clip in the middle gives the movie a heart.
+- **Open with your best clip.** If the best part of the trip was the last day, you can start there.
+- **Give one clip a little more time.** If someone starts laughing, let the laugh finish before you cut.
 - **Use a voice note as a voice-over.** One sentence over a quiet shot works better than text.
 - **Cut what you’re unsure about.** If you hesitate, it goes.
-- **End on something ordinary.** A window, a cup, a street at night. It feels like life goes on.
+- **End on something ordinary.** For a trip, try the view from the train on the way home.
 
 ## Which shape to choose
 

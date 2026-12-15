@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/compare/bereal/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/compare/bereal/">
@@ -57,7 +60,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MimoDays", "item": "https://mimodays.com/kk/"}, {"@type": "ListItem", "position": 2, "name": "Салыстыру", "item": "https://mimodays.com/kk/compare/"}, {"@type": "ListItem", "position": 3, "name": "MimoDays vs BeReal", "item": "https://mimodays.com/kk/compare/bereal/"}]}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">Мазмұнға өту</a>
 
   <header class="site-header">
@@ -83,63 +86,97 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Салыстыру</p>
-      <h1>MimoDays vs BeReal</h1>
-      <p class="intro">BeReal күніне бір рет бәріне бірдей хабарландыру жібереді және алдыңғы мен артқы камерадан түскен фотоңды достарыңмен бөліседі. MimoDays тосын сый мен екі камераны осыдан алған, бірақ сәтті тек өзің үшін сақтайды.</p>
-      <h2>Қатар салыстыру</h2>
-      <div class="compare-table cut" data-radius="24" data-amp="3" role="region" tabindex="0" aria-labelledby="compare-caption">
-        <table>
-          <caption class="visually-hidden" id="compare-caption">MimoDays және BeReal қатар</caption>
-          <thead>
-            <tr><td></td><th scope="col">MimoDays</th><th scope="col">BeReal</th></tr>
-          </thead>
-          <tbody>
-              <tr><th scope="row">Бағасы</th><td>Барлық мүмкіндік тегін. Ерікті демеу ештеңені ашпайды.</td><td>Тегін, жарнамамен. АҚШ-та ақылы No Ads нұсқасы бар.</td></tr>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/kk/compare/">Салыстыру</a></p>
+          <h1 class="h1" id="page-title">MimoDays vs BeReal</h1>
+          <p class="lead">BeReal күніне бір рет тосынсый хабарлама жібереді. Екі камерамен фото түсіріп, оны достарыңмен бөлісесің. MimoDays саған дәл сол тосынсыйды береді, бірақ сәт жеке күнделігіңде қалады. Қолдайтын iPhone үлгілерінде екі камера алдыңдағыны және соның қалай сезілгенін түсіреді.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/dinner.webp" alt="" width="349" height="383"><img src="/assets/home/coffee.webp" alt="" width="540" height="362"><img src="/assets/home/hike.webp" alt="" width="440" height="458"></div></div>
+      </div>
+    </section>
+
+    <section class="cmp" aria-labelledby="side-title">
+      <div class="wrap">
+        <h2 class="h2" id="side-title">Қатар салыстыру</h2>
+        <div class="compare-table cut" data-radius="28" data-amp="4" role="region" tabindex="0" aria-labelledby="compare-caption">
+          <table>
+            <caption class="visually-hidden" id="compare-caption">MimoDays және BeReal қатар</caption>
+            <thead>
+              <tr><td></td><th scope="col">MimoDays</th><th scope="col">BeReal</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Бағасы</th><td>Барлық мүмкіндік тегін. Демеу ерікті және ол ештеңені ашпайды.</td><td>Тегін, жарнамамен. АҚШ-та ақылы No Ads нұсқасы бар.</td></tr>
               <tr><th scope="row">Аккаунт қажет пе</th><td>Жоқ</td><td>Иә: телефон нөмірі, аты, электрондық пошта және туған күні</td></tr>
               <tr><th scope="row">Сәттер қайда сақталады</th><td>iPhone-ыңда. Сақтық көшірмелер — өзің сақтайтын файлдар.</td><td>BeReal серверлерінде</td></tr>
-              <tr><th scope="row">Кездейсоқ сәтте еске салу</th><td>Иә, бар идея осы: кездейсоқ сәттегі тосын сый</td><td>Иә, күніне бір рет, жариялауға екі минут</td></tr>
+              <tr><th scope="row">Кездейсоқ сәтте еске салу</th><td>Иә, өзің таңдаған сағаттар аралығында кездейсоқ уақытта</td><td>Иә, күніне бір рет, уақытында жариялауға екі минут бар; кеш жариялауға болады</td></tr>
               <tr><th scope="row">Екі камера бір уақытта</th><td>Иә, екеуін бірге қолдана алатын iPhone үлгілерінде</td><td>Иә</td></tr>
-              <tr><th scope="row">Нені сақтауға болады</th><td>Жазбалары мен дауыстық жазбалары бар фото, бейнелер және сөзбен жазылған сәттер</td><td>Жазуы бар фото мен бейнелер</td></tr>
-              <tr><th scope="row">Сәттеріңнен жасалған фильмдер</th><td>Иә: ай, жыл, орын немесе кез келген уақыт аралығы</td><td>Айтылмаған</td></tr>
+              <tr><th scope="row">Нені сақтауға болады</th><td>Фото, бейне, сөзбен жазылған сәттер, дауыстық жазбалар және көңіл-күй</td><td>Жазуы бар фото мен бейнелер</td></tr>
+              <tr><th scope="row">Сәттеріңнен жасалған фильмдер</th><td>Иә: ай, жыл, саяхат не орын, оған музыка, мәтін, эффектілер және дауыс үстінен сөйлеу қосылады. Су белгісі жоқ.</td><td>Айтылмаған</td></tr>
               <tr><th scope="row">Күніне бір секунд</th><td>Иә</td><td>Айтылмаған</td></tr>
               <tr><th scope="row">Осы күні</th><td>Иә</td><td>Жарияланымдарыңның Memories мұрағаты</td></tr>
               <tr><th scope="row">Орындар картасы</th><td>Иә</td><td>Айтылмаған</td></tr>
-              <tr><th scope="row">Әлеуметтік лента</th><td>Жоқ</td><td>Иә: достар, табу лентасы және чат</td></tr>
+              <tr><th scope="row">Әлеуметтік лента</th><td>Жоқ</td><td>Иә: достар, Достардың достары және чат</td></tr>
               <tr><th scope="row">Жарнама және бақылау</th><td>Жоқ</td><td>Тегін нұсқада жарнама</td></tr>
               <tr><th scope="row">Құрылғылар</th><td>iPhone және iPad</td><td>iPhone және Android</td></tr>
               <tr><th scope="row">Тілдер</th><td>22</td><td>Тексерілмеген</td></tr>
-          </tbody>
-        </table>
+            </tbody>
+          </table>
+        </div>
+        <p class="compare-note">Мен әр қолданбаның App Store беті мен сайтын 2026 жылғы 1 желтоқсанда тексердім. Бағалар АҚШ долларымен берілген. «Айтылмаған» дегені екі жердің бірінен де таба алмағанымды білдіреді.</p>
       </div>
-      <p class="compare-note">2026 жылғы 1 желтоқсанда әр қолданбаның App Store беті мен сайтында тексерілді. Бағалар АҚШ долларымен берілген. «Айтылмаған» дегені App Store бетінде де, сайтта да бұл туралы ештеңе айтылмағанын білдіреді.</p>
-      <h2>BeReal несімен күшті</h2>
-      <ul>
-        <li>Ол достар үшін жасалған: олардың дәл қазір не істеп жатқанын көресің.</li>
-        <li>Ол күнделікті хабарландыруымен және алдыңғы-артқы камерадан түскен фотосымен танымал.</li>
-      </ul>
-      <h2>MimoDays несімен ерекшеленеді</h2>
-      <ul>
-        <li>Ол тек саған арналған: достар да, лента да, оқырмандар да, лүпілдер де жоқ.</li>
-        <li>Аккаунт та, жарнама да, бақылау да жоқ. Сәттерің iPhone-ыңда қалады.</li>
-        <li>Екі минутта асығудың қажеті жоқ. Қолың тимей ме? Өткізіп жібер, ештеңе жоғалмайды.</li>
-        <li>Бейне, жазба және дауыстық жазбалар, сәттер фильмге айналады, «Осы күні» мен карта да бар.</li>
-      </ul>
-      <h2>Қайсысы саған лайық</h2>
-      <p>Күніңді достарыңмен бөліскің келсе, BeReal дәл соған жасалған. Сол тосын сыйды, бірақ тек өзіңе тиесілі жеке күнделікті қаласаң, MimoDays қолданбасын байқап көр.</p>
-      <p class="compare-note">BeReal — өз иесінің сауда белгісі. MimoDays онымен байланысты емес. Бірдеңе ескірді ме? <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a> мекенжайына жаз.</p>
-      <p><a href="/kk/compare/">Барлық салыстырулар</a></p>
-    </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    </section>
+
+    <section class="cmp-two">
+      <div class="wrap cmp-two__row">
+        <div class="cmp-card cmp-card--them cut" data-radius="30" data-amp="4">
+          <h2 class="h3">BeReal несімен күшті</h2>
+          <ul>
+            <li>Достарыңның күніне көз жүгіртіп аласың, тіпті олар кешкі ас әзірлеп жатса да.</li>
+            <li>Сен де, достарың да күн сайынғы бірдей тосынсый аласыңдар. Сәтті екі камера да түсіріп алады.</li>
+          </ul>
+        </div>
+        <div class="cmp-card cmp-card--us cut" data-radius="30" data-amp="4">
+          <h2 class="h3">MimoDays несімен ерекшеленеді</h2>
+          <ul>
+            <li>Күнделігіңді басқа ешкім көрмейді. Қадағалап отыратын лента да жоқ.</li>
+            <li>Сәттерің iPhone-ыңда қалады. Аккаунт қажет емес, қолданбада жарнама да, аналитика да жоқ.</li>
+            <li>Екі минуттық таймер жоқ. Қолың тимей ме? Өткізіп жібер. Ештеңе жоғалмайды.</li>
+            <li>Бейне түсіріп, жазба жазып не дауыстық жазба қалдыра аласың. Айды не саяхатты фильмге айналдырып, музыка не дауыс үстінен сөйлеу қоса аласың. Сондай-ақ ескі сәттерді картадан тауып, «Осы күні» бөлімінде қайта көре аласың.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="prose cmp-which">
+      <div class="wrap prose__col">
+        <h2>Қайсысы саған лайық</h2>
+        <p>Достарыңның не істеп жатқанын көріп, күніңді олармен бөліскің келсе, BeReal таңда. Ал сол сәттерді өзіңде сақтап, бір жылдан кейін көретін фильм жасағың келсе, MimoDays таңда.</p>
+        <p class="compare-note">BeReal — өз иесінің сауда белгісі. MimoDays онымен байланысты емес. Бірдеңе ескірді ме? <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a> мекенжайына жаз.</p>
+      </div>
+    </section>
+
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">Қарапайым бір күн. <br>Сақтауға тұрарлық хикая.</h2>
-          <p class="lead">MimoDays көмегімен өміріңнің шағын сәттерін жинай баста.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-en.svg" alt="App Store-дан жүктеп алыңыз" width="120" height="40"></a>
-            <span class="hand">Тек үздік кадрлар үшін емес, шынайы өмір үшін жасалған.</span>
+        <h2 class="h2" id="cards-title">Әрі қарай оқу</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/coffee.webp" alt="" width="540" height="362" loading="lazy"><h3><a href="/kk/compare/day-one/">MimoDays vs Day One</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/train.webp" alt="" width="440" height="319" loading="lazy"><h3><a href="/kk/compare/journey/">MimoDays vs Journey</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/rain.webp" alt="" width="349" height="476" loading="lazy"><h3><a href="/kk/compare/daylio/">MimoDays vs Daylio</a></h3></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">Бүгін туралы <br>нені есте сақтағың келеді?</h2>
+            <p class="lead">Бір кішкентай бөліктен баста.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-en.svg" alt="App Store-дан жүктеп алыңыз" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

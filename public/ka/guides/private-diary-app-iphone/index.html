@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/guides/private-diary-app-iphone/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/guides/private-diary-app-iphone/">
@@ -58,7 +61,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "როგორ აწარმოო პირადი დღიური iPhone-ზე", "inLanguage": "ka", "datePublished": "2026-12-15", "dateModified": "2026-12-15", "author": {"@type": "Person", "name": "Andrew Maier"}, "publisher": {"@type": "Organization", "name": "MimoDays", "logo": "https://mimodays.com/assets/icon-512.png"}, "image": "https://mimodays.com/assets/social-card.jpg", "mainEntityOfPage": "https://mimodays.com/ka/guides/private-diary-app-iphone/"}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">შინაარსზე გადასვლა</a>
 
   <header class="site-header">
@@ -84,20 +87,29 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide guide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">სტატია</p>
-      <h1>როგორ აწარმოო პირადი დღიური iPhone-ზე</h1>
-      <p>დღიური მხოლოდ მაშინ მუშაობს, თუ მასში გულწრფელი შეგიძლია იყო. და ძნელია გულწრფელი იყო, როცა არ იცი, კიდევ ვინ შეიძლება წაიკითხოს: ვინმემ, ვინც ტელეფონს აიღებს, კომპანიამ, რომელსაც შენი ჩანაწერები სერვერებზე აქვს, სარეკლამო ქსელმა, რომელმაც იცის, რაზე წერ.</p>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/ka/guides/">სტატიები</a></p>
+          <h1 class="h1" id="page-title">როგორ აწარმოო პირადი დღიური iPhone-ზე</h1>
+          <p class="lead">დღიური მხოლოდ მაშინ მუშაობს, თუ მასში გულწრფელი შეგიძლია იყო. და ძნელია გულწრფელი იყო, როცა არ იცი, კიდევ ვინ შეიძლება წაიკითხოს: ვინმემ, ვინც ტელეფონს აიღებს, კომპანიამ, რომელსაც შენი ჩანაწერები სერვერებზე აქვს, სარეკლამო ქსელმა, რომელმაც იცის, რაზე წერ.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/cat.webp" alt="" width="440" height="475"><img src="/assets/home/coffee.webp" alt="" width="540" height="362"><img src="/assets/home/rain.webp" alt="" width="349" height="476"></div></div>
+      </div>
+    </section>
+
+    <article class="prose guide">
+      <div class="wrap prose__col">
       <p>აი, რას ნიშნავს სინამდვილეში „პირადი“ iPhone-ის დღიურისთვის, რა შეგიძლია გააკეთო უკვე არსებული აპებით და მოკლე სია ნებისმიერი დღიურის აპისთვის.</p>
       <h2>რა ხდის დღიურს პირადს</h2>
       <p>„პირადი“ App Store-ის გვერდზე სხვადასხვა რამეს ნიშნავს. ოთხი კითხვა დაგეხმარება გარკვევაში:</p>
       <ol>
         <li><strong>სად ინახება ჩანაწერები?</strong> შენს iPhone-ზე თუ აპის შემქმნელის სერვერებზე?</li>
-        <li><strong>ანგარიში გჭირდება?</strong> ანგარიში ნიშნავს, რომ შენი ჩანაწერები სადღაც ელფოსტას ან ტელეფონის ნომერს უკავშირდება.</li>
-        <li><strong>არის რეკლამები ან ტრეკერები?</strong> რეკლამები და ანალიტიკა ნიშნავს, რომ მონაცემები შენი გამოყენების შესახებ ტელეფონს ტოვებს.</li>
+        <li><strong>ანგარიში გჭირდება?</strong> შეამოწმე, რა პირადი მონაცემები უნდა მიუთითო, სანამ წერას დაიწყებ.</li>
+        <li><strong>არის რეკლამები ან ტრეკერები?</strong> შეამოწმე, რას აცნობებს აპი რეკლამის გამავრცელებლებსა და ანალიტიკის სერვისებს იმის შესახებ, როგორ იყენებ.</li>
         <li><strong>შეგიძლია ჩაკეტვა?</strong> ვინც შენს გახსნილ ტელეფონს აიღებს, დღიურს ვერ გახსნის.</li>
       </ol>
-      <p>ოთხივეზე კარგი პასუხია: შენს iPhone-ზე, ანგარიშის გარეშე, ტრეკერების გარეშე, Face ID-ით ჩაკეტვა.</p>
+      <p>თუ დღიური iPhone-ზე გინდა შეინახო, მოძებნე აპი, რომელიც ანგარიშის გარეშე მუშაობს, ტრეკერები არ აქვს და Face ID-ით ჩაკეტვის საშუალებას გაძლევს.</p>
       <h2>ვარიანტი 1. Notes ჩაკეტილი ჩანიშვნით</h2>
       <p>ყველაზე მარტივი პირადი დღიური უკვე შენს iPhone-ზეა.</p>
       <ol>
@@ -110,49 +122,60 @@
       <p>iOS 18-დან მოყოლებული თითქმის ნებისმიერი აპის ჩაკეტვა შეგიძლია. ხანგრძლივად დააჭირე მის ხატულას და აირჩიე „Face ID-ის მოთხოვნა“. ეს მუშაობს Apple-ის <strong>Journal</strong> აპზეც და ნებისმიერ დღიურის აპზე, რომელსაც იყენებ.</p>
       <p>ეს კარგი დამატებითი ფენაა, მაგრამ დანარჩენ კითხვებს არ პასუხობს: სად ინახება ჩანაწერები და არის თუ არა ანგარიში.</p>
       <h2>ვარიანტი 3. MimoDays: დღიური, რომელიც შენს ტელეფონზე რჩება</h2>
-      <p><a href="/ka/">MimoDays</a> კონფიდენციალურობაზე აგებული მოგონებების დღიურია და ოთხივე კითხვას ერთნაირად პასუხობს:</p>
+      <p>აი, როგორ პასუხობს <a href="/ka/">MimoDays</a> ამ ოთხ კითხვას:</p>
       <ul>
         <li><strong>შენს iPhone-ზე.</strong> მომენტები შენს მოწყობილობაზე ინახება და არა MimoDays-ის სერვერზე.</li>
         <li><strong>ანგარიშის გარეშე.</strong> გახსენი აპი და დაიწყე. რეგისტრაცია არ გჭირდება, არც ელფოსტა და არც ტელეფონის ნომერი.</li>
         <li><strong>არც რეკლამა, არც ანალიტიკა და არც მესამე მხარის ტრეკერები</strong> აპში. ვებსაიტი მხოლოდ ვიზიტებს ითვლის, cookie-ების გარეშე.</li>
-        <li><strong>აპის ჩაკეტვა</strong> ყველაფერს Face ID-ის მიღმა ინახავს.</li>
+        <li><strong>აპის ჩაკეტვა.</strong> მთელი აპის ჩასაკეტად Face ID ან ნიმუში გამოიყენე. ერთი მომენტის, ერთი დღის ან კოლექციის ჩაკეტებაც შეგიძლია.</li>
       </ul>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/diary-05-viewer.jpg" alt="პირადი. ლენტის გარეშე. წნეხის გარეშე: მომენტის ყურება MimoDays-ში" width="552" height="1200" loading="lazy"></figure>
-      <p>ეს სხვა სახის დღიურიცაა. შენ მიერ არჩეულ საათებში, შემთხვევით დროს, სიურპრიზის შეტყობინება მოდის და იღებ, რაც შენ გარშემოა: ფოტო, ერთ წუთამდე ვიდეო ან მომენტი სიტყვებით. დაამატე ჩანიშვნა ან ხმოვანი ჩანაწერი. ადგილი მხოლოდ მაშინ ინახება, თუ გინდა, და მის სიზუსტეს თავად ირჩევ.</p>
-      <p>სარეზერვო ასლებიც პირადად მუშაობენ: პარამეტრები › სარეზერვო ასლი განყოფილებაში ქმნი სარეზერვო ფაილს და ინახავ შენ მიერ არჩეულ ადგილას — Files-ში, iCloud Drive-ში ან კომპიუტერში. სხვას ასლი არ აქვს.</p>
+      <p>შენ ირჩევ საათებს, როცა MimoDays შეტყობინებით სიურპრიზს მოგიმზადებს. ის შემთხვევით დროს მოდის. დაკავებული ხარ? გამოტოვე, არაფერი იკარგება. როცა წუთი მოგეცემა, გადაიღე ფოტო, ჩაწერე ერთ წუთამდე ვიდეო ან დაწერე რამდენიმე სიტყვა, და თუ გინდა, ხმოვანი ჩანაწერიც დაამატე. ადგილი მხოლოდ მაშინ ინახება, თუ შენ თვითონ მოისურვებ, და სიზუსტესაც თავად ირჩევ.</p>
+      <p>შენი დღიური ერთ ფაილად შესანახად გახსენი პარამეტრები › სარეზერვო ასლი. ადგილს თავად ირჩევ: Files-ში, iCloud Drive-ზე ან კომპიუტერზე.</p>
       <p>MimoDays უფასოა, ყველა ფუნქცია ღიაა და გამოწერა არ არის.</p>
       <p class="guide-store"><a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-en.svg" alt="ჩამოტვირთეთ App Store-დან" width="120" height="40"></a></p>
       <h2>სია ნებისმიერი დღიურის აპისთვის</h2>
       <p>სანამ აპს დღიურს ანდობ, შეამოწმე:</p>
       <ul>
-        <li><strong>App Privacy განყოფილება</strong> მის App Store-ის გვერდზე. „მონაცემები არ გროვდება“ — ეს არის ის, რაც უნდა ნახო. „მონაცემები დაკავშირებულია შენთან“ საპირისპიროს ნიშნავს.</li>
+        <li><strong>აპის კონფიდენციალურობა.</strong> App Store-ის გვერდზე მოძებნე „მონაცემები არ გროვდება“. თუ „მონაცემები დაკავშირებულია შენთან“ წერია, შეამოწმე, რა მონაცემებს აგროვებს აპი და რატომ.</li>
         <li><strong>რეგისტრაცია.</strong> თუ ერთი სიტყვის დაწერამდე ელფოსტას ან ტელეფონის ნომერს გთხოვს, შენი ჩანაწერები ანგარიშს უკავშირდება.</li>
-        <li><strong>ექსპორტი.</strong> შეგიძლია ყველა ჩანაწერი გაიტანო ფაილად, რომელსაც თავად შეინახავ? თუ არა, შენი დღიური აპს ეკუთვნის.</li>
+        <li><strong>ექსპორტი.</strong> შეგიძლია ყველა ჩანაწერი ფაილად შეინახო, რომელიც აპის მიტოვების შემთხვევაშიც დაგრჩეს?</li>
         <li><strong>ჩაკეტვა.</strong> ჩაშენებული ჩაკეტვა ან სულ მცირე iOS-ის „Face ID-ის მოთხოვნა“.</li>
         <li><strong>შეტყობინებები.</strong> დარწმუნდი, რომ ისინი შენს ჩანაწერებს ჩაკეტილ ეკრანზე არ აჩვენებენ.</li>
       </ul>
       <h2>პატარა ჩვევები, რომლებიც გამოგადგება</h2>
       <ul>
         <li>დააყენე iPhone ისე, რომ დადებისას სწრაფად ჩაიკეტოს.</li>
-        <li>სანამ სარეზერვო ასლს არ შექმნი, ნუ დაწერ იმას, რის დაკარგვაც გატკენს. თვეში ან ორში ერთხელ შექმენი ასლი.</li>
+        <li>დღიურის სარეზერვო ასლი ყოველ ერთ-ორ თვეში ერთხელ გააკეთე. ასლი ისე შეინახე, რომ ტელეფონის დაკარგვის შემთხვევაშიც მიწვდე.</li>
         <li>თუ iPad-ს ოჯახთან იზიარებ, იქაც ჩაკეტე დღიური.</li>
       </ul>
       <h2>ხშირად დასმული კითხვები</h2>
       <p><strong>Apple-ის Journal აპი პირადია?</strong><br>Journal კონფიდენციალურობის გათვალისწინებითაა შექმნილი და ჩაკეტვა შესაძლებელია. ის iCloud-ით სინქრონიზდება, რაც ნიშნავს, რომ შენი ჩანაწერები Apple-ის ანგარიშს უკავშირდება.</p>
-      <p><strong>რა დაემართება ჩემს MimoDays-ის დღიურს, თუ ტელეფონს დავკარგავ?</strong><br>რაც ბოლო სარეზერვო ასლშია, დაცულია. ახალ iPhone-ზე დააყენე MimoDays, გახსენი პარამეტრები › სარეზერვო ასლი და აღადგინე სარეზერვო ფაილიდან.</p>
+      <p><strong>რა მოუვა ჩემს MimoDays-ის დღიურს, თუ ტელეფონს დავკარგავ?</strong><br> თუ სარეზერვო ასლი დაკარგული ტელეფონის გარდა სხვაგან შეინახე, ყველაფერი ამ ფაილიდან დაგიბრუნდება. ახალ iPhone-ზე დააყენე MimoDays, გახსენი პარამეტრები › სარეზერვო ასლი და ფაილიდან აღადგინე.</p>
       <p><strong>შემიძლია დღიურის წარმოება წერის გარეშე?</strong><br>კი. MimoDays-ში მომენტი შეიძლება მხოლოდ ფოტო ან ვიდეო იყოს, ტექსტის ნაცვლად კი ხმოვანი ჩანაწერი.</p>
       <p class="compare-note"><em>Journal არის Apple Inc.-ის სავაჭრო ნიშანი. MimoDays Apple-თან დაკავშირებული არ არის.</em></p>
-      <p><a href="/ka/guides/">ყველა სტატია</a></p>
+      </div>
     </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">აწარმოე დღიური, რომელიც შენი რჩება.</h2>
-          <p class="lead">უფასო, ანგარიშისა და რეკლამის გარეშე.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-en.svg" alt="ჩამოტვირთეთ App Store-დან" width="120" height="40"></a>
+        <h2 class="h2" id="cards-title">შემდეგ წაიკითხე</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/blossom.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/ka/guides/photo-a-day-challenge/">გამოწვევა „დღეში ერთი ფოტო“ 2027</a></h3><p>როგორ გააკეთო „დღეში ერთი ფოტო“ გამოწვევა 2027 წელს: მარტივი წესები, 31 იდეა იანვრისთვის, სად შეინახო ფოტოები iPhone-ზე და როგორ გააგრძელო მეორე კვირის შემდეგ.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dog.webp" alt="" width="319" height="464" loading="lazy"><h3><a href="/ka/guides/1-second-a-day-video/">როგორ გააკეთო „დღეში ერთი წამი“ ვიდეო 2027 წლისთვის</a></h3><p>როგორ გააკეთო „დღეში ერთი წამი“ ვიდეო 1 იანვრიდან: ხელით, კამერით, Photos-ითა და iMovie-ით, ან MimoDays-ში. ასევე რჩევები პირველი კვირისთვის.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/coffee.webp" alt="" width="540" height="362" loading="lazy"><h3><a href="/ka/guides/video-diary-iphone/">როგორ აწარმოო ვიდეოდღიური iPhone-ზე</a></h3><p>ვიდეოდღიური iPhone-ზე მარტივად: კამერა და Photos, Apple Journal და MimoDays. რა გადაიღო, რამდენი და როგორ აქციო ის ფილმად.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">აწარმოე დღიური, რომელიც შენი რჩება.</h2>
+            <p class="lead">უფასო, ანგარიშისა და რეკლამის გარეშე.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-en.svg" alt="ჩამოტვირთეთ App Store-დან" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

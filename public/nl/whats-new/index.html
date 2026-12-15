@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/whats-new/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/whats-new/">
@@ -57,7 +60,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MimoDays", "item": "https://mimodays.com/nl/"}, {"@type": "ListItem", "position": 2, "name": "Wat is er nieuw in MimoDays", "item": "https://mimodays.com/nl/whats-new/"}]}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">Ga naar inhoud</a>
 
   <header class="site-header">
@@ -83,105 +86,119 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Updates</p>
-      <h1>Wat is er nieuw in MimoDays</h1>
-      <p class="intro">Elke versie en wat die bracht, en waar ik nu aan werk. Alle functies zijn gratis, en elke update ook.</p>
-      <h2 id="next">Wat er hierna komt</h2>
-      <p>Gepland voor de volgende versies, in willekeurige volgorde. Geen datums: alles komt uit zodra het klaar is.</p>
-      <ul class="next">
-        <li>Een nieuw Vandaag-scherm.</li>
-        <li>Originelen op volle grootte in je eigen iCloud, met een kleinere kopie op je iPhone.</li>
-        <li>MimoDays op Apple Watch.</li>
-        <li>Ondertitels op basis van wat er in je video’s gezegd wordt. Deze wordt eerst onderzocht, dus hij kan nog veranderen.</li>
-        <li>Live Photos in de camera van MimoDays. Dit onderzoek ik eerst nog, dus het kan nog veranderen.</li>
-      </ul>
-      <p>Heb je een idee? Mail naar <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>.</p>
-      <section class="release cut" data-radius="26" data-amp="3" aria-labelledby="v109">
-        <p class="release__when">December 2026</p>
-        <h2 id="v109">Versie 1.0.9</h2>
-        <ul>
-          <li>Tekst, stickers, confetti, vuurwerk, sterretjes, sneeuw en hartjes over je video’s: verplaats, draai en wijzig de grootte met je vingers.</li>
-          <li>Videostijlen: oude film, vervaagd, warm, koud, zwart-wit, pittig.</li>
-          <li>Meerdere nummers en voice-overs in één film, elk waar je wilt, en het geluid van elke clip met zachte fades.</li>
-          <li>Een film van één moment.</li>
-          <li>Houd de sluiterknop vast om op te nemen.</li>
-          <li>Slow motion met 120 of 240 fps, en video met 30 of 60 fps.</li>
-          <li>Videostabilisatie.</li>
-          <li>Voeg stickers en effecten direct op de camera toe, voor of tijdens het filmen.</li>
-          <li>Leg een moment vast vanaf het toegangsscherm zonder te ontgrendelen.</li>
-          <li>Knip het begin en eind van een video bij nadat je hem hebt opgenomen.</li>
-          <li>Bewaar maar één van de twee camera’s van een moment.</li>
-          <li>Een moment dat alleen een spraaknotitie is.</li>
-          <li>Dagboeksuggesties halen alles binnen: foto’s, video’s, workouts, nummers, plekken.</li>
-          <li>Vergrendel momenten, dagen en collecties met een patroon of Face ID.</li>
-          <li>Een verborgen kluis die nergens te zien is tot je hem opent.</li>
-          <li>Je momenten als Mozaïek, met een datumtab om door de maanden te springen.</li>
-          <li>Een verrassing die wacht op het toegangsscherm.</li>
-          <li>Soepeler scrollen.</li>
-        </ul>
-      </section>
-      <section class="release cut" data-radius="26" data-amp="3" aria-labelledby="v108">
-        <p class="release__when">December 2026</p>
-        <h2 id="v108">Versie 1.0.8</h2>
-        <ul>
-          <li>Stemming vastleggen: een nieuw onderdeel in Moment toevoegen. Kies een van de vijf gezichten, voeg een paar woorden toe als je wilt, en de dag bewaart hoe die aanvoelde.</li>
-          <li>Voeg toe aan MimoDays vanuit elke app: deel foto’s, Live Photos, video’s of tekst en ze worden momenten. Importeer uit Foto’s staat nu ook in Moment toevoegen.</li>
-          <li>Meer controle over het aantal seconden dat een video duurt.</li>
-          <li>Optioneel automatisch opnemen wanneer de camera opent vanuit een verrassing of via een bedieningselement.</li>
-          <li>Films bevatten elk soort moment: video’s, foto’s, Live Photos, momenten in woorden en stemmingen. Eén seconde per dag geeft elke dag nu precies één seconde.</li>
-          <li>Je jaar als film: vanaf 31 december stelt MimoDays die voor, klaar in 9:16 voor TikTok, Instagram Reels en YouTube Shorts.</li>
-          <li>Widgets op het vergrendelscherm en in StandBy. Widgets worden nu bijgewerkt zodra je een moment opslaat. Op deze dag wacht niet langer een jaar: tot er een moment uit eerdere jaren is, toont het een eerder moment.</li>
-          <li>Spraaknotities worden voor je uitgeschreven op iOS 26 en later, in 17 talen.</li>
-          <li>Een focusfilter, en Video’s tegelijk kan nu worden uitgezet.</li>
-          <li>Kleine vieringen bij mijlpalen.</li>
-          <li>Opgelost: met het selfievenster verborgen wordt je gezicht nooit de foto; Opnieuw vraagt om bevestiging voordat een opname met tags of een stemming wordt weggegooid; een bewaarde verrassing ziet er niet meer onbeantwoord uit; plus oplossingen voor VoiceOver en Stembediening.</li>
-        </ul>
-      </section>
-      <section class="release cut" data-radius="26" data-amp="3" aria-labelledby="v107">
-        <p class="release__when">December 2026</p>
-        <h2 id="v107">Versie 1.0.7</h2>
-        <ul>
-          <li>De camera met één druk: open hem vanaf het toegangsscherm, het bedieningspaneel, met Siri of de actieknop.</li>
-          <li>Widgets: ‘Op deze dag’ en ‘Willekeurige herinnering’ op je beginscherm.</li>
-          <li>Momenten in woorden: schrijf een moment op als er niets te filmen valt.</li>
-          <li>Uit je fotobibliotheek: haal foto’s, Live Photos met hun beweging en video’s binnen. Op een dag waarop er nog geen moment is, biedt MimoDays je aan wat je die dag hebt vastgelegd.</li>
-          <li>Dagboeksuggesties: begin een moment vanuit een suggestie die iOS op je iPhone doet.</li>
-          <li>Tags en stemming: markeer een moment op jouw manier en vind het terug via zoeken.</li>
-          <li>Verbergen in herinneringen: houd een moment of een hele dag buiten ‘Op deze dag’, widgets en automatische films.</li>
-          <li>Toen &amp; nu: leg dezelfde scène opnieuw vast en zie ze naast elkaar.</li>
-          <li>Eén seconde per dag: een film van je maand of jaar, één ogenblik per dag.</li>
-          <li>‘Herinner me later’ bij een verrassing, en een optionele herinnering op een vast tijdstip op dagen zonder verrassing.</li>
-          <li>Op iOS 26 gaat het exporteren van films door als je de app verlaat.</li>
-          <li>Zoom en tik om scherp te stellen in de camera, en een keuze voor de videogrootte om je bibliotheek kleiner te houden.</li>
-          <li>Opslag: Verkleinen maakt oudere video’s kleiner, en Originelen verplaatsen bewaart de bestanden op volle grootte in een map in Bestanden of op een schijf, met een compacte kopie op je iPhone.</li>
-          <li>Veel oplossingen voor VoiceOver, Stemregie, grotere tekst en talen die van rechts naar links worden geschreven.</li>
-        </ul>
-      </section>
-      <section class="release cut" data-radius="26" data-amp="3" aria-labelledby="v105">
-        <p class="release__when">November 2026 · de eerste versie</p>
-        <h2 id="v105">Versie 1.0.5</h2>
-        <ul>
-          <li>Een verrassing op een willekeurig moment: een melding vraagt je om vast te leggen wat er om je heen is, precies op dat moment. Jij kiest hoe vaak, op welke dagen en tussen welke tijden.</li>
-          <li>Beide camera’s tegelijk: het beeld voor je en je gezicht in een klein venster, op iPhones die beide camera’s tegelijk kunnen gebruiken.</li>
-          <li>Foto’s en video’s met een bijschrift, een notitie of een spraaknotitie. De tijd wordt automatisch bewaard, de plek alleen als jij dat wilt.</li>
-          <li>Herinneringen op datum en plek: een kalender, een kaart, een tijdlijn, Collecties en ‘Op deze dag’.</li>
-          <li>Films: kies een maand, een jaar, een plek of een andere periode, en MimoDays maakt een korte film met je bijschriften en stemmen. Kort hem in, verander de volgorde, voeg muziek toe en exporteer hem.</li>
-          <li>Privé vanaf het begin: geen account, geen feed, geen advertenties, geen tracking. Je momenten blijven op je iPhone, App-vergrendeling beschermt ze met Face ID, en reservekopieën zijn bestanden die je zelf bewaart.</li>
-          <li>22 talen, en je kunt de taal wijzigen in Instellingen.</li>
-        </ul>
-      </section>
-    </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Updates</p>
+          <h1 class="h1" id="page-title">Wat is er nieuw in MimoDays</h1>
+          <p class="lead">Elke versie en wat die bracht, en waar ik nu aan werk. Alle functies zijn gratis, en elke update ook.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/cake.webp" alt="" width="400" height="527"><img src="/assets/home/blossom.webp" alt="" width="349" height="383"><img src="/assets/home/coffee.webp" alt="" width="540" height="362"></div></div>
+      </div>
+    </section>
+
+    <section class="news">
+      <div class="wrap news__row">
+        <div class="news__next cut" data-radius="30" data-amp="4">
+          <h2 class="h3" id="next">Wat er hierna komt</h2>
+          <p>Gepland voor de volgende versies, in willekeurige volgorde. Geen datums: alles komt uit zodra het klaar is.</p>
+          <ul class="next">
+            <li>Een nieuw Vandaag-scherm.</li>
+            <li>Originelen op volle grootte in je eigen iCloud, met een kleinere kopie op je iPhone.</li>
+            <li>MimoDays op Apple Watch.</li>
+            <li>Ondertitels op basis van wat er in je video’s gezegd wordt. Deze wordt eerst onderzocht, dus hij kan nog veranderen.</li>
+            <li>Live Photos in de camera van MimoDays. Dit onderzoek ik eerst nog, dus het kan nog veranderen.</li>
+          </ul>
+          <p>Heb je een idee? Mail naar <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>.</p>
+        </div>
+        <div class="news__list">
+          <section class="release cut" data-radius="26" data-amp="3" aria-labelledby="v109">
+            <p class="release__when">December 2026</p>
+            <h2 class="h3" id="v109">Versie 1.0.9</h2>
+            <ul>
+            <li>Tekst, stickers, confetti, vuurwerk, sterretjes, sneeuw en hartjes over je video’s: verplaats, draai en wijzig de grootte met je vingers.</li>
+            <li>Videostijlen: oude film, vervaagd, warm, koud, zwart-wit, pittig.</li>
+            <li>Meerdere nummers en voice-overs in één film, elk waar je wilt, en het geluid van elke clip met zachte fades.</li>
+            <li>Een film van één moment.</li>
+            <li>Houd de sluiterknop vast om op te nemen.</li>
+            <li>Slow motion met 120 of 240 fps, en video met 30 of 60 fps.</li>
+            <li>Videostabilisatie.</li>
+            <li>Voeg stickers en effecten direct op de camera toe, voor of tijdens het filmen.</li>
+            <li>Leg een moment vast vanaf het toegangsscherm zonder te ontgrendelen.</li>
+            <li>Knip het begin en eind van een video bij nadat je hem hebt opgenomen.</li>
+            <li>Bewaar maar één van de twee camera’s van een moment.</li>
+            <li>Een moment dat alleen een spraaknotitie is.</li>
+            <li>Dagboeksuggesties halen alles binnen: foto’s, video’s, workouts, nummers, plekken.</li>
+            <li>Vergrendel momenten, dagen en collecties met een patroon of Face ID.</li>
+            <li>Een verborgen kluis die nergens te zien is tot je hem opent.</li>
+            <li>Je momenten als Mozaïek, met een datumtab om door de maanden te springen.</li>
+            <li>Een verrassing die wacht op het toegangsscherm.</li>
+            <li>Soepeler scrollen.</li>
+            </ul>
+          </section>
+          <section class="release cut" data-radius="26" data-amp="3" aria-labelledby="v108">
+            <p class="release__when">December 2026</p>
+            <h2 class="h3" id="v108">Versie 1.0.8</h2>
+            <ul>
+            <li>Stemming vastleggen: een nieuw onderdeel in Moment toevoegen. Kies een van de vijf gezichten, voeg een paar woorden toe als je wilt, en de dag bewaart hoe die aanvoelde.</li>
+            <li>Voeg toe aan MimoDays vanuit elke app: deel foto’s, Live Photos, video’s of tekst en ze worden momenten. Importeer uit Foto’s staat nu ook in Moment toevoegen.</li>
+            <li>Meer controle over het aantal seconden dat een video duurt.</li>
+            <li>Optioneel automatisch opnemen wanneer de camera opent vanuit een verrassing of via een bedieningselement.</li>
+            <li>Films bevatten elk soort moment: video’s, foto’s, Live Photos, momenten in woorden en stemmingen. Eén seconde per dag geeft elke dag nu precies één seconde.</li>
+            <li>Je jaar als film: vanaf 31 december stelt MimoDays die voor, klaar in 9:16 voor TikTok, Instagram Reels en YouTube Shorts.</li>
+            <li>Widgets op het vergrendelscherm en in StandBy. Widgets worden nu bijgewerkt zodra je een moment opslaat. Op deze dag wacht niet langer een jaar: tot er een moment uit eerdere jaren is, toont het een eerder moment.</li>
+            <li>Spraaknotities worden voor je uitgeschreven op iOS 26 en later, in 17 talen.</li>
+            <li>Een focusfilter, en Video’s tegelijk kan nu worden uitgezet.</li>
+            <li>Kleine vieringen bij mijlpalen.</li>
+            <li>Opgelost: met het selfievenster verborgen wordt je gezicht nooit de foto; Opnieuw vraagt om bevestiging voordat een opname met tags of een stemming wordt weggegooid; een bewaarde verrassing ziet er niet meer onbeantwoord uit; plus oplossingen voor VoiceOver en Stembediening.</li>
+            </ul>
+          </section>
+          <section class="release cut" data-radius="26" data-amp="3" aria-labelledby="v107">
+            <p class="release__when">December 2026</p>
+            <h2 class="h3" id="v107">Versie 1.0.7</h2>
+            <ul>
+            <li>De camera met één druk: open hem vanaf het toegangsscherm, het bedieningspaneel, met Siri of de actieknop.</li>
+            <li>Widgets: ‘Op deze dag’ en ‘Willekeurige herinnering’ op je beginscherm.</li>
+            <li>Momenten in woorden: schrijf een moment op als er niets te filmen valt.</li>
+            <li>Uit je fotobibliotheek: haal foto’s, Live Photos met hun beweging en video’s binnen. Op een dag waarop er nog geen moment is, biedt MimoDays je aan wat je die dag hebt vastgelegd.</li>
+            <li>Dagboeksuggesties: begin een moment vanuit een suggestie die iOS op je iPhone doet.</li>
+            <li>Tags en stemming: markeer een moment op jouw manier en vind het terug via zoeken.</li>
+            <li>Verbergen in herinneringen: houd een moment of een hele dag buiten ‘Op deze dag’, widgets en automatische films.</li>
+            <li>Toen &amp; nu: leg dezelfde scène opnieuw vast en zie ze naast elkaar.</li>
+            <li>Eén seconde per dag: een film van je maand of jaar, één ogenblik per dag.</li>
+            <li>‘Herinner me later’ bij een verrassing, en een optionele herinnering op een vast tijdstip op dagen zonder verrassing.</li>
+            <li>Op iOS 26 gaat het exporteren van films door als je de app verlaat.</li>
+            <li>Zoom en tik om scherp te stellen in de camera, en een keuze voor de videogrootte om je bibliotheek kleiner te houden.</li>
+            <li>Opslag: Verkleinen maakt oudere video’s kleiner, en Originelen verplaatsen bewaart de bestanden op volle grootte in een map in Bestanden of op een schijf, met een compacte kopie op je iPhone.</li>
+            <li>Veel oplossingen voor VoiceOver, Stemregie, grotere tekst en talen die van rechts naar links worden geschreven.</li>
+            </ul>
+          </section>
+          <section class="release cut" data-radius="26" data-amp="3" aria-labelledby="v105">
+            <p class="release__when">November 2026 · de eerste versie</p>
+            <h2 class="h3" id="v105">Versie 1.0.5</h2>
+            <ul>
+            <li>Een verrassing op een willekeurig moment: een melding vraagt je om vast te leggen wat er om je heen is, precies op dat moment. Jij kiest hoe vaak, op welke dagen en tussen welke tijden.</li>
+            <li>Beide camera’s tegelijk: het beeld voor je en je gezicht in een klein venster, op iPhones die beide camera’s tegelijk kunnen gebruiken.</li>
+            <li>Foto’s en video’s met een bijschrift, een notitie of een spraaknotitie. De tijd wordt automatisch bewaard, de plek alleen als jij dat wilt.</li>
+            <li>Herinneringen op datum en plek: een kalender, een kaart, een tijdlijn, Collecties en ‘Op deze dag’.</li>
+            <li>Films: kies een maand, een jaar, een plek of een andere periode, en MimoDays maakt een korte film met je bijschriften en stemmen. Kort hem in, verander de volgorde, voeg muziek toe en exporteer hem.</li>
+            <li>Privé vanaf het begin: geen account, geen feed, geen advertenties, geen tracking. Je momenten blijven op je iPhone, App-vergrendeling beschermt ze met Face ID, en reservekopieën zijn bestanden die je zelf bewaart.</li>
+            <li>22 talen, en je kunt de taal wijzigen in Instellingen.</li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">Een gewone dag. <br>Een verhaal om te bewaren.</h2>
-          <p class="lead">Verzamel de kleine stukjes van je leven met MimoDays.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-nl.svg" alt="Download in de App Store" width="120" height="40"></a>
-            <span class="hand">Voor het echte leven, niet alleen de hoogtepunten.</span>
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">Wat wil je <br>van vandaag onthouden?</h2>
+            <p class="lead">Begin met één klein stukje.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-nl.svg" alt="Download in de App Store" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

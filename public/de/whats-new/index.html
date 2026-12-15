@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/whats-new/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/whats-new/">
@@ -57,7 +60,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MimoDays", "item": "https://mimodays.com/de/"}, {"@type": "ListItem", "position": 2, "name": "Neuigkeiten in MimoDays", "item": "https://mimodays.com/de/whats-new/"}]}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">Zum Inhalt springen</a>
 
   <header class="site-header">
@@ -83,105 +86,119 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Updates</p>
-      <h1>Neuigkeiten in MimoDays</h1>
-      <p class="intro">Jede Version und was sie gebracht hat, und woran ich als Nächstes arbeite. Alle Funktionen sind kostenlos, und jedes Update auch.</p>
-      <h2 id="next">Als Nächstes</h2>
-      <p>Geplant für die nächsten Versionen, in keiner bestimmten Reihenfolge. Ohne Termine: Alles kommt, sobald es fertig ist.</p>
-      <ul class="next">
-        <li>Ein neuer Heute-Bildschirm.</li>
-        <li>Originale in voller Größe in deiner eigenen iCloud, mit einer kleineren Kopie auf deinem iPhone.</li>
-        <li>MimoDays auf der Apple Watch.</li>
-        <li>Untertitel aus dem, was in deinen Videos gesagt wird. Das wird gerade erst geprüft und kann sich noch ändern.</li>
-        <li>Live Photos in der MimoDays-Kamera. Das wird erst noch erkundet und kann sich also ändern.</li>
-      </ul>
-      <p>Hast du eine Idee? Schreib an <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>.</p>
-      <section class="release cut" data-radius="26" data-amp="3" aria-labelledby="v109">
-        <p class="release__when">Dezember 2026</p>
-        <h2 id="v109">Version 1.0.9</h2>
-        <ul>
-          <li>Text, Sticker, Konfetti, Feuerwerk, Wunderkerzen, Schnee und Herzen über deinen Videos: mit den Fingern verschieben, drehen und skalieren.</li>
-          <li>Video-Stile: alter Film, verblasst, warm, kalt, Schwarzweiß, kräftig.</li>
-          <li>Mehrere Songs und Voice-overs in einem Film, jeweils da, wo du sie willst, und der Ton jedes Clips mit sanften Übergängen.</li>
-          <li>Ein Film aus einem einzigen Moment.</li>
-          <li>Halte den Auslöser gedrückt, um aufzunehmen.</li>
-          <li>Zeitlupe mit 120 oder 240 fps und Video mit 30 oder 60 fps.</li>
-          <li>Videostabilisierung.</li>
-          <li>Füge Sticker und Effekte direkt auf der Kamera hinzu, vor oder während du filmst.</li>
-          <li>Halte einen Moment vom Sperrbildschirm aus fest, ohne zu entsperren.</li>
-          <li>Kürze Anfang und Ende eines Videos nach der Aufnahme.</li>
-          <li>Behalte nur eine der beiden Kameras eines Moments.</li>
-          <li>Ein Moment, der nur eine Sprachnotiz ist.</li>
-          <li>Journaling-Vorschläge bringen alles mit: Fotos, Videos, Workouts, Songs, Orte.</li>
-          <li>Sperr Momente, Tage und Sammlungen mit einem Muster oder Face ID.</li>
-          <li>Ein versteckter Tresor, der nirgends auftaucht, bis du ihn öffnest.</li>
-          <li>Deine Momente als Mosaik, mit einem Datumsreiter, um durch die Monate zu springen.</li>
-          <li>Eine wartende Überraschung auf dem Sperrbildschirm.</li>
-          <li>Flüssigeres Scrollen.</li>
-        </ul>
-      </section>
-      <section class="release cut" data-radius="26" data-amp="3" aria-labelledby="v108">
-        <p class="release__when">Dezember 2026</p>
-        <h2 id="v108">Version 1.0.8</h2>
-        <ul>
-          <li>Stimmung festhalten: ein neuer Eintrag bei „Moment hinzufügen“. Wähle eines von fünf Gesichtern, füge ein paar Worte hinzu, wenn du magst, und der Tag bewahrt, wie er sich angefühlt hat.</li>
-          <li>„Zu MimoDays hinzufügen“ aus jeder App: Teile Fotos, Live Photos, Videos oder Text, und sie werden zu Momenten. „Aus Fotos importieren“ gibt es jetzt auch bei „Moment hinzufügen“.</li>
-          <li>Genauere Kontrolle darüber, wie viele Sekunden ein Video dauert.</li>
-          <li>Optionales automatisches Aufnehmen, wenn die Kamera über eine Überraschung oder ein Steuerelement geöffnet wird.</li>
-          <li>Filme nehmen jede Art von Moment auf: Videos, Fotos, Live Photos, Momente in Worten und Stimmungen. „Eine Sekunde pro Tag“ gibt jedem Tag jetzt genau eine Sekunde.</li>
-          <li>Dein Jahr als Film: Ab dem 31. Dezember schlägt MimoDays ihn vor, fertig in 9:16 für TikTok, Instagram Reels und YouTube Shorts.</li>
-          <li>Widgets für Sperrbildschirm und StandBy. Widgets aktualisieren sich jetzt, sobald du einen Moment speicherst. „An diesem Tag“ wartet nicht mehr ein Jahr: Bis es einen Moment aus früheren Jahren gibt, zeigt es einen früheren Moment.</li>
-          <li>Sprachnotizen werden für dich mitgeschrieben, ab iOS 26 und in 17 Sprachen.</li>
-          <li>Ein Fokusfilter, und „Videos gleichzeitig“ lässt sich jetzt ausschalten.</li>
-          <li>Kleine Feiern bei Meilensteinen.</li>
-          <li>Behoben: Mit ausgeblendetem Selfie-Fenster wird dein Gesicht nie zum Foto; „Neu aufnehmen“ fragt nach, bevor eine Aufnahme mit Tags oder einer Stimmung verworfen wird; eine gespeicherte Überraschung sieht nicht mehr unbeantwortet aus; dazu Korrekturen für VoiceOver und Sprachsteuerung.</li>
-        </ul>
-      </section>
-      <section class="release cut" data-radius="26" data-amp="3" aria-labelledby="v107">
-        <p class="release__when">Dezember 2026</p>
-        <h2 id="v107">Version 1.0.7</h2>
-        <ul>
-          <li>Die Kamera mit einem Druck: Öffne sie vom Sperrbildschirm, aus dem Kontrollzentrum, mit Siri oder der Aktionstaste.</li>
-          <li>Widgets: „An diesem Tag“ und „Zufällige Erinnerung“ auf deinem Home-Bildschirm.</li>
-          <li>Momente in Worten: Schreib einen Moment auf, wenn es nichts zu filmen gibt.</li>
-          <li>Aus deiner Mediathek: Hol dir Fotos, Live Photos mit ihrer Bewegung und Videos. An einem Tag, an dem es noch keinen Moment gibt, bietet dir MimoDays an, was du an diesem Tag aufgenommen hast.</li>
-          <li>Journaling-Vorschläge: Beginne einen Moment mit einem Vorschlag, den iOS auf deinem iPhone macht.</li>
-          <li>Tags und Stimmung: Markiere einen Moment auf deine Art und finde ihn in der Suche wieder.</li>
-          <li>In Erinnerungen ausblenden: Halte einen Moment oder einen ganzen Tag aus „An diesem Tag“, den Widgets und automatischen Filmen heraus.</li>
-          <li>Damals &amp; Heute: Nimm dieselbe Szene noch einmal auf und sieh beide nebeneinander.</li>
-          <li>Eine Sekunde pro Tag: ein Film über deinen Monat oder dein Jahr, ein Augenblick pro Tag.</li>
-          <li>„Später erinnern“ bei einer Überraschung und eine optionale Erinnerung zu einer festen Uhrzeit an Tagen ohne Überraschung.</li>
-          <li>Unter iOS 26 werden Filme weiter exportiert, wenn du die App verlässt.</li>
-          <li>Zoom und Tippen zum Fokussieren in der Kamera sowie eine Auswahl der Videogröße, damit deine Bibliothek weniger Platz braucht.</li>
-          <li>Speicher: Verkleinern macht ältere Videos kleiner, und Originale auslagern legt die Dateien in voller Größe in einen Ordner in Dateien oder auf ein Laufwerk, mit einer kompakten Kopie auf deinem iPhone.</li>
-          <li>Viele Fehlerbehebungen für VoiceOver, Sprachsteuerung, größeren Text und Sprachen, die von rechts nach links geschrieben werden.</li>
-        </ul>
-      </section>
-      <section class="release cut" data-radius="26" data-amp="3" aria-labelledby="v105">
-        <p class="release__when">November 2026 · die erste Version</p>
-        <h2 id="v105">Version 1.0.5</h2>
-        <ul>
-          <li>Eine Überraschung zu einer zufälligen Zeit: Eine Mitteilung bittet dich, sofort festzuhalten, was um dich herum ist. Du wählst, wie oft, an welchen Tagen und zwischen welchen Uhrzeiten.</li>
-          <li>Beide Kameras gleichzeitig: die Szene vor dir und dein Gesicht in einem kleinen Fenster, auf iPhones, die beide Kameras zusammen nutzen können.</li>
-          <li>Fotos und Videos mit Bildunterschrift, Notiz oder Sprachnotiz. Die Uhrzeit wird automatisch gespeichert, der Ort nur, wenn du möchtest.</li>
-          <li>Erinnerungen nach Datum und Ort: Kalender, Karte, Zeitleiste, Sammlungen und „An diesem Tag“.</li>
-          <li>Filme: Wähle einen Monat, ein Jahr, einen Ort oder einen beliebigen Zeitraum, und MimoDays macht daraus einen kurzen Film mit deinen Bildunterschriften und Stimmen. Kürze ihn, ändere die Reihenfolge, füge Musik hinzu und exportiere ihn.</li>
-          <li>Von Grund auf privat: kein Account, kein Feed, keine Werbung, kein Tracking. Deine Momente bleiben auf deinem iPhone, die App-Sperre schützt sie mit Face ID, und Backups sind Dateien, die du behältst.</li>
-          <li>22 Sprachen, und du kannst die Sprache in den Einstellungen wechseln.</li>
-        </ul>
-      </section>
-    </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Updates</p>
+          <h1 class="h1" id="page-title">Neuigkeiten in MimoDays</h1>
+          <p class="lead">Jede Version und was sie gebracht hat, und woran ich als Nächstes arbeite. Alle Funktionen sind kostenlos, und jedes Update auch.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/cake.webp" alt="" width="400" height="527"><img src="/assets/home/blossom.webp" alt="" width="349" height="383"><img src="/assets/home/coffee.webp" alt="" width="540" height="362"></div></div>
+      </div>
+    </section>
+
+    <section class="news">
+      <div class="wrap news__row">
+        <div class="news__next cut" data-radius="30" data-amp="4">
+          <h2 class="h3" id="next">Als Nächstes</h2>
+          <p>Geplant für die nächsten Versionen, in keiner bestimmten Reihenfolge. Ohne Termine: Alles kommt, sobald es fertig ist.</p>
+          <ul class="next">
+            <li>Ein neuer Heute-Bildschirm.</li>
+            <li>Originale in voller Größe in deiner eigenen iCloud, mit einer kleineren Kopie auf deinem iPhone.</li>
+            <li>MimoDays auf der Apple Watch.</li>
+            <li>Untertitel aus dem, was in deinen Videos gesagt wird. Das wird gerade erst geprüft und kann sich noch ändern.</li>
+            <li>Live Photos in der MimoDays-Kamera. Das wird erst noch erkundet und kann sich also ändern.</li>
+          </ul>
+          <p>Hast du eine Idee? Schreib an <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>.</p>
+        </div>
+        <div class="news__list">
+          <section class="release cut" data-radius="26" data-amp="3" aria-labelledby="v109">
+            <p class="release__when">Dezember 2026</p>
+            <h2 class="h3" id="v109">Version 1.0.9</h2>
+            <ul>
+            <li>Text, Sticker, Konfetti, Feuerwerk, Wunderkerzen, Schnee und Herzen über deinen Videos: mit den Fingern verschieben, drehen und skalieren.</li>
+            <li>Video-Stile: alter Film, verblasst, warm, kalt, Schwarzweiß, kräftig.</li>
+            <li>Mehrere Songs und Voice-overs in einem Film, jeweils da, wo du sie willst, und der Ton jedes Clips mit sanften Übergängen.</li>
+            <li>Ein Film aus einem einzigen Moment.</li>
+            <li>Halte den Auslöser gedrückt, um aufzunehmen.</li>
+            <li>Zeitlupe mit 120 oder 240 fps und Video mit 30 oder 60 fps.</li>
+            <li>Videostabilisierung.</li>
+            <li>Füge Sticker und Effekte direkt auf der Kamera hinzu, vor oder während du filmst.</li>
+            <li>Halte einen Moment vom Sperrbildschirm aus fest, ohne zu entsperren.</li>
+            <li>Kürze Anfang und Ende eines Videos nach der Aufnahme.</li>
+            <li>Behalte nur eine der beiden Kameras eines Moments.</li>
+            <li>Ein Moment, der nur eine Sprachnotiz ist.</li>
+            <li>Journaling-Vorschläge bringen alles mit: Fotos, Videos, Workouts, Songs, Orte.</li>
+            <li>Sperr Momente, Tage und Sammlungen mit einem Muster oder Face ID.</li>
+            <li>Ein versteckter Tresor, der nirgends auftaucht, bis du ihn öffnest.</li>
+            <li>Deine Momente als Mosaik, mit einem Datumsreiter, um durch die Monate zu springen.</li>
+            <li>Eine wartende Überraschung auf dem Sperrbildschirm.</li>
+            <li>Flüssigeres Scrollen.</li>
+            </ul>
+          </section>
+          <section class="release cut" data-radius="26" data-amp="3" aria-labelledby="v108">
+            <p class="release__when">Dezember 2026</p>
+            <h2 class="h3" id="v108">Version 1.0.8</h2>
+            <ul>
+            <li>Stimmung festhalten: ein neuer Eintrag bei „Moment hinzufügen“. Wähle eines von fünf Gesichtern, füge ein paar Worte hinzu, wenn du magst, und der Tag bewahrt, wie er sich angefühlt hat.</li>
+            <li>„Zu MimoDays hinzufügen“ aus jeder App: Teile Fotos, Live Photos, Videos oder Text, und sie werden zu Momenten. „Aus Fotos importieren“ gibt es jetzt auch bei „Moment hinzufügen“.</li>
+            <li>Genauere Kontrolle darüber, wie viele Sekunden ein Video dauert.</li>
+            <li>Optionales automatisches Aufnehmen, wenn die Kamera über eine Überraschung oder ein Steuerelement geöffnet wird.</li>
+            <li>Filme nehmen jede Art von Moment auf: Videos, Fotos, Live Photos, Momente in Worten und Stimmungen. „Eine Sekunde pro Tag“ gibt jedem Tag jetzt genau eine Sekunde.</li>
+            <li>Dein Jahr als Film: Ab dem 31. Dezember schlägt MimoDays ihn vor, fertig in 9:16 für TikTok, Instagram Reels und YouTube Shorts.</li>
+            <li>Widgets für Sperrbildschirm und StandBy. Widgets aktualisieren sich jetzt, sobald du einen Moment speicherst. „An diesem Tag“ wartet nicht mehr ein Jahr: Bis es einen Moment aus früheren Jahren gibt, zeigt es einen früheren Moment.</li>
+            <li>Sprachnotizen werden für dich mitgeschrieben, ab iOS 26 und in 17 Sprachen.</li>
+            <li>Ein Fokusfilter, und „Videos gleichzeitig“ lässt sich jetzt ausschalten.</li>
+            <li>Kleine Feiern bei Meilensteinen.</li>
+            <li>Behoben: Mit ausgeblendetem Selfie-Fenster wird dein Gesicht nie zum Foto; „Neu aufnehmen“ fragt nach, bevor eine Aufnahme mit Tags oder einer Stimmung verworfen wird; eine gespeicherte Überraschung sieht nicht mehr unbeantwortet aus; dazu Korrekturen für VoiceOver und Sprachsteuerung.</li>
+            </ul>
+          </section>
+          <section class="release cut" data-radius="26" data-amp="3" aria-labelledby="v107">
+            <p class="release__when">Dezember 2026</p>
+            <h2 class="h3" id="v107">Version 1.0.7</h2>
+            <ul>
+            <li>Die Kamera mit einem Druck: Öffne sie vom Sperrbildschirm, aus dem Kontrollzentrum, mit Siri oder der Aktionstaste.</li>
+            <li>Widgets: „An diesem Tag“ und „Zufällige Erinnerung“ auf deinem Home-Bildschirm.</li>
+            <li>Momente in Worten: Schreib einen Moment auf, wenn es nichts zu filmen gibt.</li>
+            <li>Aus deiner Mediathek: Hol dir Fotos, Live Photos mit ihrer Bewegung und Videos. An einem Tag, an dem es noch keinen Moment gibt, bietet dir MimoDays an, was du an diesem Tag aufgenommen hast.</li>
+            <li>Journaling-Vorschläge: Beginne einen Moment mit einem Vorschlag, den iOS auf deinem iPhone macht.</li>
+            <li>Tags und Stimmung: Markiere einen Moment auf deine Art und finde ihn in der Suche wieder.</li>
+            <li>In Erinnerungen ausblenden: Halte einen Moment oder einen ganzen Tag aus „An diesem Tag“, den Widgets und automatischen Filmen heraus.</li>
+            <li>Damals &amp; Heute: Nimm dieselbe Szene noch einmal auf und sieh beide nebeneinander.</li>
+            <li>Eine Sekunde pro Tag: ein Film über deinen Monat oder dein Jahr, ein Augenblick pro Tag.</li>
+            <li>„Später erinnern“ bei einer Überraschung und eine optionale Erinnerung zu einer festen Uhrzeit an Tagen ohne Überraschung.</li>
+            <li>Unter iOS 26 werden Filme weiter exportiert, wenn du die App verlässt.</li>
+            <li>Zoom und Tippen zum Fokussieren in der Kamera sowie eine Auswahl der Videogröße, damit deine Bibliothek weniger Platz braucht.</li>
+            <li>Speicher: Verkleinern macht ältere Videos kleiner, und Originale auslagern legt die Dateien in voller Größe in einen Ordner in Dateien oder auf ein Laufwerk, mit einer kompakten Kopie auf deinem iPhone.</li>
+            <li>Viele Fehlerbehebungen für VoiceOver, Sprachsteuerung, größeren Text und Sprachen, die von rechts nach links geschrieben werden.</li>
+            </ul>
+          </section>
+          <section class="release cut" data-radius="26" data-amp="3" aria-labelledby="v105">
+            <p class="release__when">November 2026 · die erste Version</p>
+            <h2 class="h3" id="v105">Version 1.0.5</h2>
+            <ul>
+            <li>Eine Überraschung zu einer zufälligen Zeit: Eine Mitteilung bittet dich, sofort festzuhalten, was um dich herum ist. Du wählst, wie oft, an welchen Tagen und zwischen welchen Uhrzeiten.</li>
+            <li>Beide Kameras gleichzeitig: die Szene vor dir und dein Gesicht in einem kleinen Fenster, auf iPhones, die beide Kameras zusammen nutzen können.</li>
+            <li>Fotos und Videos mit Bildunterschrift, Notiz oder Sprachnotiz. Die Uhrzeit wird automatisch gespeichert, der Ort nur, wenn du möchtest.</li>
+            <li>Erinnerungen nach Datum und Ort: Kalender, Karte, Zeitleiste, Sammlungen und „An diesem Tag“.</li>
+            <li>Filme: Wähle einen Monat, ein Jahr, einen Ort oder einen beliebigen Zeitraum, und MimoDays macht daraus einen kurzen Film mit deinen Bildunterschriften und Stimmen. Kürze ihn, ändere die Reihenfolge, füge Musik hinzu und exportiere ihn.</li>
+            <li>Von Grund auf privat: kein Account, kein Feed, keine Werbung, kein Tracking. Deine Momente bleiben auf deinem iPhone, die App-Sperre schützt sie mit Face ID, und Backups sind Dateien, die du behältst.</li>
+            <li>22 Sprachen, und du kannst die Sprache in den Einstellungen wechseln.</li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">Ein ganz normaler Tag. <br>Eine Geschichte, die bleibt.</h2>
-          <p class="lead">Sammle mit MimoDays die kleinen Stücke deines Lebens.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-de.svg" alt="Laden im App Store" width="120" height="40"></a>
-            <span class="hand">Fürs echte Leben, nicht nur für die Highlights.</span>
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">Was möchtest du <br>von heute in Erinnerung behalten?</h2>
+            <p class="lead">Fang mit einem kleinen Stück an.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-de.svg" alt="Laden im App Store" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

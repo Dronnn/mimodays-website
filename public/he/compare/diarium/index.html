@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/compare/diarium/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/compare/diarium/">
@@ -57,7 +60,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MimoDays", "item": "https://mimodays.com/he/"}, {"@type": "ListItem", "position": 2, "name": "השוואה", "item": "https://mimodays.com/he/compare/"}, {"@type": "ListItem", "position": 3, "name": "MimoDays מול Diarium", "item": "https://mimodays.com/he/compare/diarium/"}]}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">דילוג לתוכן</a>
 
   <header class="site-header">
@@ -83,63 +86,97 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">השוואה</p>
-      <h1>MimoDays מול Diarium</h1>
-      <p class="intro">Diarium היא יומן פרטי בפלטפורמות רבות, בלי חשבון ובלי מנוי. MimoDays חולקת איתה את הפרטיות הזו ומוסיפה הפתעה ברגע אקראי, שתי מצלמות וסרטים.</p>
-      <h2>זו לצד זו</h2>
-      <div class="compare-table cut" data-radius="24" data-amp="3" role="region" tabindex="0" aria-labelledby="compare-caption">
-        <table>
-          <caption class="visually-hidden" id="compare-caption">MimoDays ו־Diarium זו לצד זו</caption>
-          <thead>
-            <tr><td></td><th scope="col">MimoDays</th><th scope="col">Diarium</th></tr>
-          </thead>
-          <tbody>
-              <tr><th scope="row">מחיר</th><td>חינם, כל התכונות. טיפ לבחירתך לא פותח שום דבר.</td><td>חינם. Pro עולה $14.99 בתשלום חד־פעמי, בלי מנוי.</td></tr>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/he/compare/">השוואה</a></p>
+          <h1 class="h1" id="page-title">MimoDays מול Diarium</h1>
+          <p class="lead">ב־Diarium אפשר לנהל יומן פרטי בטלפון או במחשב. לא צריך חשבון או מנוי. MimoDays הוא יומן וידאו פרטי ל־iPhone ול־iPad. היא מפתיעה אתכם בתזכורת לתעד קצת מהיום שלכם.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/blossom.webp" alt="" width="349" height="383"><img src="/assets/home/market.webp" alt="" width="380" height="443"><img src="/assets/home/cat.webp" alt="" width="440" height="475"></div></div>
+      </div>
+    </section>
+
+    <section class="cmp" aria-labelledby="side-title">
+      <div class="wrap">
+        <h2 class="h2" id="side-title">זו לצד זו</h2>
+        <div class="compare-table cut" data-radius="28" data-amp="4" role="region" tabindex="0" aria-labelledby="compare-caption">
+          <table>
+            <caption class="visually-hidden" id="compare-caption">MimoDays ו־Diarium זו לצד זו</caption>
+            <thead>
+              <tr><td></td><th scope="col">MimoDays</th><th scope="col">Diarium</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">מחיר</th><td>כל התכונות בחינם. אפשר להשאיר טיפ, והוא לא פותח שום דבר.</td><td>חינם. Pro עולה $14.99 בתשלום חד־פעמי. בלי מנוי.</td></tr>
               <tr><th scope="row">צריך חשבון</th><td>לא</td><td>לא</td></tr>
               <tr><th scope="row">איפה הרגעים שלך נשמרים</th><td>ב־iPhone שלך. הגיבויים הם קבצים שנשארים אצלך.</td><td>במכשיר שלך; סנכרון לענן משלך עם Pro</td></tr>
-              <tr><th scope="row">תזכורת ברגע אקראי</th><td>כן, זה כל הרעיון: הפתעה ברגע אקראי</td><td>תזכורת יומית בשעה שבוחרים</td></tr>
+              <tr><th scope="row">תזכורת ברגע אקראי</th><td>כן, בזמן אקראי בתוך השעות שאתם בוחרים</td><td>תזכורת יומית בשעה שבוחרים</td></tr>
               <tr><th scope="row">שתי המצלמות בו־זמנית</th><td>כן, במכשירי iPhone שיכולים להשתמש בשתיהן יחד</td><td>לא צוין</td></tr>
-              <tr><th scope="row">מה אפשר לשמור</th><td>תמונות, סרטונים ורגעים במילים, עם הערות והערות קוליות</td><td>טקסט, תמונות, סרטונים ושמע</td></tr>
-              <tr><th scope="row">סרטים מהרגעים שלך</th><td>כן: חודש, שנה, מקום או כל תקופת זמן</td><td>לא צוין</td></tr>
+              <tr><th scope="row">מה אפשר לשמור</th><td>תמונות, סרטונים, רגעים במילים, הערות קוליות ומצבי רוח</td><td>טקסט, תמונות, סרטונים ושמע</td></tr>
+              <tr><th scope="row">סרטים מהרגעים שלך</th><td>כן: חודש, שנה, טיול או מקום, עם מוזיקה, טקסט, אפקטים וקריינות. בלי סימן מים.</td><td>לא צוין</td></tr>
               <tr><th scope="row">שנייה אחת ביום</th><td>כן</td><td>לא צוין</td></tr>
               <tr><th scope="row">ביום הזה</th><td>כן</td><td>כן</td></tr>
               <tr><th scope="row">מפת מקומות</th><td>כן</td><td>כן</td></tr>
-              <tr><th scope="row">פיד חברתי</th><td>אין</td><td>בלי פיד. אפשר לשתף החוצה.</td></tr>
+              <tr><th scope="row">פיד חברתי</th><td>אין</td><td>בלי פיד. אפשר לשתף רשומות עם אחרים.</td></tr>
               <tr><th scope="row">פרסומות ומעקב</th><td>אין</td><td>בלי פרסומות</td></tr>
               <tr><th scope="row">מכשירים</th><td>iPhone ו־iPad</td><td>iPhone, iPad, Mac, Android ו־Windows</td></tr>
               <tr><th scope="row">שפות</th><td>22</td><td>36</td></tr>
-          </tbody>
-        </table>
+            </tbody>
+          </table>
+        </div>
+        <p class="compare-note">בדקתי לכל אפליקציה את דף ה־App Store ואת האתר שלה ב־1 בדצמבר 2026. המחירים בדולר אמריקאי. ״לא צוין״ פירושו שלא הצלחתי למצוא את זה בשני המקומות.</p>
       </div>
-      <p class="compare-note">נבדק ב־1 בדצמבר 2026 בדף ה־App Store ובאתר של כל אפליקציה. המחירים בדולר אמריקאי. ״לא צוין״ פירושו ששני המקורות לא אמרו על כך דבר.</p>
-      <h2>במה Diarium חזקה</h2>
-      <ul>
-        <li>היא פועלת ב־Windows וב־Android, וגם במכשירי Apple.</li>
-        <li>עם Pro היא מסתנכרנת דרך ענן שכבר משתמשים בו.</li>
-      </ul>
-      <h2>מה MimoDays עושה אחרת</h2>
-      <ul>
-        <li>הפתעה ברגע אקראי במקום תזכורת בשעה קבועה.</li>
-        <li>שתי המצלמות בו־זמנית: מה שמסביב והפנים שלך באותו רגע.</li>
-        <li>סרטים מהרגעים שלך.</li>
-        <li>כל התכונות בחינם, בלי שום דבר לפתוח.</li>
-      </ul>
-      <h2>מה מתאים לך</h2>
-      <p>אם כותבים במחשב Windows או בטלפון Android, Diarium מגיעה לשם. אם הימים שלך קורים ב־iPhone ורוצים לתפוס אותם בהפתעה ולהפוך אותם לסרט, כדאי לנסות את MimoDays.</p>
-      <p class="compare-note">Diarium הוא סימן מסחרי של בעליו. MimoDays אינה קשורה אליו. משהו לא מעודכן? אפשר לכתוב ל־<a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>.</p>
-      <p><a href="/he/compare/">כל ההשוואות</a></p>
-    </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    </section>
+
+    <section class="cmp-two">
+      <div class="wrap cmp-two__row">
+        <div class="cmp-card cmp-card--them cut" data-radius="30" data-amp="4">
+          <h2 class="h3">במה Diarium חזקה</h2>
+          <ul>
+            <li>היא פועלת ב־Windows וב־Android, וגם במכשירי Apple.</li>
+            <li>עם Pro אפשר לסנכרן את היומן שלכם דרך שירות ענן שאתם כבר משתמשים בו.</li>
+          </ul>
+        </div>
+        <div class="cmp-card cmp-card--us cut" data-radius="30" data-amp="4">
+          <h2 class="h3">מה MimoDays עושה אחרת</h2>
+          <ul>
+            <li>אתם בוחרים את השעות. MimoDays בוחרת זמן אקראי כדי לשלוח לכם תזכורת. עסוקים? אפשר לדלג. לא מפסידים כלום.</li>
+            <li>שתי המצלמות בו־זמנית: מה שהיה מולך ואיך זה הרגיש, ברגע אחד.</li>
+            <li>הפכו חודש או טיול לסרט. הוסיפו את השירים האהובים עליכם, ספרו את הסיפור בקול שלכם או תנו לשלג לרדת על הסצנה האחרונה.</li>
+            <li>כל התכונות בחינם, בלי שום דבר לפתוח.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="prose cmp-which">
+      <div class="wrap prose__col">
+        <h2>מה מתאים לך</h2>
+        <p>אם אתם אוהבים לכתוב בטלפון ולסיים רשומה במחשב Windows, Diarium מתאימה לכם. אם אתם מעדיפים לצלם רגעים קטנים ב־iPhone שלכם ולהכין סרט מהחודש שלכם, נסו את MimoDays.</p>
+        <p class="compare-note">Diarium הוא סימן מסחרי של בעליו. MimoDays אינה קשורה אליו. משהו לא מעודכן? אפשר לכתוב ל־<a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>.</p>
+      </div>
+    </section>
+
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">יום רגיל אחד. <br>סיפור שכדאי לשמור.</h2>
-          <p class="lead">להתחיל לאסוף את הפיסות הקטנות של החיים עם MimoDays.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-he.svg" alt="הורידו מ-App Store" width="120" height="40"></a>
-            <span class="hand">בשביל החיים עצמם, לא רק הרגעים הנוצצים.</span>
+        <h2 class="h2" id="cards-title">קראו עוד</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/picnic.webp" alt="" width="380" height="413" loading="lazy"><h3><a href="/he/compare/apple-journal/">MimoDays מול Apple Journal</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/snow.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/he/compare/1-second-everyday/">MimoDays מול 1 Second Everyday</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dinner.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/he/compare/bereal/">MimoDays מול BeReal</a></h3></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">מה שווה <br>לזכור מהיום?</h2>
+            <p class="lead">להתחיל בפיסה קטנה אחת.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-he.svg" alt="הורידו מ-App Store" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

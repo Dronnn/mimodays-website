@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/guides/video-diary-iphone/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/guides/video-diary-iphone/">
@@ -58,7 +61,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Hur du för en videodagbok på iPhone", "inLanguage": "sv", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Person", "name": "Andrew Maier"}, "publisher": {"@type": "Organization", "name": "MimoDays", "logo": "https://mimodays.com/assets/icon-512.png"}, "image": "https://mimodays.com/assets/social-card.jpg", "mainEntityOfPage": "https://mimodays.com/sv/guides/video-diary-iphone/"}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">Hoppa till innehållet</a>
 
   <header class="site-header">
@@ -84,14 +87,23 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide guide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Guide</p>
-      <h1>Hur du för en videodagbok på iPhone</h1>
-      <p>Om ett år är det nästan omöjligt att minnas hur en vanlig tisdag i mars var. Semester och resor finns kvar på dina foton, men vardagen flyter ihop. En videodagbok löser det: några sekunder om dagen, och du har historien om ditt liv att se igen.</p>
-      <p>Du behöver inte stativ, redigeringskunskaper eller en ledig kväll. En iPhone och ett par minuter om dagen räcker. Nedan finns tre sätt, från det enklaste till det smidigaste, och tips om vad du ska filma.</p>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/sv/guides/">Guider</a></p>
+          <h1 class="h1" id="page-title">Hur du för en videodagbok på iPhone</h1>
+          <p class="lead">Om ett år minns du förmodligen din semester. En vanlig tisdag i mars är svårare att minnas. Några sekunder av video kan föra tillbaka ljudet av regnet på vägen till jobbet eller vad ni pratade om vid middagen.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/coffee.webp" alt="" width="540" height="362"><img src="/assets/home/dog.webp" alt="" width="319" height="464"><img src="/assets/home/market.webp" alt="" width="380" height="443"></div></div>
+      </div>
+    </section>
+
+    <article class="prose guide">
+      <div class="wrap prose__col">
+      <p>Du kan börja med apparna som redan finns på din iPhone. Här är tre sätt att föra en videodagbok och några idéer för vad du kan filma.</p>
       <h2>Vad en videodagbok är och varför du ska ha en</h2>
-      <p>En videodagbok är en samling korta videor om dina dagar, filmade en i taget och sparade på ett ställe. Inte en vlogg för följare, utan en anteckning för dig själv: vad du såg, var du var, vad du tänkte på.</p>
-      <p>Det fungerar för att video minns mer än ett foto. Gatans ljud, ett barns röst, ljuset i rummet, ditt ansikte den dagen. År senare är det dessa små saker som träffar hårdast: “åh, det var den gamla lägenheten”, “åh, katten levde fortfarande då”.</p>
+      <p>En videodagbok är en samling korta klipp som du håller för dig själv. En dag kanske du filmar promenaden hem, nästa dag pratar du om något du tänker på.</p>
+      <p>Ibland är det bästa med en gammal video något som du knappt lade märke till när du filmade. Du filmade katten, och i bakgrunden hör man ditt barn försöka säga dess namn.</p>
       <h2>Sätt 1. Kamera och Foto, inga nya appar</h2>
       <p>Det enklaste alternativet, och allt finns redan på din iPhone.</p>
       <ol>
@@ -100,7 +112,7 @@
         <li>Lägg till videon i albumet direkt: tryck Dela › Lägg till i album.</li>
         <li>I slutet av månaden öppnar du albumet och tittar på allt i rad. Vill du ha en film sätter du ihop klippen i <strong>iMovie</strong> (Apples gratisapp) eller gör en film direkt i Foto.</li>
       </ol>
-      <p><strong>Fördelar:</strong> gratis, inget att installera.<br><strong>Nackdelar:</strong> det är lätt att glömma bort att filma, videorna försvinner bland hundratals andra klipp, och det finns ingenstans att spara anteckningar med dem. I praktiken tar den här sortens dagbok ofta slut i vecka två.</p>
+      <p><strong>Fördelar:</strong> gratis, inget att installera.<br><strong>Nackdelar:</strong> det är lätt att glömma bort att filma, videorna försvinner bland hundratals andra klipp, och en bildtext är den enda platsen för anteckningar. I praktiken tar den här sortens dagbok ofta slut i vecka två.</p>
       <h2>Sätt 2. Apples app Journal</h2>
       <p>iPhone med iOS 17.2 eller senare har appen <strong>Journal</strong>. En post kan innehålla text, bilder, videor och ljud, och påminnelser kommer enligt schema eller vid en tid Journal väljer utifrån din rutin.</p>
       <ol>
@@ -110,14 +122,14 @@
       </ol>
       <p><strong>Fördelar:</strong> gratis, inbyggt, synkar via iCloud.<br><strong>Nackdelar:</strong> det är framför allt en dagbok för att skriva. Den gör ingen film av dina poster, och påminnelsen kommer vid en förutsägbar tid, när du oftast är hemma.</p>
       <h2>Sätt 3. MimoDays: en dagbok som påminner dig vid en slumpmässig tidpunkt</h2>
-      <p><a href="/sv/">MimoDays</a> är gjort för just detta: en videodagbok av vanliga dagar. Huvudidén är överraskningen: vid en slumpmässig tidpunkt inom de timmar du väljer kommer en notis. Du lägger undan det du gör och filmar det du har omkring dig, just nu. Så får din dagbok verkliga ögonblick, inte iscensatta bilder: kön i butiken, lunch, en kvällspromenad.</p>
+      <p>I <a href="/sv/">MimoDays</a> väljer du själv under vilka timmar du vill ha en påminnelse. Den exakta tiden är en överraskning. Du kanske står i kön i affären eller är mitt i lunchen. Filma några sekunder av det som händer. Upptagen? Hoppa över.</p>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/diary-01-today.jpg" alt="Skärmen Idag i MimoDays med dagens ögonblick och dagens överraskning" width="552" height="1200" loading="lazy"></figure>
       <p>Vad mer det gör:</p>
       <ul>
-        <li><strong>Båda kamerorna samtidigt.</strong> Det som är framför dig och ditt ansikte i ett litet fönster, i ett ögonblick. Ett år senare ser du inte bara var du var, utan vem du var.</li>
+        <li><strong>Båda kamerorna samtidigt.</strong> På iPhones som stöder det kan du fånga det som var framför dig och hur det kändes att vara där.</li>
         <li><strong>Videor upp till en minut, bilder och ögonblick i ord.</strong> När det inte finns något att filma kan du bara skriva några rader.</li>
-        <li><strong>Anteckningar och röstanteckningar</strong> till varje ögonblick. En röst är mer intressant att höra ett år senare än text är att läsa.</li>
-        <li><strong>En inbyggd videoredigerare.</strong> Välj en månad, ett år, en plats eller vilken period som helst, så gör MimoDays en film av dina videor, bildtexter, anteckningar och röster. Trimma, ändra ordning, lägg till musik och exportera den, till exempel i 9:16 för Reels eller Shorts.</li>
+        <li><strong>Anteckningar och röstanteckningar.</strong> Om du hellre pratar än skriver kan du spela in en röstanteckning. I iOS 26 eller senare kan MimoDays skriva ner den åt dig på 17 språk.</li>
+        <li><strong>En inbyggd filmredigerare.</strong> Gör en film av en månad, ett år, en resa eller en plats. Lägg till text, stickers och effekter, ge den stilen Gammal film eller spela in en voice-over. Du kan använda flera låtar och exportera filmen utan vattenstämpel, även i 9:16 för Reels eller Shorts.</li>
         <li><strong>Kalender, karta och Den här dagen.</strong> Se vilka dagar som är fyllda, var du har varit och vad som hände exakt för ett år sedan.</li>
         <li><strong>Privat.</strong> Inget konto, inget flöde, ingen reklam och ingen spårning. Dina ögonblick stannar på din iPhone, och en säkerhetskopia är en fil du förvarar själv.</li>
       </ul>
@@ -125,7 +137,7 @@
       <p><strong>Upptagen och kan inte filma?</strong> Hoppa över det bara. Det finns inga sviter att bryta och inga påminnelser om en missad dag.</p>
       <p class="guide-store"><a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-sv.svg" alt="Hämta i App Store" width="120" height="40"></a></p>
       <h2>Vad du ska filma för en videodagbok</h2>
-      <p>Det vanligaste problemet är “ingenting intressant hände idag”. Men det vardagliga är exakt det som är intressant. Några idéer:</p>
+      <p>På dagar när det inte händer så mycket kan du prova att filma något som du ser så ofta att du knappt lägger märke till det längre.</p>
       <ul>
         <li>utsikten från ditt fönster på morgonen — ett år senare ser du årstiderna skifta;</li>
         <li>vad du äter eller lagar;</li>
@@ -140,12 +152,12 @@
         <li><strong>Håll det kort.</strong> 5–15 sekunder räcker. Långa videor är jobbiga att filma och jobbiga att titta på.</li>
         <li><strong>Vänta inte på den perfekta bilden.</strong> Ojämnt ljus och suddig rörelse är okej — det är en verklig dag.</li>
         <li><strong>Behåll ljudet.</strong> Det tar dig tillbaka till ögonblicket mer än bilden gör.</li>
-        <li><strong>Lägg till några ord.</strong> Om sex månader kommer du inte ihåg varför det betydde något.</li>
-        <li><strong>Straffa inte dig själv för luckor.</strong> En dagbok med luckor slår en övergiven.</li>
+        <li><strong>Lägg till några ord.</strong> Om sex månader kan ”vår sista frukost i den gamla lägenheten” förklara varför du filmade ett köksbord.</li>
+        <li><strong>Hoppa över en dag om du är upptagen.</strong> Fortsätt igen när du känner för det.</li>
         <li><strong>Gör en film en gång i månaden.</strong> Det är den bästa belöningen: en hel månad på en minut.</li>
       </ol>
       <h2>Hur du gör en videodagbok till en film</h2>
-      <p>I sätt 1 måste du sätta ihop klippen för hand i iMovie. I MimoDays tar det en minut: öppna Filmer › Ny film, välj en period — säg förra månaden — och MimoDays gör en film av dina ögonblick med deras datum, platser och röstanteckningar. Sedan kan du finjustera den i redigeraren och spara den i Foto eller dela den.</p>
+      <p>Du kan göra en film i Foto eller sätta ihop klippen själv i iMovie. I MimoDays öppnar du Filmer › Ny film och väljer till exempel förra månaden. MimoDays sätter ihop dina ögonblick. Sedan kan du lägga till musik, spela in en voice-over eller prova en annan stil innan du sparar eller delar filmen.</p>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/year-movie-01-editor.jpg" alt="Filmredigeraren i MimoDays med en månads klipp på tidslinjen" width="552" height="1200" loading="lazy"></figure>
       <p>Till nyår har du en film av ett helt år — en present till dig själv som ingen annan kunde göra.</p>
       <h2>Vanliga frågor</h2>
@@ -153,17 +165,28 @@
       <p><strong>Måste jag filma varje dag?</strong><br>Nej. Även tre eller fyra ögonblick i veckan blir en bra berättelse över ett år.</p>
       <p><strong>Vem kommer att se mina videor?</strong><br>I sätt 1 och 3, bara du. MimoDays har inget flöde och inget konto, och dina ögonblick stannar på din iPhone.</p>
 
-      <p><a href="/sv/guides/">Alla guider</a></p>
+      </div>
     </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">Börja din videodagbok idag.</h2>
-          <p class="lead">Gratis, inget konto, ingen reklam.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-sv.svg" alt="Hämta i App Store" width="120" height="40"></a>
+        <h2 class="h2" id="cards-title">Läs härnäst</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/train.webp" alt="" width="440" height="319" loading="lazy"><h3><a href="/sv/guides/1-second-everyday-alternatives/">Alternativ till 1 Second Everyday</a></h3><p>Vad du använder i stället för 1 Second Everyday på iPhone: Foto och iMovie, Apple Journal, Day One och MimoDays. Vad var och en gör och kostar.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dinner.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/sv/guides/private-bereal-for-yourself/">BeReal utan vänner: en privat BeReal bara för dig</a></h3><p>Gillar du BeReal-idén men vill inte visa din dag för vänner? Hur du behåller överraskningen och tvåkamerabilden men håller dina ögonblick för dig själv.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/market.webp" alt="" width="380" height="443" loading="lazy"><h3><a href="/sv/guides/everyday-life-video-reels-tiktok/">En vardagsvideo för TikTok, Reels och Stories</a></h3><p>En video om ”min månad” eller ”en dag i mitt liv” för TikTok, Reels och Stories: material, klippning i 9:16, ljud, texter och format som folk ser.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">Börja din videodagbok idag.</h2>
+            <p class="lead">Gratis, inget konto, ingen reklam.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-sv.svg" alt="Hämta i App Store" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

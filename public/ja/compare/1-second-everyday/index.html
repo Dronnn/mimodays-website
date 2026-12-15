@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/compare/1-second-everyday/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/compare/1-second-everyday/">
@@ -57,7 +60,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MimoDays", "item": "https://mimodays.com/ja/"}, {"@type": "ListItem", "position": 2, "name": "比較", "item": "https://mimodays.com/ja/compare/"}, {"@type": "ListItem", "position": 3, "name": "MimoDaysと1 Second Everydayの比較", "item": "https://mimodays.com/ja/compare/1-second-everyday/"}]}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">本文へスキップ</a>
 
   <header class="site-header">
@@ -83,25 +86,34 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">比較</p>
-      <h1>MimoDaysと1 Second Everydayの比較</h1>
-      <p class="intro">1 Second Everydayは、「1日1秒」というアイデアを生んだアプリです。毎日少しずつ撮影すると、その1秒をつなげてくれます。MimoDaysは、別の角度から日々の思い出に向き合います。思いがけないときのサプライズ、2つのカメラ、そしてビデオと並ぶ写真、メモ、声。</p>
-      <h2>並べて比較</h2>
-      <div class="compare-table cut" data-radius="24" data-amp="3" role="region" tabindex="0" aria-labelledby="compare-caption">
-        <table>
-          <caption class="visually-hidden" id="compare-caption">MimoDaysと1 Second Everydayの比較表</caption>
-          <thead>
-            <tr><td></td><th scope="col">MimoDays</th><th scope="col">1 Second Everyday</th></tr>
-          </thead>
-          <tbody>
-              <tr><th scope="row">価格</th><td>無料で、すべての機能を利用可能。任意のチップで解除される機能はありません。</td><td>アプリは無料。1SE Proは月額$9.99または年額$49.99、買い切りもあり。</td></tr>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/ja/compare/">比較</a></p>
+          <h1 class="h1" id="page-title">MimoDaysと1 Second Everydayの比較</h1>
+          <p class="lead">1 Second Everydayは、1日1秒撮影するというアイデアを有名にしました。その1秒たちをつなぎ合わせて、1本のムービーにします。MimoDaysは、選んだ時間帯にサプライズのリマインダーを送ります。今起きていることを撮影したり、写真を撮ったり、音声メモを残したりできます。</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/snow.webp" alt="" width="349" height="383"><img src="/assets/home/dog.webp" alt="" width="319" height="464"><img src="/assets/home/sea.webp" alt="" width="480" height="347"></div></div>
+      </div>
+    </section>
+
+    <section class="cmp" aria-labelledby="side-title">
+      <div class="wrap">
+        <h2 class="h2" id="side-title">並べて比較</h2>
+        <div class="compare-table cut" data-radius="28" data-amp="4" role="region" tabindex="0" aria-labelledby="compare-caption">
+          <table>
+            <caption class="visually-hidden" id="compare-caption">MimoDaysと1 Second Everydayの比較表</caption>
+            <thead>
+              <tr><td></td><th scope="col">MimoDays</th><th scope="col">1 Second Everyday</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">価格</th><td>すべての機能が無料です。チップは任意で、払っても何も解除されません。</td><td>アプリは無料。1SE Proは月額$9.99または年額$49.99、買い切りもあり。</td></tr>
               <tr><th scope="row">アカウントが必要</th><td>いいえ</td><td>記載なし</td></tr>
               <tr><th scope="row">モーメントの保存先</th><td>iPhoneの中。バックアップは自分で保管するファイルです。</td><td>Proでクラウドバックアップ</td></tr>
-              <tr><th scope="row">ランダムなタイミングのリマインダー</th><td>はい、それが核となるアイデアです：思いがけないときのサプライズ</td><td>リマインダーあり。ランダムなタイミングは記載なし</td></tr>
+              <tr><th scope="row">ランダムなタイミングのリマインダー</th><td>はい、選んだ時間帯の中のランダムな時間に</td><td>リマインダーあり。ランダムなタイミングかどうかは記載なし</td></tr>
               <tr><th scope="row">2つのカメラを同時に</th><td>はい、2つのカメラを同時に使えるiPhoneで</td><td>記載なし</td></tr>
-              <tr><th scope="row">残せるもの</th><td>メモと音声メモを添えた写真、ビデオ、言葉で残すモーメント</td><td>メモ付きのビデオクリップ</td></tr>
-              <tr><th scope="row">モーメントから作るムービー</th><td>はい：ひと月、一年、場所、好きな期間</td><td>はい、アプリの中心です</td></tr>
+              <tr><th scope="row">残せるもの</th><td>写真、ビデオ、言葉で残すモーメント、音声メモ、気分</td><td>メモ付きのビデオクリップ</td></tr>
+              <tr><th scope="row">モーメントから作るムービー</th><td>はい：ひと月、一年、旅、場所から作れて、音楽、テキスト、エフェクト、ボイスオーバーを追加できます。ウォーターマークなし。</td><td>はい、アプリの中心です</td></tr>
               <tr><th scope="row">1日1秒</th><td>はい</td><td>はい、アプリの中心です</td></tr>
               <tr><th scope="row">この日の思い出</th><td>はい</td><td>記載なし</td></tr>
               <tr><th scope="row">場所の地図</th><td>はい</td><td>記載なし</td></tr>
@@ -109,39 +121,64 @@
               <tr><th scope="row">広告とトラッキング</th><td>なし</td><td>App Storeページにトラッキングの表示なし</td></tr>
               <tr><th scope="row">デバイス</th><td>iPhoneとiPad</td><td>iPhoneとAndroid</td></tr>
               <tr><th scope="row">言語</th><td>22</td><td>1（英語）</td></tr>
-          </tbody>
-        </table>
+            </tbody>
+          </table>
+        </div>
+        <p class="compare-note">2026年12月1日に、各アプリのApp Storeページとウェブサイトで確認しました。価格は米ドルです。「記載なし」は、どちらにも見つからなかったことを示します。</p>
       </div>
-      <p class="compare-note">2026年12月1日に、各アプリのApp Storeページとウェブサイトで確認しました。価格は米ドルです。「記載なし」は、どちらにも記載がなかったことを示します。</p>
-      <h2>1 Second Everydayの強み</h2>
-      <ul>
-        <li>「1日1秒」を有名にし、何年も続けてきたアプリです。米国では4.9万件の評価で星4.8を獲得しています。</li>
-        <li>Androidでも使えます。</li>
-        <li>Proなら、友だちと一緒に1つのプロジェクトに追加できます。</li>
-      </ul>
-      <h2>MimoDaysの違い</h2>
-      <ul>
-        <li>自分で1秒を選ぶのではありません。サプライズが思いがけないときに届くので、何気ない一日の本当のひとかけらが残ります。</li>
-        <li>2つのカメラを同時に：景色と自分の顔をひとつのモーメントに。</li>
-        <li>ビデオだけでなく、写真、メモ、音声メモも。</li>
-        <li>すべての機能が無料です。サブスクリプションはありません。</li>
-        <li>22言語に対応。</li>
-      </ul>
-      <h2>どちらが合っているか</h2>
-      <p>毎日1秒のビデオをきっちり続けたい人や、Androidを使っている人には、1 Second Everydayがぴったりです。サプライズを楽しみながら、写真、ビデオ、言葉を無料でプライベートに残したいなら、MimoDaysを試してみてください。</p>
-      <p class="compare-note">1 Second Everydayは、その所有者の商標です。MimoDaysはこれと提携していません。情報が古くなっていたら、<a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>までお知らせください。</p>
-      <p><a href="/ja/compare/">すべての比較</a></p>
-    </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    </section>
+
+    <section class="cmp-two">
+      <div class="wrap cmp-two__row">
+        <div class="cmp-card cmp-card--them cut" data-radius="30" data-amp="4">
+          <h2 class="h3">1 Second Everydayの強み</h2>
+          <ul>
+            <li>何年も前からあり、米国では4.9万件の評価で星4.8を獲得しています。</li>
+            <li>Androidでも使えます。</li>
+            <li>Proなら、友だちと一緒に同じプロジェクトへクリップを追加できます。</li>
+          </ul>
+        </div>
+        <div class="cmp-card cmp-card--us cut" data-radius="30" data-amp="4">
+          <h2 class="h3">MimoDaysの違い</h2>
+          <ul>
+            <li>時間帯は自分で選べます。MimoDaysがその中からランダムな時間を選んで知らせてくれます。忙しいときはスキップして大丈夫。何も失いません。</li>
+            <li>2つのカメラを同時に。目の前の景色とそのときの気持ちを、ひとつのモーメントに。</li>
+            <li>写真1枚やひとことだけで十分な日もあります。音声メモを残すこともできます。</li>
+            <li>すべての機能が無料です。サブスクリプションはありません。</li>
+            <li>22言語に対応。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="prose cmp-which">
+      <div class="wrap prose__col">
+        <h2>どちらが合っているか</h2>
+        <p>毎日1秒撮るというアイデアが好きな人や、Androidを使っている人には、1 Second Everydayがおすすめです。無料でプライベートな日記を、サプライズのリマインダー付きで使いたいなら、MimoDaysを試してみてください。旅をまるごとムービーにして、お気に入りの曲を添えたり、ボイスオーバーを録音したりすることもできます。</p>
+        <p class="compare-note">1 Second Everydayは、その所有者の商標です。MimoDaysはこれと提携していません。情報が古くなっていたら、<a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>までお知らせください。</p>
+      </div>
+    </section>
+
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">何気ない一日が、<br>残しておきたい物語に。</h2>
-          <p class="lead">MimoDaysで、日々の小さなかけらを集めてみませんか。</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-ja.svg" alt="App Storeからダウンロード" width="120" height="40"></a>
-            <span class="hand">とびきりの場面だけでなく、ありのままの日々を。</span>
+        <h2 class="h2" id="cards-title">次に読む</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dinner.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/ja/compare/bereal/">MimoDaysとBeRealの比較</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/coffee.webp" alt="" width="540" height="362" loading="lazy"><h3><a href="/ja/compare/day-one/">MimoDaysとDay Oneの比較</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/train.webp" alt="" width="440" height="319" loading="lazy"><h3><a href="/ja/compare/journey/">MimoDaysとJourneyの比較</a></h3></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">今日のどんなところを、<br>覚えておきたいですか？</h2>
+            <p class="lead">小さなかけらひとつから、始めてみませんか。</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-ja.svg" alt="App Storeからダウンロード" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

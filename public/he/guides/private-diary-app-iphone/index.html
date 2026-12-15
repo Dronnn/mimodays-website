@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/guides/private-diary-app-iphone/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/guides/private-diary-app-iphone/">
@@ -58,7 +61,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "איך לנהל יומן פרטי ב־iPhone", "inLanguage": "he", "datePublished": "2026-12-15", "dateModified": "2026-12-15", "author": {"@type": "Person", "name": "Andrew Maier"}, "publisher": {"@type": "Organization", "name": "MimoDays", "logo": "https://mimodays.com/assets/icon-512.png"}, "image": "https://mimodays.com/assets/social-card.jpg", "mainEntityOfPage": "https://mimodays.com/he/guides/private-diary-app-iphone/"}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">דילוג לתוכן</a>
 
   <header class="site-header">
@@ -84,20 +87,29 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide guide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">מדריך</p>
-      <h1>איך לנהל יומן פרטי ב־iPhone</h1>
-      <p>יומן עובד רק אם אפשר להיות כנים בו. וקשה להיות כנים כשלא בטוחים מי עוד עלול לקרוא אותו: מישהו שמרים את הטלפון שלך, חברה שהרשומות שלך נמצאות בשרתים שלה, רשת פרסומות שיודעת על מה אתה כותב.</p>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/he/guides/">מדריכים</a></p>
+          <h1 class="h1" id="page-title">איך לנהל יומן פרטי ב־iPhone</h1>
+          <p class="lead">יומן עובד רק אם אפשר להיות כנים בו. וקשה להיות כנים כשלא בטוחים מי עוד עלול לקרוא אותו: מישהו שמרים את הטלפון שלך, חברה שהרשומות שלך נמצאות בשרתים שלה, רשת פרסומות שיודעת על מה אתה כותב.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/cat.webp" alt="" width="440" height="475"><img src="/assets/home/coffee.webp" alt="" width="540" height="362"><img src="/assets/home/rain.webp" alt="" width="349" height="476"></div></div>
+      </div>
+    </section>
+
+    <article class="prose guide">
+      <div class="wrap prose__col">
       <p>הנה מה באמת אומר ״פרטי״ ביומן ב־iPhone, מה אפשר לעשות עם האפליקציות שכבר יש, וצ׳קליסט קצר לכל אפליקציית יומן.</p>
       <h2>מה הופך יומן לפרטי</h2>
       <p>״פרטי״ בדף של App Store יכול לומר דברים שונים לגמרי. ארבע שאלות עושות סדר:</p>
       <ol>
         <li><strong>איפה נשמרות הרשומות?</strong> ב־iPhone שלך או בשרתים של מפתחי האפליקציה?</li>
-        <li><strong>צריך חשבון?</strong> חשבון אומר שהרשומות שלך קשורות לאימייל או למספר הטלפון שלך איפשהו.</li>
-        <li><strong>יש פרסומות או כלי מעקב?</strong> פרסומות וניתוח נתונים אומרים שמידע על השימוש שלך יוצא מהטלפון.</li>
+        <li><strong>צריך חשבון?</strong> בדקו אילו פרטים אישיים אתם צריכים למסור לפני שאפשר להתחיל לכתוב.</li>
+        <li><strong>יש פרסומות או כלי מעקב?</strong> בדקו מה האפליקציה מוסרת למפרסמים או לשירותי ניתוח נתונים על אופן השימוש שלכם.</li>
         <li><strong>אפשר לנעול אותו?</strong> מי שמרים את הטלפון הפתוח שלך לא אמור להיות מסוגל לפתוח את היומן.</li>
       </ol>
-      <p>תשובה טובה לכל ארבע היא: ב־iPhone שלך, בלי חשבון, בלי כלי מעקב, נעילה עם Face ID.</p>
+      <p>אם אתם רוצים לשמור את היומן ב־iPhone שלכם, חפשו אפליקציה שפועלת בלי חשבון, בלי כלי מעקב ושאפשר לנעול אותה עם Face ID.</p>
       <h2>אפשרות 1. יומן בהערה נעולה</h2>
       <p>היומן הפרטי הפשוט ביותר כבר נמצא ב־iPhone שלך.</p>
       <ol>
@@ -110,49 +122,60 @@
       <p>מ־iOS 18 אפשר לנעול כמעט כל אפליקציה. לוחצים לחיצה ארוכה על הסמל ובוחרים ״דרוש Face ID״. זה עובד גם עם אפליקציית <strong>Journal</strong> של Apple, וגם עם כל אפליקציית יומן שמשתמשים בה.</p>
       <p>זו שכבה נוספת טובה, אבל היא לא עונה על השאלות האחרות: איפה נשמרות הרשומות והאם יש חשבון.</p>
       <h2>אפשרות 3. MimoDays: יומן שנשאר בטלפון שלך</h2>
-      <p><a href="/he/">MimoDays</a> — יומן זיכרונות שבנוי סביב פרטיות, והוא עונה על כל ארבע השאלות באותה צורה:</p>
+      <p>הנה איך <a href="/he/">MimoDays</a> עונה על ארבע השאלות:</p>
       <ul>
         <li><strong>ב־iPhone שלך.</strong> הרגעים נשמרים במכשיר שלך, לא בשרת של MimoDays.</li>
         <li><strong>בלי חשבון.</strong> לפתוח את האפליקציה ולהתחיל. אין צורך להירשם, בלי אימייל, בלי מספר טלפון.</li>
         <li><strong>בלי פרסומות, בלי ניתוח נתונים, בלי כלי מעקב של צד שלישי</strong> באפליקציה. האתר רק סופר ביקורים, בלי עוגיות.</li>
-        <li><strong>נעילת האפליקציה</strong> שומרת על הכול מאחורי Face ID.</li>
+        <li><strong>נעילת האפליקציה.</strong> אפשר לנעול את כל האפליקציה עם Face ID או עם תבנית. אפשר גם לנעול רגע בודד, יום שלם או אוסף.</li>
       </ul>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/diary-05-viewer.jpg" alt="פרטי. בלי פיד. בלי לחץ: צופים ברגע ב־MimoDays" width="552" height="1200" loading="lazy"></figure>
-      <p>זה גם סוג אחר של יומן. ברגע אקראי בתוך השעות שנבחרו מגיע עדכון־הפתעה, ומצלמים את מה שמסביב: תמונה, סרטון של עד דקה או רגע במילים. מוסיפים הערה או הערה קולית. המקום נשמר רק אם רוצים, ואת רמת הדיוק בוחרים.</p>
-      <p>הגיבויים עובדים גם הם בדרך הפרטית: בהגדרות › גיבוי יוצרים קובץ גיבוי ושומרים אותו במקום שתבחר, בקבצים, ב־iCloud Drive או במחשב. אף אחד אחר לא מחזיק עותק.</p>
+      <p>אתם בוחרים את השעות שבהן MimoDays יכולה להפתיע אתכם בהתראה. היא מגיעה בזמן אקראי. עסוקים? אפשר לדלג, שום דבר לא אובד. כשיש לכם דקה, צלמו תמונה, הקליטו סרטון באורך של עד דקה או כתבו כמה מילים, והוסיפו הערה קולית אם בא לכם. המקום נשמר רק אם תרצו, ואתם בוחרים כמה מדויק.</p>
+      <p>עברו אל הגדרות › גיבוי כדי לשמור את היומן כקובץ אחד. אתם בוחרים איפה לשמור אותו: בקבצים, ב־iCloud Drive או במחשב.</p>
       <p>MimoDays בחינם, כל התכונות פתוחות ובלי מנוי.</p>
       <p class="guide-store"><a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-he.svg" alt="הורידו מ-App Store" width="120" height="40"></a></p>
       <h2>צ׳קליסט לכל אפליקציית יומן</h2>
       <p>לפני שנותנים לאפליקציה את היומן שלך, כדאי לבדוק:</p>
       <ul>
-        <li><strong>סעיף פרטיות האפליקציה</strong> בדף שלה ב־App Store. ״נתונים לא נאספים״ הוא מה שרוצים לראות. ״נתונים המקושרים אליך״ אומר את ההפך.</li>
+        <li><strong>פרטיות האפליקציה.</strong> חפשו ״נתונים לא נאספים״ בדף ה־App Store. אם אתם רואים ״נתונים המקושרים אליך״, בדקו אילו נתונים האפליקציה אוספת ולמה.</li>
         <li><strong>הרשמה.</strong> אם מבקשים אימייל או מספר טלפון לפני שאפשר לכתוב מילה, הרשומות שלך קשורות לחשבון.</li>
-        <li><strong>ייצוא.</strong> אפשר להוציא את כל הרשומות בקובץ שנשאר אצלך? אם לא, היומן שלך שייך לאפליקציה.</li>
+        <li><strong>ייצוא.</strong> אפשר לשמור את כל הרשומות בקובץ שיישאר אצלכם אם תפסיקו להשתמש באפליקציה?</li>
         <li><strong>נעילה.</strong> נעילה מובנית, או לפחות ״דרוש Face ID״ של iOS.</li>
         <li><strong>עדכונים.</strong> כדאי לוודא שהם לא מציגים את הרשומות שלך במסך הנעילה.</li>
       </ul>
       <h2>הרגלים קטנים שעוזרים</h2>
       <ul>
         <li>להגדיר את ה־iPhone להינעל מהר כשמניחים אותו.</li>
-        <li>לא לכתוב דברים שאסור לאבד בלי גיבוי. ליצור גיבוי כל חודש או חודשיים.</li>
+        <li>גבו את היומן פעם בחודש או בחודשיים. שמרו עותק במקום שאפשר להגיע אליו גם אם תאבדו את הטלפון.</li>
         <li>אם משתפים iPad עם המשפחה, כדאי לנעול גם שם את היומן.</li>
       </ul>
       <h2>שאלות נפוצות</h2>
       <p><strong>האם אפליקציית Journal של Apple פרטית?</strong><br>Journal נוצרה מתוך מחשבה על פרטיות ואפשר לנעול אותה. היא מסתנכרנת דרך iCloud, כלומר הרשומות שלך קשורות לחשבון Apple שלך.</p>
-      <p><strong>מה קורה ליומן ב־MimoDays אם אני מאבד את הטלפון?</strong><br>מה שנמצא בגיבוי האחרון שלך בטוח. ב־iPhone חדש, להתקין את MimoDays, לפתוח הגדרות › גיבוי ולשחזר מקובץ הגיבוי.</p>
+      <p><strong>מה קורה ליומן ב־MimoDays אם אני מאבד את הטלפון?</strong><br>אם שמרתם גיבוי במקום אחר ולא בטלפון שאיבדתם, אפשר לקבל בחזרה את כל מה שיש בקובץ. התקינו את MimoDays ב־iPhone החדש, פתחו הגדרות › גיבוי ושחזרו מקובץ הגיבוי.</p>
       <p><strong>אפשר לנהל יומן בלי לכתוב?</strong><br>כן. ב־MimoDays רגע יכול להיות רק תמונה או סרטון, עם הערה קולית במקום טקסט.</p>
       <p class="compare-note"><em>Journal הוא סימן מסחרי של Apple Inc. MimoDays אינה קשורה ל־Apple.</em></p>
-      <p><a href="/he/guides/">כל המדריכים</a></p>
+      </div>
     </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">לנהל יומן שנשאר שלך.</h2>
-          <p class="lead">בחינם, ללא חשבון, ללא פרסומות.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-he.svg" alt="הורידו מ-App Store" width="120" height="40"></a>
+        <h2 class="h2" id="cards-title">קראו עוד</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/blossom.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/he/guides/photo-a-day-challenge/">אתגר תמונה ביום 2027</a></h3><p>איך לעשות אתגר תמונה ביום ב־2027: כללים פשוטים, 31 רעיונות לינואר, איפה לשמור את התמונות ב־iPhone ואיך להמשיך אחרי השבוע השני.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dog.webp" alt="" width="319" height="464" loading="lazy"><h3><a href="/he/guides/1-second-a-day-video/">איך ליצור סרטון שנייה ביום של 2027</a></h3><p>איך ליצור סרטון ״שנייה ביום״ החל מ־1 בינואר: ביד עם מצלמה, תמונות ו־iMovie, או ב־MimoDays. וגם טיפים לשבוע הראשון.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/coffee.webp" alt="" width="540" height="362" loading="lazy"><h3><a href="/he/guides/video-diary-iphone/">איך לשמור יומן וידאו ב־iPhone</a></h3><p>יומן וידאו ב-iPhone ללא מאמץ רב: המצלמה והתמונות, Apple Journal ו-MimoDays. מה לצלם, כמה, ואיך להפוך את זה לסרט.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">לנהל יומן שנשאר שלך.</h2>
+            <p class="lead">בחינם, ללא חשבון, ללא פרסומות.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-he.svg" alt="הורידו מ-App Store" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

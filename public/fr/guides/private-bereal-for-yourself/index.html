@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/guides/private-bereal-for-yourself/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/guides/private-bereal-for-yourself/">
@@ -58,7 +61,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "BeReal sans amis : un BeReal privé rien que pour toi", "inLanguage": "fr", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Person", "name": "Andrew Maier"}, "publisher": {"@type": "Organization", "name": "MimoDays", "logo": "https://mimodays.com/assets/icon-512.png"}, "image": "https://mimodays.com/assets/social-card.jpg", "mainEntityOfPage": "https://mimodays.com/fr/guides/private-bereal-for-yourself/"}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">Aller au contenu</a>
 
   <header class="site-header">
@@ -84,13 +87,22 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide guide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Guide</p>
-      <h1>BeReal sans amis : un BeReal privé rien que pour toi</h1>
-      <p>Ce qui accroche dans BeReal, c’est l’idée elle-même. Une fois par jour une notification arrive, tu laisses tout tomber et tu filmes ce qui se passe maintenant, avec les caméras arrière et avant en même temps. Pas de filtres, pas de pose — juste ta journée telle quelle.</p>
-      <p>Mais beaucoup n’aiment pas le reste : les amis voient chaque photo, il y a un fil et des pubs, tu as deux minutes pour publier, et l’inscription demande un numéro de téléphone, un nom, un e-mail et une date de naissance. Tu veux la même surprise, mais juste pour toi. Voici comment faire.</p>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/fr/guides/">Guides</a></p>
+          <h1 class="h1" id="page-title">BeReal sans amis : un BeReal privé rien que pour toi</h1>
+          <p class="lead">Une fois par jour, BeReal t’envoie une notification à un moment que tu ne connais pas à l’avance. Tu prends une photo avec les deux caméras, où que tu sois. Peut-être que tu es encore au lit. Peut-être que tu attends le bus.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/dinner.webp" alt="" width="349" height="383"><img src="/assets/home/coffee.webp" alt="" width="540" height="362"><img src="/assets/home/hike.webp" alt="" width="440" height="458"></div></div>
+      </div>
+    </section>
+
+    <article class="prose guide">
+      <div class="wrap prose__col">
+      <p>Tu aimes peut-être la surprise et tu veux quand même garder tes photos pour toi. Sur BeReal, tes amis voient ce que tu publies. Il y a un fil, de la publicité et tu as deux minutes pour publier à l’heure. Pour t’inscrire, il faut un numéro de téléphone, un nom, une adresse e-mail et une date de naissance.</p>
       <h2>Peut-on utiliser BeReal sans amis ?</h2>
-      <p>Techniquement tu peux t’inscrire et n’ajouter personne. Mais BeReal est construit autour des amis : le fil, les réactions, le chat, les recommandations. Sans eux il reste une app où tes photos vivent sur les serveurs de BeReal, avec des pubs dans la version gratuite et un compte obligatoire. C’est un choix étrange pour un journal personnel.</p>
+      <p>Oui. Tu peux t’inscrire sans ajouter personne. Tu passeras à côté d’une grande partie de ce que propose BeReal, comme voir les publications de tes amis, y réagir et discuter. Tu auras quand même besoin d’un compte, tes photos seront stockées sur les serveurs de BeReal et la version gratuite affichera toujours des publicités.</p>
       <h2>Option 1. Faire un « BeReal » avec les apps intégrées de l’iPhone</h2>
       <p>Tu peux reproduire une partie de l’idée sans nouvelle app.</p>
       <ol>
@@ -98,25 +110,25 @@
         <li><strong>La photo.</strong> Prends un cliché avec l’appareil photo classique, puis passe en caméra frontale et prends-en un de toi.</li>
         <li><strong>Le rangement.</strong> Mets tout dans un album séparé dans Photos.</li>
       </ol>
-      <p><strong>Ce qui ne marchera pas :</strong> l’appareil photo classique de l’iPhone ne filme pas avec les deux caméras en même temps, donc au lieu d’un moment tu obtiens deux prises séparées. Et tu connais l’heure de la « surprise » à l’avance.</p>
+      <p><strong>Ce qui ne marchera pas :</strong> à moins d’avoir un iPhone 17 ou un iPhone Air, l’app Appareil photo classique ne filme pas avec les deux caméras en même temps : tu obtiens donc deux prises séparées au lieu d’un seul moment. Et tu connais l’heure de la « surprise » à l’avance.</p>
       <h2>Option 2. MimoDays — la même surprise, mais juste pour toi</h2>
-      <p><a href="/fr/">MimoDays</a> reprend les deux meilleures idées de BeReal — la surprise et les deux caméras — et retire tout ce qui est social.</p>
+      <p>Avec <a href="/fr/">MimoDays</a>, tu gardes la notification surprise et tu peux utiliser les deux caméras. L’enregistrement va directement dans ton journal privé.</p>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/both-cameras-02-lock.jpg" alt="Une notification surprise de MimoDays sur l’écran verrouillé" width="552" height="1200" loading="lazy"></figure>
       <p><strong>Ce qui est identique à BeReal :</strong></p>
       <ul>
-        <li><strong>Une surprise à un moment aléatoire.</strong> La notification arrive à l’improviste, dans les heures et les jours que tu choisis. Touche-la, et la caméra est déjà ouverte.</li>
-        <li><strong>Les deux caméras à la fois.</strong> Ce qui est devant toi et ton visage dans une petite fenêtre, en une prise. Les iPhone qui ne peuvent pas filmer avec les deux caméras à la fois en utilisent une.</li>
+        <li><strong>Une notification surprise.</strong> Tu choisis les jours et les heures. MimoDays choisit un moment au hasard. Touche la notification pour ouvrir l’appareil photo.</li>
+        <li><strong>Les deux caméras à la fois.</strong> Tu peux enregistrer ce qui est devant toi et ce que tu ressentais, dans un seul clip. Sur les iPhone qui ne le permettent pas, tu peux toujours utiliser une seule caméra.</li>
       </ul>
       <p><strong>Ce qui change :</strong></p>
       <ul>
         <li><strong>Juste pour toi.</strong> Pas d’amis, pas de fil, pas d’abonnés, pas de likes.</li>
         <li><strong>Pas de compte, de pub ni de suivi.</strong> Tu ne donnes ni numéro de téléphone ni e-mail. Tes moments restent sur ton iPhone, pas sur le serveur de quelqu’un.</li>
-        <li><strong>Pas de précipitation.</strong> Pas de deux minutes. Occupé ? Passe ton tour, tu ne perds rien : pas de séries ni de rappels pour un jour manqué.</li>
-        <li><strong>Pas seulement des photos.</strong> Des vidéos jusqu’à une minute, des moments en mots, des notes et des notes vocales.</li>
-        <li><strong>Des films à partir de tes moments.</strong> L’éditeur vidéo intégré transforme un mois ou un an en film : vidéos, légendes, notes et voix ensemble. Tu peux le couper, changer l’ordre et ajouter de la musique.</li>
+        <li><strong>Pas de précipitation.</strong> Pas de limite de deux minutes. Occupé ? Passe ton tour. Tu ne perds rien, et l’app ne te rappellera pas que tu as manqué un jour.</li>
+        <li><strong>Choisis ce que tu gardes.</strong> Prends une photo, enregistre une vidéo d’une seconde à une minute, écris quelques mots ou laisse une note vocale.</li>
+        <li><strong>Fais un film.</strong> Choisis un mois, une année ou un voyage. Dans l’éditeur de films, tu peux couper des clips, changer leur ordre et ajouter des légendes, des autocollants ou des effets. Tu peux utiliser plusieurs chansons et enregistrer une voix off. Le film final n’a pas de filigrane.</li>
         <li><strong>Souvenirs.</strong> Un calendrier, une carte des lieux et Ce jour-là — ce qui s’est passé il y a exactement un an.</li>
       </ul>
-      <p>MimoDays est gratuit, toutes les fonctions sont débloquées, pas d’abonnement. iPhone et iPad sous iOS 18 ou version ultérieure, 22 langues.</p>
+      <p>Toutes les fonctionnalités sont gratuites. Il n’y a pas d’abonnement. MimoDays fonctionne sur iPhone et iPad sous iOS 18 ou version ultérieure et est disponible en 22 langues.</p>
       <p class="guide-store"><a class="store" href="https://apps.apple.com/app/id6835025354?ppid=a064a816-59cc-43c4-8bac-7dff49a8e47d"><img src="/assets/badges/app-store-fr.svg" alt="Télécharger dans l’App Store" width="120" height="40"></a></p>
       <h2>Côte à côte</h2>
       <div class="compare-table cut" data-radius="24" data-amp="3" role="region" tabindex="0">
@@ -138,9 +150,9 @@
       </div>
       <p>Vérifié le 1er décembre 2026 sur la page App Store et le site de BeReal. En savoir plus : <a href="/fr/compare/bereal/">MimoDays vs BeReal</a>.</p>
       <h2>Pourquoi un « BeReal » privé marche mieux comme journal</h2>
-      <p>Quand les amis voient tes photos, tu ne peux pas t’empêcher de filmer pour eux : tu cherches un angle plus intéressant, ou tu remets ça à plus tard si ce qui t’entoure est terne. Quand toi seul les vois, ce qui reste, c’est la vraie journée : une tasse non lavée, un ciel gris, un visage fatigué. Un an plus tard ce sont exactement les plans les plus précieux à revoir — ils sont honnêtes.</p>
-      <p>Et les deux caméras donnent vie au journal : chaque plan montre non seulement où tu étais, mais à quoi ressemblait ton visage.</p>
-      <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/both-cameras-01-camera.jpg" alt="La caméra de MimoDays avec les deux caméras : un chien devant et un visage dans la petite fenêtre" width="552" height="1200" loading="lazy"></figure>
+      <p>Quand tu sais que tes amis vont voir une photo, tu attends peut-être qu’il se passe quelque chose de plus intéressant. Quand c’est juste pour toi, tu filmeras peut-être ton trajet habituel vers le travail. Un an plus tard, tu te diras peut-être que tu as bien fait, surtout si tu as déménagé depuis.</p>
+      <p>Avec les deux caméras, tu vois ton chien courir vers toi et tu t’entends rire. Tu te souviens aussi de ce que tu ressentais.</p>
+      <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/both-cameras-01-camera.jpg" alt="MimoDays enregistre un chien et la réaction de son maître dans une petite fenêtre" width="552" height="1200" loading="lazy"></figure>
       <h2>Comment commencer</h2>
       <ol>
         <li>Installe MimoDays et choisis les heures et les jours où les surprises peuvent arriver — par exemple de 9 h à 21 h en semaine.</li>
@@ -151,17 +163,28 @@
       <p><strong>Puis-je déplacer des photos de BeReal vers MimoDays ?</strong><br>Si tu les enregistres dans Photos, tu peux les ajouter à MimoDays depuis ta bibliothèque.</p>
       <p><strong>Puis-je partager des moments de MimoDays ?</strong><br>Oui, mais seulement quand tu le choisis : tu peux exporter un moment ou un film terminé et l’envoyer où tu veux. Pas de fil dans l’app.</p>
       <p class="compare-note"><em>BeReal est une marque de son propriétaire. MimoDays n’est pas affilié à elle.</em></p>
-      <p><a href="/fr/guides/">Tous les guides</a></p>
+      </div>
     </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">Ton propre BeReal que seul toi vois.</h2>
-          <p class="lead">Gratuit, sans compte ni pub.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354?ppid=a064a816-59cc-43c4-8bac-7dff49a8e47d"><img src="/assets/badges/app-store-fr.svg" alt="Télécharger dans l’App Store" width="120" height="40"></a>
+        <h2 class="h2" id="cards-title">À lire ensuite</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/market.webp" alt="" width="380" height="443" loading="lazy"><h3><a href="/fr/guides/everyday-life-video-reels-tiktok/">Une vidéo du quotidien pour TikTok, Reels et Stories</a></h3><p>Une vidéo « mon mois » ou « une journée de ma vie » pour TikTok, Reels et Stories : images, montage en 9:16, son, légendes et formats qui marchent.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/snow.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/fr/guides/year-in-review-video-iphone/">Comment faire une vidéo de l’année sur iPhone</a></h3><p>Trois façons de faire une vidéo « mon année » sur iPhone : un souvenir dans Photos, iMovie à la main et MimoDays. Où trouver les clips, la durée, la musique et les légendes.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/hike.webp" alt="" width="440" height="458" loading="lazy"><h3><a href="/fr/guides/dual-camera-iphone/">Double caméra sur iPhone : l’avant et l’arrière en même temps</a></h3><p>Un iPhone peut-il filmer avec les caméras avant et arrière en même temps ? Ce que fait l’appareil photo intégré, comment filmer les deux vues en une prise, et quoi filmer.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">Ton propre BeReal que seul toi vois.</h2>
+            <p class="lead">Gratuit, sans compte ni pub.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354?ppid=a064a816-59cc-43c4-8bac-7dff49a8e47d"><img src="/assets/badges/app-store-fr.svg" alt="Télécharger dans l’App Store" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/guides/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/guides/">
@@ -57,7 +60,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MimoDays", "item": "https://mimodays.com/ko/"}, {"@type": "ListItem", "position": 2, "name": "가이드: 비디오 일기, 무비와 일상의 순간", "item": "https://mimodays.com/ko/guides/"}]}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">본문으로 건너뛰기</a>
 
   <header class="site-header">
@@ -83,33 +86,43 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">가이드</p>
-      <h1>가이드: 비디오 일기, 무비와 일상의 순간</h1>
-      <p class="intro">iPhone에서 비디오 일기를 쓰고, 한 달 또는 한 해의 무비를 만들고, 일상의 순간을 나만 간직하는 방법.</p>
-      <ul class="compare-list">
-        <li class="compare-list__item cut" data-radius="22" data-amp="3"><a href="/ko/guides/video-diary-iphone/">iPhone에서 비디오 일기 쓰는 법</a></li>
-        <li class="compare-list__item cut" data-radius="22" data-amp="3"><a href="/ko/guides/1-second-everyday-alternatives/">1 Second Everyday 대안 앱</a></li>
-        <li class="compare-list__item cut" data-radius="22" data-amp="3"><a href="/ko/guides/private-bereal-for-yourself/">친구 없는 BeReal: 나만 보는 비공개 BeReal</a></li>
-        <li class="compare-list__item cut" data-radius="22" data-amp="3"><a href="/ko/guides/everyday-life-video-reels-tiktok/">TikTok, Reels, Stories용 일상 영상</a></li>
-        <li class="compare-list__item cut" data-radius="22" data-amp="3"><a href="/ko/guides/year-in-review-video-iphone/">iPhone으로 1년 돌아보기 영상 만드는 법</a></li>
-        <li class="compare-list__item cut" data-radius="22" data-amp="3"><a href="/ko/guides/dual-camera-iphone/">iPhone 두 카메라: 전면과 후면을 동시에</a></li>
-        <li class="compare-list__item cut" data-radius="22" data-amp="3"><a href="/ko/guides/video-diary-prompts/">평범한 날을 위한 비디오 일기 아이디어 30가지</a></li>
-        <li class="compare-list__item cut" data-radius="22" data-amp="3"><a href="/ko/guides/private-diary-app-iphone/">iPhone에서 비공개 일기 쓰는 법</a></li>
-        <li class="compare-list__item cut" data-radius="22" data-amp="3"><a href="/ko/guides/photo-a-day-challenge/">하루 한 장 사진 챌린지 2027</a></li>
-        <li class="compare-list__item cut" data-radius="22" data-amp="3"><a href="/ko/guides/1-second-a-day-video/">2027년 하루 1초 영상 만드는 법</a></li>
-      </ul>
-    </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">가이드</p>
+          <h1 class="h1" id="page-title">가이드: 비디오 일기, 무비와 일상의 순간</h1>
+          <p class="lead">iPhone에서 비디오 일기를 쓰고, 한 달 또는 한 해의 무비를 만들고, 일상의 순간을 나만 간직하는 방법.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/rain.webp" alt="" width="349" height="476"><img src="/assets/home/picnic.webp" alt="" width="380" height="413"><img src="/assets/home/cake.webp" alt="" width="400" height="527"></div></div>
+      </div>
+    </section>
+
+    <section class="reads reads--list">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">평범한 하루가<br>간직하고 싶은 이야기로.</h2>
-          <p class="lead">MimoDays와 함께 일상의 작은 조각들을 모아 보세요.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-ko.svg" alt="App Store에서 다운로드" width="120" height="40"></a>
-            <span class="hand">멋진 장면만이 아닌, 진짜 일상을 담아요.</span>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/coffee.webp" alt="" width="540" height="362" loading="lazy"><h3><a href="/ko/guides/video-diary-iphone/">iPhone에서 비디오 일기 쓰는 법</a></h3><p>수고 없이 iPhone 비디오 일기: 기본 카메라와 사진, Apple Journal, MimoDays. 무엇을 찍을지, 얼마나 찍을지, 무비로 바꾸는 법.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/train.webp" alt="" width="440" height="319" loading="lazy"><h3><a href="/ko/guides/1-second-everyday-alternatives/">1 Second Everyday 대안 앱</a></h3><p>iPhone에서 1 Second Everyday 대신 쓸 수 있는 것: 사진과 iMovie, Apple Journal, Day One, MimoDays. 각각의 기능, 비용, 어울리는 사람.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dinner.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/ko/guides/private-bereal-for-yourself/">친구 없는 BeReal: 나만 보는 비공개 BeReal</a></h3><p>BeReal 아이디어는 좋지만 친구에게 하루를 보여 주고 싶지 않나요? 서프라이즈와 두 카메라 샷은 유지하고 순간은 나만 간직하는 법.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/market.webp" alt="" width="380" height="443" loading="lazy"><h3><a href="/ko/guides/everyday-life-video-reels-tiktok/">TikTok, Reels, Stories용 일상 영상</a></h3><p>TikTok, Reels, Stories용 “한 달” 또는 “나의 하루” 영상 만드는 법: 촬영물 얻는 곳, 9:16 조립, 사운드, 캡션, 사람들이 보는 형식.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/snow.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/ko/guides/year-in-review-video-iphone/">iPhone으로 1년 돌아보기 영상 만드는 법</a></h3><p>iPhone으로 “나의 1년” 영상 만드는 세 가지 방법: 사진의 추억, iMovie로 직접, 그리고 MimoDays. 클립을 찾는 곳, 길이, 음악, 캡션까지.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/hike.webp" alt="" width="440" height="458" loading="lazy"><h3><a href="/ko/guides/dual-camera-iphone/">iPhone 두 카메라: 전면과 후면을 동시에</a></h3><p>iPhone으로 전면과 후면 카메라를 동시에 찍을 수 있을까요? 기본 카메라로 할 수 있는 것, 두 화면을 한 번에 담는 법, 무엇을 찍을지 알아보세요.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/rain.webp" alt="" width="349" height="476" loading="lazy"><h3><a href="/ko/guides/video-diary-prompts/">평범한 날을 위한 비디오 일기 아이디어 30가지</a></h3><p>평범한 날을 위한 비디오 일기 아이디어 30가지: 아침, 거리, 사람, 집, 마음, 계절. 습관으로 이어지는 활용법까지.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/cat.webp" alt="" width="440" height="475" loading="lazy"><h3><a href="/ko/guides/private-diary-app-iphone/">iPhone에서 비공개 일기 쓰는 법</a></h3><p>iPhone 일기 앱에서 “비공개”의 진짜 의미: 기록이 있는 곳, 계정, 추적 도구, 잠금. 기본 앱으로 하는 방법과 체크리스트.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/blossom.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/ko/guides/photo-a-day-challenge/">하루 한 장 사진 챌린지 2027</a></h3><p>2027년 하루 한 장 사진 챌린지 하는 법: 간단한 규칙, 1월의 31가지 주제, iPhone에서 사진을 보관할 곳, 둘째 주 이후에도 계속하는 법.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dog.webp" alt="" width="319" height="464" loading="lazy"><h3><a href="/ko/guides/1-second-a-day-video/">2027년 하루 1초 영상 만드는 법</a></h3><p>1월 1일부터 “하루 1초” 영상 만드는 법: 카메라, 사진, iMovie로 직접 만들거나 MimoDays에서. 첫 주를 위한 팁도 함께.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">오늘 하루 중 <br>무엇을 기억하고 싶나요?</h2>
+            <p class="lead">작은 조각 하나로 시작해 보세요.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-ko.svg" alt="App Store에서 다운로드" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

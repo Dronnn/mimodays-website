@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/compare/daylio/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/compare/daylio/">
@@ -57,7 +60,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MimoDays", "item": "https://mimodays.com/de/"}, {"@type": "ListItem", "position": 2, "name": "Vergleiche", "item": "https://mimodays.com/de/compare/"}, {"@type": "ListItem", "position": 3, "name": "MimoDays vs. Daylio", "item": "https://mimodays.com/de/compare/daylio/"}]}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">Zum Inhalt springen</a>
 
   <header class="site-header">
@@ -83,63 +86,97 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Vergleich</p>
-      <h1>MimoDays vs. Daylio</h1>
-      <p class="intro">Daylio ist ein Stimmungstagebuch: ein paar Fingertipps für deine Stimmung und Aktivitäten, dann Diagramme und Statistiken. MimoDays bewahrt die Momente selbst: was du gesehen hast, mit wem du zusammen warst und wie es klang.</p>
-      <h2>Im direkten Vergleich</h2>
-      <div class="compare-table cut" data-radius="24" data-amp="3" role="region" tabindex="0" aria-labelledby="compare-caption">
-        <table>
-          <caption class="visually-hidden" id="compare-caption">MimoDays und Daylio im direkten Vergleich</caption>
-          <thead>
-            <tr><td></td><th scope="col">MimoDays</th><th scope="col">Daylio</th></tr>
-          </thead>
-          <tbody>
-              <tr><th scope="row">Preis</th><td>Kostenlos, mit allen Funktionen. Ein freiwilliges Trinkgeld schaltet nichts frei.</td><td>Kostenlos. Premium als Abo oder $59.99 auf Lebenszeit.</td></tr>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/de/compare/">Vergleiche</a></p>
+          <h1 class="h1" id="page-title">MimoDays vs. Daylio</h1>
+          <p class="lead">Bei Daylio tippst du, um festzuhalten, wie du dich fühlst und was du gemacht hast. Diagramme helfen dir, mit der Zeit Muster zu erkennen. Bei MimoDays kannst du einen verregneten Heimweg filmen und Monate später den Regen wieder hören.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/rain.webp" alt="" width="349" height="476"><img src="/assets/home/cake.webp" alt="" width="400" height="527"><img src="/assets/home/baking.webp" alt="" width="440" height="543"></div></div>
+      </div>
+    </section>
+
+    <section class="cmp" aria-labelledby="side-title">
+      <div class="wrap">
+        <h2 class="h2" id="side-title">Im direkten Vergleich</h2>
+        <div class="compare-table cut" data-radius="28" data-amp="4" role="region" tabindex="0" aria-labelledby="compare-caption">
+          <table>
+            <caption class="visually-hidden" id="compare-caption">MimoDays und Daylio im direkten Vergleich</caption>
+            <thead>
+              <tr><td></td><th scope="col">MimoDays</th><th scope="col">Daylio</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Preis</th><td>Alle Funktionen sind kostenlos. Ein Trinkgeld ist freiwillig und schaltet nichts frei.</td><td>Kostenlos. Du kannst Premium abonnieren oder einmalig $59.99 für lebenslangen Zugriff zahlen.</td></tr>
               <tr><th scope="row">Account nötig</th><td>Nein</td><td>Nicht erwähnt</td></tr>
               <tr><th scope="row">Wo deine Momente liegen</th><td>Auf deinem iPhone. Backups sind Dateien, die du behältst.</td><td>Auf deinem Telefon, mit optionalem Backup</td></tr>
-              <tr><th scope="row">Erinnerung zu einer zufälligen Zeit</th><td>Ja, genau darum geht’s: eine Überraschung zu einer zufälligen Zeit</td><td>Erinnerungen; zufällige Zeiten nicht erwähnt</td></tr>
+              <tr><th scope="row">Erinnerung zu einer zufälligen Zeit</th><td>Ja, zu einer zufälligen Zeit innerhalb der Stunden, die du wählst</td><td>Erinnerungen, aber zufällige Zeiten werden nicht erwähnt</td></tr>
               <tr><th scope="row">Beide Kameras gleichzeitig</th><td>Ja, auf iPhones, die beide zusammen nutzen können</td><td>Nicht erwähnt</td></tr>
-              <tr><th scope="row">Was du festhalten kannst</th><td>Fotos, Videos und Momente in Worten, mit Notizen und Sprachnotizen</td><td>Stimmungen, Aktivitäten, Text, Fotos und Sprachmemos</td></tr>
-              <tr><th scope="row">Filme aus deinen Momenten</th><td>Ja: ein Monat, ein Jahr, ein Ort oder ein beliebiger Zeitraum</td><td>Nicht erwähnt</td></tr>
+              <tr><th scope="row">Was du festhalten kannst</th><td>Fotos, Videos, Momente in Worten, Sprachnotizen und Stimmungen</td><td>Stimmungen, Aktivitäten, Text, Fotos und Sprachmemos</td></tr>
+              <tr><th scope="row">Filme aus deinen Momenten</th><td>Ja: ein Monat, ein Jahr, eine Reise oder ein Ort, mit Musik, Text, Effekten und Sprachkommentaren. Kein Wasserzeichen.</td><td>Nicht erwähnt</td></tr>
               <tr><th scope="row">Eine Sekunde pro Tag</th><td>Ja</td><td>Nicht erwähnt</td></tr>
               <tr><th scope="row">An diesem Tag</th><td>Ja</td><td>Ja</td></tr>
               <tr><th scope="row">Karte der Orte</th><td>Ja</td><td>Nicht erwähnt</td></tr>
-              <tr><th scope="row">Social Feed</th><td>Keiner</td><td>Kein Feed. Teilen in andere Apps möglich.</td></tr>
+              <tr><th scope="row">Social Feed</th><td>Keiner</td><td>Kein Feed. Du kannst Einträge mit anderen teilen.</td></tr>
               <tr><th scope="row">Werbung und Tracking</th><td>Keiner</td><td>Kein Tracking-Label auf der App-Store-Seite</td></tr>
               <tr><th scope="row">Geräte</th><td>iPhone und iPad</td><td>iPhone, iPad, Apple Watch und Android</td></tr>
               <tr><th scope="row">Sprachen</th><td>22</td><td>47</td></tr>
-          </tbody>
-        </table>
+            </tbody>
+          </table>
+        </div>
+        <p class="compare-note">Ich habe am 1. Dezember 2026 die App-Store-Seite und die Website jeder App geprüft. Preise in US-Dollar. „Nicht erwähnt“ bedeutet, dass ich es an keinem der beiden Orte gefunden habe.</p>
       </div>
-      <p class="compare-note">Geprüft am 1. Dezember 2026 auf der App-Store-Seite und der Website jeder App. Preise in US-Dollar. „Nicht erwähnt“ bedeutet, dass keine der beiden Quellen etwas dazu sagt.</p>
-      <h2>Wo Daylio stark ist</h2>
-      <ul>
-        <li>Die Stimmung festzuhalten dauert Sekunden, und die Diagramme zeigen Muster über die Zeit.</li>
-        <li>Die App spricht 47 Sprachen und läuft auf Apple Watch und Android.</li>
-      </ul>
-      <h2>Was MimoDays anders macht</h2>
-      <ul>
-        <li>MimoDays bewahrt den Moment selbst: ein Foto oder Video von beiden Kameras, mit einer Notiz oder deiner Stimme.</li>
-        <li>Eine Überraschung zu einer zufälligen Zeit, nicht zu einer festen Uhrzeit.</li>
-        <li>Filme aus deinen Momenten, eine Karte und ein Kalender.</li>
-        <li>Alle Funktionen sind kostenlos.</li>
-      </ul>
-      <h2>Welche App zu dir passt</h2>
-      <p>Wenn du deine Stimmung festhalten und die Zahlen sehen willst, ist Daylio darin großartig. Wenn du deine Tage noch einmal sehen und hören willst, probier MimoDays.</p>
-      <p class="compare-note">Daylio ist eine Marke ihres Inhabers. MimoDays steht in keiner Verbindung dazu. Etwas nicht mehr aktuell? Schreib an <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>.</p>
-      <p><a href="/de/compare/">Alle Vergleiche</a></p>
-    </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    </section>
+
+    <section class="cmp-two">
+      <div class="wrap cmp-two__row">
+        <div class="cmp-card cmp-card--them cut" data-radius="30" data-amp="4">
+          <h2 class="h3">Wo Daylio stark ist</h2>
+          <ul>
+            <li>Die Stimmung festzuhalten dauert Sekunden, und die Diagramme zeigen Muster über die Zeit.</li>
+            <li>Daylio gibt es in 47 Sprachen, und die App läuft auf Apple Watch und Android.</li>
+          </ul>
+        </div>
+        <div class="cmp-card cmp-card--us cut" data-radius="30" data-amp="4">
+          <h2 class="h3">Was MimoDays anders macht</h2>
+          <ul>
+            <li>Auf unterstützten iPhones kannst du beide Kameras gleichzeitig nutzen und so festhalten, was du gesehen hast und wie es sich angefühlt hat. Füge ein paar Worte oder eine Sprachnotiz hinzu, wenn du magst.</li>
+            <li>Du wählst die Stunden. MimoDays überrascht dich innerhalb dieser Stunden zu einer zufälligen Zeit mit einer Benachrichtigung. Gerade keine Zeit? Lass es aus. Du verlierst nichts.</li>
+            <li>Du kannst eine Reise in einen Film verwandeln, ein paar Songs hinzufügen und deinen eigenen Sprachkommentar aufnehmen. Außerdem kannst du dein Tagebuch auf einer Karte oder im Kalender durchstöbern.</li>
+            <li>Alle Funktionen sind kostenlos.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="prose cmp-which">
+      <div class="wrap prose__col">
+        <h2>Welche App zu dir passt</h2>
+        <p>Wenn du deine Stimmung festhalten und Muster in Diagrammen sehen willst, ist Daylio darin großartig. Wenn du deine Tage noch einmal sehen und hören und einen Monat davon in einen Film verwandeln willst, probier MimoDays.</p>
+        <p class="compare-note">Daylio ist eine Marke ihres Inhabers. MimoDays steht in keiner Verbindung dazu. Etwas nicht mehr aktuell? Schreib an <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>.</p>
+      </div>
+    </section>
+
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">Ein ganz normaler Tag. <br>Eine Geschichte, die bleibt.</h2>
-          <p class="lead">Sammle mit MimoDays die kleinen Stücke deines Lebens.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-de.svg" alt="Laden im App Store" width="120" height="40"></a>
-            <span class="hand">Fürs echte Leben, nicht nur für die Highlights.</span>
+        <h2 class="h2" id="cards-title">Weiterlesen</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/blossom.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/de/compare/diarium/">MimoDays vs. Diarium</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/picnic.webp" alt="" width="380" height="413" loading="lazy"><h3><a href="/de/compare/apple-journal/">MimoDays vs. Apple Journal</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/snow.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/de/compare/1-second-everyday/">MimoDays vs. 1 Second Everyday</a></h3></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">Was möchtest du <br>von heute in Erinnerung behalten?</h2>
+            <p class="lead">Fang mit einem kleinen Stück an.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-de.svg" alt="Laden im App Store" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

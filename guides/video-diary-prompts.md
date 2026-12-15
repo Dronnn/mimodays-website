@@ -8,16 +8,16 @@ description: 30 simple video diary prompts for ordinary days: mornings, the stre
 
 # 30 video diary prompts for ordinary days
 
-You open the camera, look around and think: nothing happened today. It’s the most common reason a video diary stops after a week. But a diary isn’t a highlight reel. A year later, the ordinary days are exactly the ones you’ll want to see again.
+You open the camera, look around and think: nothing happened today. That’s how many video diaries stop after a week. But a diary isn’t a highlight reel. A year later, the ordinary days are exactly the ones you’ll want to see again.
 
-Here are 30 prompts for those days, grouped so you can pick one in a second, and a few tips on using them.
+Pick one of these 30 prompts that fits your day.
 
 ## How to use the prompts
 
 1. **Pick one, not five.** One prompt, one short video. 5–15 seconds is enough.
-2. **Film it right away.** The longer you plan, the less real it gets.
-3. **Add one sentence.** Out loud or in writing: why this, why today. In half a year you won’t remember.
-4. **Skip without guilt.** A diary with gaps beats an abandoned one.
+2. **Film it right away.** If the light looks lovely on your kitchen table, grab your phone before it changes.
+3. **Add one sentence.** Say it or write it down. “This was our first breakfast in the new flat.” Six months from now, you might be glad you did.
+4. **Busy today?** Skip it. Pick up where you left off whenever you like.
 
 ## In the morning
 
@@ -29,7 +29,7 @@ Here are 30 prompts for those days, grouped so you can pick one in a second, and
 
 ## Outside
 
-6. Your way to work or school, ten seconds of it.
+6. Ten seconds of your journey to work or school.
 7. The weather: rain on the glass, the first snow, heat on the asphalt.
 8. A street you walk down every day and never really look at.
 9. Something that made you stop for a second.
@@ -38,7 +38,7 @@ Here are 30 prompts for those days, grouped so you can pick one in a second, and
 ## People
 
 11. Someone close to you, doing something ordinary. Ask first.
-12. A pet doing its thing.
+12. Your pet settling into its favorite spot.
 13. Hands: someone cooking, writing, fixing something.
 14. Laughter at the table. Sound matters more than picture here.
 15. A friend telling a story. Just ten seconds of it.
@@ -56,7 +56,7 @@ Here are 30 prompts for those days, grouped so you can pick one in a second, and
 21. One sentence to the camera: what mattered today.
 22. What’s on your mind tonight.
 23. Something you’re waiting for.
-24. Something that annoyed you, filmed with a smile.
+24. Something that annoyed you today. A train delay, maybe, or that drawer that still won’t close.
 25. Your face after a long day, no retakes.
 
 ## Seasons and small events
@@ -69,17 +69,17 @@ Here are 30 prompts for those days, grouped so you can pick one in a second, and
 
 ## When even the prompts don’t help
 
-Sometimes the problem isn’t ideas, it’s remembering to film at all. You open the camera only on special days, and the diary turns into a set of holidays.
+Sometimes you know what to film but forget to take out your phone. You have plenty of videos from birthdays and trips, and hardly any from an ordinary Tuesday.
 
-[MimoDays](/) solves this from the other side. At a random moment within the hours you choose, a surprise notification arrives: you put things aside and capture what’s around you, right then. You don’t have to decide what’s worth filming. The moment picks you, and that’s how a diary gets the real pieces of ordinary days: lunch, a queue, an evening walk.
+[MimoDays](/) comes at it from the other side. It sends you a surprise notification at a random time within the hours you choose. Maybe you’re making lunch or waiting for the bus. Film whatever’s around you: you don’t have to decide what’s worth filming. Busy? Skip it.
 
 ![The MimoDays Today screen with today’s moment and the day’s surprise](/assets/guides/diary-01-today.jpg)
 
 - **Photos, videos up to a minute, or a moment in words** when there’s nothing to film.
 - **A note or a voice note** with every moment.
-- **Both cameras at once:** the scene and your face in a small window.
-- **Then & Now:** capture the same scene again and see both side by side. Perfect for prompts 1 and 29.
-- **Movies:** pick a month and the built-in editor turns your moments into a movie, notes and voices included.
+- **Both cameras at once:**** what was in front of you and how it felt, on iPhones that can use both cameras together.
+- **Then and now:** film the same place again and watch the two clips side by side. Try it with prompts 1 and 29.
+- **Movies:** pick a month and make a movie from your moments. Add text, music or a voice-over. Try an old film look or a little falling snow.
 - **No streaks.** Busy? Skip it. Nothing breaks.
 
 It’s free, with no account and no ads, and your moments stay on your iPhone.

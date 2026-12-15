@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/compare/apple-journal/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/compare/apple-journal/">
@@ -57,7 +60,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MimoDays", "item": "https://mimodays.com/ja/"}, {"@type": "ListItem", "position": 2, "name": "比較", "item": "https://mimodays.com/ja/compare/"}, {"@type": "ListItem", "position": 3, "name": "MimoDaysとApple Journalの比較", "item": "https://mimodays.com/ja/compare/apple-journal/"}]}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">本文へスキップ</a>
 
   <header class="site-header">
@@ -83,25 +86,34 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">比較</p>
-      <h1>MimoDaysとApple Journalの比較</h1>
-      <p class="intro">Apple Journalは、iPhoneに最初から入っているAppleの日記アプリで、その日の出来事から書くことを提案してくれます。MimoDaysは代わりに思いがけないときに声をかけ、2つのカメラでその場の様子を残します。</p>
-      <h2>並べて比較</h2>
-      <div class="compare-table cut" data-radius="24" data-amp="3" role="region" tabindex="0" aria-labelledby="compare-caption">
-        <table>
-          <caption class="visually-hidden" id="compare-caption">MimoDaysとApple Journalの比較表</caption>
-          <thead>
-            <tr><td></td><th scope="col">MimoDays</th><th scope="col">Apple Journal</th></tr>
-          </thead>
-          <tbody>
-              <tr><th scope="row">価格</th><td>無料で、すべての機能を利用可能。任意のチップで解除される機能はありません。</td><td>無料、iPhoneに標準搭載</td></tr>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/ja/compare/">比較</a></p>
+          <h1 class="h1" id="page-title">MimoDaysとApple Journalの比較</h1>
+          <p class="lead">Appleの「ジャーナル」アプリはiPhoneに最初から入っていて、その日の出来事の中から書くことを提案してくれます。MimoDaysでも「ジャーナルの提案」を使えます。さらに、ランダムな時間にリマインダーを送ります。対応しているiPhoneでは、2つのカメラで見たものとそのときの気持ちを残せます。</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/picnic.webp" alt="" width="380" height="413"><img src="/assets/home/snowdog.webp" alt="" width="319" height="439"><img src="/assets/home/coffee.webp" alt="" width="540" height="362"></div></div>
+      </div>
+    </section>
+
+    <section class="cmp" aria-labelledby="side-title">
+      <div class="wrap">
+        <h2 class="h2" id="side-title">並べて比較</h2>
+        <div class="compare-table cut" data-radius="28" data-amp="4" role="region" tabindex="0" aria-labelledby="compare-caption">
+          <table>
+            <caption class="visually-hidden" id="compare-caption">MimoDaysとApple Journalの比較表</caption>
+            <thead>
+              <tr><td></td><th scope="col">MimoDays</th><th scope="col">Apple Journal</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">価格</th><td>すべての機能が無料です。チップは任意で、払っても何も解除されません。</td><td>無料、iPhoneに標準搭載</td></tr>
               <tr><th scope="row">アカウントが必要</th><td>いいえ</td><td>iCloud同期にApple Accountが必要</td></tr>
-              <tr><th scope="row">モーメントの保存先</th><td>iPhoneの中。バックアップは自分で保管するファイルです。</td><td>iCloud</td></tr>
-              <tr><th scope="row">ランダムなタイミングのリマインダー</th><td>はい、それが核となるアイデアです：思いがけないときのサプライズ</td><td>スケジュールどおり、または日々の習慣から選んだ時刻にリマインダー。ランダムではない</td></tr>
+              <tr><th scope="row">モーメントの保存先</th><td>iPhoneの中。バックアップは自分で保管するファイルです。</td><td>iPhoneの中で。iCloud同期は任意で使えます。</td></tr>
+              <tr><th scope="row">ランダムなタイミングのリマインダー</th><td>はい、選んだ時間帯の中のランダムな時間に</td><td>スケジュールどおり、または日々の習慣をもとにしたリマインダー。タイミングはランダムではありません。</td></tr>
               <tr><th scope="row">2つのカメラを同時に</th><td>はい、2つのカメラを同時に使えるiPhoneで</td><td>記載なし</td></tr>
-              <tr><th scope="row">残せるもの</th><td>メモと音声メモを添えた写真、ビデオ、言葉で残すモーメント</td><td>テキスト、写真、ビデオ、音声</td></tr>
-              <tr><th scope="row">モーメントから作るムービー</th><td>はい：ひと月、一年、場所、好きな期間</td><td>記載なし</td></tr>
+              <tr><th scope="row">残せるもの</th><td>写真、ビデオ、言葉で残すモーメント、音声メモ、気分</td><td>テキスト、写真、ビデオ、音声</td></tr>
+              <tr><th scope="row">モーメントから作るムービー</th><td>はい：ひと月、一年、旅、場所から作れて、音楽、テキスト、エフェクト、ボイスオーバーを追加できます。ウォーターマークなし。</td><td>記載なし</td></tr>
               <tr><th scope="row">1日1秒</th><td>はい</td><td>記載なし</td></tr>
               <tr><th scope="row">この日の思い出</th><td>はい</td><td>記載なし</td></tr>
               <tr><th scope="row">場所の地図</th><td>はい</td><td>はい</td></tr>
@@ -109,38 +121,63 @@
               <tr><th scope="row">広告とトラッキング</th><td>なし</td><td>App Storeページにトラッキングの表示なし</td></tr>
               <tr><th scope="row">デバイス</th><td>iPhoneとiPad</td><td>iPhone、iPad、Mac</td></tr>
               <tr><th scope="row">言語</th><td>22</td><td>未確認</td></tr>
-          </tbody>
-        </table>
+            </tbody>
+          </table>
+        </div>
+        <p class="compare-note">2026年12月1日に、各アプリのApp Storeページとウェブサイトで確認しました。価格は米ドルです。「記載なし」は、どちらにも見つからなかったことを示します。</p>
       </div>
-      <p class="compare-note">2026年12月1日に、各アプリのApp Storeページとウェブサイトで確認しました。価格は米ドルです。「記載なし」は、どちらにも記載がなかったことを示します。</p>
-      <h2>Apple Journalの強み</h2>
-      <ul>
-        <li>最初からiPhoneに入っていて、無料です。</li>
-        <li>「ジャーナルの提案」が、その日の出来事を書くためのアイデアに変えてくれます。</li>
-        <li>エントリはiCloudで同期されます。</li>
-      </ul>
-      <h2>MimoDaysの違い</h2>
-      <ul>
-        <li>思いがけないときのサプライズなので、モーメントは計画されたものではありません。</li>
-        <li>2つのカメラを同時に使え、モーメントからムービーを作れます。</li>
-        <li>「この日の思い出」、カレンダー、コレクション。</li>
-        <li>MimoDaysでもジャーナルの提案からモーメントを始められます。</li>
-      </ul>
-      <h2>どちらが合っているか</h2>
-      <p>主に文章を書き、最初から入っているアプリで済ませたいなら、Apple Journalがすぐそこにあります。モーメントそのものをとらえて、1年をムービーで見返したいなら、MimoDaysを試してみてください。</p>
-      <p class="compare-note">Apple Journalは、その所有者の商標です。MimoDaysはこれと提携していません。情報が古くなっていたら、<a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>までお知らせください。</p>
-      <p><a href="/ja/compare/">すべての比較</a></p>
-    </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    </section>
+
+    <section class="cmp-two">
+      <div class="wrap cmp-two__row">
+        <div class="cmp-card cmp-card--them cut" data-radius="30" data-amp="4">
+          <h2 class="h3">Apple Journalの強み</h2>
+          <ul>
+            <li>無料で、iPhoneに最初から入っています。</li>
+            <li>「ジャーナルの提案」が、訪れた場所など、書くきっかけをくれます。</li>
+            <li>エントリはiCloudで同期できます。</li>
+          </ul>
+        </div>
+        <div class="cmp-card cmp-card--us cut" data-radius="30" data-amp="4">
+          <h2 class="h3">MimoDaysの違い</h2>
+          <ul>
+            <li>時間帯は自分で選びます。MimoDaysがその中からランダムな時間を選んで知らせてくれます。忙しいときはスキップして大丈夫です。</li>
+            <li>対応しているiPhoneでは、2つのカメラを同時に使って、目の前の景色とそのときの気持ちを残せます。あとから旅のムービーを作り、音楽を添えたり、自分の声でボイスオーバーを録音したりできます。</li>
+            <li>ひと月や旅をムービーにしてみましょう。曲を数曲添えたり、ボイスオーバーを録音したり、古いフィルムのようなスタイルにしたりできます。</li>
+            <li>Appleの「ジャーナルの提案」から、MimoDaysでモーメントを始めることもできます。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="prose cmp-which">
+      <div class="wrap prose__col">
+        <h2>どちらが合っているか</h2>
+        <p>その日のことを書くのが好きなら、Appleの「ジャーナル」はもうiPhoneの中にあります。小さなモーメントを撮って、音楽と自分の声の入ったムービーにしたいなら、MimoDaysを試してみてください。</p>
+        <p class="compare-note">Apple Journalは、その所有者の商標です。MimoDaysはこれと提携していません。情報が古くなっていたら、<a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>までお知らせください。</p>
+      </div>
+    </section>
+
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">何気ない一日が、<br>残しておきたい物語に。</h2>
-          <p class="lead">MimoDaysで、日々の小さなかけらを集めてみませんか。</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-ja.svg" alt="App Storeからダウンロード" width="120" height="40"></a>
-            <span class="hand">とびきりの場面だけでなく、ありのままの日々を。</span>
+        <h2 class="h2" id="cards-title">次に読む</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/snow.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/ja/compare/1-second-everyday/">MimoDaysと1 Second Everydayの比較</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dinner.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/ja/compare/bereal/">MimoDaysとBeRealの比較</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/coffee.webp" alt="" width="540" height="362" loading="lazy"><h3><a href="/ja/compare/day-one/">MimoDaysとDay Oneの比較</a></h3></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">今日のどんなところを、<br>覚えておきたいですか？</h2>
+            <p class="lead">小さなかけらひとつから、始めてみませんか。</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-ja.svg" alt="App Storeからダウンロード" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

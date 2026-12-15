@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/compare/daylio/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/compare/daylio/">
@@ -57,7 +60,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MimoDays", "item": "https://mimodays.com/zh-hant/"}, {"@type": "ListItem", "position": 2, "name": "比較", "item": "https://mimodays.com/zh-hant/compare/"}, {"@type": "ListItem", "position": 3, "name": "MimoDays vs Daylio", "item": "https://mimodays.com/zh-hant/compare/daylio/"}]}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">跳至主要內容</a>
 
   <header class="site-header">
@@ -83,63 +86,97 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">比較</p>
-      <h1>MimoDays vs Daylio</h1>
-      <p class="intro">Daylio 是心情日記：點幾下記錄心情和活動，再以圖表和統計呈現。MimoDays 留住的是瞬間本身：看見了什麼、和誰在一起、聽起來是什麼樣子。</p>
-      <h2>並排比較</h2>
-      <div class="compare-table cut" data-radius="24" data-amp="3" role="region" tabindex="0" aria-labelledby="compare-caption">
-        <table>
-          <caption class="visually-hidden" id="compare-caption">MimoDays 與 Daylio 並排比較</caption>
-          <thead>
-            <tr><td></td><th scope="col">MimoDays</th><th scope="col">Daylio</th></tr>
-          </thead>
-          <tbody>
-              <tr><th scope="row">價格</th><td>免費，所有功能。自願付的小費不會解鎖任何功能。</td><td>免費。Premium 可訂閱，或 $59.99 終身。</td></tr>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/zh-hant/compare/">比較</a></p>
+          <h1 class="h1" id="page-title">MimoDays vs Daylio</h1>
+          <p class="lead">在 Daylio 裡，你點一點就能記下心情和做了什麼，圖表會幫你看出長期下來的變化。在 MimoDays 裡，你可以拍下雨中走回家的路，幾個月後再聽見那場雨。</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/rain.webp" alt="" width="349" height="476"><img src="/assets/home/cake.webp" alt="" width="400" height="527"><img src="/assets/home/baking.webp" alt="" width="440" height="543"></div></div>
+      </div>
+    </section>
+
+    <section class="cmp" aria-labelledby="side-title">
+      <div class="wrap">
+        <h2 class="h2" id="side-title">並排比較</h2>
+        <div class="compare-table cut" data-radius="28" data-amp="4" role="region" tabindex="0" aria-labelledby="compare-caption">
+          <table>
+            <caption class="visually-hidden" id="compare-caption">MimoDays 與 Daylio 並排比較</caption>
+            <thead>
+              <tr><td></td><th scope="col">MimoDays</th><th scope="col">Daylio</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">價格</th><td>所有功能都免費。小費隨意給，不會解鎖任何功能。</td><td>免費。可以訂閱 Premium，或以 $59.99 一次買斷終身使用。</td></tr>
               <tr><th scope="row">需要帳號</th><td>否</td><td>未提及</td></tr>
               <tr><th scope="row">瞬間存放在哪裡</th><td>保存在自己的 iPhone 上。備份是自己保管的檔案。</td><td>保存在手機上，可選擇備份</td></tr>
-              <tr><th scope="row">隨機時刻的提醒</th><td>是，這正是它的核心：隨機時刻的驚喜</td><td>有提醒；隨機時間未提及</td></tr>
+              <tr><th scope="row">隨機時刻的提醒</th><td>是，會在你選定的時段內隨機挑時間</td><td>有提醒，但未提及是否為隨機時間</td></tr>
               <tr><th scope="row">雙鏡頭同時拍攝</th><td>是，適用於支援同時使用兩個鏡頭的 iPhone</td><td>未提及</td></tr>
-              <tr><th scope="row">可以記錄什麼</th><td>加上筆記和語音筆記的照片、影片和用文字記錄的瞬間</td><td>心情、活動、文字、照片和語音備忘錄</td></tr>
-              <tr><th scope="row">用瞬間製作短片</th><td>是：一個月、一年、一個地點或任一段時光</td><td>未提及</td></tr>
+              <tr><th scope="row">可以記錄什麼</th><td>照片、影片、用文字記錄的瞬間、語音筆記和心情</td><td>心情、活動、文字、照片和語音備忘錄</td></tr>
+              <tr><th scope="row">用瞬間製作短片</th><td>有：一個月、一年、一趟旅行或一個地點，還能加上音樂、文字、特效和配音，沒有浮水印。</td><td>未提及</td></tr>
               <tr><th scope="row">每天一秒</th><td>是</td><td>未提及</td></tr>
               <tr><th scope="row">那年今日</th><td>是</td><td>是</td></tr>
               <tr><th scope="row">地點地圖</th><td>是</td><td>未提及</td></tr>
-              <tr><th scope="row">社群動態牆</th><td>無</td><td>沒有動態牆。可分享到外部。</td></tr>
+              <tr><th scope="row">社群動態牆</th><td>無</td><td>沒有動態牆，但可以把日記分享給別人。</td></tr>
               <tr><th scope="row">廣告與追蹤</th><td>無</td><td>App Store 頁面上沒有追蹤標示</td></tr>
               <tr><th scope="row">裝置</th><td>iPhone 和 iPad</td><td>iPhone、iPad、Apple Watch 和 Android</td></tr>
               <tr><th scope="row">語言</th><td>22</td><td>47</td></tr>
-          </tbody>
-        </table>
+            </tbody>
+          </table>
+        </div>
+        <p class="compare-note">我在 2026 年 12 月 1 日查證了各款 App 的 App Store 頁面與官網。價格以美元計。「未提及」表示我在兩處都找不到相關說明。</p>
       </div>
-      <p class="compare-note">於 2026 年 12 月 1 日在各 App 的 App Store 頁面和官網上查證。價格以美元計。「未提及」表示兩處都沒有相關說明。</p>
-      <h2>Daylio 的長處</h2>
-      <ul>
-        <li>記錄心情只要幾秒，圖表能顯示一段時間的規律。</li>
-        <li>它支援 47 種語言，可在 Apple Watch 和 Android 上使用。</li>
-      </ul>
-      <h2>MimoDays 的不同之處</h2>
-      <ul>
-        <li>留住瞬間本身：雙鏡頭拍下的照片或影片，再加上筆記或自己的聲音。</li>
-        <li>隨機時刻的驚喜，而不是固定時間。</li>
-        <li>用瞬間製作的短片、地圖和行事曆。</li>
-        <li>所有功能都免費。</li>
-      </ul>
-      <h2>哪一個適合你</h2>
-      <p>如果想記錄心情、看看數據，Daylio 很擅長。如果想重新看見、聽見走過的日子，試試 MimoDays。</p>
-      <p class="compare-note">Daylio 是其所有者的商標。MimoDays 與其沒有關聯。有內容過時了嗎？歡迎寫信到 <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>。</p>
-      <p><a href="/zh-hant/compare/">所有比較</a></p>
-    </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    </section>
+
+    <section class="cmp-two">
+      <div class="wrap cmp-two__row">
+        <div class="cmp-card cmp-card--them cut" data-radius="30" data-amp="4">
+          <h2 class="h3">Daylio 的長處</h2>
+          <ul>
+            <li>記錄心情只要幾秒，圖表能顯示一段時間的規律。</li>
+            <li>Daylio 支援 47 種語言，可在 Apple Watch 和 Android 上使用。</li>
+          </ul>
+        </div>
+        <div class="cmp-card cmp-card--us cut" data-radius="30" data-amp="4">
+          <h2 class="h3">MimoDays 的不同之處</h2>
+          <ul>
+            <li>在支援的 iPhone 上，你可以同時使用雙鏡頭，捕捉你看見的畫面與當時的感受。想的話，再加幾句話或一則語音筆記。</li>
+            <li>你決定時段，MimoDays 會在這段時間內隨機送出驚喜通知。正在忙？略過就好，什麼也不會失去。</li>
+            <li>你可以把一趟旅行變成短片，加幾首歌，再錄下自己的配音。也能透過地圖或月曆回顧日記。</li>
+            <li>所有功能都免費。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="prose cmp-which">
+      <div class="wrap prose__col">
+        <h2>哪一個適合你</h2>
+        <p>如果你想記錄心情、用圖表看出變化，Daylio 很擅長。如果你想重新看見、聽見走過的日子，再把一整個月變成短片，試試 MimoDays。</p>
+        <p class="compare-note">Daylio 是其所有者的商標。MimoDays 與其沒有關聯。有內容過時了嗎？歡迎寫信到 <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>。</p>
+      </div>
+    </section>
+
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">平凡的一天。<br>值得留下的故事。</h2>
-          <p class="lead">用 MimoDays，開始收集生活點滴。</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-zh-hant.svg" alt="在 App Store 下載" width="120" height="40"></a>
-            <span class="hand">為真實生活而做，不必只挑精彩片段。</span>
+        <h2 class="h2" id="cards-title">延伸閱讀</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/blossom.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/zh-hant/compare/diarium/">MimoDays vs Diarium</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/picnic.webp" alt="" width="380" height="413" loading="lazy"><h3><a href="/zh-hant/compare/apple-journal/">MimoDays vs Apple Journal</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/snow.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/zh-hant/compare/1-second-everyday/">MimoDays vs 1 Second Everyday</a></h3></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">關於今天，你想<br>記住什麼？</h2>
+            <p class="lead">從一個小點滴開始。</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-zh-hant.svg" alt="在 App Store 下載" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/guides/video-diary-iphone/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/guides/video-diary-iphone/">
@@ -58,7 +61,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Hoe je een videodagboek bijhoudt op je iPhone", "inLanguage": "nl", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Person", "name": "Andrew Maier"}, "publisher": {"@type": "Organization", "name": "MimoDays", "logo": "https://mimodays.com/assets/icon-512.png"}, "image": "https://mimodays.com/assets/social-card.jpg", "mainEntityOfPage": "https://mimodays.com/nl/guides/video-diary-iphone/"}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">Ga naar inhoud</a>
 
   <header class="site-header">
@@ -84,14 +87,23 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide guide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Handleiding</p>
-      <h1>Hoe je een videodagboek bijhoudt op je iPhone</h1>
-      <p>Over een jaar is het bijna onmogelijk je te herinneren hoe een gewone dinsdag in maart was. Vakanties en reizen blijven in je foto’s, maar het alledaagse leven vloeit samen tot één. Een videodagboek lost dat op: een paar seconden per dag, en je hebt het verhaal van je leven om terug te kijken.</p>
-      <p>Je hebt geen statief, montageskills of een vrije avond nodig. Een iPhone en een paar minuten per dag zijn genoeg. Hieronder drie manieren, van de eenvoudigste tot de meest handige, plus tips over wat je filmt.</p>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/nl/guides/">Handleidingen</a></p>
+          <h1 class="h1" id="page-title">Hoe je een videodagboek bijhoudt op je iPhone</h1>
+          <p class="lead">Over een jaar weet je je vakantie waarschijnlijk nog wel. Een gewone dinsdag in maart is lastiger te onthouden. Een paar seconden video kunnen het geluid van de regen op weg naar je werk terugbrengen, of waar je het tijdens het avondeten over had.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/coffee.webp" alt="" width="540" height="362"><img src="/assets/home/dog.webp" alt="" width="319" height="464"><img src="/assets/home/market.webp" alt="" width="380" height="443"></div></div>
+      </div>
+    </section>
+
+    <article class="prose guide">
+      <div class="wrap prose__col">
+      <p>Je kunt beginnen met de apps die al op je iPhone staan. Dit zijn drie manieren om een videodagboek bij te houden en een paar ideeën voor wat je kunt filmen.</p>
       <h2>Wat een videodagboek is en waarom je er een bijhoudt</h2>
-      <p>Een videodagboek is een verzameling korte video’s over je dagen, een voor een gefilmd en op één plek bewaard. Geen vlog voor volgers, maar een verslag voor jezelf: wat je zag, waar je was, waar je aan dacht.</p>
-      <p>Het werkt omdat video meer onthoudt dan een foto. Het geluid van de straat, de stem van een kind, het licht in de kamer, je gezicht die dag. Jaren later zijn het juist deze kleine dingen die het hardst binnenkomen: “oh, dat was het oude appartement”, “oh, de kat was toen nog bij ons”.</p>
+      <p>Een videodagboek is een verzameling korte clips die je voor jezelf bewaart. De ene dag film je je wandeling naar huis, de volgende praat je over iets dat je bezighoudt.</p>
+      <p>Soms is het mooiste aan een oude video iets wat je nauwelijks opmerkte toen je filmde. Je was de kat aan het filmen, en op de achtergrond hoor je je kind proberen zijn naam te zeggen.</p>
       <h2>Manier 1. Camera en Foto’s, geen nieuwe apps</h2>
       <p>De eenvoudigste optie, en alles staat al op je iPhone.</p>
       <ol>
@@ -100,7 +112,7 @@
         <li>Voeg de video meteen toe aan het album: tik op Deel › Voeg toe aan album.</li>
         <li>Aan het eind van de maand open je het album en kijk je alles achter elkaar. Wil je een film, zet dan de clips in elkaar in <strong>iMovie</strong> (de gratis app van Apple) of maak een film direct in Foto’s.</li>
       </ol>
-      <p><strong>Voordelen:</strong> gratis, niets om te installeren.<br><strong>Nadelen:</strong> het is makkelijk te vergeten te filmen, de video’s raken zoek tussen honderden andere shots, en er is geen plek om notities bij te bewaren. In de praktijk eindigt dit soort dagboek vaak in week twee.</p>
+      <p><strong>Voordelen:</strong> gratis, niets om te installeren.<br><strong>Nadelen:</strong> het is makkelijk te vergeten te filmen, de video’s raken zoek tussen honderden andere shots, en een bijschrift is de enige plek voor notities. In de praktijk eindigt dit soort dagboek vaak in week twee.</p>
       <h2>Manier 2. De Journal-app van Apple</h2>
       <p>iPhones met iOS 17.2 of nieuwer hebben de <strong>Journal</strong>-app. Een item kan tekst, foto’s, video’s en audio bevatten, en herinneringen komen volgens schema of op een tijdstip dat Journal kiest op basis van je routine.</p>
       <ol>
@@ -110,14 +122,14 @@
       </ol>
       <p><strong>Voordelen:</strong> gratis, ingebouwd, synchroniseert via iCloud.<br><strong>Nadelen:</strong> het is vooral een dagboek om in te schrijven. Het maakt geen film van je items, en de herinnering komt op een voorspelbaar tijdstip, meestal als je thuis bent.</p>
       <h2>Manier 3. MimoDays: een dagboek dat je op een willekeurig moment herinnert</h2>
-      <p><a href="/nl/">MimoDays</a> is precies hiervoor gemaakt: een videodagboek van gewone dagen. Het hoofdidee is de verrassing: op een willekeurig moment binnen de uren die je kiest, komt er een melding. Je legt alles neer en filmt wat er om je heen is, precies nu. Zo krijgt je dagboek echte momenten, geen gestileerde shots: de rij in de winkel, de lunch, een avondwandeling.</p>
+      <p>In <a href="/nl/">MimoDays</a> kies je de uren waarin je een herinnering wilt. Het exacte tijdstip is een verrassing. Misschien sta je in de rij bij de winkel of ben je halverwege je lunch. Film een paar seconden van wat er gebeurt. Druk? Sla hem over.</p>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/diary-01-today.jpg" alt="Het scherm Vandaag van MimoDays met het moment van vandaag en de verrassing van de dag" width="552" height="1200" loading="lazy"></figure>
       <p>Wat het verder doet:</p>
       <ul>
-        <li><strong>Beide camera’s tegelijk.</strong> Wat er voor je is en je gezicht in een klein venster, in één moment. Een jaar later zie je niet alleen waar je was, maar ook wie je was.</li>
+        <li><strong>Beide camera’s tegelijk.</strong> Op iPhones die dat ondersteunen, leg je vast wat er voor je was en hoe het voelde om er te zijn.</li>
         <li><strong>Video’s tot een minuut, foto’s en momenten in woorden.</strong> Als er niets te filmen valt, kun je gewoon een paar regels schrijven.</li>
-        <li><strong>Notities en spraaknotities</strong> bij elk moment. Een stem is een jaar later interessanter om te horen dan tekst om te lezen.</li>
-        <li><strong>Een ingebouwde videobewerker.</strong> Kies een maand, een jaar, een plek of een andere periode, en MimoDays maakt een film van je video’s, bijschriften, notities en stemmen. Knip bij, verander de volgorde, voeg muziek toe en exporteer hem, bijvoorbeeld in 9:16 voor Reels of Shorts.</li>
+        <li><strong>Notities en spraaknotities.</strong> Praat je liever dan dat je typt, neem dan een spraaknotitie op. Op iOS 26 of nieuwer kan MimoDays die voor je uitschrijven in 17 talen.</li>
+        <li><strong>Een ingebouwde filmbewerker.</strong> Maak een film van een maand, een jaar, een reis of een plek. Voeg tekst, stickers en effecten toe, geef hem een oude-filmstijl of spreek een voice-over in. Je kunt meerdere liedjes gebruiken en de film zonder watermerk exporteren, ook in 9:16 voor Reels of Shorts.</li>
         <li><strong>Kalender, kaart en ‘Op deze dag’.</strong> Zie welke dagen zijn gevuld, waar je bent geweest en wat er precies een jaar geleden gebeurde.</li>
         <li><strong>Privé.</strong> Geen account, geen feed, geen advertenties en geen tracking. Je momenten blijven op je iPhone, en een reservekopie is een bestand dat je zelf bewaart.</li>
       </ul>
@@ -125,7 +137,7 @@
       <p><strong>Druk en kun je niet filmen?</strong> Sla het gewoon over. Er zijn geen reeksen om te breken en geen herinneringen aan een gemiste dag.</p>
       <p class="guide-store"><a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-nl.svg" alt="Download in de App Store" width="120" height="40"></a></p>
       <h2>Wat je filmt voor een videodagboek</h2>
-      <p>Het meest voorkomende probleem is “er gebeurde vandaag niets interessants”. Maar het gewone is precies wat interessant is. Een paar ideeën:</p>
+      <p>Op dagen waarop er niet veel gebeurt, kun je proberen iets te filmen wat je zo vaak ziet dat je het bijna niet meer opmerkt.</p>
       <ul>
         <li>het uitzicht uit je raam in de ochtend — een jaar later zie je de seizoenen veranderen;</li>
         <li>wat je eet of kookt;</li>
@@ -140,12 +152,12 @@
         <li><strong>Houd het kort.</strong> 5–15 seconden is genoeg. Lange video’s zijn een klus om te filmen en een klus om te kijken.</li>
         <li><strong>Wacht niet op de perfecte shot.</strong> Onregelmatig licht en wazige beweging zijn prima — het is een echte dag.</li>
         <li><strong>Bewaar het geluid.</strong> Het brengt je meer terug naar het moment dan het beeld doet.</li>
-        <li><strong>Voeg een paar woorden toe.</strong> Over zes maanden weet je niet meer waarom het belangrijk was.</li>
-        <li><strong>Straf jezelf niet voor gaten.</strong> Een dagboek met gaten wint het van een verlaten dagboek.</li>
+        <li><strong>Voeg een paar woorden toe.</strong> Over zes maanden kan “ons laatste ontbijt in het oude huis” verklaren waarom je een keukentafel hebt gefilmd.</li>
+        <li><strong>Sla een dag over als je het druk hebt.</strong> Pak de draad weer op wanneer je zin hebt.</li>
         <li><strong>Maak een keer per maand een film.</strong> Dat is de beste beloning: een hele maand in een minuut.</li>
       </ol>
       <h2>Hoe je een videodagboek omzet in een film</h2>
-      <p>In manier 1 moet je de clips met de hand in elkaar zetten in iMovie. In MimoDays kost het een minuut: open Films › Nieuwe film, kies een periode — zeg, vorige maand — en MimoDays maakt een film van je momenten met hun datums, plekken en spraaknotities. Daarna kun je hem verfijnen in de bewerker en opslaan in Foto’s of delen.</p>
+      <p>Je kunt een film maken in Foto’s of de clips zelf in elkaar zetten in iMovie. Open in MimoDays Films › Nieuwe film en kies bijvoorbeeld vorige maand. MimoDays voegt je momenten samen. Daarna kun je muziek toevoegen, een voice-over inspreken of een andere stijl proberen voordat je de film bewaart of deelt.</p>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/year-movie-01-editor.jpg" alt="De filmeditor van MimoDays met een maand aan clips op de tijdlijn" width="552" height="1200" loading="lazy"></figure>
       <p>Met nieuwjaar heb je een film van een heel jaar — een cadeau aan jezelf dat niemand anders had kunnen maken.</p>
       <h2>Veelgestelde vragen</h2>
@@ -153,17 +165,28 @@
       <p><strong>Moet ik elke dag filmen?</strong><br>Nee. Zelfs drie of vier momenten per week leveren over een jaar een goed verhaal op.</p>
       <p><strong>Wie ziet mijn video’s?</strong><br>Bij manier 1 en 3 alleen jij. MimoDays heeft geen feed en geen account, en je momenten blijven op je iPhone.</p>
 
-      <p><a href="/nl/guides/">Alle handleidingen</a></p>
+      </div>
     </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">Begin vandaag met je videodagboek.</h2>
-          <p class="lead">Gratis, geen account, geen advertenties.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-nl.svg" alt="Download in de App Store" width="120" height="40"></a>
+        <h2 class="h2" id="cards-title">Lees hierna</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/train.webp" alt="" width="440" height="319" loading="lazy"><h3><a href="/nl/guides/1-second-everyday-alternatives/">Alternatieven voor 1 Second Everyday</a></h3><p>Wat je in plaats van 1 Second Everyday op je iPhone kunt gebruiken: Foto’s en iMovie, Apple Journal, Day One en MimoDays. Wat elk doet en kost.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dinner.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/nl/guides/private-bereal-for-yourself/">BeReal zonder vrienden: je eigen BeReal, alleen voor jezelf</a></h3><p>Leuk, dat BeReal-idee, maar je dag niet aan vrienden laten zien? Houd de verrassing en de opname met twee camera’s, maar houd je momenten voor jezelf.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/market.webp" alt="" width="380" height="443" loading="lazy"><h3><a href="/nl/guides/everyday-life-video-reels-tiktok/">Een video over het gewone leven voor TikTok, Reels en Stories</a></h3><p>Video van «mijn maand» of «een dag uit mijn leven» voor TikTok, Reels en Stories: beeld, montage in 9:16, geluid, bijschriften en formaten die werken.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">Begin vandaag met je videodagboek.</h2>
+            <p class="lead">Gratis, geen account, geen advertenties.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-nl.svg" alt="Download in de App Store" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

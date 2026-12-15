@@ -8,13 +8,13 @@ description: Like the BeReal idea but don’t want to show your day to friends? 
 
 # BeReal without friends: a private BeReal just for you
 
-What hooks people about BeReal is the idea itself. Once a day a notification arrives, you drop everything and film what’s happening right now, with the back and front cameras at once. No filters, no posing — just your day as it is.
+Once a day, BeReal sends you a notification at a time you don’t know in advance. You take a photo with both cameras, wherever you happen to be. Maybe you’re still in bed. Maybe you’re waiting for the bus.
 
-But many people don’t like the rest: friends see every photo, there’s a feed and ads, you get two minutes to post, and signing up takes a phone number, a name, an email and a date of birth. You want the same surprise, but just for yourself. Here’s how to do it.
+You might like the surprise and still want to keep the photos to yourself. On BeReal, friends see what you post. There’s a feed, there are ads and you get two minutes to post on time. To sign up, you need a phone number, a name, an email and a date of birth.
 
 ## Can you use BeReal without friends?
 
-Technically you can sign up and add no one. But BeReal is built around friends: the feed, reactions, chat, recommendations. Without them what’s left is an app where your photos live on BeReal’s servers, with ads in the free version and a required account. That’s an odd choice for a personal diary.
+Yes. You can sign up without adding anyone. You’ll miss out on much of what BeReal offers, like seeing friends’ posts, reacting to them and chatting. You’ll still need an account, your photos will be stored on BeReal’s servers and the free version will still show ads.
 
 ## Option 1. Make a “BeReal” from the iPhone’s built-in apps
 
@@ -24,27 +24,27 @@ You can repeat part of the idea without any new apps.
 2. **The photo.** Take a shot with the regular Camera, then switch to the front camera and take one of yourself.
 3. **Keeping it.** Put everything in a separate album in Photos.
 
-**What won’t work:** the iPhone’s regular Camera doesn’t film with both cameras at the same time, so instead of one moment you get two separate shots. And you know the time of the “surprise” in advance.
+**What won’t work:** unless you have an iPhone 17 or iPhone Air, the regular Camera doesn’t film with both cameras at the same time, so instead of one moment you get two separate shots. And you know the time of the “surprise” in advance.
 
 ## Option 2. MimoDays — the same surprise, but just for you
 
-[MimoDays](/) takes BeReal’s two best ideas — the surprise and the two cameras — and removes everything social.
+With [MimoDays](/), you still get a surprise notification and can use both cameras. The recording goes straight into your private diary.
 
 ![A MimoDays surprise notification on the Lock Screen](/assets/guides/both-cameras-02-lock.jpg)
 
 **What’s the same as BeReal:**
-- **A surprise at a random moment.** The notification comes unexpectedly, within the hours and days you choose. Tap it, and the camera is already open.
-- **Both cameras at once.** What’s in front of you and your face in a small window, in one shot. iPhones that can’t film with both cameras at once use one.
+- **A surprise notification.** You choose the days and hours. MimoDays picks a random time. Tap the notification to open the camera.
+- **Both cameras at once.** You can record what’s in front of you and how it felt, all in one clip. On iPhones that don’t support this, you can still use one camera.
 
 **What’s different:**
 - **Just for you.** No friends, no feed, no followers, no likes.
 - **No account, ads or tracking.** You don’t give a phone number or an email. Your moments stay on your iPhone, not on someone’s server.
-- **No rush.** No two minutes. Busy? Skip it, you lose nothing: there are no streaks and no reminders about a missed day.
-- **Not just photos.** Videos up to a minute, moments in words, notes and voice notes.
-- **Movies from your moments.** The built-in video editor turns a month or a year into a movie: videos, captions, notes and voices together. You can trim it, change the order and add music.
+- **No rush.** There’s no two-minute limit. Busy? Skip it. You won’t lose anything, and the app won’t remind you that you missed a day.
+- **Choose what to save.** Take a photo, record a video from one second to a minute, write a few words or leave a voice note.
+- **Make a movie.** Pick a month, a year or a trip. In the movie editor, you can trim clips, change their order and add captions, stickers or effects. You can use several songs and record a voice-over. The finished movie has no watermark.
 - **Memories.** A calendar, a map of places and On This Day — what happened exactly a year ago.
 
-MimoDays is free, every feature is open, no subscription. iPhone and iPad with iOS 18 or later, 22 languages.
+Every feature is free. There’s no subscription. MimoDays works on iPhone and iPad with iOS 18 or later and is available in 22 languages.
 
 [[store]]
 
@@ -65,11 +65,11 @@ Checked on 1 December 2026 on BeReal’s App Store page and website. More: [Mimo
 
 ## Why a private “BeReal” works better as a diary
 
-When friends see your photos, you can’t help filming for them: you look for a more interesting angle, or put it off if things around you are dull. When only you see them, what remains is the real day: an unwashed mug, a grey sky, a tired face. A year later these are exactly the shots most worth watching again — they’re honest.
+When you know your friends will see a photo, you might wait for something more interesting to happen. When it’s just for you, you might film your usual walk to work. A year later, you might be glad you did, especially if you’ve moved since then.
 
-And the two cameras bring the diary to life: every shot shows not only where you were, but what your face looked like.
+With both cameras on, you can see your dog running towards you and hear yourself laugh. You remember how it felt, too.
 
-![The MimoDays camera with both cameras: a dog in front and a face in the small window](/assets/guides/both-cameras-01-camera.jpg)
+![MimoDays recording a dog and the owner’s reaction in a small window](/assets/guides/both-cameras-01-camera.jpg)
 
 ## How to start
 

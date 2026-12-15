@@ -8,39 +8,39 @@ description: Can an iPhone film with the front and back cameras at once? What th
 
 # Dual camera on iPhone: front and back at the same time
 
-You see something worth keeping: a dog in autumn leaves, a sunset from the bus, your kid’s first time on a bike. You film it, and later you remember the scene, but not how you felt that day. Filming with both cameras at once keeps both: what was in front of you, and you.
+Your kid rides a bike for the first time. You catch the whole thing on video, but you miss the moment you start laughing with relief. With both cameras on, you can keep what happened and how it felt.
 
 Here’s what the iPhone can do on its own, how to get both views in one shot, and what’s worth filming this way.
 
 ## Can the built-in Camera film with both cameras?
 
-Not at the same time. The Camera app uses one camera at a time: you switch between the back and the front with the button next to the shutter. You get two separate clips, filmed one after the other.
+On an iPhone 17, iPhone 17 Pro or iPhone Air, yes: the Camera app has Dual Capture for video, and the front camera shows in a small window over the back one. On older iPhones the Camera app uses one camera at a time: you switch between the back and the front with the button next to the shutter, and you get two separate clips, filmed one after the other.
 
-The iPhone itself can do more. Recent iPhones can run the front and back cameras together, and apps from the App Store use that to record both views in one shot. Whether yours can depends on the model.
+Many older iPhones can do more than their Camera app shows. They can run the front and back cameras together, and apps from the App Store use that to record both views in one shot. Whether yours can depends on the model.
 
 ## Two cameras by hand: the workaround
 
-If you don’t want a new app:
+If your iPhone is older and you don’t want a new app:
 
 1. Film the scene with the back camera.
 2. Switch to the front camera and record a few seconds of yourself.
 3. Later, put the two clips side by side or one after the other in a video editor.
 
-It works, but the two halves are filmed at different moments, so your reaction isn’t really to that moment. And the scene is often over by the time you switch.
+By the time you switch cameras, your dog may have stopped rolling in the leaves. And you may have stopped laughing.
 
 ## MimoDays: both cameras in one moment
 
-[MimoDays](/) is a private memory journal, and both cameras are one of its main ideas. You see the scene in front of you, and your own face sits in a small window in the corner, in the same moment. Take a photo or record a video up to a minute.
+[MimoDays](/) is a private video diary. The back camera records what’s in front of you. A small window in the corner shows your reaction, so you can remember how it felt. Take a photo or record up to a minute of video.
 
 ![The MimoDays camera with both cameras: a dog in front and a face in the small window](/assets/guides/both-cameras-01-camera.jpg)
 
 What else it does:
 
-- **A surprise at a random moment.** Within the hours you choose, a notification arrives: tap it, and the camera opens. You end up with real moments of ordinary days, not just the special ones.
+- **A surprise reminder.** Choose the hours that suit you. MimoDays sends a notification at a random time during those hours. Busy? Skip it. You won’t lose anything.
 - **The camera in one press.** Open it from the Lock Screen, Control Center, Siri or the Action button.
 - **A note or a voice note** with every moment.
-- **Your choice afterwards.** Remove the selfie window from a moment if you don’t want it. Export a moment as you see it, with the window, or as two separate files, one per camera.
-- **Movies.** Pick a month, a year or a place, and the built-in editor makes a movie from your moments.
+- **Choose what to keep.** You can remove the small window later. When you export, you can keep both views in one file or save a separate file for each camera.
+- **Make a movie.** Pick a month, a year, a trip or a place. Add music, record a voice-over or put a few words on screen. You can even add snow or fireworks. There’s no watermark.
 - **Private.** No account, no feed, no ads. Moments stay on your iPhone.
 
 On iPhones that can’t film with both cameras at once, MimoDays uses one camera, and everything else works the same. It’s free, with no subscription.
@@ -54,21 +54,21 @@ Both views work best when your reaction is part of the story.
 - **Pets and kids.** Their antics in front, your laugh in the corner.
 - **Views.** The sea, the mountains, a city at night, and how you feel seeing it.
 - **Concerts and games.** The stage or the pitch, and you singing along or shouting.
-- **Cooking.** The pan in front, you tasting it.
+- **Cooking.** The soup on the stove and your reaction to the first spoonful.
 - **Firsts.** First snow, first steps, first day at a new job.
-- **Ordinary moments.** The morning coffee, the commute, rain on the window. In a year these are the ones you’ll want to see again.
+- **Ordinary moments.** The view from your usual bus seat and how you feel on the way to work.
 
 ## Tips for better dual camera shots
 
-- **Hold the phone a bit lower.** At chest height your face fits in the small window without craning.
-- **Mind the light on your face.** If the sun is behind you, your face will be dark in the selfie window.
+- **Hold the phone at chest height.** Check the small window. You should be able to look straight ahead without tilting your head.
+- **Check the light.** If the sun is behind you, the small window may look dark. Try turning slightly to one side.
 - **Keep it short.** 5–15 seconds is enough for most moments.
-- **Say something.** A sentence about what’s happening makes the moment much better a year later.
+- **Say something.** A year from now, you might be glad you said, “It’s his first ride without training wheels.”
 
 ## Frequently asked questions
 
 **Which iPhones can record with both cameras at once?**
-Recent models can. On an iPhone that can’t, MimoDays simply uses one camera.
+In the Camera app, the iPhone 17 models and iPhone Air. In apps like MimoDays, many older models too. On an iPhone that can’t, MimoDays simply uses one camera.
 
 **Does filming with both cameras use more battery?**
 A little more than one camera. For short moments, you won’t notice it.

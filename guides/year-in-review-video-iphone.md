@@ -8,9 +8,9 @@ description: Three ways to make a “my year” video on iPhone: a Memory in Pho
 
 # How to make a year in review video on iPhone
 
-Somewhere in your phone there’s a whole year: a trip, a birthday, the first snow, a hundred cups of coffee. Put together, it becomes a short film that’s a pleasure to watch on New Year’s Eve and even more of one five years later.
+You probably have enough on your iPhone to make a short film about your year. There’s the first snow, a birthday, maybe a hundred cups of coffee. Five years from now, you might be glad you filmed those quiet mornings too.
 
-Here are three ways to make one on iPhone, from the quickest to the most personal, plus what to do before you start and how to make the video worth watching to the end.
+You can let Photos put the movie together, edit it yourself in iMovie or use the moments you’ve saved in MimoDays.
 
 ## Before you start: find your footage
 
@@ -27,14 +27,14 @@ Aim for 2–4 short clips per month. That’s 25–50 pieces, enough for a video
 Photos makes Memories by itself: short movies with music, put together from your photos and videos. Open Photos, find the Memories section and look for one about this year, or create your own: on recent iPhones you can describe what you want in words, for example “my 2026”.
 
 **Pros:** fast, free, already on your iPhone.
-**Cons:** Photos picks the shots, and you can’t really edit them: little control over the order, the length of each clip or the captions. It feels like an album, not your story.
+**Cons:** Photos picks the shots. You have limited control over their order, the length of each clip and the captions.
 
 ## Way 2. iMovie: full control, by hand
 
 iMovie is Apple’s free video editor.
 
 1. Create a new movie and add your favorites from the year.
-2. Put them in order. By months is the simplest.
+2. Put the clips in order. The easiest way is to start with January and work through the year.
 3. Trim each clip to 1–3 seconds. Keep longer ones only for the moments that matter.
 4. Add a title at the start, and dates or places as captions where they help.
 5. Add music and export to Photos.
@@ -44,9 +44,9 @@ iMovie is Apple’s free video editor.
 
 ## Way 3. MimoDays: the year is already in order
 
-[MimoDays](/) is a memory journal that collects your year as you live it. At a random moment within the hours you choose, a surprise notification arrives. You film what’s around you, a photo or a video up to a minute, and add a few words or a voice note if you like. Every moment keeps its date, and its place if you want.
+[MimoDays](/) is a private video diary. You choose the hours, and the app surprises you with a notification at a random time. Take a photo or record up to a minute of video. You can add a few words or a voice note. Busy? Skip it. Every moment you save has a date and, if you like, a place.
 
-So in December you don’t search for anything. Open Movies › New movie, pick the year, and MimoDays makes a movie from your moments: videos, photos, captions, notes and voice notes, with dates and places.
+In December, your moments are already in order. Open Movies › New movie and pick the year. MimoDays puts together a movie from your videos, photos, captions, notes and voice notes, with dates and places.
 
 ![Choosing the moments for a movie in MimoDays](/assets/guides/year-movie-02-pick.jpg)
 
@@ -54,29 +54,29 @@ Then you fine-tune it in the built-in editor:
 
 - trim the clips and change their order;
 - adjust the captions;
-- add music;
+- use several songs, record a voice-over or add an effect like falling snow;
 - export in 9:16 for TikTok, Reels and Shorts, in 16:9 for a TV or YouTube, or square.
 
-You can also bring in photos and videos from your library, Live Photos included, so the year doesn’t have to start from zero. On a day with no moment yet, MimoDays even offers what you took that day.
+You can also import photos, Live Photos and videos you took earlier in the year. Pick a day with no entry and MimoDays suggests photos and videos from that day.
 
 ![The MimoDays movie editor with a month of clips on the timeline](/assets/guides/year-movie-01-editor.jpg)
 
-MimoDays is free, every feature is open, and there’s no subscription and no account. Your moments stay on your iPhone.
+Every feature in MimoDays is free. You don’t need an account or a subscription. Your moments stay on your iPhone.
 
 [[store]]
 
 ## How to make it worth watching
 
 - **Keep it short.** One to two minutes for a year is plenty. If you’re unsure, cut it.
-- **Start with your best shot.** The first three seconds decide whether people keep watching.
-- **Leave some real sound.** Laughter, waves, a voice. Music over everything makes the video feel like an ad.
-- **Ordinary days matter.** The trip is great, but the Tuesday breakfast is what you’ll love seeing in five years.
+- **Start with your best shot.** Use the first three seconds for something you love, like your dog jumping into the sea.
+- **Leave some real sound.** Turn down the music for a few seconds so you can hear someone laugh or the waves hit the shore.
+- **Include ordinary days.** Save a few seconds for breakfast on a Tuesday or the walk home from work. In five years, you might have forgotten what those mornings and evenings looked like.
 - **Add dates or months.** A small caption like “March” helps people follow along.
 - **Pick the shape before you start.** Vertical 9:16 for Stories and Reels, horizontal 16:9 for a TV at the family table.
 
 ## If you’re starting in December
 
-Not much from this year on your phone? That’s fine. Film something small every day until December 31 and make a movie of December. It’s a nice video in itself, and by next year you’ll have the whole year.
+If you don’t have much footage yet, make a movie about December. Film the lights on your street or someone wrapping a present. A few clips between now and December 31 are enough to get started.
 
 ## Frequently asked questions
 

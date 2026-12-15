@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/guides/dual-camera-iphone/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/guides/dual-camera-iphone/">
@@ -58,7 +61,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "iPhone 双摄像头：前后镜头同时拍摄", "inLanguage": "zh-Hans", "datePublished": "2026-12-11", "dateModified": "2026-12-11", "author": {"@type": "Person", "name": "Andrew Maier"}, "publisher": {"@type": "Organization", "name": "MimoDays", "logo": "https://mimodays.com/assets/icon-512.png"}, "image": "https://mimodays.com/assets/social-card.jpg", "mainEntityOfPage": "https://mimodays.com/zh-hans/guides/dual-camera-iphone/"}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">跳至正文</a>
 
   <header class="site-header">
@@ -84,32 +87,41 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide guide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">指南</p>
-      <h1>iPhone 双摄像头：前后镜头同时拍摄</h1>
-      <p>你看到值得留下的画面：秋叶里的狗、公交车上的日落、孩子第一次骑自行车。你拍下来，后来记得那个场景，却忘了那天自己的心情。用两个摄像头同时拍，就能把两者都留下：眼前的景象，还有你。</p>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/zh-hans/guides/">指南</a></p>
+          <h1 class="h1" id="page-title">iPhone 双摄像头：前后镜头同时拍摄</h1>
+          <p class="lead">孩子第一次骑自行车。你完整地录下了整个过程，却错过了自己松了一口气、笑出声的那一刻。两个摄像头一起开，你就能同时留住发生了什么，以及当时的感受。</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/hike.webp" alt="" width="440" height="458"><img src="/assets/home/market.webp" alt="" width="380" height="443"><img src="/assets/home/coffee.webp" alt="" width="540" height="362"></div></div>
+      </div>
+    </section>
+
+    <article class="prose guide">
+      <div class="wrap prose__col">
       <p>下面介绍 iPhone 本身能做什么、如何在一个镜头里得到两个画面，以及哪些内容值得这样拍。</p>
       <h2>自带相机能同时用两个摄像头吗？</h2>
-      <p>不能同时。相机 App 一次只用一个摄像头：通过快门旁的按钮在前置和后置之间切换。你会得到两段分开的片段，一先一后拍摄。</p>
-      <p>iPhone 本身能做到更多。较新的 iPhone 可以让前后摄像头同时工作，App Store 里的 App 会利用这一点，在一个镜头里录下两个画面。你的手机能不能做到，取决于机型。</p>
+      <p>在 iPhone 17、iPhone 17 Pro 或 iPhone Air 上，可以：“相机”App 为视频提供 Dual Capture，前置摄像头会以小窗的形式叠在后置画面上。在较旧的 iPhone 上，“相机”App 一次只能用一个摄像头：你通过快门旁边的按钮在后置和前置之间切换，得到的是先后拍摄的两段独立视频。</p>
+      <p>许多旧款 iPhone 能做到的，比“相机”App 展示的更多。它们可以让前置和后置摄像头同时工作，App Store 里的 App 会利用这一点，在一个镜头里录下两个画面。你的手机能不能做到，取决于机型。</p>
       <h2>手动双摄像头：变通办法</h2>
-      <p>如果不想装新 App：</p>
+      <p>如果你的 iPhone 比较旧，又不想装新 App：</p>
       <ol>
         <li>用后置摄像头拍场景。</li>
         <li>切换到前置摄像头，给自己录几秒。</li>
         <li>之后在视频编辑器里把两段片段并排，或一前一后拼起来。</li>
       </ol>
-      <p>可行，但两半是在不同时刻拍的，所以你的反应其实并不是针对那个瞬间。而且等你切换过去，场景往往已经结束了。</p>
+      <p>等切换好摄像头，你的狗可能已经不在落叶里打滚了。你的笑声可能也停了。</p>
       <h2>MimoDays：一个瞬间，两个摄像头</h2>
-      <p><a href="/zh-hans/">MimoDays</a> 是一款私密回忆日记，双摄像头是它的核心点子之一。眼前是面前的景象，角落里的小窗是你自己的脸，都在同一个瞬间。可以拍照，也可以录最长一分钟的视频。</p>
+      <p><a href="/zh-hans/">MimoDays</a> 是一款私密视频日记。后置摄像头记录眼前的画面。角落里的小窗拍下你的反应，让你记住当时的感受。可以拍张照片，或者录最长一分钟的视频。</p>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/both-cameras-01-camera.jpg" alt="显示两个摄像头的 MimoDays 相机：前方是一只狗，小窗里是一张脸" width="552" height="1200" loading="lazy"></figure>
       <p>它还做什么：</p>
       <ul>
-        <li><strong>随机时刻的惊喜。</strong>在你选定的时段内，一条通知到来：轻点它，相机就会打开。你得到的会是平凡日子里的真实瞬间，而不只是特别的日子。</li>
+        <li><strong>一个惊喜提醒。</strong>选择适合你的时段。MimoDays 会在这些时段里随机挑一个时间给你发通知。正忙着？跳过就好，什么也不会失去。</li>
         <li><strong>一按就打开相机。</strong>可以从锁定屏幕、控制中心、Siri 或操作按钮打开。</li>
         <li><strong>备注或语音备注</strong>，每个瞬间都能加上。</li>
-        <li><strong>之后由你决定。</strong>不想要自拍小窗，可以从瞬间里移除。导出时，可以按你在 MimoDays 中看到的样子连同小窗一起导出，也可以按摄像头分成两个文件导出。</li>
-        <li><strong>影片。</strong>选一个月、一年或一个地点，内置编辑器就会用你的瞬间生成影片。</li>
+        <li><strong>留什么，你来定。</strong>之后可以去掉小窗。导出时，你可以把两个画面保存在同一个文件里，也可以为每个摄像头各存一个文件。</li>
+        <li><strong>做一部影片。</strong>选一个月、一年、一次旅行或一个地点。加上音乐，录一段配音，或者在画面上加几句话。你还可以加雪花或烟花。没有水印。</li>
         <li><strong>私密。</strong>没有账户，没有动态，没有广告。瞬间保存在自己的 iPhone 上。</li>
       </ul>
       <p>在不能同时用两个摄像头拍摄的 iPhone 上，MimoDays 会使用一个摄像头，其他一切照旧。免费使用，没有订阅。</p>
@@ -120,33 +132,44 @@
         <li><strong>宠物和孩子。</strong>前面是他们的搞怪，角落里是你的笑。</li>
         <li><strong>风景。</strong>大海、群山、夜晚的城市，还有你看到它们时的感受。</li>
         <li><strong>演唱会和比赛。</strong>舞台或球场，还有跟着唱歌或呐喊的你。</li>
-        <li><strong>做饭。</strong>前面是锅，还有尝味道的你。</li>
+        <li><strong>做饭。</strong>炉子上的汤，还有你尝下第一口时的反应。</li>
         <li><strong>第一次。</strong>初雪、第一步、新工作的第一天。</li>
-        <li><strong>平凡的瞬间。</strong>早晨的咖啡、通勤、窗上的雨。一年后，这些才是你最想再看一遍的。</li>
+        <li><strong>平凡的瞬间。</strong>常坐的公交座位外的风景，还有上班路上的心情。</li>
       </ul>
       <h2>双摄像头拍摄的小技巧</h2>
       <ul>
-        <li><strong>手机拿低一点。</strong>放在胸口高度，脸就能自然地放进小窗，不用伸长脖子。</li>
-        <li><strong>注意脸上的光。</strong>如果太阳在身后，自拍小窗里的脸会是暗的。</li>
+        <li><strong>把手机举到胸口高度。</strong>看看小窗。你应该能平视前方，不用歪头。</li>
+        <li><strong>留意光线。</strong>如果太阳在你身后，小窗里可能会偏暗。试着稍微侧一点身。</li>
         <li><strong>保持简短。</strong>大多数瞬间，5 到 15 秒就够了。</li>
-        <li><strong>说点什么。</strong>一句关于正在发生什么的话，会让这个瞬间在一年后动人得多。</li>
+        <li><strong>说点什么。</strong>一年后，你可能会庆幸自己说了这句：“这是他第一次不用辅助轮骑车。”</li>
       </ul>
       <h2>常见问题</h2>
-      <p><strong>哪些 iPhone 能同时用两个摄像头录像？</strong><br>较新的机型可以。不能的 iPhone 上，MimoDays 会直接使用一个摄像头。</p>
+      <p><strong>哪些 iPhone 能同时用两个摄像头录像？</strong><br>在“相机”App 里，是 iPhone 17 各款机型和 iPhone Air。在 MimoDays 这样的 App 里，许多旧款机型也可以。如果 iPhone 不支持，MimoDays 会直接只用一个摄像头。</p>
       <p><strong>双摄像头拍摄更耗电吗？</strong><br>比单摄像头略多一点。拍短片的话，基本察觉不到。</p>
       <p><strong>能只保留两个画面中的一个吗？</strong><br>可以。在 MimoDays 中，可以移除瞬间的自拍小窗，也可以把两个摄像头分别导出为两个文件。</p>
 
-      <p><a href="/zh-hans/guides/">所有指南</a></p>
+      </div>
     </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">留住瞬间，也留住当时的心情。</h2>
-          <p class="lead">免费，无账户，无广告。</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354?ppid=a064a816-59cc-43c4-8bac-7dff49a8e47d"><img src="/assets/badges/app-store-zh-hans.svg" alt="在 App Store 下载" width="120" height="40"></a>
+        <h2 class="h2" id="cards-title">接下来读</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/rain.webp" alt="" width="349" height="476" loading="lazy"><h3><a href="/zh-hans/guides/video-diary-prompts/">30 个平凡日子的视频日记提示</a></h3><p>30 个写给平凡日子的简单视频日记提示：早晨、街道、人、家、心情和季节。还有如何用它们让习惯坚持下去。</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/cat.webp" alt="" width="440" height="475" loading="lazy"><h3><a href="/zh-hans/guides/private-diary-app-iphone/">如何在 iPhone 上写私密日记</a></h3><p>对 iPhone 上的日记 App 来说，“私密”到底意味着什么：条目存在哪里、账户、跟踪器和锁。自带的选择，还有一份清单。</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/blossom.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/zh-hans/guides/photo-a-day-challenge/">2027 年每天一张照片挑战</a></h3><p>如何在 2027 年进行每天一张照片挑战：简单的规则、1 月的 31 个提示、照片在 iPhone 上放在哪里，以及第二周之后如何坚持。</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">留住瞬间，也留住当时的心情。</h2>
+            <p class="lead">免费，无账户，无广告。</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354?ppid=a064a816-59cc-43c4-8bac-7dff49a8e47d"><img src="/assets/badges/app-store-zh-hans.svg" alt="在 App Store 下载" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

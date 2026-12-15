@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/guides/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/guides/">
@@ -57,7 +60,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MimoDays", "item": "https://mimodays.com/he/"}, {"@type": "ListItem", "position": 2, "name": "מדריכים: יומן וידאו, סרטים ורגעים יומיומיים", "item": "https://mimodays.com/he/guides/"}]}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">דילוג לתוכן</a>
 
   <header class="site-header">
@@ -83,33 +86,43 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">מדריכים</p>
-      <h1>מדריכים: יומן וידאו, סרטים ורגעים יומיומיים</h1>
-      <p class="intro">איך לשמור יומן וידאו ב־iPhone, ליצור סרט על החודש או השנה שלך, ולשמור רגעים יומיומיים רק לעצמך.</p>
-      <ul class="compare-list">
-        <li class="compare-list__item cut" data-radius="22" data-amp="3"><a href="/he/guides/video-diary-iphone/">איך לשמור יומן וידאו ב־iPhone</a></li>
-        <li class="compare-list__item cut" data-radius="22" data-amp="3"><a href="/he/guides/1-second-everyday-alternatives/">חלופות ל־1 Second Everyday</a></li>
-        <li class="compare-list__item cut" data-radius="22" data-amp="3"><a href="/he/guides/private-bereal-for-yourself/">BeReal בלי חברים: BeReal פרטי רק עבורך</a></li>
-        <li class="compare-list__item cut" data-radius="22" data-amp="3"><a href="/he/guides/everyday-life-video-reels-tiktok/">סרטון על חיים יומיומיים ל־TikTok, ל־Reels ול־Stories</a></li>
-        <li class="compare-list__item cut" data-radius="22" data-amp="3"><a href="/he/guides/year-in-review-video-iphone/">איך ליצור סרטון סיכום שנה ב־iPhone</a></li>
-        <li class="compare-list__item cut" data-radius="22" data-amp="3"><a href="/he/guides/dual-camera-iphone/">מצלמה כפולה ב־iPhone: קדמית ואחורית בו־זמנית</a></li>
-        <li class="compare-list__item cut" data-radius="22" data-amp="3"><a href="/he/guides/video-diary-prompts/">30 רעיונות ליומן וידאו לימים רגילים</a></li>
-        <li class="compare-list__item cut" data-radius="22" data-amp="3"><a href="/he/guides/private-diary-app-iphone/">איך לנהל יומן פרטי ב־iPhone</a></li>
-        <li class="compare-list__item cut" data-radius="22" data-amp="3"><a href="/he/guides/photo-a-day-challenge/">אתגר תמונה ביום 2027</a></li>
-        <li class="compare-list__item cut" data-radius="22" data-amp="3"><a href="/he/guides/1-second-a-day-video/">איך ליצור סרטון שנייה ביום של 2027</a></li>
-      </ul>
-    </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">מדריכים</p>
+          <h1 class="h1" id="page-title">מדריכים: יומן וידאו, סרטים ורגעים יומיומיים</h1>
+          <p class="lead">איך לשמור יומן וידאו ב־iPhone, ליצור סרט על החודש או השנה שלך, ולשמור רגעים יומיומיים רק לעצמך.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/rain.webp" alt="" width="349" height="476"><img src="/assets/home/picnic.webp" alt="" width="380" height="413"><img src="/assets/home/cake.webp" alt="" width="400" height="527"></div></div>
+      </div>
+    </section>
+
+    <section class="reads reads--list">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">יום רגיל אחד. <br>סיפור שכדאי לשמור.</h2>
-          <p class="lead">להתחיל לאסוף את הפיסות הקטנות של החיים עם MimoDays.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-he.svg" alt="הורידו מ-App Store" width="120" height="40"></a>
-            <span class="hand">בשביל החיים עצמם, לא רק הרגעים הנוצצים.</span>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/coffee.webp" alt="" width="540" height="362" loading="lazy"><h3><a href="/he/guides/video-diary-iphone/">איך לשמור יומן וידאו ב־iPhone</a></h3><p>יומן וידאו ב-iPhone ללא מאמץ רב: המצלמה והתמונות, Apple Journal ו-MimoDays. מה לצלם, כמה, ואיך להפוך את זה לסרט.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/train.webp" alt="" width="440" height="319" loading="lazy"><h3><a href="/he/guides/1-second-everyday-alternatives/">חלופות ל־1 Second Everyday</a></h3><p>מה להשתמש במקום 1 Second Everyday ב-iPhone: תמונות ו-iMovie, Apple Journal, Day One ו-MimoDays. מה כל אחת עושה וכמה היא עולה.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dinner.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/he/guides/private-bereal-for-yourself/">BeReal בלי חברים: BeReal פרטי רק עבורך</a></h3><p>אוהבים את הרעיון של BeReal אבל לא רוצים להראות לחברים את היום? איך לשמור על ההפתעה ועל הצילום בשתי המצלמות, אבל לשמור את הרגעים לעצמכם.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/market.webp" alt="" width="380" height="443" loading="lazy"><h3><a href="/he/guides/everyday-life-video-reels-tiktok/">סרטון על חיים יומיומיים ל־TikTok, ל־Reels ול־Stories</a></h3><p>סרטון "החודש שלי" או "יום בחיי" ל-TikTok, Reels ו-Stories: צילומים, הרכבה בפורמט 9:16, סאונד, כיתובים ופורמטים שאנשים צופים בהם.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/snow.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/he/guides/year-in-review-video-iphone/">איך ליצור סרטון סיכום שנה ב־iPhone</a></h3><p>שלוש דרכים ליצור סרטון ״השנה שלי״ ב־iPhone: זיכרון בתמונות, iMovie ביד ו־MimoDays. איפה למצוא קליפים, אורך, מוזיקה וכיתובים.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/hike.webp" alt="" width="440" height="458" loading="lazy"><h3><a href="/he/guides/dual-camera-iphone/">מצלמה כפולה ב־iPhone: קדמית ואחורית בו־זמנית</a></h3><p>האם iPhone יכול לצלם עם המצלמה הקדמית והאחורית בו־זמנית? מה עושה המצלמה המובנית, איך לצלם את שתי נקודות המבט בצילום אחד, ומה כדאי לצלם.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/rain.webp" alt="" width="349" height="476" loading="lazy"><h3><a href="/he/guides/video-diary-prompts/">30 רעיונות ליומן וידאו לימים רגילים</a></h3><p>30 רעיונות פשוטים ליומן וידאו לימים רגילים: בקרים, הרחוב, אנשים, הבית, רגשות ועונות. וגם איך להשתמש בהם כדי שההרגל יישאר.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/cat.webp" alt="" width="440" height="475" loading="lazy"><h3><a href="/he/guides/private-diary-app-iphone/">איך לנהל יומן פרטי ב־iPhone</a></h3><p>מה באמת אומר ״פרטי״ באפליקציית יומן ב־iPhone: איפה נשמרות הרשומות, חשבונות, כלי מעקב ונעילות. אפשרויות מובנות וצ׳קליסט.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/blossom.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/he/guides/photo-a-day-challenge/">אתגר תמונה ביום 2027</a></h3><p>איך לעשות אתגר תמונה ביום ב־2027: כללים פשוטים, 31 רעיונות לינואר, איפה לשמור את התמונות ב־iPhone ואיך להמשיך אחרי השבוע השני.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dog.webp" alt="" width="319" height="464" loading="lazy"><h3><a href="/he/guides/1-second-a-day-video/">איך ליצור סרטון שנייה ביום של 2027</a></h3><p>איך ליצור סרטון ״שנייה ביום״ החל מ־1 בינואר: ביד עם מצלמה, תמונות ו־iMovie, או ב־MimoDays. וגם טיפים לשבוע הראשון.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">מה שווה <br>לזכור מהיום?</h2>
+            <p class="lead">להתחיל בפיסה קטנה אחת.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-he.svg" alt="הורידו מ-App Store" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/whats-new/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/whats-new/">
@@ -57,7 +60,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MimoDays", "item": "https://mimodays.com/ja/"}, {"@type": "ListItem", "position": 2, "name": "MimoDaysの最新情報", "item": "https://mimodays.com/ja/whats-new/"}]}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">本文へスキップ</a>
 
   <header class="site-header">
@@ -83,105 +86,119 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">アップデート</p>
-      <h1>MimoDaysの最新情報</h1>
-      <p class="intro">これまでの各バージョンとその内容、そして次に取り組んでいることをまとめました。すべての機能も、すべてのアップデートも無料です。</p>
-      <h2 id="next">今後の予定</h2>
-      <p>次のバージョン以降に予定しているものです（順不同）。日程は決めていません。準備ができたものからリリースします。</p>
-      <ul class="next">
-        <li>新しい「今日」画面。</li>
-        <li>フルサイズのオリジナルを自分のiCloudに保存し、iPhoneには小さなコピーを。</li>
-        <li>Apple WatchのMimoDays。</li>
-        <li>動画で話している内容から字幕を作成。これはまだ検討中のため、変更になる可能性があります。</li>
-        <li>MimoDaysのカメラでLive Photos。まずは検討から始めるため、内容が変わる可能性があります。</li>
-      </ul>
-      <p>アイデアはありますか？<a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>までお寄せください。</p>
-      <section class="release cut" data-radius="26" data-amp="3" aria-labelledby="v109">
-        <p class="release__when">2026年12月</p>
-        <h2 id="v109">バージョン1.0.9</h2>
-        <ul>
-          <li>テキスト、ステッカー、紙吹雪、花火、線香花火、雪、ハートを動画に。指で動かしたり、回したり、大きさを変えたりできます。</li>
-          <li>動画のスタイル：旧フィルム、色あせ、暖色、寒色、モノクロ、くっきり。</li>
-          <li>1本のムービーに複数の曲とナレーションを好きな位置に、クリップごとの音もなめらかにフェード。</li>
-          <li>1つのモーメントからムービーを作成。</li>
-          <li>シャッターを長押しして撮影。</li>
-          <li>120または240fpsのスローモーション、30または60fpsの動画。</li>
-          <li>手ぶれ補正。</li>
-          <li>撮影前でも撮影中でも、カメラで直接ステッカーとエフェクトを追加。</li>
-          <li>ロックを解除せずにロック画面からモーメントを撮影。</li>
-          <li>撮影したあとに動画の最初と最後をトリミング。</li>
-          <li>モーメントの2つのカメラのうち、片方だけを残す。</li>
-          <li>ボイスメモだけのモーメント。</li>
-          <li>ジャーナルの提案がすべてを取り込みます：写真、ビデオ、ワークアウト、曲、場所。</li>
-          <li>モーメント、日、コレクションをパターンやFace IDでロック。</li>
-          <li>開くまでどこにも表示されない隠し金庫。</li>
-          <li>モーメントをモザイクで表示、日付タブで月をすばやく移動。</li>
-          <li>ロック画面で待つサプライズ。</li>
-          <li>スクロールがなめらかに。</li>
-        </ul>
-      </section>
-      <section class="release cut" data-radius="26" data-amp="3" aria-labelledby="v108">
-        <p class="release__when">2026年12月</p>
-        <h2 id="v108">バージョン1.0.8</h2>
-        <ul>
-          <li>「気分を記録」が「モーメントを追加」に新しく加わりました。5つの表情から1つを選び、よければひとことを添えると、その日の気分がそのまま残ります。</li>
-          <li>どのアプリからでも「MimoDaysに追加」：写真、Live Photos、ビデオ、テキストを共有すると、モーメントになります。「『写真』から読み込む」も「モーメントを追加」から使えるようになりました。</li>
-          <li>ビデオの長さを秒単位で、より細かく調整できるようになりました。</li>
-          <li>サプライズやコントロールからカメラを開いたときに、自動で録画を始めるかどうかを選べるようになりました。</li>
-          <li>ムービーには、ビデオ、写真、Live Photos、言葉のモーメント、気分のモーメントなど、あらゆる種類のモーメントを使えます。「1日1秒」では、1日につきちょうど1秒になりました。</li>
-          <li>一年をムービーに：12月31日になると、MimoDaysが提案します。TikTok、Instagram Reels、YouTube Shorts向けの9:16で用意されます。</li>
-          <li>ロック画面とスタンバイのウィジェット。モーメントを保存するとすぐにウィジェットが更新されます。「この日の思い出」は、もう一年待ちません。過去の年のモーメントがまだないときは、それより前のモーメントを表示します。</li>
-          <li>iOS 26以降では、音声メモが17言語で自動的に文字になります。</li>
-          <li>集中モードフィルタに対応しました。「同時再生数」もオフにできるようになりました。</li>
-          <li>節目には、ささやかなお祝いを。</li>
-          <li>修正：自撮りウインドウを隠しているときは、顔が写真に入らないようになりました。タグや気分をつけたテイクを撮り直す前に、「撮り直す」が確認するようになりました。保存したサプライズが、未回答のように見えることはなくなりました。VoiceOverと音声コントロールの修正も含まれます。</li>
-        </ul>
-      </section>
-      <section class="release cut" data-radius="26" data-amp="3" aria-labelledby="v107">
-        <p class="release__when">2026年12月</p>
-        <h2 id="v107">バージョン1.0.7</h2>
-        <ul>
-          <li>ワンタッチでカメラ：ロック画面、コントロールセンター、Siri、アクションボタンから開けます。</li>
-          <li>ウィジェット：「この日の思い出」と「ランダムな思い出」をホーム画面に。</li>
-          <li>言葉で残すモーメント：撮るものがないときは、モーメントを言葉で書けます。</li>
-          <li>写真ライブラリから：写真、動きもそのままのLive Photos、ビデオを取り込めます。まだモーメントがない日には、その日に撮ったものをMimoDaysが提案します。</li>
-          <li>ジャーナルの提案：iPhoneでiOSがしてくれる提案からモーメントを始められます。</li>
-          <li>タグと気分：自分なりにモーメントに印をつけて、検索でまた見つけられます。</li>
-          <li>思い出に表示しない：モーメントや1日全体を「この日の思い出」、ウィジェット、自動ムービーに表示しないようにできます。</li>
-          <li>あの時と今：同じ場面をもう一度撮って、両方を並べて見られます。</li>
-          <li>1日1秒：1日ひとコマで、1か月や1年をムービーに。</li>
-          <li>サプライズで「あとで通知」を選べるように。サプライズのない日に、決まった時刻のリマインダーも設定できます（オプション）。</li>
-          <li>iOS 26では、アプリを離れてもムービーの書き出しが続きます。</li>
-          <li>カメラでズームとタップでのフォーカスに対応。ビデオのサイズを選んで、ライブラリの容量を抑えられます。</li>
-          <li>ストレージ：「小さくする」で古いビデオを縮小。「元のビデオを移動」でフルサイズのファイルを「ファイル」のフォルダやドライブに保存し、iPhoneにはコンパクトなコピーを残せます。</li>
-          <li>VoiceOver、音声コントロール、大きな文字、右から左に書く言語に関する多くの修正。</li>
-        </ul>
-      </section>
-      <section class="release cut" data-radius="26" data-amp="3" aria-labelledby="v105">
-        <p class="release__when">2026年11月・最初のリリース</p>
-        <h2 id="v105">バージョン1.0.5</h2>
-        <ul>
-          <li>思いがけないときにサプライズ：通知が届いたら、その場で周りの様子を撮ります。頻度、曜日、時間帯は自分で選べます。</li>
-          <li>2つのカメラを同時に：目の前の景色と、小さなウインドウに映る自分の顔を一緒に。2つのカメラを同時に使えるiPhoneで利用できます。</li>
-          <li>写真やビデオに、キャプション、メモ、音声メモを添えられます。時刻は自動で記録されます。場所の保存は任意です。</li>
-          <li>日付と場所で思い出をたどる：カレンダー、地図、タイムライン、コレクション、「この日の思い出」。</li>
-          <li>ムービー：ひと月、一年、場所、または好きな期間を選ぶと、MimoDaysがキャプションや声とともに短いムービーを作ります。トリミング、並べ替え、音楽の追加をして、書き出せます。</li>
-          <li>プライバシーを大切にした設計：アカウントも、フィードも、広告も、トラッキングもありません。モーメントはiPhoneに保存され、アプリロックでFace IDによって守られます。バックアップは自分で保管するファイルです。</li>
-          <li>22言語に対応。「設定」で言語を切り替えられます。</li>
-        </ul>
-      </section>
-    </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">アップデート</p>
+          <h1 class="h1" id="page-title">MimoDaysの最新情報</h1>
+          <p class="lead">これまでの各バージョンとその内容、そして次に取り組んでいることをまとめました。すべての機能も、すべてのアップデートも無料です。</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/cake.webp" alt="" width="400" height="527"><img src="/assets/home/blossom.webp" alt="" width="349" height="383"><img src="/assets/home/coffee.webp" alt="" width="540" height="362"></div></div>
+      </div>
+    </section>
+
+    <section class="news">
+      <div class="wrap news__row">
+        <div class="news__next cut" data-radius="30" data-amp="4">
+          <h2 class="h3" id="next">今後の予定</h2>
+          <p>次のバージョン以降に予定しているものです（順不同）。日程は決めていません。準備ができたものからリリースします。</p>
+          <ul class="next">
+            <li>新しい「今日」画面。</li>
+            <li>フルサイズのオリジナルを自分のiCloudに保存し、iPhoneには小さなコピーを。</li>
+            <li>Apple WatchのMimoDays。</li>
+            <li>動画で話している内容から字幕を作成。これはまだ検討中のため、変更になる可能性があります。</li>
+            <li>MimoDaysのカメラでLive Photos。まずは検討から始めるため、内容が変わる可能性があります。</li>
+          </ul>
+          <p>アイデアはありますか？<a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>までお寄せください。</p>
+        </div>
+        <div class="news__list">
+          <section class="release cut" data-radius="26" data-amp="3" aria-labelledby="v109">
+            <p class="release__when">2026年12月</p>
+            <h2 class="h3" id="v109">バージョン1.0.9</h2>
+            <ul>
+            <li>テキスト、ステッカー、紙吹雪、花火、線香花火、雪、ハートを動画に。指で動かしたり、回したり、大きさを変えたりできます。</li>
+            <li>動画のスタイル：旧フィルム、色あせ、暖色、寒色、モノクロ、くっきり。</li>
+            <li>1本のムービーに複数の曲とナレーションを好きな位置に、クリップごとの音もなめらかにフェード。</li>
+            <li>1つのモーメントからムービーを作成。</li>
+            <li>シャッターを長押しして撮影。</li>
+            <li>120または240fpsのスローモーション、30または60fpsの動画。</li>
+            <li>手ぶれ補正。</li>
+            <li>撮影前でも撮影中でも、カメラで直接ステッカーとエフェクトを追加。</li>
+            <li>ロックを解除せずにロック画面からモーメントを撮影。</li>
+            <li>撮影したあとに動画の最初と最後をトリミング。</li>
+            <li>モーメントの2つのカメラのうち、片方だけを残す。</li>
+            <li>ボイスメモだけのモーメント。</li>
+            <li>ジャーナルの提案がすべてを取り込みます：写真、ビデオ、ワークアウト、曲、場所。</li>
+            <li>モーメント、日、コレクションをパターンやFace IDでロック。</li>
+            <li>開くまでどこにも表示されない隠し金庫。</li>
+            <li>モーメントをモザイクで表示、日付タブで月をすばやく移動。</li>
+            <li>ロック画面で待つサプライズ。</li>
+            <li>スクロールがなめらかに。</li>
+            </ul>
+          </section>
+          <section class="release cut" data-radius="26" data-amp="3" aria-labelledby="v108">
+            <p class="release__when">2026年12月</p>
+            <h2 class="h3" id="v108">バージョン1.0.8</h2>
+            <ul>
+            <li>「気分を記録」が「モーメントを追加」に新しく加わりました。5つの表情から1つを選び、よければひとことを添えると、その日の気分がそのまま残ります。</li>
+            <li>どのアプリからでも「MimoDaysに追加」：写真、Live Photos、ビデオ、テキストを共有すると、モーメントになります。「『写真』から読み込む」も「モーメントを追加」から使えるようになりました。</li>
+            <li>ビデオの長さを秒単位で、より細かく調整できるようになりました。</li>
+            <li>サプライズやコントロールからカメラを開いたときに、自動で録画を始めるかどうかを選べるようになりました。</li>
+            <li>ムービーには、ビデオ、写真、Live Photos、言葉のモーメント、気分のモーメントなど、あらゆる種類のモーメントを使えます。「1日1秒」では、1日につきちょうど1秒になりました。</li>
+            <li>一年をムービーに：12月31日になると、MimoDaysが提案します。TikTok、Instagram Reels、YouTube Shorts向けの9:16で用意されます。</li>
+            <li>ロック画面とスタンバイのウィジェット。モーメントを保存するとすぐにウィジェットが更新されます。「この日の思い出」は、もう一年待ちません。過去の年のモーメントがまだないときは、それより前のモーメントを表示します。</li>
+            <li>iOS 26以降では、音声メモが17言語で自動的に文字になります。</li>
+            <li>集中モードフィルタに対応しました。「同時再生数」もオフにできるようになりました。</li>
+            <li>節目には、ささやかなお祝いを。</li>
+            <li>修正：自撮りウインドウを隠しているときは、顔が写真に入らないようになりました。タグや気分をつけたテイクを撮り直す前に、「撮り直す」が確認するようになりました。保存したサプライズが、未回答のように見えることはなくなりました。VoiceOverと音声コントロールの修正も含まれます。</li>
+            </ul>
+          </section>
+          <section class="release cut" data-radius="26" data-amp="3" aria-labelledby="v107">
+            <p class="release__when">2026年12月</p>
+            <h2 class="h3" id="v107">バージョン1.0.7</h2>
+            <ul>
+            <li>ワンタッチでカメラ：ロック画面、コントロールセンター、Siri、アクションボタンから開けます。</li>
+            <li>ウィジェット：「この日の思い出」と「ランダムな思い出」をホーム画面に。</li>
+            <li>言葉で残すモーメント：撮るものがないときは、モーメントを言葉で書けます。</li>
+            <li>写真ライブラリから：写真、動きもそのままのLive Photos、ビデオを取り込めます。まだモーメントがない日には、その日に撮ったものをMimoDaysが提案します。</li>
+            <li>ジャーナルの提案：iPhoneでiOSがしてくれる提案からモーメントを始められます。</li>
+            <li>タグと気分：自分なりにモーメントに印をつけて、検索でまた見つけられます。</li>
+            <li>思い出に表示しない：モーメントや1日全体を「この日の思い出」、ウィジェット、自動ムービーに表示しないようにできます。</li>
+            <li>あの時と今：同じ場面をもう一度撮って、両方を並べて見られます。</li>
+            <li>1日1秒：1日ひとコマで、1か月や1年をムービーに。</li>
+            <li>サプライズで「あとで通知」を選べるように。サプライズのない日に、決まった時刻のリマインダーも設定できます（オプション）。</li>
+            <li>iOS 26では、アプリを離れてもムービーの書き出しが続きます。</li>
+            <li>カメラでズームとタップでのフォーカスに対応。ビデオのサイズを選んで、ライブラリの容量を抑えられます。</li>
+            <li>ストレージ：「小さくする」で古いビデオを縮小。「元のビデオを移動」でフルサイズのファイルを「ファイル」のフォルダやドライブに保存し、iPhoneにはコンパクトなコピーを残せます。</li>
+            <li>VoiceOver、音声コントロール、大きな文字、右から左に書く言語に関する多くの修正。</li>
+            </ul>
+          </section>
+          <section class="release cut" data-radius="26" data-amp="3" aria-labelledby="v105">
+            <p class="release__when">2026年11月・最初のリリース</p>
+            <h2 class="h3" id="v105">バージョン1.0.5</h2>
+            <ul>
+            <li>思いがけないときにサプライズ：通知が届いたら、その場で周りの様子を撮ります。頻度、曜日、時間帯は自分で選べます。</li>
+            <li>2つのカメラを同時に：目の前の景色と、小さなウインドウに映る自分の顔を一緒に。2つのカメラを同時に使えるiPhoneで利用できます。</li>
+            <li>写真やビデオに、キャプション、メモ、音声メモを添えられます。時刻は自動で記録されます。場所の保存は任意です。</li>
+            <li>日付と場所で思い出をたどる：カレンダー、地図、タイムライン、コレクション、「この日の思い出」。</li>
+            <li>ムービー：ひと月、一年、場所、または好きな期間を選ぶと、MimoDaysがキャプションや声とともに短いムービーを作ります。トリミング、並べ替え、音楽の追加をして、書き出せます。</li>
+            <li>プライバシーを大切にした設計：アカウントも、フィードも、広告も、トラッキングもありません。モーメントはiPhoneに保存され、アプリロックでFace IDによって守られます。バックアップは自分で保管するファイルです。</li>
+            <li>22言語に対応。「設定」で言語を切り替えられます。</li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">何気ない一日が、<br>残しておきたい物語に。</h2>
-          <p class="lead">MimoDaysで、日々の小さなかけらを集めてみませんか。</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-ja.svg" alt="App Storeからダウンロード" width="120" height="40"></a>
-            <span class="hand">とびきりの場面だけでなく、ありのままの日々を。</span>
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">今日のどんなところを、<br>覚えておきたいですか？</h2>
+            <p class="lead">小さなかけらひとつから、始めてみませんか。</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-ja.svg" alt="App Storeからダウンロード" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

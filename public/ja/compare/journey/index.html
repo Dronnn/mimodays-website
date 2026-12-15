@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/compare/journey/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/compare/journey/">
@@ -57,7 +60,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MimoDays", "item": "https://mimodays.com/ja/"}, {"@type": "ListItem", "position": 2, "name": "比較", "item": "https://mimodays.com/ja/compare/"}, {"@type": "ListItem", "position": 3, "name": "MimoDaysとJourneyの比較", "item": "https://mimodays.com/ja/compare/journey/"}]}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">本文へスキップ</a>
 
   <header class="site-header">
@@ -83,25 +86,34 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">比較</p>
-      <h1>MimoDaysとJourneyの比較</h1>
-      <p class="intro">Journeyは、ほぼすべてのデバイスで使える日記アプリで、独自のクラウドかGoogle Driveで同期します。MimoDaysはiPhoneの中にとどまり、サプライズと2つのカメラから始まって、最後はムービーになります。</p>
-      <h2>並べて比較</h2>
-      <div class="compare-table cut" data-radius="24" data-amp="3" role="region" tabindex="0" aria-labelledby="compare-caption">
-        <table>
-          <caption class="visually-hidden" id="compare-caption">MimoDaysとJourneyの比較表</caption>
-          <thead>
-            <tr><td></td><th scope="col">MimoDays</th><th scope="col">Journey</th></tr>
-          </thead>
-          <tbody>
-              <tr><th scope="row">価格</th><td>無料で、すべての機能を利用可能。任意のチップで解除される機能はありません。</td><td>無料。メンバーシップは月額$6.99、年額$49.99、または買い切り$199。</td></tr>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/ja/compare/">比較</a></p>
+          <h1 class="h1" id="page-title">MimoDaysとJourneyの比較</h1>
+          <p class="lead">Journeyは、スマートフォンでもパソコンでも同じジャーナルに書けます。Journey Cloud SyncやGoogle Driveで同期します。MimoDaysは、日記をiPhoneの中に残します。サプライズのリマインダーで知らせてくれ、対応しているiPhoneでは2つのカメラで撮影できます。あとから、そのモーメントをムービーにできます。</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/train.webp" alt="" width="440" height="319"><img src="/assets/home/sea.webp" alt="" width="480" height="347"><img src="/assets/home/picnic.webp" alt="" width="380" height="413"></div></div>
+      </div>
+    </section>
+
+    <section class="cmp" aria-labelledby="side-title">
+      <div class="wrap">
+        <h2 class="h2" id="side-title">並べて比較</h2>
+        <div class="compare-table cut" data-radius="28" data-amp="4" role="region" tabindex="0" aria-labelledby="compare-caption">
+          <table>
+            <caption class="visually-hidden" id="compare-caption">MimoDaysとJourneyの比較表</caption>
+            <thead>
+              <tr><td></td><th scope="col">MimoDays</th><th scope="col">Journey</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">価格</th><td>すべての機能が無料です。チップは任意で、払っても何も解除されません。</td><td>無料。メンバーシップは月額$6.99、年額$49.99、または買い切り$199です。</td></tr>
               <tr><th scope="row">アカウントが必要</th><td>いいえ</td><td>クラウド機能にはサインインが必要</td></tr>
               <tr><th scope="row">モーメントの保存先</th><td>iPhoneの中。バックアップは自分で保管するファイルです。</td><td>Journey Cloud SyncまたはGoogle Drive</td></tr>
-              <tr><th scope="row">ランダムなタイミングのリマインダー</th><td>はい、それが核となるアイデアです：思いがけないときのサプライズ</td><td>毎日のリマインダー。ランダムなタイミングは記載なし</td></tr>
+              <tr><th scope="row">ランダムなタイミングのリマインダー</th><td>はい、選んだ時間帯の中のランダムな時間に</td><td>毎日のリマインダー。ランダムなタイミングは記載なし</td></tr>
               <tr><th scope="row">2つのカメラを同時に</th><td>はい、2つのカメラを同時に使えるiPhoneで</td><td>記載なし</td></tr>
-              <tr><th scope="row">残せるもの</th><td>メモと音声メモを添えた写真、ビデオ、言葉で残すモーメント</td><td>テキスト、写真、ビデオ、音声</td></tr>
-              <tr><th scope="row">モーメントから作るムービー</th><td>はい：ひと月、一年、場所、好きな期間</td><td>記載なし</td></tr>
+              <tr><th scope="row">残せるもの</th><td>写真、ビデオ、言葉で残すモーメント、音声メモ、気分</td><td>テキスト、写真、ビデオ、音声</td></tr>
+              <tr><th scope="row">モーメントから作るムービー</th><td>はい：ひと月、一年、旅、場所から作れて、音楽、テキスト、エフェクト、ボイスオーバーを追加できます。ウォーターマークなし。</td><td>記載なし</td></tr>
               <tr><th scope="row">1日1秒</th><td>はい</td><td>記載なし</td></tr>
               <tr><th scope="row">この日の思い出</th><td>はい</td><td>過去を振り返るリマインダー</td></tr>
               <tr><th scope="row">場所の地図</th><td>はい</td><td>はい</td></tr>
@@ -109,37 +121,62 @@
               <tr><th scope="row">広告とトラッキング</th><td>なし</td><td>App Storeページにトラッキングの表示なし</td></tr>
               <tr><th scope="row">デバイス</th><td>iPhoneとiPad</td><td>iPhone、iPad、Mac、Android、Windows、Web</td></tr>
               <tr><th scope="row">言語</th><td>22</td><td>16</td></tr>
-          </tbody>
-        </table>
+            </tbody>
+          </table>
+        </div>
+        <p class="compare-note">2026年12月1日に、各アプリのApp Storeページとウェブサイトで確認しました。価格は米ドルです。「記載なし」は、どちらにも見つからなかったことを示します。</p>
       </div>
-      <p class="compare-note">2026年12月1日に、各アプリのApp Storeページとウェブサイトで確認しました。価格は米ドルです。「記載なし」は、どちらにも記載がなかったことを示します。</p>
-      <h2>Journeyの強み</h2>
-      <ul>
-        <li>WindowsやWebを含め、ほぼどこでも使えます。</li>
-        <li>共有ジャーナルと、送れるリンク。</li>
-      </ul>
-      <h2>MimoDaysの違い</h2>
-      <ul>
-        <li>固定のリマインダーではなく、思いがけないときのサプライズ。</li>
-        <li>2つのカメラを同時に使え、モーメントからムービーを作れます。</li>
-        <li>すべての機能が無料で、アカウントも不要です。</li>
-        <li>22言語に対応。</li>
-      </ul>
-      <h2>どちらが合っているか</h2>
-      <p>WindowsやWebで日記を使いたいなら、Journeyが対応しています。iPhoneを中心に暮らしていて、小さなサプライズをムービーにしたいなら、MimoDaysを試してみてください。</p>
-      <p class="compare-note">Journeyは、その所有者の商標です。MimoDaysはこれと提携していません。情報が古くなっていたら、<a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>までお知らせください。</p>
-      <p><a href="/ja/compare/">すべての比較</a></p>
-    </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    </section>
+
+    <section class="cmp-two">
+      <div class="wrap cmp-two__row">
+        <div class="cmp-card cmp-card--them cut" data-radius="30" data-amp="4">
+          <h2 class="h3">Journeyの強み</h2>
+          <ul>
+            <li>Journeyは、iPhone、iPad、Mac、Android、Windowsのほか、ブラウザでも使えます。</li>
+            <li>ジャーナルを一緒につけたり、エントリのリンクを誰かに送ったりできます。</li>
+          </ul>
+        </div>
+        <div class="cmp-card cmp-card--us cut" data-radius="30" data-amp="4">
+          <h2 class="h3">MimoDaysの違い</h2>
+          <ul>
+            <li>時間帯は自分で選べます。MimoDaysがその中からランダムな時間を選んで知らせてくれます。忙しいときはスキップして大丈夫。何も失いません。</li>
+            <li>対応しているiPhoneでは、2つのカメラを同時に使って、目の前の景色とそのときの気持ちを残せます。あとから旅のムービーを作り、音楽を添えたり、自分の声でボイスオーバーを録音したりできます。</li>
+            <li>すべての機能が無料です。アカウントは必要ありません。</li>
+            <li>22言語に対応。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="prose cmp-which">
+      <div class="wrap prose__col">
+        <h2>どちらが合っているか</h2>
+        <p>スマートフォンで書き始めて、Windowsのパソコンやブラウザで続きを書きたいなら、Journeyが合っています。iPhoneで小さなモーメントを撮って、ひと月をムービーにしたいなら、MimoDaysを試してみてください。</p>
+        <p class="compare-note">Journeyは、その所有者の商標です。MimoDaysはこれと提携していません。情報が古くなっていたら、<a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>までお知らせください。</p>
+      </div>
+    </section>
+
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">何気ない一日が、<br>残しておきたい物語に。</h2>
-          <p class="lead">MimoDaysで、日々の小さなかけらを集めてみませんか。</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-ja.svg" alt="App Storeからダウンロード" width="120" height="40"></a>
-            <span class="hand">とびきりの場面だけでなく、ありのままの日々を。</span>
+        <h2 class="h2" id="cards-title">次に読む</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/rain.webp" alt="" width="349" height="476" loading="lazy"><h3><a href="/ja/compare/daylio/">MimoDaysとDaylioの比較</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/blossom.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/ja/compare/diarium/">MimoDaysとDiariumの比較</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/picnic.webp" alt="" width="380" height="413" loading="lazy"><h3><a href="/ja/compare/apple-journal/">MimoDaysとApple Journalの比較</a></h3></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">今日のどんなところを、<br>覚えておきたいですか？</h2>
+            <p class="lead">小さなかけらひとつから、始めてみませんか。</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-ja.svg" alt="App Storeからダウンロード" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

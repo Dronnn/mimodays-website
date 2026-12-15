@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/guides/private-diary-app-iphone/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/guides/private-diary-app-iphone/">
@@ -58,7 +61,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Wie du auf dem iPhone ein privates Tagebuch führst", "inLanguage": "de", "datePublished": "2026-12-15", "dateModified": "2026-12-15", "author": {"@type": "Person", "name": "Andrew Maier"}, "publisher": {"@type": "Organization", "name": "MimoDays", "logo": "https://mimodays.com/assets/icon-512.png"}, "image": "https://mimodays.com/assets/social-card.jpg", "mainEntityOfPage": "https://mimodays.com/de/guides/private-diary-app-iphone/"}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">Zum Inhalt springen</a>
 
   <header class="site-header">
@@ -84,20 +87,29 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide guide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Anleitung</p>
-      <h1>Wie du auf dem iPhone ein privates Tagebuch führst</h1>
-      <p>Ein Tagebuch funktioniert nur, wenn du darin ehrlich sein kannst. Und ehrlich ist schwer, wenn du nicht weißt, wer es sonst lesen könnte: jemand, der dein Telefon in die Hand nimmt, ein Unternehmen mit deinen Einträgen auf seinen Servern, ein Werbenetzwerk, das weiß, worüber du schreibst.</p>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/de/guides/">Anleitungen</a></p>
+          <h1 class="h1" id="page-title">Wie du auf dem iPhone ein privates Tagebuch führst</h1>
+          <p class="lead">Ein Tagebuch funktioniert nur, wenn du darin ehrlich sein kannst. Und ehrlich ist schwer, wenn du nicht weißt, wer es sonst lesen könnte: jemand, der dein Telefon in die Hand nimmt, ein Unternehmen mit deinen Einträgen auf seinen Servern, ein Werbenetzwerk, das weiß, worüber du schreibst.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/cat.webp" alt="" width="440" height="475"><img src="/assets/home/coffee.webp" alt="" width="540" height="362"><img src="/assets/home/rain.webp" alt="" width="349" height="476"></div></div>
+      </div>
+    </section>
+
+    <article class="prose guide">
+      <div class="wrap prose__col">
       <p>Hier erfährst du, was „privat“ bei einem Tagebuch auf dem iPhone wirklich bedeutet, was du mit den Apps schaffen kannst, die du schon hast, und bekommst eine kurze Checkliste für jede Tagebuch-App.</p>
       <h2>Was ein Tagebuch privat macht</h2>
       <p>„Privat“ auf einer App-Store-Seite kann sehr Unterschiedliches bedeuten. Vier Fragen bringen Klarheit:</p>
       <ol>
         <li><strong>Wo liegen die Einträge?</strong> Auf deinem iPhone oder auf den Servern des App-Herstellers?</li>
-        <li><strong>Brauchst du einen Account?</strong> Ein Account bedeutet, dass deine Einträge irgendwo mit deiner E-Mail oder Telefonnummer verknüpft sind.</li>
-        <li><strong>Gibt es Werbung oder Tracker?</strong> Werbung und Nutzungsanalysen bedeuten, dass Daten über deine Nutzung das Telefon verlassen.</li>
+        <li><strong>Brauchst du einen Account?</strong> Prüfe, welche persönlichen Angaben du machen musst, bevor du losschreiben kannst.</li>
+        <li><strong>Gibt es Werbung oder Tracker?</strong> Prüfe, was die App Werbetreibenden oder Analysediensten darüber verrät, wie du sie nutzt.</li>
         <li><strong>Kannst du es sperren?</strong> Wer dein entsperrtes Telefon in die Hand nimmt, sollte dein Tagebuch nicht öffnen können.</li>
       </ol>
-      <p>Eine gute Antwort auf alle vier Fragen ist: auf deinem iPhone, kein Account, keine Tracker, eine Sperre mit Face ID.</p>
+      <p>Wenn du dein Tagebuch auf deinem iPhone behalten willst, such nach einer App, die ohne Account funktioniert, keine Tracker hat und sich mit Face ID sperren lässt.</p>
       <h2>Option 1. Notizen mit einer gesperrten Notiz</h2>
       <p>Das einfachste private Tagebuch ist schon auf deinem iPhone.</p>
       <ol>
@@ -110,49 +122,60 @@
       <p>Seit iOS 18 kannst du fast jede App sperren. Halte das Symbol gedrückt und wähle „Face ID verlangen“. Das funktioniert auch für Apples <strong>Journal</strong>-App und für jede Tagebuch-App, die du nutzt.</p>
       <p>Das ist eine gute zusätzliche Schutzschicht, beantwortet aber nicht die anderen Fragen: wo die Einträge gespeichert sind und ob es einen Account gibt.</p>
       <h2>Option 3. MimoDays: ein Tagebuch, das auf deinem Telefon bleibt</h2>
-      <p><a href="/de/">MimoDays</a> ist ein Erinnerungstagebuch, das um Privatsphäre herum gebaut ist, und beantwortet alle vier Fragen gleich:</p>
+      <p>So beantwortet <a href="/de/">MimoDays</a> die vier Fragen:</p>
       <ul>
         <li><strong>Auf deinem iPhone.</strong> Die Momente liegen auf deinem Gerät, nicht auf einem MimoDays-Server.</li>
         <li><strong>Kein Account.</strong> Öffne die App und leg los. Nichts zum Registrieren, keine E-Mail, keine Telefonnummer.</li>
         <li><strong>Keine Werbung, keine Nutzungsanalysen, keine Tracker von Drittanbietern</strong> in der App. Die Website zählt nur Besuche, ohne Cookies.</li>
-        <li><strong>Die App-Sperre</strong> legt alles hinter Face ID.</li>
+        <li><strong>App-Sperre.</strong> Sperre die ganze App mit Face ID oder einem Muster. Du kannst auch einen einzelnen Moment, einen Tag oder eine Sammlung sperren.</li>
       </ul>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/diary-05-viewer.jpg" alt="Privat. Kein Feed. Kein Druck: einen Moment in MimoDays ansehen" width="552" height="1200" loading="lazy"></figure>
-      <p>Es ist auch eine andere Art von Tagebuch. Zu einer zufälligen Zeit innerhalb der von dir gewählten Stunden kommt eine Überraschungsmitteilung, und du hältst fest, was um dich herum ist: ein Foto, ein Video bis zu einer Minute oder ein Moment in Worten. Füge eine Notiz oder eine Sprachnotiz hinzu. Der Ort wird nur gespeichert, wenn du willst, und du entscheidest, wie genau er ist.</p>
-      <p>Auch Backups funktionieren privat: Unter Einstellungen › Backup erstellst du eine Backup-Datei und speicherst sie, wo du willst, in Dateien, iCloud Drive oder auf einem Computer. Niemand sonst hat eine Kopie.</p>
+      <p>Du wählst die Stunden, in denen MimoDays dich mit einer Benachrichtigung überraschen darf. Sie kommt zu einer zufälligen Zeit. Gerade keine Zeit? Lass sie aus, nichts geht verloren. Wenn du eine Minute hast, mach ein Foto, nimm ein Video bis zu einer Minute Länge auf oder schreib ein paar Worte, und füge eine Sprachnotiz hinzu, wenn du magst. Der Ort wird nur gespeichert, wenn du willst, und du bestimmst, wie genau.</p>
+      <p>Öffne Einstellungen › Backup, um dein Tagebuch als eine Datei zu speichern. Du wählst, wo du sie aufbewahrst: in Dateien, auf iCloud Drive oder auf einem Computer.</p>
       <p>MimoDays ist kostenlos, alle Funktionen sind offen, und es gibt kein Abo.</p>
       <p class="guide-store"><a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-de.svg" alt="Laden im App Store" width="120" height="40"></a></p>
       <h2>Eine Checkliste für jede Tagebuch-App</h2>
       <p>Bevor du einer App dein Tagebuch anvertraust, prüfe:</p>
       <ul>
-        <li><strong>Den Abschnitt „App-Datenschutz“</strong> auf ihrer App-Store-Seite. „Daten nicht erfasst“ willst du sehen. „Daten, die mit dir verknüpft sind“ bedeutet das Gegenteil.</li>
+        <li><strong>App-Datenschutz.</strong> Achte auf der App-Store-Seite auf „Daten nicht erfasst“. Wenn du „Daten, die mit dir verknüpft sind“ siehst, prüfe, welche Daten die App sammelt und warum.</li>
         <li><strong>Die Anmeldung.</strong> Wenn sie nach einer E-Mail oder Telefonnummer fragt, bevor du ein Wort schreiben kannst, sind deine Einträge an einen Account gebunden.</li>
-        <li><strong>Der Export.</strong> Bekommst du alle Einträge als Datei heraus, die du behalten kannst? Wenn nicht, gehört dein Tagebuch der App.</li>
+        <li><strong>Export.</strong> Kannst du alle deine Einträge in einer Datei speichern, die dir bleibt, wenn du die App nicht mehr nutzt?</li>
         <li><strong>Eine Sperre.</strong> Eine eingebaute Sperre oder zumindest „Face ID verlangen“ von iOS.</li>
         <li><strong>Mitteilungen.</strong> Achte darauf, dass sie deine Einträge nicht auf dem Sperrbildschirm zeigen.</li>
       </ul>
       <h2>Kleine Gewohnheiten, die helfen</h2>
       <ul>
         <li>Stell dein iPhone so ein, dass es sich schnell sperrt, wenn du es hinlegst.</li>
-        <li>Schreib nichts auf, dessen Verlust du ohne Backup nicht verkraften würdest. Mach alle ein bis zwei Monate ein Backup.</li>
+        <li>Sichere dein Tagebuch alle ein bis zwei Monate. Bewahre eine Kopie an einem Ort auf, den du auch dann erreichst, wenn du dein Telefon verlierst.</li>
         <li>Wenn du ein iPad mit der Familie teilst, sperre das Tagebuch auch dort.</li>
       </ul>
       <h2>Häufige Fragen</h2>
       <p><strong>Ist Apples Journal-App privat?</strong><br>Journal ist mit Blick auf Privatsphäre gemacht und lässt sich sperren. Es synchronisiert über iCloud, das heißt, deine Einträge sind an deinen Apple Account gebunden.</p>
-      <p><strong>Was passiert mit meinem MimoDays-Tagebuch, wenn ich mein Telefon verliere?</strong><br>Alles, was in deinem letzten Backup ist, ist sicher. Installiere MimoDays auf einem neuen iPhone, öffne Einstellungen › Backup und stelle aus der Backup-Datei wieder her.</p>
+      <p><strong>Was passiert mit meinem MimoDays-Tagebuch, wenn ich mein Telefon verliere?</strong><br>Wenn du ein Backup woanders gespeichert hast als auf dem verlorenen Telefon, kannst du alles aus dieser Datei zurückholen. Installiere MimoDays auf deinem neuen iPhone, öffne Einstellungen › Backup und stelle es aus der Datei wieder her.</p>
       <p><strong>Kann ich ein Tagebuch ohne Schreiben führen?</strong><br>Ja. In MimoDays kann ein Moment nur aus einem Foto oder Video bestehen, mit einer Sprachnotiz statt Text.</p>
       <p class="compare-note"><em>Journal ist eine Marke von Apple Inc. MimoDays steht in keiner Verbindung zu Apple.</em></p>
-      <p><a href="/de/guides/">Alle Anleitungen</a></p>
+      </div>
     </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">Führ ein Tagebuch, das deins bleibt.</h2>
-          <p class="lead">Kostenlos, ohne Account und ohne Werbung.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-de.svg" alt="Laden im App Store" width="120" height="40"></a>
+        <h2 class="h2" id="cards-title">Weiterlesen</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/blossom.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/de/guides/photo-a-day-challenge/">Foto-pro-Tag-Challenge 2027</a></h3><p>Wie du 2027 eine Foto-pro-Tag-Challenge machst: einfache Regeln, 31 Impulse für den Januar, wo die Fotos auf dem iPhone bleiben und wie du nach der zweiten Woche weitermachst.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dog.webp" alt="" width="319" height="464" loading="lazy"><h3><a href="/de/guides/1-second-a-day-video/">Wie du ein 1-Sekunde-pro-Tag-Video für 2027 machst</a></h3><p>Wie du ab dem 1. Januar ein Video mit einer Sekunde pro Tag machst: von Hand mit Kamera, Fotos und iMovie oder in MimoDays. Dazu Tipps für die erste Woche.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/coffee.webp" alt="" width="540" height="362" loading="lazy"><h3><a href="/de/guides/video-diary-iphone/">Wie du auf dem iPhone ein Videotagebuch führst</a></h3><p>Videotagebuch auf dem iPhone ohne viel Aufwand: Kamera und Fotos, Apple Journal und MimoDays. Was du filmst, wie viel, und wie daraus ein Film wird.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">Führ ein Tagebuch, das deins bleibt.</h2>
+            <p class="lead">Kostenlos, ohne Account und ohne Werbung.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-de.svg" alt="Laden im App Store" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

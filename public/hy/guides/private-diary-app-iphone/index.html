@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/guides/private-diary-app-iphone/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/guides/private-diary-app-iphone/">
@@ -58,7 +61,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Ինչպես վարել անձնական օրագիր iPhone-ում", "inLanguage": "hy", "datePublished": "2026-12-15", "dateModified": "2026-12-15", "author": {"@type": "Person", "name": "Andrew Maier"}, "publisher": {"@type": "Organization", "name": "MimoDays", "logo": "https://mimodays.com/assets/icon-512.png"}, "image": "https://mimodays.com/assets/social-card.jpg", "mainEntityOfPage": "https://mimodays.com/hy/guides/private-diary-app-iphone/"}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">Անցնել բովանդակությանը</a>
 
   <header class="site-header">
@@ -84,20 +87,29 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide guide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Ուղեցույց</p>
-      <h1>Ինչպես վարել անձնական օրագիր iPhone-ում</h1>
-      <p>Օրագիրն աշխատում է միայն այն դեպքում, երբ կարող ես անկեղծ լինել դրա մեջ։ Իսկ դժվար է անկեղծ լինել, երբ վստահ չես, թե ով ուրիշ կարող է կարդալ այն․ մեկը, ով վերցնում է հեռախոսդ, մի ընկերություն, որի սերվերներում են քո գրառումները, գովազդային ցանց, որը գիտի, թե ինչի մասին ես գրում։</p>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/hy/guides/">Ուղեցույցներ</a></p>
+          <h1 class="h1" id="page-title">Ինչպես վարել անձնական օրագիր iPhone-ում</h1>
+          <p class="lead">Օրագիրն աշխատում է միայն այն դեպքում, երբ կարող ես անկեղծ լինել դրա մեջ։ Իսկ դժվար է անկեղծ լինել, երբ վստահ չես, թե ով ուրիշ կարող է կարդալ այն․ մեկը, ով վերցնում է հեռախոսդ, մի ընկերություն, որի սերվերներում են քո գրառումները, գովազդային ցանց, որը գիտի, թե ինչի մասին ես գրում։</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/cat.webp" alt="" width="440" height="475"><img src="/assets/home/coffee.webp" alt="" width="540" height="362"><img src="/assets/home/rain.webp" alt="" width="349" height="476"></div></div>
+      </div>
+    </section>
+
+    <article class="prose guide">
+      <div class="wrap prose__col">
       <p>Ահա թե ինչ է իրականում նշանակում «անձնական» բառը iPhone-ի օրագրի հավելվածի համար, ինչ կարող ես անել արդեն ունեցած հավելվածներով և կարճ ստուգաթերթ ցանկացած օրագրի հավելվածի համար։</p>
       <h2>Ինչն է օրագիրը անձնական դարձնում</h2>
       <p>«Անձնական» բառը App Store-ի էջում կարող է շատ տարբեր բաներ նշանակել։ Չորս հարց պարզաբանում են ամեն ինչ․</p>
       <ol>
         <li><strong>Որտե՞ղ են պահվում գրառումները։</strong> Քո iPhone-ում, թե՞ հավելվածի ստեղծողի սերվերներում։</li>
-        <li><strong>Հաշիվ պե՞տք է։</strong> Հաշիվը նշանակում է, որ քո գրառումները ինչ-որ տեղ կապված են քո էլ․ փոստի կամ հեռախոսահամարի հետ։</li>
-        <li><strong>Կա՞ն գովազդներ կամ հետագծիչներ։</strong> Գովազդն ու վերլուծական գործիքները նշանակում են, որ քո օգտագործման մասին տվյալները հեռանում են հեռախոսից։</li>
+        <li><strong>Հաշիվ պե՞տք է։</strong> Ստուգիր, թե ինչ անձնական տվյալներ պետք է տաս, մինչև գրել սկսես։</li>
+        <li><strong>Կա՞ն գովազդներ կամ հետագծիչներ։</strong> Ստուգիր, թե ինչ է հավելվածը հայտնում գովազդատուներին կամ վերլուծական ծառայություններին այն մասին, թե ինչպես ես այն օգտագործում։</li>
         <li><strong>Կարո՞ղ ես կողպել այն։</strong> Ով վերցնի քո բաց հեռախոսը, չպետք է կարողանա բացել օրագիրդ։</li>
       </ol>
-      <p>Լավ պատասխանը բոլոր չորսին էլ սա է․ քո iPhone-ում, առանց հաշվի, առանց հետագծիչների, կողպում Face ID-ով։</p>
+      <p>Եթե ուզում ես օրագիրդ պահել քո iPhone-ում, փնտրիր հավելված, որն աշխատում է առանց հաշվի, հետագծիչներ չունի և թույլ է տալիս կողպել այն Face ID-ով։</p>
       <h2>Տարբերակ 1․ Notes՝ կողպված գրառումով</h2>
       <p>Ամենապարզ անձնական օրագիրն արդեն կա քո iPhone-ում։</p>
       <ol>
@@ -110,49 +122,60 @@
       <p>iOS 18-ից սկսած կարող ես կողպել գրեթե ցանկացած հավելված։ Պահիր պատկերակը սեղմած և ընտրիր «Պահանջել Face ID»։ Սա աշխատում է նաև Apple-ի <strong>Journal</strong> հավելվածի և քո օգտագործած ցանկացած օրագրի հավելվածի համար։</p>
       <p>Սա լավ լրացուցիչ պաշտպանություն է, բայց չի պատասխանում մյուս հարցերին․ որտեղ են պահվում գրառումները և կա՞ հաշիվ։</p>
       <h2>Տարբերակ 3․ MimoDays․ օրագիր, որը մնում է քո հեռախոսում</h2>
-      <p><a href="/hy/">MimoDays</a>-ը հիշողությունների օրագիր է՝ կառուցված գաղտնիության շուրջ, և բոլոր չորս հարցերին նույն կերպ է պատասխանում․</p>
+      <p>Ահա թե ինչպես <a href="/hy/">MimoDays</a> պատասխանում է այս չորս հարցերին․</p>
       <ul>
         <li><strong>Քո iPhone-ում։</strong> Պահերը մնում են քո սարքում, ոչ թե MimoDays-ի սերվերում։</li>
         <li><strong>Առանց հաշվի։</strong> Բացիր հավելվածն ու սկսիր։ Գրանցվելու կարիք չկա, ոչ ոք չի խնդրի էլեկտրոնային փոստ կամ հեռախոսահամար։</li>
         <li><strong>Առանց գովազդի, վերլուծական գործիքների և երրորդ կողմի հետագծիչների</strong> հավելվածում։ Կայքը միայն հաշվում է այցելությունները, առանց cookie-ների։</li>
-        <li><strong>Հավելվածի կողպումը</strong> ամեն ինչ պահում է Face ID-ի հետևում։</li>
+        <li><strong>Հավելվածի կողպում։</strong> Face ID-ով կամ նախշով կողպիր ամբողջ հավելվածը։ Կարող ես կողպել նաև առանձին պահ, մի ամբողջ օր կամ հավաքածու։</li>
       </ul>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/diary-05-viewer.jpg" alt="Անձնական։ Առանց լրահոսի։ Առանց ճնշման․ պահի դիտումը MimoDays-ում" width="552" height="1200" loading="lazy"></figure>
-      <p>Սա նաև այլ տեսակի օրագիր է։ Քո ընտրած ժամերի ընթացքում պատահական պահի անակնկալ ծանուցում է գալիս, և դու նկարում ես այն, ինչ շուրջդ է․ լուսանկար, մինչև մեկ րոպե տեսանյութ կամ բառերով պահ։ Ավելացրու գրառում կամ ձայնային գրառում։ Վայրը պահվում է միայն եթե ուզես, և դու ես ընտրում դրա ճշգրտությունը։</p>
-      <p>Պահուստային պատճենները նույնպես գաղտնի են․ Կարգավորումներ › Պահուստավորում բաժնում ստեղծում ես պահուստային ֆայլ և պահում այնտեղ, որտեղ ուզես՝ Files-ում, iCloud Drive-ում կամ համակարգչում։ Ուրիշ ոչ ոք պատճեն չի պահում։</p>
+      <p>Դու ընտրիր այն ժամերը, երբ MimoDays-ը կարող է ծանուցումով անակնկալի բերել քեզ։ Այն գալիս է պատահական ժամանակ։ Զբաղվա՞ծ ես։ Բաց թող՝ ոչինչ չի կորչի։ Երբ ազատ րոպե ունենաս, լուսանկարիր, նկարիր մինչև մեկ րոպե տևողությամբ տեսանյութ կամ մի քանի բառ գրիր, և ցանկության դեպքում ձայնային գրառում ավելացրու։ Վայրը պահվում է միայն այն դեպքում, երբ դու այդպես ես ուզում, և ինքդ ես ընտրում, թե որքան ճշգրիտ լինի այն։</p>
+      <p>Գնա Կարգավորումներ › Պահուստավորում՝ օրագիրդ որպես մեկ ֆայլ պահելու համար։ Դու ինքդ ես ընտրում, թե որտեղ պահել այն՝ Files-ում, iCloud Drive-ում կամ համակարգչում։</p>
       <p>MimoDays-ը անվճար է, բոլոր հնարավորությունները բաց են, բաժանորդագրություն չկա։</p>
       <p class="guide-store"><a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-en.svg" alt="Ներբեռնեք App Store-ից" width="120" height="40"></a></p>
       <h2>Ստուգաթերթ ցանկացած օրագրի հավելվածի համար</h2>
       <p>Նախքան օրագիրդ հավելվածին վստահելը, ստուգիր․</p>
       <ul>
-        <li><strong>«App Privacy» բաժինը</strong> App Store-ի էջում։ Ուզում ես տեսնել «Տվյալներ չեն հավաքվում»։ Իսկ «Տվյալներ՝ կապված քեզ հետ»-ը հակառակն է նշանակում։</li>
+        <li><strong>Հավելվածի գաղտնիություն։</strong> App Store-ի էջում փնտրիր «Տվյալներ չեն հավաքվում» գրառումը։ Եթե տեսնես «Տվյալներ՝ կապված քեզ հետ», ստուգիր, թե ինչ տվյալներ է հավաքում հավելվածը և ինչու։</li>
         <li><strong>Գրանցում։</strong> Եթե մեկ բառ գրելուց առաջ պահանջում է էլ․ փոստ կամ հեռախոսահամար, քո գրառումները կապված են հաշվի հետ։</li>
-        <li><strong>Արտահանում։</strong> Կարո՞ղ ես դուրս բերել բոլոր գրառումներդ՝ ֆայլով, որը դու ես պահում։ Եթե ոչ, օրագիրդ պատկանում է հավելվածին։</li>
+        <li><strong>Արտահանում։</strong> Կարո՞ղ ես բոլոր գրառումներդ պահել մի ֆայլում, որը կարող ես պահել, եթե դադարես հավելվածն օգտագործել։</li>
         <li><strong>Կողպում։</strong> Ներկառուցված կողպում կամ գոնե iOS-ի «Պահանջել Face ID»։</li>
         <li><strong>Ծանուցումներ։</strong> Համոզվիր, որ դրանք գրառումներդ չեն ցուցադրում կողպէկրանին։</li>
       </ul>
       <h2>Փոքրիկ սովորություններ, որոնք օգնում են</h2>
       <ul>
         <li>Կարգավորիր iPhone-դ, որ արագ կողպվի, երբ դնում ես այն։</li>
-        <li>Մի՛ գրիր բաներ, որոնք չես ուզի կորցնել, առանց պահուստային պատճենի։ Ամիսը կամ երկուսը մեկ պատճեն արա։</li>
+        <li>Մեկ-երկու ամիսը մեկ պահուստավորիր օրագիրդ։ Պահիր պատճենը մի տեղ, որտեղից կկարողանաս այն ստանալ, նույնիսկ եթե կորցնես հեռախոսդ։</li>
         <li>Եթե ընտանիքի հետ կիսում ես iPad, այնտեղ էլ կողպիր օրագիրը։</li>
       </ul>
       <h2>Հաճախ տրվող հարցեր</h2>
       <p><strong>Apple-ի Journal հավելվածն անձնակա՞ն է։</strong><br>Journal-ը ստեղծված է գաղտնիության սկզբունքով և կարող է կողպվել։ Այն համաժամացվում է iCloud-ով, ինչը նշանակում է, որ գրառումներդ կապված են քո Apple հաշվի հետ։</p>
-      <p><strong>Ի՞նչ կլինի իմ MimoDays օրագրի հետ, եթե կորցնեմ հեռախոսս։</strong><br>Այն ամենը, ինչ կա վերջին պահուստային պատճենում, ապահով է։ Նոր iPhone-ում տեղադրիր MimoDays-ը, բացիր Կարգավորումներ › Պահուստավորում և վերականգնիր պահուստային ֆայլից։</p>
+      <p><strong>Ի՞նչ կլինի իմ MimoDays օրագրի հետ, եթե կորցնեմ հեռախոսս։</strong><br>Եթե պահուստային պատճենը պահել ես քո կորցրած հեռախոսից բացի այլ տեղ, կարող ես հետ բերել այն ամենը, ինչ կա այդ ֆայլում։ Տեղադրիր MimoDays-ը նոր iPhone-ում, բացիր Կարգավորումներ › Պահուստավորում և վերականգնիր ֆայլից։</p>
       <p><strong>Կարո՞ղ եմ օրագիր վարել առանց գրելու։</strong><br>Այո՛։ MimoDays-ում պահը կարող է լինել պարզապես լուսանկար կամ տեսանյութ՝ ձայնային գրառումով՝ տեքստի փոխարեն։</p>
       <p class="compare-note"><em>Journal-ը Apple Inc.-ի ապրանքային նշանն է։ MimoDays-ը կապված չէ Apple-ի հետ։</em></p>
-      <p><a href="/hy/guides/">Բոլոր ուղեցույցները</a></p>
+      </div>
     </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">Վարիր օրագիր, որը մնում է քոնը։</h2>
-          <p class="lead">Անվճար, առանց հաշվի և գովազդի։</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-en.svg" alt="Ներբեռնեք App Store-ից" width="120" height="40"></a>
+        <h2 class="h2" id="cards-title">Կարդա նաև</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/blossom.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/hy/guides/photo-a-day-challenge/">«Օրական մեկ լուսանկար» մարտահրավեր 2027</a></h3><p>Ինչպես անցկացնել «օրական մեկ լուսանկար» մարտահրավերը 2027-ին․ պարզ կանոններ, 31 հուշում հունվարի համար, որտեղ պահել լուսանկարները iPhone-ում և ինչպես շարունակել երկրորդ շաբաթից հետո։</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dog.webp" alt="" width="319" height="464" loading="lazy"><h3><a href="/hy/guides/1-second-a-day-video/">Ինչպես ստեղծել «օրական մեկ վայրկյան» տեսանյութ 2027 թվականի համար</a></h3><p>Ինչպես ստեղծել «օրական մեկ վայրկյան» տեսանյութ հունվարի 1-ից․ ձեռքով՝ Տեսախցիկով, Լուսանկարներով և iMovie-ով, կամ MimoDays-ում։ Կան նաև խորհուրդներ առաջին շաբաթվա համար։</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/coffee.webp" alt="" width="540" height="362" loading="lazy"><h3><a href="/hy/guides/video-diary-iphone/">Ինչպես վարել տեսաօրագիր iPhone-ում</a></h3><p>Տեսաօրագիր iPhone-ում՝ առանց ջանքերի․ Տեսախցիկ և Լուսանկարներ, Apple Journal և MimoDays։ Ինչ նկարել, որքան և ինչպես այն վերածել ֆիլմի։</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">Վարիր օրագիր, որը մնում է քոնը։</h2>
+            <p class="lead">Անվճար, առանց հաշվի և գովազդի։</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-en.svg" alt="Ներբեռնեք App Store-ից" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

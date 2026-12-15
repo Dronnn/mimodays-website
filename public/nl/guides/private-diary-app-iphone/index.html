@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/guides/private-diary-app-iphone/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/guides/private-diary-app-iphone/">
@@ -58,7 +61,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Hoe je een privédagboek bijhoudt op je iPhone", "inLanguage": "nl", "datePublished": "2026-12-15", "dateModified": "2026-12-15", "author": {"@type": "Person", "name": "Andrew Maier"}, "publisher": {"@type": "Organization", "name": "MimoDays", "logo": "https://mimodays.com/assets/icon-512.png"}, "image": "https://mimodays.com/assets/social-card.jpg", "mainEntityOfPage": "https://mimodays.com/nl/guides/private-diary-app-iphone/"}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">Ga naar inhoud</a>
 
   <header class="site-header">
@@ -84,20 +87,29 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide guide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Handleiding</p>
-      <h1>Hoe je een privédagboek bijhoudt op je iPhone</h1>
-      <p>Een dagboek werkt alleen als je er eerlijk in kunt zijn. En eerlijk zijn is moeilijk als je niet weet wie er nog meer in kan lezen: iemand die je telefoon oppakt, een bedrijf dat je notities op zijn servers heeft, een advertentienetwerk dat weet waar je over schrijft.</p>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/nl/guides/">Handleidingen</a></p>
+          <h1 class="h1" id="page-title">Hoe je een privédagboek bijhoudt op je iPhone</h1>
+          <p class="lead">Een dagboek werkt alleen als je er eerlijk in kunt zijn. En eerlijk zijn is moeilijk als je niet weet wie er nog meer in kan lezen: iemand die je telefoon oppakt, een bedrijf dat je notities op zijn servers heeft, een advertentienetwerk dat weet waar je over schrijft.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/cat.webp" alt="" width="440" height="475"><img src="/assets/home/coffee.webp" alt="" width="540" height="362"><img src="/assets/home/rain.webp" alt="" width="349" height="476"></div></div>
+      </div>
+    </section>
+
+    <article class="prose guide">
+      <div class="wrap prose__col">
       <p>Wat “privé” voor een dagboek op iPhone echt betekent, wat je kunt doen met de apps die je al hebt, en een korte checklist voor elke dagboekapp.</p>
       <h2>Wat een dagboek privé maakt</h2>
       <p>“Privé” op een App Store-pagina kan heel verschillende dingen betekenen. Vier vragen maken het duidelijk:</p>
       <ol>
         <li><strong>Waar staan de notities?</strong> Op je iPhone, of op de servers van de maker van de app?</li>
-        <li><strong>Heb je een account nodig?</strong> Een account betekent dat je notities ergens aan je e-mailadres of telefoonnummer gekoppeld zijn.</li>
-        <li><strong>Zijn er advertenties of trackers?</strong> Advertenties en analyses betekenen dat er gegevens over je gebruik de telefoon verlaten.</li>
+        <li><strong>Heb je een account nodig?</strong> Kijk welke persoonsgegevens je moet invullen voordat je kunt beginnen met schrijven.</li>
+        <li><strong>Zijn er advertenties of trackers?</strong> Kijk wat de app aan adverteerders of analysediensten vertelt over hoe je hem gebruikt.</li>
         <li><strong>Kun je het vergrendelen?</strong> Iemand die je ontgrendelde telefoon oppakt, zou je dagboek niet moeten kunnen openen.</li>
       </ol>
-      <p>Een goed antwoord op alle vier: op je iPhone, geen account, geen trackers, een vergrendeling met Face ID.</p>
+      <p>Wil je je dagboek op je iPhone houden, zoek dan een app die werkt zonder account, geen trackers heeft en die je met Face ID kunt vergrendelen.</p>
       <h2>Optie 1. Notities met een vergrendelde notitie</h2>
       <p>Het eenvoudigste privédagboek staat al op je iPhone.</p>
       <ol>
@@ -110,49 +122,60 @@
       <p>Sinds iOS 18 kun je bijna elke app vergrendelen. Houd het pictogram ingedrukt en kies Face ID vereisen. Dit werkt ook voor de <strong>Journal</strong>-app van Apple, en voor elke dagboekapp die je gebruikt.</p>
       <p>Het is een goede extra laag, maar het beantwoordt de andere vragen niet: waar de notities worden bewaard en of er een account is.</p>
       <h2>Optie 3. MimoDays: een dagboek dat op je telefoon blijft</h2>
-      <p><a href="/nl/">MimoDays</a> is een herinneringsdagboek met privacy als uitgangspunt, en het antwoordt op alle vier de vragen hetzelfde:</p>
+      <p>Zo beantwoordt <a href="/nl/">MimoDays</a> de vier vragen:</p>
       <ul>
         <li><strong>Op je iPhone.</strong> Momenten staan op je apparaat, niet op een server van MimoDays.</li>
         <li><strong>Geen account.</strong> Open de app en begin. Niets om je voor aan te melden, geen e-mail, geen telefoonnummer.</li>
         <li><strong>Geen advertenties, geen analyses, geen trackers van derden</strong> in de app. De website telt alleen bezoeken, zonder cookies.</li>
-        <li><strong>App-vergrendeling</strong> houdt alles achter Face ID.</li>
+        <li><strong>App-vergrendeling.</strong> Vergrendel de hele app met Face ID of een patroon. Je kunt ook één moment, één dag of een collectie vergrendelen.</li>
       </ul>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/diary-05-viewer.jpg" alt="Privé. Geen feed. Geen druk: een moment bekijken in MimoDays" width="552" height="1200" loading="lazy"></figure>
-      <p>Het is ook een ander soort dagboek. Op een willekeurig moment binnen de uren die je kiest, komt er een verrassingsmelding, en leg je vast wat er om je heen is: een foto, een video van maximaal een minuut of een moment in woorden. Voeg een notitie of een spraaknotitie toe. De plek wordt alleen bewaard als je dat wilt, en jij kiest hoe precies.</p>
-      <p>Reservekopieën werken net zo privé: via Instellingen › Reservekopie maak je een reservekopiebestand en bewaar je het waar je wilt, in Bestanden, iCloud Drive of op een computer. Niemand anders heeft een kopie.</p>
+      <p>Jij kiest de uren waarin MimoDays je met een melding kan verrassen. Die komt op een willekeurig tijdstip. Druk? Sla hem over, er gaat niets verloren. Heb je even een minuutje, maak dan een foto, neem een video van maximaal een minuut op of schrijf een paar woorden, en voeg desgewenst een spraaknotitie toe. De plek wordt alleen bewaard als je dat wilt, en jij kiest hoe precies.</p>
+      <p>Ga naar Instellingen › Reservekopie om je dagboek als één bestand op te slaan. Jij kiest waar je het bewaart: in Bestanden, op iCloud Drive of op een computer.</p>
       <p>MimoDays is gratis, alle functies staan open en er is geen abonnement.</p>
       <p class="guide-store"><a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-nl.svg" alt="Download in de App Store" width="120" height="40"></a></p>
       <h2>Een checklist voor elke dagboekapp</h2>
       <p>Voordat je een app je dagboek toevertrouwt, controleer je:</p>
       <ul>
-        <li><strong>Het onderdeel App-privacy</strong> op de App Store-pagina. “Gegevens worden niet verzameld” is wat je wilt zien. “Gegevens gekoppeld aan jou” betekent het tegenovergestelde.</li>
+        <li><strong>App-privacy.</strong> Kijk op de App Store-pagina of er “Gegevens worden niet verzameld” staat. Zie je “Gegevens gekoppeld aan jou”, kijk dan welke gegevens de app verzamelt en waarom.</li>
         <li><strong>Aanmelden.</strong> Vraagt de app om een e-mailadres of telefoonnummer voordat je een woord kunt schrijven, dan zijn je notities aan een account gekoppeld.</li>
-        <li><strong>Exporteren.</strong> Kun je al je notities eruit halen, in een bestand dat je zelf bewaart? Zo niet, dan is je dagboek niet van jou, maar van de app.</li>
+        <li><strong>Exporteren.</strong> Kun je al je notities opslaan in een bestand dat je houdt als je stopt met de app?</li>
         <li><strong>Een vergrendeling.</strong> Een ingebouwde vergrendeling, of op zijn minst ‘Face ID vereisen’ van iOS.</li>
         <li><strong>Meldingen.</strong> Zorg dat ze je notities niet op het toegangsscherm tonen.</li>
       </ul>
       <h2>Kleine gewoonten die helpen</h2>
       <ul>
         <li>Stel je iPhone in om snel te vergrendelen als je hem neerlegt.</li>
-        <li>Schrijf niets op wat je niet kwijt wilt zonder reservekopie. Maak er elke maand of twee maanden een.</li>
+        <li>Maak elke maand of twee maanden een reservekopie van je dagboek. Bewaar een kopie op een plek waar je bij kunt, ook als je je telefoon verliest.</li>
         <li>Deel je een iPad met je gezin, vergrendel het dagboek daar dan ook.</li>
       </ul>
       <h2>Veelgestelde vragen</h2>
       <p><strong>Is de Journal-app van Apple privé?</strong><br>Journal is gemaakt met privacy in gedachten en kan worden vergrendeld. Het synchroniseert via iCloud, wat betekent dat je notities aan je Apple Account gekoppeld zijn.</p>
-      <p><strong>Wat gebeurt er met mijn MimoDays-dagboek als ik mijn telefoon kwijtraak?</strong><br>Wat in je laatste reservekopie staat, is veilig. Installeer MimoDays op een nieuwe iPhone, open Instellingen › Reservekopie en herstel uit het reservekopiebestand.</p>
+      <p><strong>Wat gebeurt er met mijn MimoDays-dagboek als ik mijn telefoon kwijtraak?</strong><br>Heb je een reservekopie bewaard op een andere plek dan je kwijtgeraakte telefoon, dan krijg je alles uit dat bestand terug. Installeer MimoDays op je nieuwe iPhone, open Instellingen › Reservekopie en herstel uit het bestand.</p>
       <p><strong>Kan ik een dagboek bijhouden zonder te schrijven?</strong><br>Ja. In MimoDays kan een moment gewoon een foto of een video zijn, met een spraaknotitie in plaats van tekst.</p>
       <p class="compare-note"><em>Journal is een handelsmerk van Apple Inc. MimoDays is niet verbonden aan Apple.</em></p>
-      <p><a href="/nl/guides/">Alle handleidingen</a></p>
+      </div>
     </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">Houd een dagboek dat van jou blijft.</h2>
-          <p class="lead">Gratis, geen account, geen advertenties.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-nl.svg" alt="Download in de App Store" width="120" height="40"></a>
+        <h2 class="h2" id="cards-title">Lees hierna</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/blossom.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/nl/guides/photo-a-day-challenge/">Elke dag een foto in 2027</a></h3><p>Hoe je in 2027 elke dag een foto maakt: eenvoudige regels, 31 opdrachten voor januari, waar je de foto’s op je iPhone bewaart en hoe je na week twee doorgaat.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dog.webp" alt="" width="319" height="464" loading="lazy"><h3><a href="/nl/guides/1-second-a-day-video/">Hoe je een video van één seconde per dag maakt voor 2027</a></h3><p>Hoe je vanaf 1 januari een “1 seconde per dag”-video maakt: met de hand met Camera, Foto’s en iMovie, of in MimoDays. Plus tips voor de eerste week.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/coffee.webp" alt="" width="540" height="362" loading="lazy"><h3><a href="/nl/guides/video-diary-iphone/">Hoe je een videodagboek bijhoudt op je iPhone</a></h3><p>Een videodagboek op je iPhone zonder moeite: Camera en Foto’s, Apple Journal en MimoDays. Wat je filmt, hoeveel, en hoe je er een film van maakt.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">Houd een dagboek dat van jou blijft.</h2>
+            <p class="lead">Gratis, geen account, geen advertenties.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-nl.svg" alt="Download in de App Store" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

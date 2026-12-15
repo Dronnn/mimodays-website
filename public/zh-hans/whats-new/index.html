@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/whats-new/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/whats-new/">
@@ -57,7 +60,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MimoDays", "item": "https://mimodays.com/zh-hans/"}, {"@type": "ListItem", "position": 2, "name": "MimoDays 新功能", "item": "https://mimodays.com/zh-hans/whats-new/"}]}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">跳至正文</a>
 
   <header class="site-header">
@@ -83,105 +86,119 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">更新</p>
-      <h1>MimoDays 新功能</h1>
-      <p class="intro">每个版本带来了什么，接下来我在做什么，都在这里。所有功能都免费，每次更新也一样。</p>
-      <h2 id="next">接下来</h2>
-      <p>计划在后续版本中推出，排名不分先后。没有日期：每项功能准备好了就发布。</p>
-      <ul class="next">
-        <li>全新的今天页面。</li>
-        <li>原尺寸文件存到自己的 iCloud，iPhone 上保留较小的副本。</li>
-        <li>MimoDays 登陆 Apple Watch。</li>
-        <li>根据视频里说的话生成字幕。这一项还在探索中，可能会有变化。</li>
-        <li>在 MimoDays 相机中拍实况照片。这项功能还在探索阶段，可能会有变化。</li>
-      </ul>
-      <p>有想法？欢迎写信到 <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>。</p>
-      <section class="release cut" data-radius="26" data-amp="3" aria-labelledby="v109">
-        <p class="release__when">2026年12月</p>
-        <h2 id="v109">版本 1.0.9</h2>
-        <ul>
-          <li>文字、贴纸、彩纸、烟花、仙女棒、雪花和爱心，叠在视频上：用手指移动、旋转和调整大小。</li>
-          <li>视频样式：老电影、褪色、暖色、冷色、黑白、鲜明。</li>
-          <li>一部影片里可以有多首歌和多段旁白，每段都放在你想要的位置，每个片段的声音都能平滑淡入淡出。</li>
-          <li>用一个瞬间做成影片。</li>
-          <li>按住快门就能录制。</li>
-          <li>120 或 240 fps 的慢动作，以及 30 或 60 fps 的视频。</li>
-          <li>视频防抖。</li>
-          <li>贴纸和特效可以直接加在相机上，拍摄前或拍摄时都行。</li>
-          <li>无需解锁，就能从锁定屏幕记录瞬间。</li>
-          <li>拍完之后，修剪视频的开头和结尾。</li>
-          <li>一个瞬间的两个摄像头，只保留其中一个。</li>
-          <li>一个瞬间，也可以只是一条语音。</li>
-          <li>日记建议带来一切：照片、视频、体能训练、歌曲、地点。</li>
-          <li>用图案或 Face ID 锁住瞬间、日子和合集。</li>
-          <li>一个隐藏的保险箱，在你打开之前不会出现在任何地方。</li>
-          <li>你的瞬间汇成拼贴，还有日期标签，可以在月份之间跳转。</li>
-          <li>锁定屏幕上有一份等待的惊喜。</li>
-          <li>滚动更顺滑。</li>
-        </ul>
-      </section>
-      <section class="release cut" data-radius="26" data-amp="3" aria-labelledby="v108">
-        <p class="release__when">2026年12月</p>
-        <h2 id="v108">版本 1.0.8</h2>
-        <ul>
-          <li>记录心情：「添加瞬间」里新增的一项。从五种表情中选一个，愿意的话再写几句话，这一天就会留下当时的心情。</li>
-          <li>从任何 App「添加到 MimoDays」：分享照片、实况照片、视频或文字，它们就会成为瞬间。「从“照片”导入」现在也在「添加瞬间」里。</li>
-          <li>可以更精细地设置视频的秒数。</li>
-          <li>从惊喜或控制项打开相机时，可以选择自动开始录制。</li>
-          <li>影片支持各种瞬间：视频、照片、实况照片、文字瞬间和心情。「每天一秒」现在让每天都正好一秒。</li>
-          <li>把这一年变成影片：从 12 月 31 日起，MimoDays 会给出建议，影片已按 9:16 准备好，适合 TikTok、Instagram Reels 和 YouTube Shorts。</li>
-          <li>锁定屏幕和待机显示小组件。现在保存一个瞬间后，小组件会立即更新。「历史上的今天」不用再等一年：在有往年同一天的瞬间之前，会先显示更早的一个瞬间。</li>
-          <li>在 iOS 26 及更高版本中，语音备注会自动转成文字，支持 17 种语言。</li>
-          <li>专注模式过滤条件；同时播放数量现在可以关闭。</li>
-          <li>达到里程碑时的小小庆祝。</li>
-          <li>修复：隐藏自拍小窗时，你的脸不会再变成照片；重拍会先询问，再丢弃带标签或心情的拍摄；保存的惊喜不会再显示为未回应；另外还修复了旁白和语音控制的问题。</li>
-        </ul>
-      </section>
-      <section class="release cut" data-radius="26" data-amp="3" aria-labelledby="v107">
-        <p class="release__when">2026年12月</p>
-        <h2 id="v107">版本 1.0.7</h2>
-        <ul>
-          <li>一按打开相机：从锁定屏幕、控制中心、Siri 或操作按钮打开。</li>
-          <li>小组件：在主屏幕上查看“历史上的今天”和“随机回忆”。</li>
-          <li>用文字记录瞬间：没什么可拍时，就用文字写下瞬间。</li>
-          <li>来自你的图库：导入照片、保留动态效果的实况照片以及视频。在还没有瞬间的日子里，MimoDays 会推荐你当天拍摄的内容。</li>
-          <li>日记建议：从 iOS 在 iPhone 上给出的建议开始一个瞬间。</li>
-          <li>标签和心情：按你的方式标记瞬间，并在搜索中再次找到它。</li>
-          <li>从回忆中隐藏：让某个瞬间或一整天不出现在“历史上的今天”、小组件和自动影片中。</li>
-          <li>那时与现在：再次拍下同一场景，并排查看两者。</li>
-          <li>每天一秒：记录你一个月或一年的影片，每天一个片段。</li>
-          <li>惊喜可选择“稍后提醒我”；在没有惊喜的日子里，还可选择在固定时间收到提醒。</li>
-          <li>在 iOS 26 上，离开 App 后影片仍会继续导出。</li>
-          <li>相机支持变焦和轻点对焦，还可选择视频大小，让你的资料库占用更少空间。</li>
-          <li>存储空间：“缩小”可压缩较早的视频，“移出原始视频”可将原尺寸文件保存到“文件”中的文件夹或外接硬盘，iPhone 上保留精简副本。</li>
-          <li>针对 VoiceOver、语音控制、更大字体和从右到左书写的语言进行了大量修复。</li>
-        </ul>
-      </section>
-      <section class="release cut" data-radius="26" data-amp="3" aria-labelledby="v105">
-        <p class="release__when">2026年11月 · 首个版本</p>
-        <h2 id="v105">版本 1.0.5</h2>
-        <ul>
-          <li>随机时刻的惊喜：一条通知请你就在那一刻，拍下身边的一切。频率、星期几和时间段都由自己选择。</li>
-          <li>两个摄像头同时拍：眼前的画面，加上小窗里自己的脸。适用于可同时使用两个摄像头的 iPhone。</li>
-          <li>带说明文字、备注或语音备注的照片和视频。时间会自动保存；地点则由自己决定是否记录。</li>
-          <li>按日期和地点找回回忆：日历、地图、时间线、合集和“历史上的今天”。</li>
-          <li>影片：选一个月、一年、一个地点或任意一段时光，MimoDays 会连同说明文字和声音，串成一部短短的影片。可以裁剪、调整顺序、添加音乐，再导出。</li>
-          <li>从设计之初就守护隐私：无需账户，没有动态，没有广告，没有跟踪。瞬间保存在自己的 iPhone 上，应用锁用面容 ID 守护它们，备份是自己保管的文件。</li>
-          <li>支持 22 种语言，可以在“设置”中切换语言。</li>
-        </ul>
-      </section>
-    </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">更新</p>
+          <h1 class="h1" id="page-title">MimoDays 新功能</h1>
+          <p class="lead">每个版本带来了什么，接下来我在做什么，都在这里。所有功能都免费，每次更新也一样。</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/cake.webp" alt="" width="400" height="527"><img src="/assets/home/blossom.webp" alt="" width="349" height="383"><img src="/assets/home/coffee.webp" alt="" width="540" height="362"></div></div>
+      </div>
+    </section>
+
+    <section class="news">
+      <div class="wrap news__row">
+        <div class="news__next cut" data-radius="30" data-amp="4">
+          <h2 class="h3" id="next">接下来</h2>
+          <p>计划在后续版本中推出，排名不分先后。没有日期：每项功能准备好了就发布。</p>
+          <ul class="next">
+            <li>全新的今天页面。</li>
+            <li>原尺寸文件存到自己的 iCloud，iPhone 上保留较小的副本。</li>
+            <li>MimoDays 登陆 Apple Watch。</li>
+            <li>根据视频里说的话生成字幕。这一项还在探索中，可能会有变化。</li>
+            <li>在 MimoDays 相机中拍实况照片。这项功能还在探索阶段，可能会有变化。</li>
+          </ul>
+          <p>有想法？欢迎写信到 <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>。</p>
+        </div>
+        <div class="news__list">
+          <section class="release cut" data-radius="26" data-amp="3" aria-labelledby="v109">
+            <p class="release__when">2026年12月</p>
+            <h2 class="h3" id="v109">版本 1.0.9</h2>
+            <ul>
+            <li>文字、贴纸、彩纸、烟花、仙女棒、雪花和爱心，叠在视频上：用手指移动、旋转和调整大小。</li>
+            <li>视频样式：老电影、褪色、暖色、冷色、黑白、鲜明。</li>
+            <li>一部影片里可以有多首歌和多段旁白，每段都放在你想要的位置，每个片段的声音都能平滑淡入淡出。</li>
+            <li>用一个瞬间做成影片。</li>
+            <li>按住快门就能录制。</li>
+            <li>120 或 240 fps 的慢动作，以及 30 或 60 fps 的视频。</li>
+            <li>视频防抖。</li>
+            <li>贴纸和特效可以直接加在相机上，拍摄前或拍摄时都行。</li>
+            <li>无需解锁，就能从锁定屏幕记录瞬间。</li>
+            <li>拍完之后，修剪视频的开头和结尾。</li>
+            <li>一个瞬间的两个摄像头，只保留其中一个。</li>
+            <li>一个瞬间，也可以只是一条语音。</li>
+            <li>日记建议带来一切：照片、视频、体能训练、歌曲、地点。</li>
+            <li>用图案或 Face ID 锁住瞬间、日子和合集。</li>
+            <li>一个隐藏的保险箱，在你打开之前不会出现在任何地方。</li>
+            <li>你的瞬间汇成拼贴，还有日期标签，可以在月份之间跳转。</li>
+            <li>锁定屏幕上有一份等待的惊喜。</li>
+            <li>滚动更顺滑。</li>
+            </ul>
+          </section>
+          <section class="release cut" data-radius="26" data-amp="3" aria-labelledby="v108">
+            <p class="release__when">2026年12月</p>
+            <h2 class="h3" id="v108">版本 1.0.8</h2>
+            <ul>
+            <li>记录心情：「添加瞬间」里新增的一项。从五种表情中选一个，愿意的话再写几句话，这一天就会留下当时的心情。</li>
+            <li>从任何 App「添加到 MimoDays」：分享照片、实况照片、视频或文字，它们就会成为瞬间。「从“照片”导入」现在也在「添加瞬间」里。</li>
+            <li>可以更精细地设置视频的秒数。</li>
+            <li>从惊喜或控制项打开相机时，可以选择自动开始录制。</li>
+            <li>影片支持各种瞬间：视频、照片、实况照片、文字瞬间和心情。「每天一秒」现在让每天都正好一秒。</li>
+            <li>把这一年变成影片：从 12 月 31 日起，MimoDays 会给出建议，影片已按 9:16 准备好，适合 TikTok、Instagram Reels 和 YouTube Shorts。</li>
+            <li>锁定屏幕和待机显示小组件。现在保存一个瞬间后，小组件会立即更新。「历史上的今天」不用再等一年：在有往年同一天的瞬间之前，会先显示更早的一个瞬间。</li>
+            <li>在 iOS 26 及更高版本中，语音备注会自动转成文字，支持 17 种语言。</li>
+            <li>专注模式过滤条件；同时播放数量现在可以关闭。</li>
+            <li>达到里程碑时的小小庆祝。</li>
+            <li>修复：隐藏自拍小窗时，你的脸不会再变成照片；重拍会先询问，再丢弃带标签或心情的拍摄；保存的惊喜不会再显示为未回应；另外还修复了旁白和语音控制的问题。</li>
+            </ul>
+          </section>
+          <section class="release cut" data-radius="26" data-amp="3" aria-labelledby="v107">
+            <p class="release__when">2026年12月</p>
+            <h2 class="h3" id="v107">版本 1.0.7</h2>
+            <ul>
+            <li>一按打开相机：从锁定屏幕、控制中心、Siri 或操作按钮打开。</li>
+            <li>小组件：在主屏幕上查看“历史上的今天”和“随机回忆”。</li>
+            <li>用文字记录瞬间：没什么可拍时，就用文字写下瞬间。</li>
+            <li>来自你的图库：导入照片、保留动态效果的实况照片以及视频。在还没有瞬间的日子里，MimoDays 会推荐你当天拍摄的内容。</li>
+            <li>日记建议：从 iOS 在 iPhone 上给出的建议开始一个瞬间。</li>
+            <li>标签和心情：按你的方式标记瞬间，并在搜索中再次找到它。</li>
+            <li>从回忆中隐藏：让某个瞬间或一整天不出现在“历史上的今天”、小组件和自动影片中。</li>
+            <li>那时与现在：再次拍下同一场景，并排查看两者。</li>
+            <li>每天一秒：记录你一个月或一年的影片，每天一个片段。</li>
+            <li>惊喜可选择“稍后提醒我”；在没有惊喜的日子里，还可选择在固定时间收到提醒。</li>
+            <li>在 iOS 26 上，离开 App 后影片仍会继续导出。</li>
+            <li>相机支持变焦和轻点对焦，还可选择视频大小，让你的资料库占用更少空间。</li>
+            <li>存储空间：“缩小”可压缩较早的视频，“移出原始视频”可将原尺寸文件保存到“文件”中的文件夹或外接硬盘，iPhone 上保留精简副本。</li>
+            <li>针对 VoiceOver、语音控制、更大字体和从右到左书写的语言进行了大量修复。</li>
+            </ul>
+          </section>
+          <section class="release cut" data-radius="26" data-amp="3" aria-labelledby="v105">
+            <p class="release__when">2026年11月 · 首个版本</p>
+            <h2 class="h3" id="v105">版本 1.0.5</h2>
+            <ul>
+            <li>随机时刻的惊喜：一条通知请你就在那一刻，拍下身边的一切。频率、星期几和时间段都由自己选择。</li>
+            <li>两个摄像头同时拍：眼前的画面，加上小窗里自己的脸。适用于可同时使用两个摄像头的 iPhone。</li>
+            <li>带说明文字、备注或语音备注的照片和视频。时间会自动保存；地点则由自己决定是否记录。</li>
+            <li>按日期和地点找回回忆：日历、地图、时间线、合集和“历史上的今天”。</li>
+            <li>影片：选一个月、一年、一个地点或任意一段时光，MimoDays 会连同说明文字和声音，串成一部短短的影片。可以裁剪、调整顺序、添加音乐，再导出。</li>
+            <li>从设计之初就守护隐私：无需账户，没有动态，没有广告，没有跟踪。瞬间保存在自己的 iPhone 上，应用锁用面容 ID 守护它们，备份是自己保管的文件。</li>
+            <li>支持 22 种语言，可以在“设置”中切换语言。</li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">平凡的一天。<br>值得留住的故事。</h2>
-          <p class="lead">用 MimoDays，开始收集生活的一点一滴。</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-zh-hans.svg" alt="在 App Store 下载" width="120" height="40"></a>
-            <span class="hand">留住真实生活，不只留高光时刻。</span>
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">关于今天，<br>你想记住些什么？</h2>
+            <p class="lead">从一点一滴开始。</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-zh-hans.svg" alt="在 App Store 下载" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

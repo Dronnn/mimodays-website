@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/guides/private-diary-app-iphone/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/guides/private-diary-app-iphone/">
@@ -58,7 +61,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "iPhone-да жеке күнделікті қалай жүргізуге болады", "inLanguage": "kk", "datePublished": "2026-12-15", "dateModified": "2026-12-15", "author": {"@type": "Person", "name": "Andrew Maier"}, "publisher": {"@type": "Organization", "name": "MimoDays", "logo": "https://mimodays.com/assets/icon-512.png"}, "image": "https://mimodays.com/assets/social-card.jpg", "mainEntityOfPage": "https://mimodays.com/kk/guides/private-diary-app-iphone/"}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">Мазмұнға өту</a>
 
   <header class="site-header">
@@ -84,20 +87,29 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide guide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Нұсқаулық</p>
-      <h1>iPhone-да жеке күнделікті қалай жүргізуге болады</h1>
-      <p>Күнделік тек шынайы бола алсаң ғана жұмыс істейді. Ал оны тағы кім оқи алатынына сенімді болмасаң, шынайы болу қиын: телефоныңды алып қалған адам, жазбаларың серверінде жатқан компания, не туралы жазғаныңды білетін жарнама желісі.</p>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/kk/guides/">Нұсқаулықтар</a></p>
+          <h1 class="h1" id="page-title">iPhone-да жеке күнделікті қалай жүргізуге болады</h1>
+          <p class="lead">Күнделік тек шынайы бола алсаң ғана жұмыс істейді. Ал оны тағы кім оқи алатынына сенімді болмасаң, шынайы болу қиын: телефоныңды алып қалған адам, жазбаларың серверінде жатқан компания, не туралы жазғаныңды білетін жарнама желісі.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/cat.webp" alt="" width="440" height="475"><img src="/assets/home/coffee.webp" alt="" width="540" height="362"><img src="/assets/home/rain.webp" alt="" width="349" height="476"></div></div>
+      </div>
+    </section>
+
+    <article class="prose guide">
+      <div class="wrap prose__col">
       <p>Міне, iPhone-дағы күнделік үшін «жеке» деген шын мәнінде нені білдіреді, қолыңдағы қолданбалармен не істей аласың және кез келген күнделік қолданбасына арналған қысқа тізім.</p>
       <h2>Күнделікті не жеке етеді</h2>
       <p>App Store бетіндегі «жеке» деген сөз мүлде басқа нәрселерді білдіруі мүмкін. Төрт сұрақ анықтайды:</p>
       <ol>
         <li><strong>Жазбалар қайда сақталады?</strong> iPhone-ыңда ма, әлде қолданба жасаушының серверінде ме?</li>
-        <li><strong>Аккаунт керек пе?</strong> Аккаунт дегеніміз жазбаларың бір жерде email не телефон нөміріңе байланысты деген сөз.</li>
-        <li><strong>Жарнама не трекерлер бар ма?</strong> Жарнама мен аналитика қолданбаң туралы деректердің телефоннан кететінін білдіреді.</li>
+        <li><strong>Аккаунт керек пе?</strong> Жаза бастамай тұрып, қандай жеке деректеріңді беруің керек екенін тексер.</li>
+        <li><strong>Жарнама не трекерлер бар ма?</strong> Қолданба сенің оны қалай пайдаланатының туралы жарнамашыларға не аналитикалық қызметтерге қандай деректер жіберетінін тексер.</li>
         <li><strong>Оны құлыптай аласың ба?</strong> Ашық телефоныңды алып қалған адам күнделігіңді аша алмауы керек.</li>
       </ol>
-      <p>Төртеуіне де жақсы жауап: iPhone-ыңда, аккаунтсыз, трекерлерсіз, Face ID құлпымен.</p>
+      <p>Күнделігіңді iPhone-ыңда сақтағың келсе, аккаунтсыз жұмыс істейтін, трекерлері жоқ және Face ID арқылы құлыптауға мүмкіндік беретін қолданбаны ізде.</p>
       <h2>1-нұсқа. Құлыпталған жазбасы бар «Жазбалар»</h2>
       <p>Ең қарапайым жеке күнделік iPhone-ыңда әлдеқашан бар.</p>
       <ol>
@@ -110,49 +122,60 @@
       <p>iOS 18-ден бастап кез келген қолданбаны құлыптауға болады. Оның белгішесін басып ұстап, «Face ID талап ету» түймесін таңда. Бұл Apple-дің <strong>Күнделік</strong> қолданбасына да, қолданып жүрген кез келген күнделік қолданбасына да жарайды.</p>
       <p>Бұл жақсы қосымша қорғаныс, бірақ қалған сұрақтарға жауап бермейді: жазбалар қайда сақталады және аккаунт бар ма.</p>
       <h2>3-нұсқа. MimoDays: телефоныңда қалатын күнделік</h2>
-      <p><a href="/kk/">MimoDays</a> — құпиялылық айналасында жасалған естелік күнделігі, ол төрт сұраққа да бірдей жауап береді:</p>
+      <p>Міне, <a href="/kk/">MimoDays</a> осы төрт сұраққа қалай жауап береді:</p>
       <ul>
         <li><strong>iPhone-ыңда.</strong> Сәттер құрылғыңда сақталады, MimoDays серверінде емес.</li>
         <li><strong>Аккаунт жоқ.</strong> Қолданбаны аш та, бастай бер. Тіркелудің қажеті жоқ, email де, телефон нөмірі де керек емес.</li>
         <li><strong>Қолданбада жарнама, аналитика және үшінші тарап трекерлері жоқ.</strong> Сайт тек кірулерді санайды, cookie-сіз.</li>
-        <li><strong>Қолданба құлпы</strong> бәрін Face ID артында ұстайды.</li>
+        <li><strong>Қолданба құлпы.</strong> Бүкіл қолданбаны Face ID немесе үлгі арқылы құлыпта. Бір сәтті, бір күнді не бір жинақты да құлыптай аласың.</li>
       </ul>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/diary-05-viewer.jpg" alt="Жеке. Лента жоқ. Қысым жоқ: MimoDays-та сәтті қарау" width="552" height="1200" loading="lazy"></figure>
-      <p>Бұл сондай-ақ басқаша күнделік. Өзің таңдаған сағаттар аралығында кездейсоқ сәтте тосын сый хабарландыруы келеді, ал сен айналаңдағыны түсіресің: фото, бір минутқа дейінгі бейне немесе сөзбен жазылған сәт. Жазба не дауыстық жазба қос. Орын тек қаласаң сақталады, ал дәлдігін өзің таңдайсың.</p>
-      <p>Сақтық көшірмелер де жеке жасалады: Параметрлер › Сақтық көшірме бөлімінде сақтық көшірме файлын жасап, оны өзің таңдаған жерге — Файлдарға, iCloud Drive ішіне не компьютерге сақтайсың. Басқа ешкімде көшірмесі болмайды.</p>
+      <p>MimoDays саған тосынсый хабарлама жібере алатын сағаттарды өзің таңдайсың. Ол кездейсоқ уақытта келеді. Қолың тимей ме? Өткізіп жібер, ештеңе жоғалмайды. Бір минут бос уақытың болса, фото түсір, бір минутқа дейінгі бейне жаз немесе бірнеше сөз жазып, қаласаң дауыстық жазба қос. Орын тек өзің қаласаң ғана сақталады, ал оның дәлдігін өзің таңдайсың.</p>
+      <p>Күнделігіңді бір файл ретінде сақтау үшін Параметрлер › Сақтық көшірме бөліміне өт. Оны қайда сақтайтыныңды өзің таңдайсың: Файлдарда, iCloud Drive-де не компьютерде.</p>
       <p>MimoDays тегін: барлық мүмкіндік ашық, жазылым жоқ.</p>
       <p class="guide-store"><a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-en.svg" alt="App Store-дан жүктеп алыңыз" width="120" height="40"></a></p>
       <h2>Кез келген күнделік қолданбасына арналған тізім</h2>
       <p>Күнделігіңді қолданбаға сеніп тапсырмас бұрын мынаны тексер:</p>
       <ul>
-        <li><strong>App Store бетіндегі «Қолданба құпиялылығы» бөлімі.</strong> «Деректер жиналмайды» дегенді көргің келеді. «Сенімен байланыстырылған деректер» — керісінше.</li>
+        <li><strong>Қолданба құпиялылығы.</strong> App Store бетінен «Деректер жиналмайды» дегенді ізде. Егер «Сенімен байланыстырылған деректер» көрінсе, қолданба қандай деректерді және не үшін жинайтынын тексер.</li>
         <li><strong>Тіркелу.</strong> Егер бір сөз жазбас бұрын email не телефон нөмірін сұраса, жазбаларың аккаунтқа байланысты.</li>
-        <li><strong>Экспорт.</strong> Барлық жазбаларыңды өзінде қалатын файлға шығара аласың ба? Шығара алмасаң, күнделігің қолданбаға тиесілі.</li>
+        <li><strong>Экспорт.</strong> Қолданбаны пайдалануды қойсаң да, өзіңде қалатын файлға барлық жазбаларыңды сақтай аласың ба?</li>
         <li><strong>Құлып.</strong> Кірістірілген құлып немесе кемінде iOS-тің «Face ID талап ету» мүмкіндігі.</li>
         <li><strong>Хабарландырулар.</strong> Олардың жазбаларыңды Құлыптау экранында көрсетпейтініне көз жеткіз.</li>
       </ul>
       <h2>Көмектесетін шағын әдеттер</h2>
       <ul>
         <li>Телефоныңды қойған кезде тез құлыпталатындай етіп ретте.</li>
-        <li>Жоғалтқың келмейтін нәрселерді сақтық көшірмесіз жазба. Оны бір-екі айда бір рет жаса.</li>
+        <li>Күнделігіңнің сақтық көшірмесін ай сайын немесе екі айда бір жасап отыр. Көшірмесін телефоннан айырылсаң да қол жеткізе алатын жерде сақта.</li>
         <li>Отбасыңмен iPad бөліссең, ондағы күнделікті де құлыпта.</li>
       </ul>
       <h2>Жиі қойылатын сұрақтар</h2>
       <p><strong>Apple-дің Journal қолданбасы жеке ме?</strong><br>Journal құпиялылықты ойлап жасалған және оны құлыптауға болады. Ол iCloud арқылы синхрондалады, яғни жазбаларың Apple аккаунтыңа байланысты.</p>
-      <p><strong>Телефонымды жоғалтсам, MimoDays күнделігіме не болады?</strong><br>Соңғы сақтық көшірмеңдегінің бәрі сақталады. Жаңа iPhone-да MimoDays орнатып, Параметрлер › Сақтық көшірме бөлімін ашып, сақтық көшірме файлынан қалпына келтір.</p>
+      <p><strong>Телефонымды жоғалтсам, MimoDays күнделігіме не болады?</strong><br>Егер сақтық көшірмені жоғалған телефоннан басқа жерге сақтаған болсаң, сол файлдағының бәрін қайтарып аласың. Жаңа iPhone-ыңа MimoDays орнатып, Параметрлер › Сақтық көшірме бөлімін ашып, файлдан қалпына келтір.</p>
       <p><strong>Жазбай-ақ күнделік жүргізуге бола ма?</strong><br>Иә. MimoDays-та сәт тек фото не бейне болуы мүмкін, мәтіннің орнына дауыстық жазбамен.</p>
       <p class="compare-note"><em>Journal — Apple Inc. компаниясының сауда белгісі. MimoDays Apple-мен байланысты емес.</em></p>
-      <p><a href="/kk/guides/">Барлық нұсқаулықтар</a></p>
+      </div>
     </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">Өзіңде қалатын күнделік жүргіз.</h2>
-          <p class="lead">Тегін, аккаунтсыз, жарнамасыз.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-en.svg" alt="App Store-дан жүктеп алыңыз" width="120" height="40"></a>
+        <h2 class="h2" id="cards-title">Әрі қарай оқу</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/blossom.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/kk/guides/photo-a-day-challenge/">2027 жылғы «күніне бір фото» челленджі</a></h3><p>2027 жылы «күніне бір фото» челленджін қалай өткізуге болады: қарапайым ережелер, қаңтарға 31 тапсырма, iPhone-да фотоларды қайда сақтау және екінші аптадан кейін қалай жалғастыру.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dog.webp" alt="" width="319" height="464" loading="lazy"><h3><a href="/kk/guides/1-second-a-day-video/">2027 жылдың «күніне бір секунд» бейнесін қалай жасауға болады</a></h3><p>1 қаңтардан бастап «күніне бір секунд» бейнесін қалай жасауға болады: Камера, Фотолар және iMovie-мен қолмен немесе MimoDays-та. Сонымен қатар алғашқы аптаға кеңестер.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/coffee.webp" alt="" width="540" height="362" loading="lazy"><h3><a href="/kk/guides/video-diary-iphone/">iPhone-да бейнекүнделік қалай жүргізіледі</a></h3><p>iPhone-дағы бейнекүнделік оңай: Камера және Фотолар, Apple Journal және MimoDays. Не түсіру керек, қанша және оны фильмге қалай айналдыру керек.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">Өзіңде қалатын күнделік жүргіз.</h2>
+            <p class="lead">Тегін, аккаунтсыз, жарнамасыз.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-en.svg" alt="App Store-дан жүктеп алыңыз" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

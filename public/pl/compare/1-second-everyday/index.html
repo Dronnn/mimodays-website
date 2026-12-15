@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/compare/1-second-everyday/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/compare/1-second-everyday/">
@@ -57,7 +60,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MimoDays", "item": "https://mimodays.com/pl/"}, {"@type": "ListItem", "position": 2, "name": "Porównaj", "item": "https://mimodays.com/pl/compare/"}, {"@type": "ListItem", "position": 3, "name": "MimoDays vs 1 Second Everyday", "item": "https://mimodays.com/pl/compare/1-second-everyday/"}]}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">Przejdź do treści</a>
 
   <header class="site-header">
@@ -83,25 +86,34 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Porównanie</p>
-      <h1>MimoDays vs 1 Second Everyday</h1>
-      <p class="intro">1 Second Everyday to aplikacja, od której wziął się pomysł jednej sekundy dziennie: nagrywasz trochę każdego dnia, a ona łączy te sekundy w całość. MimoDays podchodzi do codziennych wspomnień z innej strony: niespodzianka w losowej chwili, oba aparaty oraz zdjęcia, notatki i głos obok wideo.</p>
-      <h2>Zestawienie</h2>
-      <div class="compare-table cut" data-radius="24" data-amp="3" role="region" tabindex="0" aria-labelledby="compare-caption">
-        <table>
-          <caption class="visually-hidden" id="compare-caption">MimoDays i 1 Second Everyday w zestawieniu</caption>
-          <thead>
-            <tr><td></td><th scope="col">MimoDays</th><th scope="col">1 Second Everyday</th></tr>
-          </thead>
-          <tbody>
-              <tr><th scope="row">Cena</th><td>Za darmo, wszystkie funkcje. Dobrowolny napiwek niczego nie odblokowuje.</td><td>Darmowa aplikacja. 1SE Pro kosztuje $9.99 miesięcznie lub $49.99 rocznie, jest też opcja dożywotnia.</td></tr>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/pl/compare/">Porównaj</a></p>
+          <h1 class="h1" id="page-title">MimoDays vs 1 Second Everyday</h1>
+          <p class="lead">1 Second Everyday rozsławiło pomysł filmowania jednej sekundy dziennie. Z tych sekund składa film. MimoDays wysyła ci niespodziewane przypomnienie w wybranych przez ciebie godzinach. Możesz sfilmować to, co się dzieje, zrobić zdjęcie albo zostawić sobie notatkę głosową.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/snow.webp" alt="" width="349" height="383"><img src="/assets/home/dog.webp" alt="" width="319" height="464"><img src="/assets/home/sea.webp" alt="" width="480" height="347"></div></div>
+      </div>
+    </section>
+
+    <section class="cmp" aria-labelledby="side-title">
+      <div class="wrap">
+        <h2 class="h2" id="side-title">Zestawienie</h2>
+        <div class="compare-table cut" data-radius="28" data-amp="4" role="region" tabindex="0" aria-labelledby="compare-caption">
+          <table>
+            <caption class="visually-hidden" id="compare-caption">MimoDays i 1 Second Everyday w zestawieniu</caption>
+            <thead>
+              <tr><td></td><th scope="col">MimoDays</th><th scope="col">1 Second Everyday</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Cena</th><td>Wszystkie funkcje są za darmo. Napiwek jest dobrowolny i niczego nie odblokowuje.</td><td>Darmowa aplikacja. 1SE Pro kosztuje $9.99 miesięcznie lub $49.99 rocznie, jest też opcja dożywotnia.</td></tr>
               <tr><th scope="row">Wymaga konta</th><td>Nie</td><td>Nie wspomniano</td></tr>
               <tr><th scope="row">Gdzie są twoje chwile</th><td>Na twoim iPhonie. Kopie zapasowe to pliki, które zachowujesz.</td><td>Kopia zapasowa w chmurze z Pro</td></tr>
-              <tr><th scope="row">Przypomnienie w losowej chwili</th><td>Tak, właśnie o to chodzi: niespodzianka w losowej chwili</td><td>Przypomnienia; o losowej porze nie wspomniano</td></tr>
+              <tr><th scope="row">Przypomnienie w losowej chwili</th><td>Tak, o losowej porze w wybranych przez ciebie godzinach</td><td>Przypomnienia, ale o losowej porze nie wspomniano</td></tr>
               <tr><th scope="row">Oba aparaty naraz</th><td>Tak, na iPhone’ach, które mogą używać obu naraz</td><td>Nie wspomniano</td></tr>
-              <tr><th scope="row">Co możesz zachować</th><td>Zdjęcia, wideo i chwile słowami, z notatkami i notatkami głosowymi</td><td>Klipy wideo z notatkami</td></tr>
-              <tr><th scope="row">Filmy z twoich chwil</th><td>Tak: miesiąc, rok, miejsce lub dowolny okres</td><td>Tak, to serce aplikacji</td></tr>
+              <tr><th scope="row">Co możesz zachować</th><td>Zdjęcia, wideo, chwile słowami, notatki głosowe i nastroje</td><td>Klipy wideo z notatkami</td></tr>
+              <tr><th scope="row">Filmy z twoich chwil</th><td>Tak: miesiąc, rok, podróż lub miejsce, z muzyką, tekstem, efektami i lektorem. Bez znaku wodnego.</td><td>Tak, to serce aplikacji</td></tr>
               <tr><th scope="row">Jedna sekunda dziennie</th><td>Tak</td><td>Tak, to serce aplikacji</td></tr>
               <tr><th scope="row">Tego dnia</th><td>Tak</td><td>Nie wspomniano</td></tr>
               <tr><th scope="row">Mapa miejsc</th><td>Tak</td><td>Nie wspomniano</td></tr>
@@ -109,39 +121,64 @@
               <tr><th scope="row">Reklamy i śledzenie</th><td>Brak</td><td>Brak etykiety śledzenia na stronie w App Store</td></tr>
               <tr><th scope="row">Urządzenia</th><td>iPhone i iPad</td><td>iPhone i Android</td></tr>
               <tr><th scope="row">Języki</th><td>22</td><td>1 (angielski)</td></tr>
-          </tbody>
-        </table>
+            </tbody>
+          </table>
+        </div>
+        <p class="compare-note">Sprawdzono 1 grudnia 2026 r. na stronie każdej aplikacji w App Store i na jej witrynie. Ceny w dolarach amerykańskich. „Nie wspomniano” oznacza, że nie udało się znaleźć tej informacji w żadnym z tych źródeł.</p>
       </div>
-      <p class="compare-note">Sprawdzono 1 grudnia 2026 r. na stronie każdej aplikacji w App Store i na jej witrynie. Ceny w dolarach amerykańskich. „Nie wspomniano” oznacza, że żadne z tych źródeł nic o tym nie mówi.</p>
-      <h2>Mocne strony 1 Second Everyday</h2>
-      <ul>
-        <li>To ta aplikacja rozsławiła jedną sekundę dziennie i rozwija ją od lat. W USA ma 4,8 gwiazdki z 49 tys. ocen.</li>
-        <li>Działa też na Androidzie.</li>
-        <li>Z Pro znajomi mogą razem tworzyć jeden projekt.</li>
-      </ul>
-      <h2>Co MimoDays robi inaczej</h2>
-      <ul>
-        <li>Nie wybierasz swojej sekundy. Niespodzianka przychodzi w losowej chwili, więc zachowujesz prawdziwy kawałek zwykłego dnia.</li>
-        <li>Oba aparaty naraz: scena i twoja twarz w jednej chwili.</li>
-        <li>Zdjęcia, notatki i notatki głosowe, nie tylko wideo.</li>
-        <li>Wszystkie funkcje są bezpłatne. Bez subskrypcji.</li>
-        <li>22 języki.</li>
-      </ul>
-      <h2>Która aplikacja jest dla ciebie</h2>
-      <p>Jeśli chcesz trzymać się ścisłego nawyku nagrywania jednej sekundy każdego dnia albo używasz Androida, do tego służy 1 Second Everyday. Jeśli wolisz dać się zaskoczyć i zachowywać zdjęcia, wideo i słowa za darmo i prywatnie, wypróbuj MimoDays.</p>
-      <p class="compare-note">1 Second Everyday jest znakiem towarowym swojego właściciela. MimoDays nie jest z nim powiązane. Coś jest nieaktualne? Napisz na <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>.</p>
-      <p><a href="/pl/compare/">Wszystkie porównania</a></p>
-    </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    </section>
+
+    <section class="cmp-two">
+      <div class="wrap cmp-two__row">
+        <div class="cmp-card cmp-card--them cut" data-radius="30" data-amp="4">
+          <h2 class="h3">Mocne strony 1 Second Everyday</h2>
+          <ul>
+            <li>Działa od lat i ma 4,8 gwiazdki z 49 tys. ocen w USA.</li>
+            <li>Działa też na Androidzie.</li>
+            <li>Z Pro ty i twoi znajomi możecie dodawać klipy do tego samego projektu.</li>
+          </ul>
+        </div>
+        <div class="cmp-card cmp-card--us cut" data-radius="30" data-amp="4">
+          <h2 class="h3">Co MimoDays robi inaczej</h2>
+          <ul>
+            <li>Ty wybierasz godziny. MimoDays wybiera losową porę, żeby ci przypomnieć. Zajęty? Pomiń. Nic nie stracisz.</li>
+            <li>Oba aparaty naraz: to, co przed tobą, i to, co czułeś, w jednej chwili.</li>
+            <li>W niektóre dni wystarczy zdjęcie albo kilka słów. Możesz też nagrać notatkę głosową.</li>
+            <li>Wszystkie funkcje są bezpłatne. Bez subskrypcji.</li>
+            <li>22 języki.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="prose cmp-which">
+      <div class="wrap prose__col">
+        <h2>Która aplikacja jest dla ciebie</h2>
+        <p>Jeśli podoba ci się pomysł filmowania jednej sekundy każdego dnia albo korzystasz z Androida, 1 Second Everyday będzie dobrym wyborem. Wypróbuj MimoDays, jeśli chcesz darmowy, prywatny dziennik z niespodziewanymi przypomnieniami. Możesz też zamienić całą podróż w film, dodać ulubione piosenki i nagrać lektora.</p>
+        <p class="compare-note">1 Second Everyday jest znakiem towarowym swojego właściciela. MimoDays nie jest z nim powiązane. Coś jest nieaktualne? Napisz na <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>.</p>
+      </div>
+    </section>
+
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">Zwykły dzień. <br>Historia warta zachowania.</h2>
-          <p class="lead">Zacznij zbierać małe chwile z MimoDays.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-pl.svg" alt="Pobierz z App Store" width="120" height="40"></a>
-            <span class="hand">Dla prawdziwego życia, nie tylko najlepszych ujęć.</span>
+        <h2 class="h2" id="cards-title">Czytaj dalej</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dinner.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/pl/compare/bereal/">MimoDays vs BeReal</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/coffee.webp" alt="" width="540" height="362" loading="lazy"><h3><a href="/pl/compare/day-one/">MimoDays vs Day One</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/train.webp" alt="" width="440" height="319" loading="lazy"><h3><a href="/pl/compare/journey/">MimoDays vs Journey</a></h3></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">Co chcesz <br>zapamiętać z dzisiejszego dnia?</h2>
+            <p class="lead">Zacznij od jednego małego kawałka.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-pl.svg" alt="Pobierz z App Store" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

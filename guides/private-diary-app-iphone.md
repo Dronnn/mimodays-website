@@ -17,11 +17,11 @@ Here’s what “private” actually means for a diary on iPhone, what you can d
 “Private” on an App Store page can mean very different things. Four questions sort it out:
 
 1. **Where do the entries live?** On your iPhone, or on the app maker’s servers?
-2. **Do you need an account?** An account means your entries are tied to your email or phone number somewhere.
-3. **Are there ads or trackers?** Ads and analytics mean data about your use leaves the phone.
+2. **Do you need an account?** Check what personal details you have to give before you can start writing.
+3. **Are there ads or trackers?** Check what the app tells advertisers or analytics services about how you use it.
 4. **Can you lock it?** Anyone who picks up your unlocked phone shouldn’t be able to open your diary.
 
-A good answer to all four is: on your iPhone, no account, no trackers, a lock with Face ID.
+If you want to keep your diary on your iPhone, look for an app that works without an account, has no trackers and lets you lock it with Face ID.
 
 ## Option 1. Notes with a locked note
 
@@ -42,18 +42,18 @@ It’s a good extra layer, but it doesn’t answer the other questions: where th
 
 ## Option 3. MimoDays: a diary that stays on your phone
 
-[MimoDays](/) is a memory journal built around privacy, and it answers all four questions the same way:
+Here’s how [MimoDays](/) answers the four questions:
 
 - **On your iPhone.** Moments live on your device, not on a MimoDays server.
 - **No account.** Open the app and start. Nothing to sign up for, no email, no phone number.
 - **No ads, no analytics, no third-party trackers** in the app. The website only counts visits, without cookies.
-- **App Lock** keeps everything behind Face ID.
+- **App Lock.** Use Face ID or a pattern to lock the whole app. You can also lock a single moment, a day or a collection.
 
 ![Private. No feed. No pressure: watching a moment in MimoDays](/assets/guides/diary-05-viewer.jpg)
 
-It’s also a different kind of diary. At a random moment within the hours you choose, a surprise notification arrives, and you capture what’s around you: a photo, a video up to a minute, or a moment in words. Add a note or a voice note. The place is kept only if you want it, and you choose how precise.
+You choose the hours when MimoDays can surprise you with a notification. It comes at a random time. Busy? Skip it, nothing is lost. When you have a minute, take a photo, record a video up to a minute long or write a few words, and add a voice note if you like. The place is kept only if you want it, and you choose how precise.
 
-Backups work the private way too: in Settings › Backup you make a backup file and save it where you choose, to Files, iCloud Drive or a computer. Nobody else holds a copy.
+Go to Settings › Backup to save your diary as one file. You choose where to keep it, in Files, on iCloud Drive or on a computer.
 
 MimoDays is free, with every feature open and no subscription.
 
@@ -63,16 +63,16 @@ MimoDays is free, with every feature open and no subscription.
 
 Before you trust an app with your diary, check:
 
-- **The App Privacy section** on its App Store page. “Data Not Collected” is what you want to see. “Data Linked to You” means the opposite.
+- **App Privacy.** Look for “Data Not Collected” on the App Store page. If you see “Data Linked to You”, check which data the app collects and why.
 - **Sign-up.** If it asks for an email or a phone number before you can write a word, your entries are tied to an account.
-- **Export.** Can you get all your entries out, in a file you keep? If not, your diary belongs to the app.
+- **Export.** Can you save all your entries in a file you can keep if you stop using the app?
 - **A lock.** A built-in lock, or at least iOS’s Require Face ID.
 - **Notifications.** Make sure they don’t show your entries on the Lock Screen.
 
 ## Small habits that help
 
 - Set your iPhone to lock quickly when you put it down.
-- Don’t write things you’d hate to lose without a backup. Make one every month or two.
+- Back up your diary every month or two. Keep a copy somewhere you can reach even if you lose your phone.
 - If you share an iPad with family, lock the diary there too.
 
 ## Frequently asked questions
@@ -81,7 +81,7 @@ Before you trust an app with your diary, check:
 Journal is made with privacy in mind and can be locked. It syncs through iCloud, which means your entries are tied to your Apple Account.
 
 **What happens to my MimoDays diary if I lose my phone?**
-Whatever is in your last backup is safe. On a new iPhone, install MimoDays, open Settings › Backup and restore from the backup file.
+If you saved a backup somewhere other than your lost phone, you can get back everything in that file. Install MimoDays on your new iPhone, open Settings › Backup and restore from the file.
 
 **Can I keep a diary without writing?**
 Yes. In MimoDays a moment can be just a photo or a video, with a voice note instead of text.

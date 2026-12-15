@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/compare/apple-journal/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/compare/apple-journal/">
@@ -57,7 +60,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MimoDays", "item": "https://mimodays.com/it/"}, {"@type": "ListItem", "position": 2, "name": "Confronta", "item": "https://mimodays.com/it/compare/"}, {"@type": "ListItem", "position": 3, "name": "MimoDays vs Apple Journal", "item": "https://mimodays.com/it/compare/apple-journal/"}]}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">Vai al contenuto</a>
 
   <header class="site-header">
@@ -83,25 +86,34 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Confronta</p>
-      <h1>MimoDays vs Apple Journal</h1>
-      <p class="intro">L’app Journal di Apple è inclusa nell’iPhone e ti suggerisce di cosa scrivere a partire dalla tua giornata. MimoDays invece ti avvisa in un momento casuale e conserva la scena con entrambe le fotocamere.</p>
-      <h2>A confronto</h2>
-      <div class="compare-table cut" data-radius="24" data-amp="3" role="region" tabindex="0" aria-labelledby="compare-caption">
-        <table>
-          <caption class="visually-hidden" id="compare-caption">MimoDays e Apple Journal a confronto</caption>
-          <thead>
-            <tr><td></td><th scope="col">MimoDays</th><th scope="col">Apple Journal</th></tr>
-          </thead>
-          <tbody>
-              <tr><th scope="row">Prezzo</th><td>Gratis, tutte le funzionalità. Una mancia facoltativa non sblocca nulla.</td><td>Gratis, inclusa nell’iPhone</td></tr>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/it/compare/">Confronta</a></p>
+          <h1 class="h1" id="page-title">MimoDays vs Apple Journal</h1>
+          <p class="lead">L’app Diario di Apple è inclusa nel tuo iPhone e ti suggerisce cose della tua giornata di cui scrivere. Anche MimoDays può usare quei suggerimenti. In più, ti manda un promemoria in un momento casuale. Sugli iPhone compatibili, entrambe le fotocamere possono catturare quello che vedevi e quello che provavi.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/picnic.webp" alt="" width="380" height="413"><img src="/assets/home/snowdog.webp" alt="" width="319" height="439"><img src="/assets/home/coffee.webp" alt="" width="540" height="362"></div></div>
+      </div>
+    </section>
+
+    <section class="cmp" aria-labelledby="side-title">
+      <div class="wrap">
+        <h2 class="h2" id="side-title">A confronto</h2>
+        <div class="compare-table cut" data-radius="28" data-amp="4" role="region" tabindex="0" aria-labelledby="compare-caption">
+          <table>
+            <caption class="visually-hidden" id="compare-caption">MimoDays e Apple Journal a confronto</caption>
+            <thead>
+              <tr><td></td><th scope="col">MimoDays</th><th scope="col">Apple Journal</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Prezzo</th><td>Tutte le funzionalità sono gratuite. La mancia è facoltativa e non sblocca nulla.</td><td>Gratis, inclusa nell’iPhone</td></tr>
               <tr><th scope="row">Serve un account</th><td>No</td><td>Un Account Apple per la sincronizzazione iCloud</td></tr>
-              <tr><th scope="row">Dove restano i tuoi momenti</th><td>Sul tuo iPhone. I backup sono file che conservi tu.</td><td>iCloud</td></tr>
-              <tr><th scope="row">Un promemoria in un momento casuale</th><td>Sì, è proprio l’idea: una sorpresa in un momento casuale</td><td>Promemoria programmati o in orari scelti in base alla tua routine; non casuali</td></tr>
+              <tr><th scope="row">Dove restano i tuoi momenti</th><td>Sul tuo iPhone. I backup sono file che conservi tu.</td><td>Sul tuo iPhone, con sincronizzazione iCloud facoltativa</td></tr>
+              <tr><th scope="row">Un promemoria in un momento casuale</th><td>Sì, in un momento casuale nelle ore che scegli</td><td>Promemoria programmati o basati sulla tua routine. L’orario non è casuale.</td></tr>
               <tr><th scope="row">Entrambe le fotocamere insieme</th><td>Sì, sugli iPhone che possono usarle insieme</td><td>Non indicato</td></tr>
-              <tr><th scope="row">Cosa puoi conservare</th><td>Foto, video e momenti a parole, con note e note vocali</td><td>Testo, foto, video e audio</td></tr>
-              <tr><th scope="row">Film creati dai tuoi momenti</th><td>Sì: un mese, un anno, un luogo o un periodo qualsiasi</td><td>Non indicato</td></tr>
+              <tr><th scope="row">Cosa puoi conservare</th><td>Foto, video, momenti a parole, note vocali e umore</td><td>Testo, foto, video e audio</td></tr>
+              <tr><th scope="row">Film creati dai tuoi momenti</th><td>Sì: un mese, un anno, un viaggio o un luogo, con musica, testo, effetti e voice-over. Nessuna filigrana.</td><td>Non indicato</td></tr>
               <tr><th scope="row">Un secondo al giorno</th><td>Sì</td><td>Non indicato</td></tr>
               <tr><th scope="row">In questo giorno</th><td>Sì</td><td>Non indicato</td></tr>
               <tr><th scope="row">Mappa dei luoghi</th><td>Sì</td><td>Sì</td></tr>
@@ -109,38 +121,63 @@
               <tr><th scope="row">Pubblicità e tracciamento</th><td>Niente</td><td>Nessuna etichetta di tracciamento sulla sua pagina dell’App Store</td></tr>
               <tr><th scope="row">Dispositivi</th><td>iPhone e iPad</td><td>iPhone, iPad e Mac</td></tr>
               <tr><th scope="row">Lingue</th><td>22</td><td>Non verificato</td></tr>
-          </tbody>
-        </table>
+            </tbody>
+          </table>
+        </div>
+        <p class="compare-note">Ho controllato la pagina dell’App Store e il sito web di ciascuna app il 1° dicembre 2026. I prezzi sono in dollari USA. «Non indicato» significa che non l’ho trovato in nessuna delle due fonti.</p>
       </div>
-      <p class="compare-note">Informazioni verificate il 1° dicembre 2026 sulla pagina dell’App Store e sul sito web di ciascuna app. I prezzi sono in dollari USA. «Non indicato» significa che nessuna delle due fonti ne parla.</p>
-      <h2>I punti di forza di Apple Journal</h2>
-      <ul>
-        <li>È già sul tuo iPhone ed è gratis.</li>
-        <li>I suoi suggerimenti per il diario trasformano la tua giornata in spunti per scrivere.</li>
-        <li>Le voci si sincronizzano tramite iCloud.</li>
-      </ul>
-      <h2>Cosa fa di diverso MimoDays</h2>
-      <ul>
-        <li>Una sorpresa in un momento casuale, così il momento non è programmato.</li>
-        <li>Entrambe le fotocamere insieme, e film creati dai tuoi momenti.</li>
-        <li>«In questo giorno», un calendario e le Raccolte.</li>
-        <li>Anche MimoDays può iniziare un momento da un suggerimento per il diario.</li>
-      </ul>
-      <h2>Quale fa per te</h2>
-      <p>Se scrivi soprattutto e vuoi qualcosa di già integrato, Apple Journal è lì a portata di mano. Se vuoi cogliere il momento stesso e rivedere il tuo anno come un film, prova MimoDays.</p>
-      <p class="compare-note">Apple Journal è un marchio del rispettivo proprietario. MimoDays non ha alcun legame con il suo proprietario. Qualcosa non è aggiornato? Scrivimi a <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>.</p>
-      <p><a href="/it/compare/">Tutti i confronti</a></p>
-    </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    </section>
+
+    <section class="cmp-two">
+      <div class="wrap cmp-two__row">
+        <div class="cmp-card cmp-card--them cut" data-radius="30" data-amp="4">
+          <h2 class="h3">I punti di forza di Apple Journal</h2>
+          <ul>
+            <li>È gratuita e arriva già con il tuo iPhone.</li>
+            <li>I Suggerimenti per il diario possono darti qualcosa da scrivere, come un luogo che hai visitato.</li>
+            <li>Le voci si possono sincronizzare tramite iCloud.</li>
+          </ul>
+        </div>
+        <div class="cmp-card cmp-card--us cut" data-radius="30" data-amp="4">
+          <h2 class="h3">Cosa fa di diverso MimoDays</h2>
+          <ul>
+            <li>Scegli tu le ore. MimoDays sceglie un orario casuale per mandarti il promemoria. Hai da fare? Saltala.</li>
+            <li>Sugli iPhone compatibili, puoi usare entrambe le fotocamere insieme per catturare quello che avevi davanti e quello che provavi. Più tardi, puoi creare un film di un viaggio e aggiungere musica o registrare il tuo voice-over.</li>
+            <li>Trasforma un mese o un viaggio in un film. Aggiungi qualche canzone, registra un voice-over o dagli lo stile Pellicola vintage.</li>
+            <li>Puoi anche usare i Suggerimenti per il diario di Apple per iniziare una voce in MimoDays.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="prose cmp-which">
+      <div class="wrap prose__col">
+        <h2>Quale fa per te</h2>
+        <p>Se ti piace scrivere della tua giornata, Diario di Apple è già sul tuo iPhone. Se invece ti piacerebbe filmare piccoli momenti e trasformarli in un film con musica e la tua voce, prova MimoDays.</p>
+        <p class="compare-note">Apple Journal è un marchio del rispettivo proprietario. MimoDays non ha alcun legame con il suo proprietario. Qualcosa non è aggiornato? Scrivimi a <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>.</p>
+      </div>
+    </section>
+
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">Un giorno qualunque. <br>Una storia da conservare.</h2>
-          <p class="lead">Inizia a raccogliere i piccoli pezzi della tua vita con MimoDays.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-it.svg" alt="Scarica su App Store" width="120" height="40"></a>
-            <span class="hand">Per la vita vera, non solo per i momenti migliori.</span>
+        <h2 class="h2" id="cards-title">Leggi anche</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/snow.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/it/compare/1-second-everyday/">MimoDays vs 1 Second Everyday</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dinner.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/it/compare/bereal/">MimoDays vs BeReal</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/coffee.webp" alt="" width="540" height="362" loading="lazy"><h3><a href="/it/compare/day-one/">MimoDays vs Day One</a></h3></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">Cosa ti piacerebbe <br>ricordare di oggi?</h2>
+            <p class="lead">Inizia con un piccolo pezzo.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-it.svg" alt="Scarica su App Store" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

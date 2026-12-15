@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/guides/private-diary-app-iphone/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/guides/private-diary-app-iphone/">
@@ -59,7 +62,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to keep a private diary on iPhone", "inLanguage": "en", "datePublished": "2026-12-15", "dateModified": "2026-12-15", "author": {"@type": "Person", "name": "Andrew Maier"}, "publisher": {"@type": "Organization", "name": "MimoDays", "logo": "https://mimodays.com/assets/icon-512.png"}, "image": "https://mimodays.com/assets/social-card.jpg", "mainEntityOfPage": "https://mimodays.com/guides/private-diary-app-iphone/"}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="site-header">
@@ -85,20 +88,29 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide guide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Guide</p>
-      <h1>How to keep a private diary on iPhone</h1>
-      <p>A diary only works if you can be honest in it. And it’s hard to be honest when you’re not sure who else might read it: someone who picks up your phone, a company with your entries on its servers, an ad network that knows what you write about.</p>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/guides/">Guides</a></p>
+          <h1 class="h1" id="page-title">How to keep a private diary on iPhone</h1>
+          <p class="lead">A diary only works if you can be honest in it. And it’s hard to be honest when you’re not sure who else might read it: someone who picks up your phone, a company with your entries on its servers, an ad network that knows what you write about.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/cat.webp" alt="" width="440" height="475"><img src="/assets/home/coffee.webp" alt="" width="540" height="362"><img src="/assets/home/rain.webp" alt="" width="349" height="476"></div></div>
+      </div>
+    </section>
+
+    <article class="prose guide">
+      <div class="wrap prose__col">
       <p>Here’s what “private” actually means for a diary on iPhone, what you can do with the apps you already have, and a short checklist for any diary app.</p>
       <h2>What makes a diary private</h2>
       <p>“Private” on an App Store page can mean very different things. Four questions sort it out:</p>
       <ol>
         <li><strong>Where do the entries live?</strong> On your iPhone, or on the app maker’s servers?</li>
-        <li><strong>Do you need an account?</strong> An account means your entries are tied to your email or phone number somewhere.</li>
-        <li><strong>Are there ads or trackers?</strong> Ads and analytics mean data about your use leaves the phone.</li>
+        <li><strong>Do you need an account?</strong> Check what personal details you have to give before you can start writing.</li>
+        <li><strong>Are there ads or trackers?</strong> Check what the app tells advertisers or analytics services about how you use it.</li>
         <li><strong>Can you lock it?</strong> Anyone who picks up your unlocked phone shouldn’t be able to open your diary.</li>
       </ol>
-      <p>A good answer to all four is: on your iPhone, no account, no trackers, a lock with Face ID.</p>
+      <p>If you want to keep your diary on your iPhone, look for an app that works without an account, has no trackers and lets you lock it with Face ID.</p>
       <h2>Option 1. Notes with a locked note</h2>
       <p>The simplest private diary is already on your iPhone.</p>
       <ol>
@@ -111,49 +123,60 @@
       <p>Since iOS 18 you can lock almost any app. Touch and hold its icon, then choose Require Face ID. This works for Apple’s <strong>Journal</strong> app too, and for any diary app you use.</p>
       <p>It’s a good extra layer, but it doesn’t answer the other questions: where the entries are stored, and whether there’s an account.</p>
       <h2>Option 3. MimoDays: a diary that stays on your phone</h2>
-      <p><a href="/">MimoDays</a> is a memory journal built around privacy, and it answers all four questions the same way:</p>
+      <p>Here’s how <a href="/">MimoDays</a> answers the four questions:</p>
       <ul>
         <li><strong>On your iPhone.</strong> Moments live on your device, not on a MimoDays server.</li>
         <li><strong>No account.</strong> Open the app and start. Nothing to sign up for, no email, no phone number.</li>
         <li><strong>No ads, no analytics, no third-party trackers</strong> in the app. The website only counts visits, without cookies.</li>
-        <li><strong>App Lock</strong> keeps everything behind Face ID.</li>
+        <li><strong>App Lock.</strong> Use Face ID or a pattern to lock the whole app. You can also lock a single moment, a day or a collection.</li>
       </ul>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/diary-05-viewer.jpg" alt="Private. No feed. No pressure: watching a moment in MimoDays" width="552" height="1200" loading="lazy"></figure>
-      <p>It’s also a different kind of diary. At a random moment within the hours you choose, a surprise notification arrives, and you capture what’s around you: a photo, a video up to a minute, or a moment in words. Add a note or a voice note. The place is kept only if you want it, and you choose how precise.</p>
-      <p>Backups work the private way too: in Settings › Backup you make a backup file and save it where you choose, to Files, iCloud Drive or a computer. Nobody else holds a copy.</p>
+      <p>You choose the hours when MimoDays can surprise you with a notification. It comes at a random time. Busy? Skip it, nothing is lost. When you have a minute, take a photo, record a video up to a minute long or write a few words, and add a voice note if you like. The place is kept only if you want it, and you choose how precise.</p>
+      <p>Go to Settings › Backup to save your diary as one file. You choose where to keep it, in Files, on iCloud Drive or on a computer.</p>
       <p>MimoDays is free, with every feature open and no subscription.</p>
       <p class="guide-store"><a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-en.svg" alt="Download on the App Store" width="120" height="40"></a></p>
       <h2>A checklist for any diary app</h2>
       <p>Before you trust an app with your diary, check:</p>
       <ul>
-        <li><strong>The App Privacy section</strong> on its App Store page. “Data Not Collected” is what you want to see. “Data Linked to You” means the opposite.</li>
+        <li><strong>App Privacy.</strong> Look for “Data Not Collected” on the App Store page. If you see “Data Linked to You”, check which data the app collects and why.</li>
         <li><strong>Sign-up.</strong> If it asks for an email or a phone number before you can write a word, your entries are tied to an account.</li>
-        <li><strong>Export.</strong> Can you get all your entries out, in a file you keep? If not, your diary belongs to the app.</li>
+        <li><strong>Export.</strong> Can you save all your entries in a file you can keep if you stop using the app?</li>
         <li><strong>A lock.</strong> A built-in lock, or at least iOS’s Require Face ID.</li>
         <li><strong>Notifications.</strong> Make sure they don’t show your entries on the Lock Screen.</li>
       </ul>
       <h2>Small habits that help</h2>
       <ul>
         <li>Set your iPhone to lock quickly when you put it down.</li>
-        <li>Don’t write things you’d hate to lose without a backup. Make one every month or two.</li>
+        <li>Back up your diary every month or two. Keep a copy somewhere you can reach even if you lose your phone.</li>
         <li>If you share an iPad with family, lock the diary there too.</li>
       </ul>
       <h2>Frequently asked questions</h2>
       <p><strong>Is Apple’s Journal app private?</strong><br>Journal is made with privacy in mind and can be locked. It syncs through iCloud, which means your entries are tied to your Apple Account.</p>
-      <p><strong>What happens to my MimoDays diary if I lose my phone?</strong><br>Whatever is in your last backup is safe. On a new iPhone, install MimoDays, open Settings › Backup and restore from the backup file.</p>
+      <p><strong>What happens to my MimoDays diary if I lose my phone?</strong><br>If you saved a backup somewhere other than your lost phone, you can get back everything in that file. Install MimoDays on your new iPhone, open Settings › Backup and restore from the file.</p>
       <p><strong>Can I keep a diary without writing?</strong><br>Yes. In MimoDays a moment can be just a photo or a video, with a voice note instead of text.</p>
       <p class="compare-note"><em>Journal is a trademark of Apple Inc. MimoDays isn’t affiliated with Apple.</em></p>
-      <p><a href="/guides/">All guides</a></p>
+      </div>
     </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">Keep a diary that stays yours.</h2>
-          <p class="lead">Free, no account, no ads.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-en.svg" alt="Download on the App Store" width="120" height="40"></a>
+        <h2 class="h2" id="cards-title">Read next</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/blossom.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/guides/photo-a-day-challenge/">Photo a day challenge 2027</a></h3><p>How to do a photo a day challenge in 2027: simple rules, 31 prompts for January, where to keep the photos on iPhone, and how to keep going after week two.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dog.webp" alt="" width="319" height="464" loading="lazy"><h3><a href="/guides/1-second-a-day-video/">How to make a 1 second a day video of 2027</a></h3><p>How to make a “1 second a day” video from January 1: by hand with Camera, Photos and iMovie, or in MimoDays. Plus tips for the first week.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/coffee.webp" alt="" width="540" height="362" loading="lazy"><h3><a href="/guides/video-diary-iphone/">How to keep a video diary on iPhone</a></h3><p>A video diary on iPhone without much effort: Camera and Photos, Apple’s Journal and MimoDays. What to film, how much, and how to make a movie of it.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">Keep a diary that stays yours.</h2>
+            <p class="lead">Free, no account, no ads.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-en.svg" alt="Download on the App Store" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

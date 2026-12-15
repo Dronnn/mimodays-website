@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/guides/1-second-a-day-video/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/guides/1-second-a-day-video/">
@@ -58,7 +61,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Hur du gör en video med en sekund om dagen från 2027", "inLanguage": "sv", "datePublished": "2026-12-07", "dateModified": "2026-12-07", "author": {"@type": "Person", "name": "Andrew Maier"}, "publisher": {"@type": "Organization", "name": "MimoDays", "logo": "https://mimodays.com/assets/icon-512.png"}, "image": "https://mimodays.com/assets/social-card.jpg", "mainEntityOfPage": "https://mimodays.com/sv/guides/1-second-a-day-video/"}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">Hoppa till innehållet</a>
 
   <header class="site-header">
@@ -84,16 +87,25 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide guide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Guide</p>
-      <h1>Hur du gör en video med en sekund om dagen från 2027</h1>
-      <p>Idén är enkel: filma lite varje dag, behåll ungefär en sekund från varje dag, och den 31 december har du en video av hela ditt år som är sex minuter lång. Den är rolig att titta på, och den förändrar hur du ser på dina dagar.</p>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/sv/guides/">Guider</a></p>
+          <h1 class="h1" id="page-title">Hur du gör en video med en sekund om dagen från 2027</h1>
+          <p class="lead">Idén är enkel: filma lite varje dag, behåll ungefär en sekund från varje dag, och den 31 december har du en video av hela ditt år som är sex minuter lång.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/dog.webp" alt="" width="319" height="464"><img src="/assets/home/snow.webp" alt="" width="349" height="383"><img src="/assets/home/sea.webp" alt="" width="480" height="347"></div></div>
+      </div>
+    </section>
+
+    <article class="prose guide">
+      <div class="wrap prose__col">
       <p>Om du vill börja den 1 januari finns här hur du gör det för hand, hur du gör det i en app och hur du tar dig igenom första veckan.</p>
       <h2>Så fungerar det</h2>
       <ul>
-        <li><strong>Filma varje dag.</strong> Några sekunder räcker, men filma mer än en sekund: du väljer ut den bästa sekunden senare.</li>
-        <li><strong>En sekund om dagen.</strong> 365 dagar med en sekund är ungefär sex minuter. Kort nog att titta på, långt nog att minnas året.</li>
-        <li><strong>Inga perfekta bilder.</strong> Det magiska finns i det vanliga: frukosten, pendlingen, fönstret, en vän som skrattar.</li>
+        <li><strong>Filma några sekunder.</strong> Du väljer själv vilken sekund du vill behålla senare.</li>
+        <li><strong>En sekund om dagen.</strong> Ett klipp från var och en av de 365 dagarna blir tillsammans ungefär sex minuter.</li>
+        <li><strong>Bry dig inte om perfekta bilder.</strong> Filma utsikten från bussfönstret eller en vän som skrattar vid frukosten.</li>
       </ul>
       <h2>För hand: Kameran, Foto och iMovie</h2>
       <ol>
@@ -104,42 +116,53 @@
       </ol>
       <p><strong>Bra:</strong> gratis, inget att installera.<br><strong>Mindre bra:</strong> det tar tid att trimma, inget påminner dig om att filma, och det är lätt att tappa tråden i mars.</p>
       <h2>I MimoDays: året är redan i ordning</h2>
-      <p><a href="/sv/">MimoDays</a> är en minnesdagbok för iPhone, och den kan göra den här sortens video åt dig. Välj läget En sekund om dagen när du skapar en film: MimoDays tar ett ögonblick för varje dag i en månad eller ett år. Gillar du inte ögonblicket den valde för en dag? Byt det för hand.</p>
+      <p><a href="/sv/">MimoDays</a> är en privat videodagbok för iPhone och iPad. När du gör en film väljer du läget En sekund om dagen. MimoDays väljer ut ett ögonblick från varje dag i månaden eller året. Du kan ändra vilka av dem som helst.</p>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/year-movie-02-pick.jpg" alt="Att välja ögonblick till en film i MimoDays" width="552" height="1200" loading="lazy"></figure>
-      <p>Men MimoDays tvingar dig inte att leva efter sekunden. Ett ögonblick kan vara en video på upp till en minut, en bild eller några ord, med en anteckning eller en röstanteckning. Så samma år kan också bli en fylligare film: Filmer › Ny film, välj året, och den inbyggda redigeraren sätter ihop dina videor, bildtexter, anteckningar och röster. Trimma, ändra ordningen, lägg till musik och exportera i 9:16, 16:9 eller kvadratiskt.</p>
-      <p>Hur kommer ögonblicken dit? Vid en slumpmässig tidpunkt inom de timmar du väljer kommer en överraskningsnotis, och du fångar det du har omkring dig just då. De flesta glömmer att filma på vanliga dagar. En överraskning löser det.</p>
+      <p>Du kan också spara videor som är upp till en minut långa, ta foton, skriva några ord eller spela in en röstanteckning. När du gör din film kanske du vill behålla en hel födelsedagshälsning eller några extra sekunder av en favoritlåt. Öppna Filmer › Ny film och välj året. I redigeraren kan du trimma klipp, flytta runt dem, lägga till text, stickers och effekter, välja flera låtar och spela in en voice-over. Exportera i 9:16, 16:9 eller kvadratiskt, utan vattenstämpel.</p>
+      <p>Du väljer under vilka timmar MimoDays får skicka en överraskningsnotis till dig. Den exakta tiden är slumpmässig. Du kanske kokar kaffe eller väntar på bussen. Är du upptagen? Hoppa över.</p>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/both-cameras-02-lock.jpg" alt="En överraskningsnotis från MimoDays på låsskärmen" width="552" height="1200" loading="lazy"></figure>
       <ul>
-        <li><strong>Båda kamerorna samtidigt:</strong> scenen och ditt ansikte i ett litet fönster.</li>
+        <li><strong>Båda kamerorna samtidigt:</strong>** det som var framför dig och hur det kändes, på iPhones som kan använda båda kamerorna samtidigt.</li>
         <li><strong>Inga sviter.</strong> En missad överraskning förstör ingenting.</li>
         <li><strong>Privat.</strong> Inget konto, inget flöde, ingen reklam. Dina ögonblick stannar på din iPhone.</li>
       </ul>
-      <p>Det är gratis, med alla funktioner öppna och ingen prenumeration.</p>
+      <p>Alla funktioner är gratis. Det finns inget abonnemang. Du kan lämna dricks om du vill.</p>
       <p class="guide-store"><a class="store" href="https://apps.apple.com/app/id6835025354?ppid=dd16ece4-ff06-403b-9c75-1f901cbbc951"><img src="/assets/badges/app-store-sv.svg" alt="Hämta i App Store" width="120" height="40"></a></p>
       <h2>Tips för första veckan</h2>
       <ul>
         <li><strong>Filma den 1 januari, även om det bara blir taket.</strong> Att börja är viktigare än bilden.</li>
         <li><strong>Filma mer än en sekund.</strong> Tre till fem sekunder ger dig något att välja bland.</li>
-        <li><strong>Variera dig.</strong> Filma inte samma skrivbord varje dag. Gå ut, filma människor, filma vädret.</li>
-        <li><strong>Behåll ljudet.</strong> En sekund av ett skratt eller ljudet av en gata säger mycket.</li>
+        <li><strong>Prova en annan vy.</strong> Om du brukar filma skrivbordet kan du prova att filma promenaden hem.</li>
+        <li><strong>Behåll ljudet.</strong> Ibland är det skrattet i bakgrunden som får hela dagen att komma tillbaka.</li>
         <li><strong>Missat en dag?</strong> Hoppa över den och fortsätt. En video med 340 dagar är fortfarande ditt år.</li>
       </ul>
       <h2>Vanliga frågor</h2>
-      <p><strong>Hur lång är en video med en sekund om dagen?</strong><br>Ungefär sex minuter för ett år, drygt en halv minut för en månad.</p>
+      <p><strong>Hur lång är en video med en sekund om dagen?</strong><br>Ungefär sex minuter för ett år, eller 28 till 31 sekunder för en månad.</p>
       <p><strong>Kan jag börja efter den 1 januari?</strong><br>Ja. Börja vilken dag som helst och gör en video av ett år från den dagen, eller börja med en video av en månad.</p>
-      <p><strong>Måste jag använda exakt en sekund?</strong><br>Nej. Många behåller en eller två sekunder per dag, eller längre klipp för speciella dagar. I MimoDays-redigeraren bestämmer du.</p>
+      <p><strong>Måste jag använda exakt en sekund?</strong><br>Nej. Du kan behålla en eller två sekunder från de flesta dagar och spara ett längre klipp till en speciell dag. Du väljer längden i MimoDays-redigeraren.</p>
 
-      <p><a href="/sv/guides/">Alla guider</a></p>
+      </div>
     </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">Börja ditt år den 1 januari.</h2>
-          <p class="lead">Gratis, ingen prenumeration, inget konto.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354?ppid=dd16ece4-ff06-403b-9c75-1f901cbbc951"><img src="/assets/badges/app-store-sv.svg" alt="Hämta i App Store" width="120" height="40"></a>
+        <h2 class="h2" id="cards-title">Läs härnäst</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/coffee.webp" alt="" width="540" height="362" loading="lazy"><h3><a href="/sv/guides/video-diary-iphone/">Hur du för en videodagbok på iPhone</a></h3><p>En videodagbok på iPhone utan ansträngning: Kameran och Foto, Apple Journal och MimoDays. Vad du filmar, hur mycket, och hur det blir en film.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/train.webp" alt="" width="440" height="319" loading="lazy"><h3><a href="/sv/guides/1-second-everyday-alternatives/">Alternativ till 1 Second Everyday</a></h3><p>Vad du använder i stället för 1 Second Everyday på iPhone: Foto och iMovie, Apple Journal, Day One och MimoDays. Vad var och en gör och kostar.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dinner.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/sv/guides/private-bereal-for-yourself/">BeReal utan vänner: en privat BeReal bara för dig</a></h3><p>Gillar du BeReal-idén men vill inte visa din dag för vänner? Hur du behåller överraskningen och tvåkamerabilden men håller dina ögonblick för dig själv.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">Börja ditt år den 1 januari.</h2>
+            <p class="lead">Gratis, ingen prenumeration, inget konto.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354?ppid=dd16ece4-ff06-403b-9c75-1f901cbbc951"><img src="/assets/badges/app-store-sv.svg" alt="Hämta i App Store" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/compare/day-one/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/compare/day-one/">
@@ -57,7 +60,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MimoDays", "item": "https://mimodays.com/ar/"}, {"@type": "ListItem", "position": 2, "name": "مقارنة", "item": "https://mimodays.com/ar/compare/"}, {"@type": "ListItem", "position": 3, "name": "MimoDays مقابل Day One", "item": "https://mimodays.com/ar/compare/day-one/"}]}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">انتقل إلى المحتوى</a>
 
   <header class="site-header">
@@ -83,25 +86,34 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">مقارنة</p>
-      <h1>MimoDays مقابل Day One</h1>
-      <p class="intro">Day One تطبيق يوميات معروف للكتابة، مع مزامنة عبر أجهزة كثيرة. أما MimoDays فيوميات تبدأ بالكاميرا: مفاجأة تطلب لقطة سريعة، وتتحول اللحظات إلى أفلام.</p>
-      <h2>جنبًا إلى جنب</h2>
-      <div class="compare-table cut" data-radius="24" data-amp="3" role="region" tabindex="0" aria-labelledby="compare-caption">
-        <table>
-          <caption class="visually-hidden" id="compare-caption">MimoDays وDay One جنبًا إلى جنب</caption>
-          <thead>
-            <tr><td></td><th scope="col">MimoDays</th><th scope="col">Day One</th></tr>
-          </thead>
-          <tbody>
-              <tr><th scope="row">السعر</th><td>مجاني، بكل ميزاته. الإكرامية الاختيارية لا تفتح أي شيء.</td><td>خطة Basic مجانية. Silver بسعر $49.99 سنويًا، وGold بسعر $74.99 سنويًا.</td></tr>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/ar/compare/">مقارنة</a></p>
+          <h1 class="h1" id="page-title">MimoDays مقابل Day One</h1>
+          <p class="lead">Day One تطبيق يوميات للكتابة. يمكنك بدء تدوينة على هاتفك وإنهائها على جهاز Mac. أما MimoDays فهو يوميات فيديو. يفاجئك بتذكير لتصوير القليل من يومك. ولاحقًا، يمكنك تحويل تلك المقاطع إلى فيلم.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/coffee.webp" alt="" width="540" height="362"><img src="/assets/home/train.webp" alt="" width="440" height="319"><img src="/assets/home/blossom.webp" alt="" width="349" height="383"></div></div>
+      </div>
+    </section>
+
+    <section class="cmp" aria-labelledby="side-title">
+      <div class="wrap">
+        <h2 class="h2" id="side-title">جنبًا إلى جنب</h2>
+        <div class="compare-table cut" data-radius="28" data-amp="4" role="region" tabindex="0" aria-labelledby="compare-caption">
+          <table>
+            <caption class="visually-hidden" id="compare-caption">MimoDays وDay One جنبًا إلى جنب</caption>
+            <thead>
+              <tr><td></td><th scope="col">MimoDays</th><th scope="col">Day One</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">السعر</th><td>كل الميزات مجانية. الإكرامية اختيارية ولا تفتح أي شيء.</td><td>خطة Basic مجانية. Silver بسعر $49.99 سنويًا، وGold بسعر $74.99 سنويًا.</td></tr>
               <tr><th scope="row">يتطلب حسابًا</th><td>لا</td><td>للمزامنة والنسخ الاحتياطي</td></tr>
               <tr><th scope="row">أين تُحفظ لحظاتك</th><td>على جهاز iPhone الخاص بك. النسخ الاحتياطية ملفات تحتفظ بها أنت.</td><td>سحابة Day One، بتشفير تام بين الطرفين</td></tr>
-              <tr><th scope="row">تذكير في لحظة عشوائية</th><td>نعم، هذه هي الفكرة: مفاجأة في لحظة عشوائية</td><td>تذكيرات؛ التوقيت العشوائي غير مذكور</td></tr>
+              <tr><th scope="row">تذكير في لحظة عشوائية</th><td>نعم، في وقت عشوائي ضمن الساعات التي تختارها</td><td>تذكيرات، لكن التوقيت العشوائي غير مذكور</td></tr>
               <tr><th scope="row">الكاميرتان معًا</th><td>نعم، على أجهزة iPhone التي تدعم استخدامهما معًا</td><td>غير مذكور</td></tr>
-              <tr><th scope="row">ما يمكنك الاحتفاظ به</th><td>صور وفيديوهات ولحظات بالكلمات، مع ملاحظات وملاحظات صوتية</td><td>نص وصور؛ الفيديو والصوت مع خطة مدفوعة</td></tr>
-              <tr><th scope="row">أفلام من لحظاتك</th><td>نعم: شهر، أو سنة، أو مكان، أو أي فترة زمنية</td><td>غير مذكور</td></tr>
+              <tr><th scope="row">ما يمكنك الاحتفاظ به</th><td>صور وفيديوهات ولحظات بالكلمات وملاحظات صوتية وحالات مزاجية</td><td>نص وصور؛ الفيديو والصوت مع خطة مدفوعة</td></tr>
+              <tr><th scope="row">أفلام من لحظاتك</th><td>نعم: شهر أو سنة أو رحلة أو مكان، مع الموسيقى والنصوص والمؤثرات والتعليقات الصوتية. بلا علامة مائية.</td><td>غير مذكور</td></tr>
               <tr><th scope="row">ثانية واحدة في اليوم</th><td>نعم</td><td>غير مذكور</td></tr>
               <tr><th scope="row">في مثل هذا اليوم</th><td>نعم</td><td>نعم</td></tr>
               <tr><th scope="row">خريطة الأماكن</th><td>نعم</td><td>نعم</td></tr>
@@ -109,38 +121,63 @@
               <tr><th scope="row">الإعلانات والتتبّع</th><td>لا يوجد</td><td>لا توجد علامة تتبّع في صفحته على App Store</td></tr>
               <tr><th scope="row">الأجهزة</th><td>iPhone وiPad</td><td>iPhone وiPad وMac وAndroid والويب وغيرها</td></tr>
               <tr><th scope="row">اللغات</th><td>22</td><td>26</td></tr>
-          </tbody>
-        </table>
+            </tbody>
+          </table>
+        </div>
+        <p class="compare-note">تحققت من صفحة كل تطبيق على App Store وموقعه الإلكتروني في ١ ديسمبر ٢٠٢٦. الأسعار بالدولار الأمريكي. «غير مذكور» يعني أنني لم أجده في أي منهما.</p>
       </div>
-      <p class="compare-note">تم التحقق في ١ ديسمبر ٢٠٢٦ من صفحة كل تطبيق على App Store وموقعه الإلكتروني. الأسعار بالدولار الأمريكي. «غير مذكور» يعني أن أيًا منهما لم يذكر شيئًا عن ذلك.</p>
-      <h2>نقاط قوة Day One</h2>
-      <ul>
-        <li>من أشهر تطبيقات اليوميات، بتقييم 4.8 نجوم من 119 ألف تقييم في الولايات المتحدة.</li>
-        <li>يزامن بين iPhone وiPad وMac وAndroid والويب.</li>
-        <li>يمكنك مشاركة يومياتك مع من تختارهم.</li>
-      </ul>
-      <h2>ما يفعله MimoDays بشكل مختلف</h2>
-      <ul>
-        <li>لا تحتاج إلى الجلوس للكتابة. مفاجأة تطلب منك التقاطًا سريعًا لما حولك.</li>
-        <li>الكاميرتان معًا: المشهد ووجهك في لحظة واحدة.</li>
-        <li>أفلام من لحظاتك.</li>
-        <li>الفيديو والملاحظات الصوتية مجانية، مثل كل الميزات. بلا حساب.</li>
-      </ul>
-      <h2>أيهما يناسبك</h2>
-      <p>إذا كنت تكتب تدوينات طويلة وتريدها على كل جهاز، فـ Day One يناسبك. وإذا كنت تفضّل التقاط اللحظات الصغيرة حين تحدث ومشاهدتها فيلمًا لاحقًا، فجرّب MimoDays.</p>
-      <p class="compare-note">Day One علامة تجارية لمالكها. MimoDays غير تابع له. هل هناك معلومة قديمة؟ راسلني على <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>.</p>
-      <p><a href="/ar/compare/">كل المقارنات</a></p>
-    </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    </section>
+
+    <section class="cmp-two">
+      <div class="wrap cmp-two__row">
+        <div class="cmp-card cmp-card--them cut" data-radius="30" data-amp="4">
+          <h2 class="h3">نقاط قوة Day One</h2>
+          <ul>
+            <li>لدى Day One 4.8 نجوم من 119 ألف تقييم في الولايات المتحدة.</li>
+            <li>يزامن بين iPhone وiPad وMac وAndroid والويب.</li>
+            <li>يمكنك مشاركة يومياتك مع من تختارهم.</li>
+          </ul>
+        </div>
+        <div class="cmp-card cmp-card--us cut" data-radius="30" data-amp="4">
+          <h2 class="h3">ما يفعله MimoDays بشكل مختلف</h2>
+          <ul>
+            <li>أنت تختار الساعات، وMimoDays يختار وقتًا عشوائيًا ليذكّرك بتصوير ما حولك. مشغول؟ تجاوزها، فلن تخسر شيئًا.</li>
+            <li>الكاميرتان معًا: ما كان أمامك وكيف كان الشعور، في لحظة واحدة.</li>
+            <li>حوّل شهرًا أو رحلة إلى فيلم. أضف أغانيك المفضلة، أو احكِ القصة بصوتك، أو دع الثلج يتساقط على المشهد الأخير.</li>
+            <li>يمكنك تسجيل الفيديوهات والملاحظات الصوتية مجانًا. ولا تحتاج إلى حساب.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="prose cmp-which">
+      <div class="wrap prose__col">
+        <h2>أيهما يناسبك</h2>
+        <p>إذا كنت تحب كتابة تدوينات طويلة وقراءتها على أجهزة مختلفة، فـ Day One يناسبك. وإذا كنت تفضّل تصوير بضع ثوانٍ من عودتك إلى المنزل ومشاهدة شهر كامل من تلك الجولات معًا، فجرّب MimoDays.</p>
+        <p class="compare-note">Day One علامة تجارية لمالكها. MimoDays غير تابع له. هل هناك معلومة قديمة؟ راسلني على <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>.</p>
+      </div>
+    </section>
+
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">يوم عادي. <br>حكاية تستحق أن تبقى.</h2>
-          <p class="lead">ابدأ بجمع تفاصيل حياتك الصغيرة مع MimoDays.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-en.svg" alt="حمّله من App Store" width="120" height="40"></a>
-            <span class="hand">للحياة كما هي، لا لأجمل لقطاتها فقط.</span>
+        <h2 class="h2" id="cards-title">اقرأ التالي</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/train.webp" alt="" width="440" height="319" loading="lazy"><h3><a href="/ar/compare/journey/">MimoDays مقابل Journey</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/rain.webp" alt="" width="349" height="476" loading="lazy"><h3><a href="/ar/compare/daylio/">MimoDays مقابل Daylio</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/blossom.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/ar/compare/diarium/">MimoDays مقابل Diarium</a></h3></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">ما الذي يستحق أن يبقى <br>من اليوم في ذاكرتك؟</h2>
+            <p class="lead">البداية بقطعة صغيرة واحدة.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-en.svg" alt="حمّله من App Store" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

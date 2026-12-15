@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/guides/photo-a-day-challenge/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/guides/photo-a-day-challenge/">
@@ -58,7 +61,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "გამოწვევა „დღეში ერთი ფოტო“ 2027", "inLanguage": "ka", "datePublished": "2026-12-09", "dateModified": "2026-12-09", "author": {"@type": "Person", "name": "Andrew Maier"}, "publisher": {"@type": "Organization", "name": "MimoDays", "logo": "https://mimodays.com/assets/icon-512.png"}, "image": "https://mimodays.com/assets/social-card.jpg", "mainEntityOfPage": "https://mimodays.com/ka/guides/photo-a-day-challenge/"}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">შინაარსზე გადასვლა</a>
 
   <header class="site-header">
@@ -84,18 +87,27 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide guide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">სტატია</p>
-      <h1>გამოწვევა „დღეში ერთი ფოტო“ 2027</h1>
-      <p>ერთი ფოტო ყოველდღე, მთელი წელი. მარტივად ჟღერს და მართლაც მარტივია, სანამ იანვრის დაახლოებით მეორე კვირა არ დადგება, როცა აღფრთოვანება ქრება და დღეები ერთნაირად გამოიყურება. უმეტესობა სწორედ მაშინ ჩერდება.</p>
-      <p>აი, როგორ მოაწყო „დღეში ერთი ფოტო“ გამოწვევა, რომელიც თებერვალს გადაურჩება: წესები, რომლებიც არ გსჯიან, 31 იდეა პირველი თვისთვის და ადგილი, სადაც ყველაფერს შეინახავ.</p>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/ka/guides/">სტატიები</a></p>
+          <h1 class="h1" id="page-title">გამოწვევა „დღეში ერთი ფოტო“ 2027</h1>
+          <p class="lead">ერთი ფოტო ყოველდღე, მთელი წელი. იანვრის მეორე კვირისთვის უკვე შეიძლება საუზმეს შეხედო და გაიფიქრო: „ეს ფოტო უკვე სამჯერ გადამიღია“.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/blossom.webp" alt="" width="349" height="383"><img src="/assets/home/dog.webp" alt="" width="319" height="464"><img src="/assets/home/baking.webp" alt="" width="440" height="543"></div></div>
+      </div>
+    </section>
+
+    <article class="prose guide">
+      <div class="wrap prose__col">
+      <p>აი, რამდენიმე მარტივი წესი შენი „დღეში ერთი ფოტო“ გამოწვევისთვის, 31 იდეა იანვრისთვის და რამდენიმე ადგილი, სადაც ფოტოებს შეინახავ.</p>
       <h2>მარტივი წესები, რომლებიც მუშაობენ</h2>
       <ul>
         <li><strong>ერთი ფოტო, ნებისმიერი ფოტო.</strong> კარგი არ უნდა იყოს. მთავარია, დღევანდელი იყოს.</li>
-        <li><strong>დღეს და არა ოდესმე.</strong> გასულ კვირას გადაღებული ფოტო კამერის რულეტიდან არ ითვლება. მთელი აზრი სწორედ ამაშია.</li>
-        <li><strong>გამოტოვე დღე? გააგრძელე.</strong> ხარვეზები ყალბი ფოტოებით ნუ შეავსე და თავიდან ნუ დაიწყე. 300 ფოტოიანი წელი შესანიშნავი წელია.</li>
-        <li><strong>დაამატე ერთი სტრიქონი.</strong> რა არის და რატომ. ერთ წელიწადში სიტყვების გარეშე ფოტო ბევრს არაფერს გეტყვის.</li>
-        <li><strong>თვეში ერთხელ უკან იხედე.</strong> მთელი თვის ერთად ნახვაა ის, რაც გაგაგრძელებინებს.</li>
+        <li><strong>აირჩიე დღევანდელი ფოტო.</strong> თუ დილით უკვე გადაიღე, ის გამოიყენე.</li>
+        <li><strong>დღე გამოგრჩა?</strong> ცარიელი დატოვე და დღეს გადაიღე ფოტო. 300 ფოტოიანი წელი შესანიშნავი წელია.</li>
+        <li><strong>დაამატე ერთი სტრიქონი.</strong> დაწერე რამე, რასაც ფოტო ვერ გეტყვის. „მამამ ეს ბლინები წლების შემდეგ პირველად გააკეთა“.</li>
+        <li><strong>თვეში ერთხელ უკან იხედე.</strong> იანვრის ბოლოს ფოტოები გადაფურცლე და ნახე, რა უკვე დაგავიწყდა.</li>
       </ul>
       <h2>31 იდეა იანვრისთვის</h2>
       <ol>
@@ -132,18 +144,18 @@
         <li>იანვრის ბოლო შუქი.</li>
       </ol>
       <h2>სად შეინახო ფოტოები</h2>
-      <p><strong>ალბომი Photos-ში.</strong> შექმენი ალბომი სახელით „2027“, ყოველდღე დაამატე ერთი ფოტო და წარწერა დაწერე ფოტოზე თითის ზემოთ სრიალით. უფასოა და მარტივი. მინუსი: არავინ გახსენებს და ალბომი ათასობით სხვა ფოტოს შორისაა.</p>
-      <p><strong>ცალკე აპი.</strong> გამოყოფილი ადგილი გამოწვევას სქრინშოტებისა და ქვითრებისგან აშორებს, შეუძლია შეგახსენოს, კალენდარზე გაჩვენოს დღეები და წლის ბოლოს რაღაც შექმნას.</p>
+      <p><strong>ალბომი ფოტოებში.</strong> შექმენი ალბომი „2027“ და ყოველდღე ერთი ფოტო დაამატე. წარწერის დასაწერად ფოტოზე ზემოთ ისრიალე. უფასოა. შეხსენება თავად უნდა დაყენო, ფოტოები კი მაინც მთავარ ბიბლიოთეკაში გამოჩნდება.</p>
+      <p><strong>ცალკე აპი.</strong> ყოველდღიური ფოტოები ეკრანის ანაბეჭდებისა და ქვითრებისგან განცალკევებული რჩება. ზოგიერთ აპს შეუძლია შეგახსენოს ფოტოს გადაღება, შენი ფოტოები კალენდარზე აჩვენოს და წელი ფილმად აქციოს.</p>
       <h2>დღეში ერთი ფოტო, შემთხვევით შერჩეული: MimoDays</h2>
-      <p><a href="/ka/">MimoDays</a> გამოწვევას ახალ ელფერს მატებს. იმის ნაცვლად, რომ თავად გადაწყვიტო, როდის გადაიღო, შენ მიერ არჩეულ საათებში შემთხვევით დროს სიურპრიზის შეტყობინება მოდის. მაშინვე იღებ, რაც შენ გარშემოა. არც დადგმა, არც საინტერესოს ლოდინი: გამოწვევა შენი დღეების ნამდვილ პორტრეტად იქცევა.</p>
+      <p><a href="/ka/">MimoDays</a>-ში საათებს შენ ირჩევ და აპი შემთხვევით დროს გიგზავნის შეტყობინებას. შეიძლება ავტობუსს ელოდებოდე ან ვახშამს ამზადებდე. გადაიღე ფოტო, რაც შენს წინ არის. დაკავებული ხარ? გამოტოვე.</p>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/diary-02-calendar.jpg" alt="ყოველი დღე თავის ადგილზე: MimoDays-ის კალენდარი თვეში, ყოველ დღეს თითო მომენტით" width="552" height="1200" loading="lazy"></figure>
       <ul>
-        <li><strong>ფოტოები ან ერთ წუთამდე ვიდეოები,</strong> ორივე კამერით ერთდროულად, თუ შენი iPhone ამას უჭერს მხარს, ან მომენტი სიტყვებით.</li>
+        <li><strong>გადაიღე ფოტო, ჩაწერე ვიდეო ან დაწერე რამდენიმე სიტყვა.</strong> ვიდეო ერთ წუთამდე შეიძლება იყოს. მხარდაჭერილ iPhone-ებზე ორივე კამერის ერთდროულად გამოყენება შეგიძლია, რომ დაიჭირო ის, რაც წინ ხედავდი, და ის, რასაც გრძნობდი.</li>
         <li><strong>წარწერა, ჩანიშვნა ან ხმოვანი ჩანაწერი</strong> ყოველ მომენტში.</li>
-        <li><strong>კალენდარი,</strong> რომელიც აღნიშნავს დღეებს, როცა რაღაც დაიჭირე, რომ ნახო, როგორ ივსება შენი წელი.</li>
+        <li><strong>კალენდარი,</strong> რომელიც გიჩვენებს, რომელ დღეებში შეინახე მომენტი. დღეზე შეეხე და უკან გადახედე.</li>
         <li><strong>სურვილისამებრ შეხსენება დადგენილ დროს</strong> იმ დღეს, როცა მომენტი არ გაქვს, თუ გინდა.</li>
         <li><strong>უწყვეტი სერიების გარეშე.</strong> გამოტოვე დღე, არაფერი ფუჭდება.</li>
-        <li><strong>წლის ფილმი.</strong> 31 დეკემბერს გახსენი ფილმები › ახალი ფილმი, აირჩიე 2027 და MimoDays შენი მომენტებისგან ფილმს შექმნის. ან გამოიყენე რეჟიმი „დღეში ერთი წამი“: თითო მომენტი ყოველი დღისთვის.</li>
+        <li><strong>წლის ფილმი.</strong> 31 დეკემბერს გახსენი ფილმები › ახალი ფილმი და აირჩიე 2027. MimoDays შენი მომენტებიდან ფილმს აკეთებს. შეგიძლია რამდენიმე სიმღერა დაამატო, გახმოვანება ჩაწერო და საყვარელ დღეებზე წარწერები დაამატო. უფრო მოკლე ფილმისთვის სცადე „დღეში ერთი წამი“ რეჟიმი.</li>
       </ul>
       <p>უფასოა, ყველა ფუნქცია ღიაა, არც ანგარიში და არც რეკლამა. შენი ფოტოები შენს iPhone-ზე რჩება.</p>
       <p class="guide-store"><a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-en.svg" alt="ჩამოტვირთეთ App Store-დან" width="120" height="40"></a></p>
@@ -153,24 +165,35 @@
         <li><strong>გამოიყენე იდეები,</strong> როცა ჩერდები, და უგულებელყავი, როცა არ გჭირდება.</li>
         <li><strong>შეცვალე კუთხე</strong> და არა საგანი: ზემოდან, ძალიან ახლოდან, ფანჯრიდან.</li>
         <li><strong>იპოვე მეწყვილე.</strong> გააკეთე მეგობართან ერთად და კვირაში ერთი ფოტო გაცვალეთ.</li>
-        <li><strong>გაიხსენე მიზანი.</strong> პორტფოლიოს არ აგროვებ. წელს ინახავ.</li>
+        <li><strong>დაფიქრდი, რა მოგენატრება.</strong> შენი სამზარეულოს ფანჯრიდან ხედიც შეიძლება მომავალ წელს სხვანაირად გამოიყურებოდეს.</li>
       </ul>
       <h2>ხშირად დასმული კითხვები</h2>
       <p><strong>კარგი კამერა მჭირდება?</strong><br>არა. შენი iPhone სავსებით საკმარისია. გამოწვევა ჩვევაზეა და არა ტექნიკაზე.</p>
-      <p><strong>შემიძლია 1 იანვრის შემდეგ დაწყება?</strong><br>კი. დაიწყე ნებისმიერ დღეს. იმ დღიდან წელიწადი მაინც წელიწადია.</p>
-      <p><strong>შემიძლია ფოტოების გამოქვეყნება?</strong><br>რა თქმა უნდა, თუ გინდა. მაგრამ არ არის აუცილებელი: მხოლოდ შენთვის გამოწვევა ხშირად უფრო გულწრფელია.</p>
+      <p><strong>1 იანვრის შემდეგ დაწყება შემიძლია?</strong><br> კი. თუ 10 მარტს დაიწყებ, ბოლო ფოტო მომავალ წელს 9 მარტს უნდა გადაიღო.</p>
+      <p><strong>შემიძლია ფოტოების გამოქვეყნება?</strong><br> რა თქმა უნდა. შეგიძლია მეგობრებს გაუზიარო, ინტერნეტში გამოაქვეყნო ან მთელი წელი მხოლოდ შენთვის შეინახო.</p>
 
-      <p><a href="/ka/guides/">ყველა სტატია</a></p>
+      </div>
     </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">დაიწყე შენი „დღეში ერთი ფოტო“ წელი.</h2>
-          <p class="lead">უფასო, ანგარიშისა და რეკლამის გარეშე.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-en.svg" alt="ჩამოტვირთეთ App Store-დან" width="120" height="40"></a>
+        <h2 class="h2" id="cards-title">შემდეგ წაიკითხე</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dog.webp" alt="" width="319" height="464" loading="lazy"><h3><a href="/ka/guides/1-second-a-day-video/">როგორ გააკეთო „დღეში ერთი წამი“ ვიდეო 2027 წლისთვის</a></h3><p>როგორ გააკეთო „დღეში ერთი წამი“ ვიდეო 1 იანვრიდან: ხელით, კამერით, Photos-ითა და iMovie-ით, ან MimoDays-ში. ასევე რჩევები პირველი კვირისთვის.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/coffee.webp" alt="" width="540" height="362" loading="lazy"><h3><a href="/ka/guides/video-diary-iphone/">როგორ აწარმოო ვიდეოდღიური iPhone-ზე</a></h3><p>ვიდეოდღიური iPhone-ზე მარტივად: კამერა და Photos, Apple Journal და MimoDays. რა გადაიღო, რამდენი და როგორ აქციო ის ფილმად.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/train.webp" alt="" width="440" height="319" loading="lazy"><h3><a href="/ka/guides/1-second-everyday-alternatives/">1 Second Everyday-ის ალტერნატივები</a></h3><p>რით ჩაანაცვლო 1 Second Everyday iPhone-ზე: Photos და iMovie, Apple Journal, Day One და MimoDays. რას აკეთებს თითოეული და რა ღირს.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">დაიწყე შენი „დღეში ერთი ფოტო“ წელი.</h2>
+            <p class="lead">უფასო, ანგარიშისა და რეკლამის გარეშე.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-en.svg" alt="ჩამოტვირთეთ App Store-დან" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

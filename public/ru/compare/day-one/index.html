@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/compare/day-one/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/compare/day-one/">
@@ -57,7 +60,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MimoDays", "item": "https://mimodays.com/ru/"}, {"@type": "ListItem", "position": 2, "name": "Сравнение", "item": "https://mimodays.com/ru/compare/"}, {"@type": "ListItem", "position": 3, "name": "MimoDays или Day One", "item": "https://mimodays.com/ru/compare/day-one/"}]}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">Перейти к содержимому</a>
 
   <header class="site-header">
@@ -83,25 +86,34 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Сравнение</p>
-      <h1>MimoDays или Day One</h1>
-      <p class="intro">Day One — известный дневник для письма с синхронизацией между многими устройствами. MimoDays — дневник, где главное камера: сюрприз просит быстро снять момент, а моменты становятся фильмами.</p>
-      <h2>Сравнение</h2>
-      <div class="compare-table cut" data-radius="24" data-amp="3" role="region" tabindex="0" aria-labelledby="compare-caption">
-        <table>
-          <caption class="visually-hidden" id="compare-caption">MimoDays и Day One: сравнение</caption>
-          <thead>
-            <tr><td></td><th scope="col">MimoDays</th><th scope="col">Day One</th></tr>
-          </thead>
-          <tbody>
-              <tr><th scope="row">Цена</th><td>Бесплатно, все функции. Чаевые по желанию ничего не открывают.</td><td>Бесплатный план Basic. Silver — $49.99 в год, Gold — $74.99 в год.</td></tr>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/ru/compare/">Сравнение</a></p>
+          <h1 class="h1" id="page-title">MimoDays или Day One</h1>
+          <p class="lead">Day One создан для того, чтобы писать. Запись можно начать на телефоне, а закончить на Mac. MimoDays помогает вести видеодневник. Он присылает неожиданное напоминание снять немного из твоего дня. А потом из этих роликов можно собрать фильм.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/coffee.webp" alt="" width="540" height="362"><img src="/assets/home/train.webp" alt="" width="440" height="319"><img src="/assets/home/blossom.webp" alt="" width="349" height="383"></div></div>
+      </div>
+    </section>
+
+    <section class="cmp" aria-labelledby="side-title">
+      <div class="wrap">
+        <h2 class="h2" id="side-title">Сравнение</h2>
+        <div class="compare-table cut" data-radius="28" data-amp="4" role="region" tabindex="0" aria-labelledby="compare-caption">
+          <table>
+            <caption class="visually-hidden" id="compare-caption">MimoDays и Day One: сравнение</caption>
+            <thead>
+              <tr><td></td><th scope="col">MimoDays</th><th scope="col">Day One</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Цена</th><td>Все функции бесплатны. Чаевые только по желанию, и они ничего не открывают.</td><td>Бесплатный план Basic. Silver — $49.99 в год, Gold — $74.99 в год.</td></tr>
               <tr><th scope="row">Нужен аккаунт</th><td>Нет</td><td>Для синхронизации и резервных копий</td></tr>
               <tr><th scope="row">Где хранятся моменты</th><td>На твоём iPhone. Резервные копии — это файлы, которые хранишь ты.</td><td>Облако Day One со сквозным шифрованием</td></tr>
-              <tr><th scope="row">Напоминание в случайный момент</th><td>Да, в этом вся идея: сюрприз в случайный момент</td><td>Напоминания; о случайном времени не указано</td></tr>
+              <tr><th scope="row">Напоминание в случайный момент</th><td>Да, в случайное время в пределах выбранных тобой часов</td><td>Напоминания, но о случайном времени не указано</td></tr>
               <tr><th scope="row">Две камеры сразу</th><td>Да, на iPhone, которые поддерживают обе одновременно</td><td>Не указано</td></tr>
-              <tr><th scope="row">Что можно сохранять</th><td>Фото, видео и моменты словами, с заметками и голосовыми заметками</td><td>Текст и фото; видео и аудио — в платном плане</td></tr>
-              <tr><th scope="row">Фильмы из твоих моментов</th><td>Да: месяц, год, место или любой отрезок времени</td><td>Не указано</td></tr>
+              <tr><th scope="row">Что можно сохранять</th><td>Фото, видео, моменты словами, голосовые заметки и настроение</td><td>Текст и фото; видео и аудио — в платном плане</td></tr>
+              <tr><th scope="row">Фильмы из твоих моментов</th><td>Да: месяц, год, поездка или место, с музыкой, текстом, эффектами и голосом за кадром. Без водяного знака.</td><td>Не указано</td></tr>
               <tr><th scope="row">Одна секунда в день</th><td>Да</td><td>Не указано</td></tr>
               <tr><th scope="row">В этот день</th><td>Да</td><td>Да</td></tr>
               <tr><th scope="row">Карта мест</th><td>Да</td><td>Да</td></tr>
@@ -109,38 +121,63 @@
               <tr><th scope="row">Реклама и отслеживание</th><td>Нет</td><td>На странице в App Store нет пометки об отслеживании</td></tr>
               <tr><th scope="row">Устройства</th><td>iPhone и iPad</td><td>iPhone, iPad, Mac, Android, веб и не только</td></tr>
               <tr><th scope="row">Языки</th><td>22</td><td>26</td></tr>
-          </tbody>
-        </table>
+            </tbody>
+          </table>
+        </div>
+        <p class="compare-note">Я проверил страницу каждого приложения в App Store и его сайт 1 декабря 2026 года. Цены указаны в долларах США. «Не указано» значит, что я не нашёл этого ни там ни там.</p>
       </div>
-      <p class="compare-note">Проверено 1 декабря 2026 года на странице каждого приложения в App Store и на его сайте. Цены указаны в долларах США. «Не указано» значит, что ни там, ни там об этом ничего не сказано.</p>
-      <h2>Сильные стороны Day One</h2>
-      <ul>
-        <li>Один из самых известных дневников: 4,8 звезды по 119 тыс. оценок в США.</li>
-        <li>Синхронизация между iPhone, iPad, Mac, Android и вебом.</li>
-        <li>Можно делиться дневником с теми, кого выберешь.</li>
-      </ul>
-      <h2>Чем отличается MimoDays</h2>
-      <ul>
-        <li>Не нужно садиться и писать. Сюрприз просит быстро снять то, что вокруг.</li>
-        <li>Две камеры сразу: то, что вокруг, и твоё лицо в одном моменте.</li>
-        <li>Фильмы из твоих моментов.</li>
-        <li>Видео и голосовые заметки бесплатны, как и все функции. Без аккаунта.</li>
-      </ul>
-      <h2>Что выбрать тебе</h2>
-      <p>Если ты пишешь длинные записи и хочешь видеть их на всех устройствах, подойдёт Day One. Если хочешь ловить маленькие моменты, пока они происходят, а потом смотреть их как фильм, попробуй MimoDays.</p>
-      <p class="compare-note">Day One — товарный знак своего владельца. MimoDays с ним не связан. Что-то устарело? Напиши на <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>.</p>
-      <p><a href="/ru/compare/">Все сравнения</a></p>
-    </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    </section>
+
+    <section class="cmp-two">
+      <div class="wrap cmp-two__row">
+        <div class="cmp-card cmp-card--them cut" data-radius="30" data-amp="4">
+          <h2 class="h3">Сильные стороны Day One</h2>
+          <ul>
+            <li>У Day One 4,8 звезды по 119 тыс. оценок в американском App Store.</li>
+            <li>Синхронизация между iPhone, iPad, Mac, Android и вебом.</li>
+            <li>Можно делиться дневником с теми, кого выберешь.</li>
+          </ul>
+        </div>
+        <div class="cmp-card cmp-card--us cut" data-radius="30" data-amp="4">
+          <h2 class="h3">Чем отличается MimoDays</h2>
+          <ul>
+            <li>Ты выбираешь часы. MimoDays выбирает случайное время и напоминает снять то, что вокруг. Занят? Пропусти. Ты ничего не теряешь.</li>
+            <li>Обе камеры сразу: то, что было перед тобой, и то, что ты чувствовал, в одном моменте.</li>
+            <li>Преврати месяц или поездку в фильм. Добавь любимые песни, расскажи историю своим голосом или сделай так, чтобы в последней сцене пошёл снег.</li>
+            <li>Видео и голосовые заметки можно записывать бесплатно. Аккаунт не нужен.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="prose cmp-which">
+      <div class="wrap prose__col">
+        <h2>Что выбрать тебе</h2>
+        <p>Если тебе нравится писать длинные записи и читать их на разных устройствах, подойдёт Day One. А если хочется снять несколько секунд дороги домой и потом посмотреть весь месяц таких прогулок вместе, попробуй MimoDays.</p>
+        <p class="compare-note">Day One — товарный знак своего владельца. MimoDays с ним не связан. Что-то устарело? Напиши на <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>.</p>
+      </div>
+    </section>
+
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">Обычный день. <br>История на память.</h2>
-          <p class="lead">Начни собирать кусочки жизни с MimoDays.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-ru.svg" alt="Загрузите в App Store" width="120" height="40"></a>
-            <span class="hand">Для настоящей жизни, а не подборки лучших кадров.</span>
+        <h2 class="h2" id="cards-title">Читать дальше</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/train.webp" alt="" width="440" height="319" loading="lazy"><h3><a href="/ru/compare/journey/">MimoDays или Journey</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/rain.webp" alt="" width="349" height="476" loading="lazy"><h3><a href="/ru/compare/daylio/">MimoDays или Daylio</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/blossom.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/ru/compare/diarium/">MimoDays или Diarium</a></h3></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">Что тебе хочется <br>запомнить о сегодняшнем дне?</h2>
+            <p class="lead">Начни с одного маленького кусочка.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-ru.svg" alt="Загрузите в App Store" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

@@ -8,9 +8,9 @@ description: How to make a “day in my life” or “my month” video for TikT
 
 # An everyday-life video for TikTok, Reels and Stories
 
-Millions of people watch “my month in a minute”, “a day in my life” and “my year in seconds” videos. There’s nothing special in them: coffee, a commute, a window, friends, a cat. That’s exactly what hooks people — it’s life, not an ad.
+Millions of people watch “my month in a minute”, “a day in my life” and “my year in seconds” videos. Sometimes the best bit is someone’s cat waiting by the door when they get home from work.
 
-The hardest part of such a video isn’t the editing, it’s the footage. By the end of the month it turns out there was nothing to film, or what you filmed got lost among screenshots. Here’s how to collect footage without effort and turn it into a video for TikTok, Reels and Stories.
+The hardest part is often finding enough clips. You get to the end of the month and realize you barely filmed anything. The few clips you did take are buried among screenshots. Here’s how to save them as you go and turn them into a video for TikTok, Reels and Stories.
 
 ## Formats that work
 
@@ -24,25 +24,25 @@ The hardest part of such a video isn’t the editing, it’s the footage. By the
 
 A good everyday-life video is made of dozens of short moments filmed on different days. Here’s how to collect them.
 
-**Option A: the regular Camera.** Film 3–5 seconds whenever you remember and put the clips in a separate album in Photos. It works if you don’t forget. Usually you forget.
+**Option A: the Camera app.** Film 3–5 seconds whenever you remember. Add each clip to a separate album in Photos so you can find it at the end of the month.
 
-**Option B: MimoDays.** [MimoDays](/) reminds you to film. At a random moment within the hours you choose, a surprise notification arrives: you put things aside and film what’s around you. Over a month you collect footage you’d never have filmed yourself — exactly the ordinary shots these videos are made of.
+**Option B: MimoDays.** Choose the hours when you’d like [MimoDays](/) to send you a surprise notification. It comes at a random time. Take a few seconds to film whatever’s happening, even if you’re just waiting for the kettle to boil. Busy? Skip it.
 
-![The MimoDays camera with both cameras: a dog in front and a face in the small window](/assets/guides/both-cameras-01-camera.jpg)
+![MimoDays filming a dog and the person’s reaction in a small window](/assets/guides/both-cameras-01-camera.jpg)
 
 Two more pluses for social media:
 
-- **Both cameras at once.** What’s in front of you and your face in a small window. The video shows both the world and you — like BeReal, except the shots stay with you.
+- **Both cameras at once.** On iPhones that support it, you can film what’s in front of you and how it felt to be there. Think of your dog seeing snow for the first time and your reaction in the corner.
 - **Voice notes.** A couple of sentences about the day that you can keep in the video later.
 
 ## Step 2. Put the video together in 9:16
 
-**In MimoDays it takes a couple of minutes:**
+**Here’s how to make a movie in MimoDays:**
 
 1. Open Movies › New movie.
 2. Pick a month, a year, a place or any span of time.
 3. Choose 9:16 — vertical, for TikTok, Reels, Stories and Shorts.
-4. In the editor, trim what you don’t need, change the order of the clips and adjust the captions.
+4. Trim your clips, put them in order and edit the captions. You can also add several songs, record a voice-over or give the whole movie an old film look.
 5. Export to Photos.
 
 Want the classic “year in seconds”? Choose the One second per day mode — one moment for each day of a month or a year, and you can swap any day by hand.
@@ -56,12 +56,12 @@ Want the classic “year in seconds”? Choose the One second per day mode — o
 ## Step 3. Sound
 
 - **Add music inside TikTok or Instagram.** They have a library of tracks you’re allowed to use. A popular song baked into the video beforehand can get the sound muted.
-- **Keep the live sound in at least a couple of places.** Street noise, laughter, a voice — that’s what separates a video about life from a slideshow.
-- **Voice-over.** One or two sentences from a voice note work better than any text.
+- **Keep the original sound in a couple of clips.** If a friend starts laughing halfway through a shot, let us hear it.
+- **Voice-over.** Record one or two sentences over a clip. “This was the last morning in our old flat” turns an ordinary shot of a kitchen into a memory.
 
 ## Step 4. Captions and the first seconds
 
-- **Hook from the first second.** Start with your liveliest shot or with a caption like “My November, in which nothing happened”.
+- **Choose your opening shot.** Start with your liveliest clip or a caption like “My November, in which nothing happened”.
 - **Put text on screen.** Many people watch without sound. A date, a place or a couple of words on the shot help people understand what’s going on.
 - **Mind the interface.** At the bottom and on the right the caption, buttons and likes cover the screen — don’t put important text there.
 - **Short clips.** 1–2 seconds per shot keeps the pace. Save long shots for one or two important moments.
@@ -87,13 +87,13 @@ In MimoDays everything you film stays on your iPhone, with no feed and no accoun
 ## Frequently asked questions
 
 **How long should the video be?**
-For “a month” and “a day in my life”, 30–60 seconds is enough. “A year in seconds” can be longer — people watch it to the end out of curiosity.
+For “my month” or “a day in my life”, try 30–60 seconds. “My year in seconds” can run a little longer.
 
 **Can I make a horizontal video for YouTube?**
 Yes, MimoDays also has 16:9 and square formats.
 
 **Do I have to film every day?**
-No. Even 15–20 moments a month are enough for a good video. A missed surprise breaks nothing.
+No. You can make a good video with 15–20 moments from the whole month. If you’re busy, skip the notification. You won’t lose anything.
 
 ---
 

@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/guides/private-diary-app-iphone/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/guides/private-diary-app-iphone/">
@@ -58,7 +61,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Come tenere un diario privato su iPhone", "inLanguage": "it", "datePublished": "2026-12-15", "dateModified": "2026-12-15", "author": {"@type": "Person", "name": "Andrew Maier"}, "publisher": {"@type": "Organization", "name": "MimoDays", "logo": "https://mimodays.com/assets/icon-512.png"}, "image": "https://mimodays.com/assets/social-card.jpg", "mainEntityOfPage": "https://mimodays.com/it/guides/private-diary-app-iphone/"}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">Vai al contenuto</a>
 
   <header class="site-header">
@@ -84,20 +87,29 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide guide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Guida</p>
-      <h1>Come tenere un diario privato su iPhone</h1>
-      <p>Un diario funziona solo se puoi essere sincero. Ed è difficile esserlo quando non sai chi altro potrebbe leggerlo: qualcuno che prende in mano il tuo telefono, un’azienda che ha le tue voci sui suoi server, una rete pubblicitaria che sa di cosa scrivi.</p>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/it/guides/">Guide</a></p>
+          <h1 class="h1" id="page-title">Come tenere un diario privato su iPhone</h1>
+          <p class="lead">Un diario funziona solo se puoi essere sincero. Ed è difficile esserlo quando non sai chi altro potrebbe leggerlo: qualcuno che prende in mano il tuo telefono, un’azienda che ha le tue voci sui suoi server, una rete pubblicitaria che sa di cosa scrivi.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/cat.webp" alt="" width="440" height="475"><img src="/assets/home/coffee.webp" alt="" width="540" height="362"><img src="/assets/home/rain.webp" alt="" width="349" height="476"></div></div>
+      </div>
+    </section>
+
+    <article class="prose guide">
+      <div class="wrap prose__col">
       <p>Ecco cosa significa davvero «privato» per un diario su iPhone, cosa puoi fare con le app che hai già e una breve lista di controllo per qualsiasi app di diario.</p>
       <h2>Cosa rende privato un diario</h2>
       <p>«Privato» su una pagina dell’App Store può voler dire cose molto diverse. Quattro domande chiariscono tutto:</p>
       <ol>
         <li><strong>Dove vivono le voci?</strong> Sul tuo iPhone o sui server di chi ha fatto l’app?</li>
-        <li><strong>Serve un account?</strong> Un account significa che le tue voci sono legate da qualche parte alla tua email o al tuo numero di telefono.</li>
-        <li><strong>Ci sono pubblicità o tracker?</strong> Pubblicità e strumenti di analisi significano che i dati sul tuo uso escono dal telefono.</li>
+        <li><strong>Serve un account?</strong> Controlla quali dati personali devi fornire prima di poter iniziare a scrivere.</li>
+        <li><strong>Ci sono pubblicità o tracker?</strong> Controlla cosa l’app racconta agli inserzionisti o ai servizi di analisi su come la usi.</li>
         <li><strong>Puoi bloccarlo?</strong> Chi prende in mano il tuo telefono sbloccato non deve poter aprire il tuo diario.</li>
       </ol>
-      <p>Una buona risposta a tutte e quattro è: sul tuo iPhone, nessun account, nessun tracker, un blocco con Face ID.</p>
+      <p>Se vuoi tenere il tuo diario sul tuo iPhone, cerca un’app che funzioni senza account, non abbia tracker e ti permetta di bloccarla con Face ID.</p>
       <h2>Opzione 1. Note con una nota bloccata</h2>
       <p>Il diario privato più semplice è già sul tuo iPhone.</p>
       <ol>
@@ -110,49 +122,60 @@
       <p>Da iOS 18 puoi bloccare quasi qualsiasi app. Tieni premuta la sua icona e scegli Richiedi Face ID. Funziona anche per l’app <strong>Journal</strong> di Apple e per qualsiasi app di diario che usi.</p>
       <p>È un buon livello di protezione in più, ma non risponde alle altre domande: dove sono salvate le voci e se c’è un account.</p>
       <h2>Opzione 3. MimoDays: un diario che resta sul tuo telefono</h2>
-      <p><a href="/it/">MimoDays</a> è un diario dei ricordi costruito intorno alla privacy, e risponde a tutte e quattro le domande allo stesso modo:</p>
+      <p>Ecco come <a href="/it/">MimoDays</a> risponde alle quattro domande:</p>
       <ul>
         <li><strong>Sul tuo iPhone.</strong> I momenti vivono sul tuo dispositivo, non su un server di MimoDays.</li>
         <li><strong>Nessun account.</strong> Apri l’app e inizia. Niente registrazioni, nessuna email, nessun numero di telefono.</li>
         <li><strong>Niente pubblicità, nessuno strumento di analisi, nessun tracker di terze parti</strong> nell’app. Il sito conta solo le visite, senza cookie.</li>
-        <li><strong>Il Blocco app</strong> tiene tutto dietro Face ID.</li>
+        <li><strong>Blocco app.</strong> Usa Face ID o una sequenza per bloccare tutta l’app. Puoi anche bloccare un singolo momento, un giorno o una raccolta.</li>
       </ul>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/diary-05-viewer.jpg" alt="Privato. Nessun feed. Nessuna pressione: guardare un momento in MimoDays" width="552" height="1200" loading="lazy"></figure>
-      <p>È anche un tipo diverso di diario. In un momento casuale entro gli orari che scegli arriva una notifica a sorpresa, e catturi ciò che ti circonda: una foto, un video fino a un minuto o un momento a parole. Aggiungi una nota o una nota vocale. Il luogo viene salvato solo se lo vuoi, e scegli tu quanto è preciso.</p>
-      <p>Anche i backup funzionano in modo privato: in Impostazioni › Backup crei un file di backup e lo salvi dove vuoi, in File, su iCloud Drive o su un computer. Nessun altro ne ha una copia.</p>
+      <p>Scegli tu le ore in cui MimoDays può sorprenderti con una notifica. Arriva a un orario casuale. Hai da fare? Saltala, non perdi nulla. Quando hai un minuto, scatta una foto, registra un video fino a un minuto o scrivi qualche parola, e aggiungi una nota vocale se ti va. Il luogo viene salvato solo se vuoi, e scegli tu quanto preciso.</p>
+      <p>Vai in Impostazioni › Backup per salvare il tuo diario in un unico file. Scegli tu dove tenerlo, in File, su iCloud Drive o su un computer.</p>
       <p>MimoDays è gratis, con tutte le funzionalità aperte e nessun abbonamento.</p>
       <p class="guide-store"><a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-it.svg" alt="Scarica su App Store" width="120" height="40"></a></p>
       <h2>Una lista di controllo per qualsiasi app di diario</h2>
       <p>Prima di affidare il tuo diario a un’app, controlla:</p>
       <ul>
-        <li><strong>La sezione Privacy dell’app</strong> sulla sua pagina dell’App Store. «Dati non raccolti» è quello che vuoi vedere. «Dati collegati a te» significa il contrario.</li>
+        <li><strong>Privacy dell’app.</strong> Cerca «Dati non raccolti» sulla pagina dell’App Store. Se vedi «Dati collegati a te», controlla quali dati raccoglie l’app e perché.</li>
         <li><strong>La registrazione.</strong> Se ti chiede un’email o un numero di telefono prima che tu possa scrivere una parola, le tue voci sono legate a un account.</li>
-        <li><strong>L’esportazione.</strong> Puoi tirare fuori tutte le tue voci, in un file che conservi tu? Se no, il tuo diario appartiene all’app.</li>
+        <li><strong>Esportazione.</strong> Puoi salvare tutte le tue voci in un file che tieni anche se smetti di usare l’app?</li>
         <li><strong>Un blocco.</strong> Un blocco integrato, o almeno Richiedi Face ID di iOS.</li>
         <li><strong>Le notifiche.</strong> Assicurati che non mostrino le tue voci sulla schermata di blocco.</li>
       </ul>
       <h2>Piccole abitudini che aiutano</h2>
       <ul>
         <li>Imposta l’iPhone perché si blocchi subito quando lo appoggi.</li>
-        <li>Non scrivere cose che odieresti perdere senza un backup. Fanne uno ogni mese o due.</li>
+        <li>Fai un backup del tuo diario una volta al mese o ogni due. Tieni una copia in un posto che puoi raggiungere anche se perdi il telefono.</li>
         <li>Se condividi un iPad con la famiglia, blocca il diario anche lì.</li>
       </ul>
       <h2>Domande frequenti</h2>
       <p><strong>L’app Journal di Apple è privata?</strong><br>Journal è pensata con la privacy in mente e può essere bloccata. Si sincronizza tramite iCloud, il che significa che le tue voci sono legate al tuo Account Apple.</p>
-      <p><strong>Cosa succede al mio diario MimoDays se perdo il telefono?</strong><br>Tutto ciò che è nel tuo ultimo backup è al sicuro. Su un nuovo iPhone, installa MimoDays, apri Impostazioni › Backup e ripristina dal file di backup.</p>
+      <p><strong>Cosa succede al mio diario MimoDays se perdo il telefono?</strong><br>Se hai salvato un backup altrove, non sul telefono smarrito, puoi recuperare tutto quello che c’è in quel file. Installa MimoDays sul tuo nuovo iPhone, apri Impostazioni › Backup e ripristina dal file.</p>
       <p><strong>Posso tenere un diario senza scrivere?</strong><br>Sì. In MimoDays un momento può essere solo una foto o un video, con una nota vocale al posto del testo.</p>
       <p class="compare-note"><em>Journal è un marchio di Apple Inc. MimoDays non ha alcun legame con Apple.</em></p>
-      <p><a href="/it/guides/">Tutte le guide</a></p>
+      </div>
     </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">Tieni un diario che resta tuo.</h2>
-          <p class="lead">Gratis, senza account, senza pubblicità.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-it.svg" alt="Scarica su App Store" width="120" height="40"></a>
+        <h2 class="h2" id="cards-title">Leggi anche</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/blossom.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/it/guides/photo-a-day-challenge/">Sfida una foto al giorno 2027</a></h3><p>Come fare una sfida «una foto al giorno» nel 2027: regole semplici, 31 spunti per gennaio, dove tenere le foto su iPhone e come continuare dopo la seconda settimana.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dog.webp" alt="" width="319" height="464" loading="lazy"><h3><a href="/it/guides/1-second-a-day-video/">Come fare un video da un secondo al giorno del 2027</a></h3><p>Come fare un video «un secondo al giorno» dal 1° gennaio: a mano con Fotocamera, Foto e iMovie, oppure in MimoDays. E consigli per la prima settimana.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/coffee.webp" alt="" width="540" height="362" loading="lazy"><h3><a href="/it/guides/video-diary-iphone/">Come tenere un diario video su iPhone</a></h3><p>Un diario video su iPhone senza troppa fatica: Fotocamera e Foto, Apple Journal e MimoDays. Cosa filmare, quanto, e come farne un film.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">Tieni un diario che resta tuo.</h2>
+            <p class="lead">Gratis, senza account, senza pubblicità.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-it.svg" alt="Scarica su App Store" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

@@ -1,23 +1,23 @@
 ---
 slug: memory-journal-ideas
 order: 10
-published: 2099-12-31
+published: 2026-12-19
 title: Memory journal ideas: 25 prompts to remember an ordinary year
 description: What a memory journal is, why we forget ordinary days, and 25 simple prompts to keep them. Paper or phone, and a habit without pressure.
 ---
 
 # Memory journal ideas: 25 prompts for ordinary days
 
-Think of last March. You probably remember a trip or a birthday, if there was one. But a regular Wednesday? What you ate, what you worried about, what the light was like in the kitchen? Gone. That’s not a bad memory, it’s how memory works: ordinary days blur into one.
+Think back to last March. You might remember a trip or a birthday. It’s harder to remember what you had for lunch on a Wednesday or how the light fell across the kitchen table. Ordinary days tend to blur together.
 
-A memory journal keeps them. Not an essay every evening, just small pieces: a line, a photo, a voice. Here’s how to start one, and 25 prompts for the days when you don’t know what to write.
+A memory journal helps you keep those little things. An entry can be as short as “We ate lunch on the balcony for the first time this spring.” Here’s how to start one, and 25 prompts for the days when you don’t know what to write.
 
 ## What a memory journal is
 
 A memory journal is a collection of small moments from your life, kept so you can come back to them. It’s different from a classic diary in two ways:
 
 - **It’s short.** A sentence or a picture is a complete entry.
-- **It’s for later.** You’re not working through your feelings today, you’re leaving a note for yourself in five years.
+- **It’s for later.** Think of it as a note to yourself five years from now.
 
 That makes it easy to keep, even for people who never managed to keep a diary.
 
@@ -25,7 +25,7 @@ That makes it easy to keep, even for people who never managed to keep a diary.
 
 **Paper** is lovely to hold and has no screen. But you need it with you, and it can’t keep a voice or the sound of the sea.
 
-**Your phone** is always with you, and a memory can be a photo, a video, a voice note or a line of text. Dates and places can be kept automatically. The catch is that photos get lost among screenshots, so a memory journal needs its own place, not just the camera roll.
+**Your phone** is probably close by. You can take a photo, record a video or a voice note, or write a few words. Your phone can save the date and place automatically. A separate journal makes it easier to find that beach photo six months later among all your screenshots.
 
 ## 25 memory journal prompts
 
@@ -37,7 +37,7 @@ That makes it easy to keep, even for people who never managed to keep a diary.
 5. One sentence I heard today that I want to keep.
 
 **People**
-6. What did someone close to me do today that was very them?
+6. What did someone close to me do today that only they would do?
 7. Who did I think about today?
 8. A conversation I don’t want to forget.
 9. What is my child, partner or pet into right now?
@@ -59,7 +59,7 @@ That makes it easy to keep, even for people who never managed to keep a diary.
 
 **Small things**
 21. A smell or a sound from today.
-22. The first or last of something.
+22. A first or a last. The first warm evening of spring, or the last tomato from the garden.
 23. Something I bought, fixed or made.
 24. A small win nobody noticed.
 25. How did today end?
@@ -70,21 +70,21 @@ You don’t need all of them. Pick one when you’re stuck.
 
 - **One thing a day is plenty.** A photo with a line under it is a full entry.
 - **Skip days without guilt.** A journal with gaps is still a journal.
-- **Look back sometimes.** Reading old entries is the reward that keeps you writing.
-- **Let something remind you.** A habit you have to remember on your own usually fades in two weeks.
+- **Look back sometimes.** Open an entry from a month ago and see what you’d already forgotten.
+- **Let something remind you.** Try opening your journal when you plug in your phone at night.
 
 ## A memory journal that reminds you
 
-[MimoDays](/) is a memory journal for iPhone, built around that last point. At a random moment within the hours you choose, a surprise notification arrives: “A little moment is happening. Look around.” You capture what’s around you, right then, and add a few words or a voice note.
+[MimoDays](/) is a memory journal for iPhone and iPad. You choose the hours, and the app sends you a reminder at a random time within them. “A little moment is happening. Look around.” Take a photo or a short video and add a few words or a voice note. Busy? Skip it. You won’t lose anything.
 
 ![The MimoDays camera: saving a moment with a caption, a place and a voice note](/assets/guides/diary-03-review.jpg)
 
 - **Photos, videos up to a minute, or a moment in words,** for days when there’s nothing to film.
-- **Notes and voice notes** with every moment. Hearing your own voice a year later hits differently.
+- **Notes and voice notes.** Record yourself telling the story while you still remember the details. On iOS 26 and later, MimoDays can write down what you say in 17 languages.
 - **Calendar, map and timeline** to find a day by its date or a moment by its place.
 - **On This Day** shows what happened exactly a year ago, and widgets bring old moments to your Home Screen.
 - **Tags and mood** to mark a moment your way and find it again in Search.
-- **Movies:** turn a month or a year into a short movie with your notes and voices.
+- **Movies.** Make a movie of a month, a year or a trip. Add text and stickers, choose a few songs and record a voice-over. You can even give it the look of old film.
 - **Private:** no account, no feed, no ads. Your memories stay on your iPhone.
 
 It’s free, with every feature open and no subscription.
@@ -97,7 +97,7 @@ It’s free, with every feature open and no subscription.
 A diary is often about feelings and the day in detail. A memory journal keeps small moments so you can find them years later.
 
 **How much should I write?**
-A sentence is enough. If you write more, great, but short entries are what keep the habit alive.
+A sentence is enough. “Dad called to ask how his tomato plants were doing” is a whole entry.
 
 **Can I start in the middle of the year?**
 Of course. Start today. In a year you’ll have a whole year of small moments.

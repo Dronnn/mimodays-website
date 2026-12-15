@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/compare/diarium/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/compare/diarium/">
@@ -57,7 +60,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MimoDays", "item": "https://mimodays.com/uk/"}, {"@type": "ListItem", "position": 2, "name": "Порівняння", "item": "https://mimodays.com/uk/compare/"}, {"@type": "ListItem", "position": 3, "name": "MimoDays чи Diarium", "item": "https://mimodays.com/uk/compare/diarium/"}]}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">Перейти до вмісту</a>
 
   <header class="site-header">
@@ -83,63 +86,97 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Порівняння</p>
-      <h1>MimoDays чи Diarium</h1>
-      <p class="intro">Diarium — особистий щоденник на багатьох платформах, без облікового запису й без підписки. MimoDays поділяє цей підхід до приватності й додає сюрприз у випадкову мить, обидві камери та фільми.</p>
-      <h2>Порівняння</h2>
-      <div class="compare-table cut" data-radius="24" data-amp="3" role="region" tabindex="0" aria-labelledby="compare-caption">
-        <table>
-          <caption class="visually-hidden" id="compare-caption">MimoDays і Diarium: порівняння</caption>
-          <thead>
-            <tr><td></td><th scope="col">MimoDays</th><th scope="col">Diarium</th></tr>
-          </thead>
-          <tbody>
-              <tr><th scope="row">Ціна</th><td>Безкоштовно, усі функції. Чайові за бажанням нічого не відкривають.</td><td>Безкоштовно. Pro — $14.99 один раз, без підписки.</td></tr>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/uk/compare/">Порівняння</a></p>
+          <h1 class="h1" id="page-title">MimoDays чи Diarium</h1>
+          <p class="lead">Diarium дозволяє вести приватний щоденник у телефоні чи на комп’ютері. Тобі не потрібен обліковий запис чи підписка. MimoDays — приватний відеощоденник для iPhone та iPad. Він несподівано нагадує записати трохи свого дня.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/blossom.webp" alt="" width="349" height="383"><img src="/assets/home/market.webp" alt="" width="380" height="443"><img src="/assets/home/cat.webp" alt="" width="440" height="475"></div></div>
+      </div>
+    </section>
+
+    <section class="cmp" aria-labelledby="side-title">
+      <div class="wrap">
+        <h2 class="h2" id="side-title">Порівняння</h2>
+        <div class="compare-table cut" data-radius="28" data-amp="4" role="region" tabindex="0" aria-labelledby="compare-caption">
+          <table>
+            <caption class="visually-hidden" id="compare-caption">MimoDays і Diarium: порівняння</caption>
+            <thead>
+              <tr><td></td><th scope="col">MimoDays</th><th scope="col">Diarium</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Ціна</th><td>Усі функції безкоштовні. Чайові за бажанням, і вони нічого не відкривають.</td><td>Безкоштовно. Pro коштує $14.99 як одноразова покупка, без підписки.</td></tr>
               <tr><th scope="row">Потрібен обліковий запис</th><td>Ні</td><td>Ні</td></tr>
               <tr><th scope="row">Де зберігаються моменти</th><td>На твоєму iPhone. Резервні копії — це файли, які зберігаєш ти.</td><td>На пристрої; з Pro — синхронізація з твоєю хмарою</td></tr>
-              <tr><th scope="row">Нагадування у випадкову мить</th><td>Так, у цьому й задум: сюрприз у випадкову мить</td><td>Щоденне нагадування у вибраний час</td></tr>
+              <tr><th scope="row">Нагадування у випадкову мить</th><td>Так, у випадковий час у межах вибраних тобою годин</td><td>Щоденне нагадування у вибраний час</td></tr>
               <tr><th scope="row">Обидві камери одночасно</th><td>Так, на iPhone, які підтримують обидві разом</td><td>Не зазначено</td></tr>
-              <tr><th scope="row">Що можна зберігати</th><td>Фото, відео й миті словами, з нотатками та голосовими нотатками</td><td>Текст, фото, відео й аудіо</td></tr>
-              <tr><th scope="row">Фільми з твоїх моментів</th><td>Так: місяць, рік, місце або будь-який проміжок часу</td><td>Не зазначено</td></tr>
+              <tr><th scope="row">Що можна зберігати</th><td>Фото, відео, моменти словами, голосові нотатки й настрої</td><td>Текст, фото, відео й аудіо</td></tr>
+              <tr><th scope="row">Фільми з твоїх моментів</th><td>Так: місяць, рік, подорож або місце, з музикою, текстом, ефектами й голосом за кадром. Без водяного знака.</td><td>Не зазначено</td></tr>
               <tr><th scope="row">Одна секунда на день</th><td>Так</td><td>Не зазначено</td></tr>
               <tr><th scope="row">Цього дня</th><td>Так</td><td>Так</td></tr>
               <tr><th scope="row">Мапа місць</th><td>Так</td><td>Так</td></tr>
-              <tr><th scope="row">Соціальна стрічка</th><td>Немає</td><td>Без стрічки. Можна поділитися за межами застосунку.</td></tr>
+              <tr><th scope="row">Соціальна стрічка</th><td>Немає</td><td>Без стрічки. Записами можна ділитися з іншими.</td></tr>
               <tr><th scope="row">Реклама й відстеження</th><td>Немає</td><td>Без реклами</td></tr>
               <tr><th scope="row">Пристрої</th><td>iPhone та iPad</td><td>iPhone, iPad, Mac, Android і Windows</td></tr>
               <tr><th scope="row">Мови</th><td>22</td><td>36</td></tr>
-          </tbody>
-        </table>
+            </tbody>
+          </table>
+        </div>
+        <p class="compare-note">Я перевірив сторінку кожного застосунку в App Store і його сайт 1 грудня 2026 року. Ціни в доларах США. «Не зазначено» означає, що я не знайшов цього ні там, ні там.</p>
       </div>
-      <p class="compare-note">Перевірено 1 грудня 2026 року на сторінці кожного застосунку в App Store і на його сайті. Ціни — у доларах США. «Не зазначено» означає, що ні там, ні там про це нічого не сказано.</p>
-      <h2>Сильні сторони Diarium</h2>
-      <ul>
-        <li>Працює на Windows і Android, а також на пристроях Apple.</li>
-        <li>З Pro синхронізується через хмару, якою ти вже користуєшся.</li>
-      </ul>
-      <h2>Чим відрізняється MimoDays</h2>
-      <ul>
-        <li>Сюрприз у випадкову мить замість нагадування в заданий час.</li>
-        <li>Обидві камери одночасно: те, що навколо, і твоє обличчя в одному моменті.</li>
-        <li>Фільми з твоїх моментів.</li>
-        <li>Усі функції безкоштовні, нічого не треба розблоковувати.</li>
-      </ul>
-      <h2>Що обрати тобі</h2>
-      <p>Якщо ти пишеш на комп’ютері з Windows чи телефоні з Android, Diarium буде там. Якщо твої дні минають з iPhone і хочеться, щоб їх ловив сюрприз і перетворював на фільм, спробуй MimoDays.</p>
-      <p class="compare-note">Diarium — торговельна марка свого власника. MimoDays із ним не пов’язаний. Щось застаріло? Напиши на <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>.</p>
-      <p><a href="/uk/compare/">Усі порівняння</a></p>
-    </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    </section>
+
+    <section class="cmp-two">
+      <div class="wrap cmp-two__row">
+        <div class="cmp-card cmp-card--them cut" data-radius="30" data-amp="4">
+          <h2 class="h3">Сильні сторони Diarium</h2>
+          <ul>
+            <li>Працює на Windows і Android, а також на пристроях Apple.</li>
+            <li>З Pro можна синхронізувати щоденник через хмарний сервіс, яким ти вже користуєшся.</li>
+          </ul>
+        </div>
+        <div class="cmp-card cmp-card--us cut" data-radius="30" data-amp="4">
+          <h2 class="h3">Чим відрізняється MimoDays</h2>
+          <ul>
+            <li>Ти обираєш години. MimoDays вибирає випадковий час, щоб надіслати тобі нагадування. Зайнятий? Пропусти. Ти нічого не втратиш.</li>
+            <li>Обидві камери одночасно: те, що було перед тобою, і те, що ти відчував, в одному моменті.</li>
+            <li>Перетвори місяць або подорож на фільм. Додай улюблені пісні, розкажи історію власним голосом або нехай над останньою сценою йде сніг.</li>
+            <li>Усі функції безкоштовні, нічого не треба розблоковувати.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="prose cmp-which">
+      <div class="wrap prose__col">
+        <h2>Що обрати тобі</h2>
+        <p>Якщо подобається писати в телефоні й дописувати запис на комп’ютері з Windows, підійде Diarium. Якщо ж хочеться знімати маленькі моменти на iPhone і робити фільм про свій місяць, спробуй MimoDays.</p>
+        <p class="compare-note">Diarium — торговельна марка свого власника. MimoDays із ним не пов’язаний. Щось застаріло? Напиши на <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>.</p>
+      </div>
+    </section>
+
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">Один звичайний день. <br>Історія, яку варто зберегти.</h2>
-          <p class="lead">Почни збирати маленькі шматочки життя з MimoDays.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-uk.svg" alt="Завантажте в App Store" width="120" height="40"></a>
-            <span class="hand">Для справжнього життя, а не лише найкращих кадрів.</span>
+        <h2 class="h2" id="cards-title">Читати далі</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/picnic.webp" alt="" width="380" height="413" loading="lazy"><h3><a href="/uk/compare/apple-journal/">MimoDays чи Apple Journal</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/snow.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/uk/compare/1-second-everyday/">MimoDays чи 1 Second Everyday</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dinner.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/uk/compare/bereal/">MimoDays чи BeReal</a></h3></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">Що тобі хочеться <br>запам’ятати про сьогодні?</h2>
+            <p class="lead">Почни з одного маленького шматочка.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-uk.svg" alt="Завантажте в App Store" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

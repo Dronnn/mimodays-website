@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/compare/journey/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/compare/journey/">
@@ -57,7 +60,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MimoDays", "item": "https://mimodays.com/zh-hans/"}, {"@type": "ListItem", "position": 2, "name": "对比", "item": "https://mimodays.com/zh-hans/compare/"}, {"@type": "ListItem", "position": 3, "name": "MimoDays vs Journey", "item": "https://mimodays.com/zh-hans/compare/journey/"}]}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">跳至正文</a>
 
   <header class="site-header">
@@ -83,25 +86,34 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">对比</p>
-      <h1>MimoDays vs Journey</h1>
-      <p class="intro">Journey 是一款几乎能在任何设备上使用的日记 App，可通过自家云端或你的 Google Drive 同步。MimoDays 只留在你的 iPhone 上，从惊喜和两个摄像头开始，最后成为一部影片。</p>
-      <h2>并排对比</h2>
-      <div class="compare-table cut" data-radius="24" data-amp="3" role="region" tabindex="0" aria-labelledby="compare-caption">
-        <table>
-          <caption class="visually-hidden" id="compare-caption">MimoDays 与 Journey 并排对比</caption>
-          <thead>
-            <tr><td></td><th scope="col">MimoDays</th><th scope="col">Journey</th></tr>
-          </thead>
-          <tbody>
-              <tr><th scope="row">价格</th><td>免费，所有功能。自愿打赏不会解锁任何功能。</td><td>免费。会员每月 $6.99 或每年 $49.99，终身 $199。</td></tr>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/zh-hans/compare/">对比</a></p>
+          <h1 class="h1" id="page-title">MimoDays vs Journey</h1>
+          <p class="lead">Journey 让你可以在手机和电脑上写同一本日记。它通过 Journey Cloud Sync 或你的 Google Drive 同步。MimoDays 把日记保存在你的 iPhone 上。它会给你一个惊喜提醒，在支持的 iPhone 上还可以用两个摄像头同时拍摄。之后，你可以把这些瞬间变成一部影片。</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/train.webp" alt="" width="440" height="319"><img src="/assets/home/sea.webp" alt="" width="480" height="347"><img src="/assets/home/picnic.webp" alt="" width="380" height="413"></div></div>
+      </div>
+    </section>
+
+    <section class="cmp" aria-labelledby="side-title">
+      <div class="wrap">
+        <h2 class="h2" id="side-title">并排对比</h2>
+        <div class="compare-table cut" data-radius="28" data-amp="4" role="region" tabindex="0" aria-labelledby="compare-caption">
+          <table>
+            <caption class="visually-hidden" id="compare-caption">MimoDays 与 Journey 并排对比</caption>
+            <thead>
+              <tr><td></td><th scope="col">MimoDays</th><th scope="col">Journey</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">价格</th><td>所有功能都免费。打赏完全自愿，不会解锁任何功能。</td><td>免费。会员每月 $6.99，每年 $49.99，或者 $199 终身。</td></tr>
               <tr><th scope="row">需要账户</th><td>否</td><td>云端功能需登录</td></tr>
               <tr><th scope="row">瞬间保存在哪里</th><td>保存在自己的 iPhone 上。备份是自己保管的文件。</td><td>Journey Cloud Sync 或你的 Google Drive</td></tr>
-              <tr><th scope="row">随机时刻的提醒</th><td>是，这正是它的核心：随机时刻的惊喜</td><td>每日提醒；随机时间未提及</td></tr>
+              <tr><th scope="row">随机时刻的提醒</th><td>是，在你选定的时段内随机挑一个时间提醒你</td><td>每日提醒；随机时间未提及</td></tr>
               <tr><th scope="row">两个摄像头同时拍摄</th><td>是，适用于可同时使用两个摄像头的 iPhone</td><td>未提及</td></tr>
-              <tr><th scope="row">可以记录什么</th><td>带备注和语音备注的照片、视频和用文字记录的瞬间</td><td>文字、照片、视频和音频</td></tr>
-              <tr><th scope="row">用瞬间生成影片</th><td>是：一个月、一年、一个地点或任意一段时光</td><td>未提及</td></tr>
+              <tr><th scope="row">可以记录什么</th><td>照片、视频、用文字记录的瞬间、语音备注和心情</td><td>文字、照片、视频和音频</td></tr>
+              <tr><th scope="row">用瞬间生成影片</th><td>是：一个月、一年、一次旅行或一个地点，可加音乐、文字、特效和配音。没有水印。</td><td>未提及</td></tr>
               <tr><th scope="row">每天一秒</th><td>是</td><td>未提及</td></tr>
               <tr><th scope="row">历史上的今天</th><td>是</td><td>往日回顾提醒</td></tr>
               <tr><th scope="row">地点地图</th><td>是</td><td>是</td></tr>
@@ -109,37 +121,62 @@
               <tr><th scope="row">广告和跟踪</th><td>无</td><td>App Store 页面上没有跟踪标签</td></tr>
               <tr><th scope="row">设备</th><td>iPhone 和 iPad</td><td>iPhone、iPad、Mac、Android、Windows 和网页版</td></tr>
               <tr><th scope="row">语言</th><td>22</td><td>16</td></tr>
-          </tbody>
-        </table>
+            </tbody>
+          </table>
+        </div>
+        <p class="compare-note">我于 2026 年 12 月 1 日查看了每款 App 的 App Store 页面和官网。价格以美元计。“未提及”表示这两处我都没有找到相关说明。</p>
       </div>
-      <p class="compare-note">于 2026年12月1日在各 App 的 App Store 页面和官网上核对。价格以美元计。“未提及”表示两处都没有相关说明。</p>
-      <h2>Journey 的长处</h2>
-      <ul>
-        <li>几乎在所有平台上都能用，包括 Windows 和网页版。</li>
-        <li>共享日记，以及可以发送的链接。</li>
-      </ul>
-      <h2>MimoDays 的不同之处</h2>
-      <ul>
-        <li>随机时刻的惊喜，而不是固定提醒。</li>
-        <li>两个摄像头同时拍摄，还能用瞬间生成影片。</li>
-        <li>所有功能都免费，无需账户。</li>
-        <li>22 种语言。</li>
-      </ul>
-      <h2>哪个更适合你</h2>
-      <p>如果需要在 Windows 或网页上写日记，Journey 能做到。如果生活离不开 iPhone，想让小小的惊喜串成一部影片，试试 MimoDays。</p>
-      <p class="compare-note">Journey 是其所有者的商标。MimoDays 与其没有关联。有内容过时了？欢迎写信到 <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>。</p>
-      <p><a href="/zh-hans/compare/">所有对比</a></p>
-    </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    </section>
+
+    <section class="cmp-two">
+      <div class="wrap cmp-two__row">
+        <div class="cmp-card cmp-card--them cut" data-radius="30" data-amp="4">
+          <h2 class="h3">Journey 的长处</h2>
+          <ul>
+            <li>你可以在 iPhone、iPad、Mac、Android 和 Windows 上使用 Journey，也可以在浏览器里使用。</li>
+            <li>你们可以一起写一本日记，也可以把某条日记的链接发给别人。</li>
+          </ul>
+        </div>
+        <div class="cmp-card cmp-card--us cut" data-radius="30" data-amp="4">
+          <h2 class="h3">MimoDays 的不同之处</h2>
+          <ul>
+            <li>时段由你选。MimoDays 会随机挑一个时间提醒你。正忙着？跳过就好，什么也不会失去。</li>
+            <li>在支持的 iPhone 上，你可以同时使用两个摄像头，拍下眼前的画面和当时的感受。之后，你可以把一趟旅行做成影片，加上音乐，或者录一段自己的配音。</li>
+            <li>所有功能都免费。无需账户。</li>
+            <li>22 种语言。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="prose cmp-which">
+      <div class="wrap prose__col">
+        <h2>哪个更适合你</h2>
+        <p>如果你喜欢在手机上写日记，再到 Windows 电脑或浏览器里写完一条，Journey 很合适。如果你更愿意用 iPhone 拍下小小的瞬间，把这个月做成一部影片，试试 MimoDays。</p>
+        <p class="compare-note">Journey 是其所有者的商标。MimoDays 与其没有关联。有内容过时了？欢迎写信到 <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>。</p>
+      </div>
+    </section>
+
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">平凡的一天。<br>值得留住的故事。</h2>
-          <p class="lead">用 MimoDays，开始收集生活的一点一滴。</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-zh-hans.svg" alt="在 App Store 下载" width="120" height="40"></a>
-            <span class="hand">留住真实生活，不只留高光时刻。</span>
+        <h2 class="h2" id="cards-title">接下来读</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/rain.webp" alt="" width="349" height="476" loading="lazy"><h3><a href="/zh-hans/compare/daylio/">MimoDays vs Daylio</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/blossom.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/zh-hans/compare/diarium/">MimoDays vs Diarium</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/picnic.webp" alt="" width="380" height="413" loading="lazy"><h3><a href="/zh-hans/compare/apple-journal/">MimoDays vs Apple Journal</a></h3></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">关于今天，<br>你想记住些什么？</h2>
+            <p class="lead">从一点一滴开始。</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-zh-hans.svg" alt="在 App Store 下载" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/guides/1-second-a-day-video/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/guides/1-second-a-day-video/">
@@ -58,7 +61,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "如何製作 2027 年的「每天一秒」影片", "inLanguage": "zh-Hant", "datePublished": "2026-12-07", "dateModified": "2026-12-07", "author": {"@type": "Person", "name": "Andrew Maier"}, "publisher": {"@type": "Organization", "name": "MimoDays", "logo": "https://mimodays.com/assets/icon-512.png"}, "image": "https://mimodays.com/assets/social-card.jpg", "mainEntityOfPage": "https://mimodays.com/zh-hant/guides/1-second-a-day-video/"}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">跳至主要內容</a>
 
   <header class="site-header">
@@ -84,16 +87,25 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide guide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">指南</p>
-      <h1>如何製作 2027 年的「每天一秒」影片</h1>
-      <p>概念很簡單：每天拍一點，每段留下大約一秒，到了 12 月 31 日，就有一部六分鐘的整年影片。看起來很有趣，也會改變你看待每一天的方式。</p>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/zh-hant/guides/">指南</a></p>
+          <h1 class="h1" id="page-title">如何製作 2027 年的「每天一秒」影片</h1>
+          <p class="lead">概念很簡單：每天拍一點，每段留下大約一秒，到了 12 月 31 日，就有一部六分鐘的整年影片。</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/dog.webp" alt="" width="319" height="464"><img src="/assets/home/snow.webp" alt="" width="349" height="383"><img src="/assets/home/sea.webp" alt="" width="480" height="347"></div></div>
+      </div>
+    </section>
+
+    <article class="prose guide">
+      <div class="wrap prose__col">
       <p>如果想從 1 月 1 日開始，這裡說明如何手動完成、如何用 App 完成，以及如何撐過第一週。</p>
       <h2>怎麼做</h2>
       <ul>
-        <li><strong>每天拍。</strong>幾秒就夠，但要多拍一點：之後再挑出最好的一秒。</li>
-        <li><strong>每天一秒。</strong>365 天各一秒，大約六分鐘。短到看得完，長到能記住這一年。</li>
-        <li><strong>不用完美鏡頭。</strong>迷人之處就在平凡：早餐、通勤、窗景、朋友的笑聲。</li>
+        <li><strong>拍下幾秒鐘。</strong>之後再挑出想留下的那一秒。</li>
+        <li><strong>每天一秒。</strong>365 天各留一段片段，加起來大約六分鐘。</li>
+        <li><strong>別管什麼完美鏡頭。</strong>拍拍公車窗外的風景，或朋友吃早餐時笑出來的樣子。</li>
       </ul>
       <h2>手動製作：相機、「照片」和 iMovie</h2>
       <ol>
@@ -104,42 +116,53 @@
       </ol>
       <p><strong>優點：</strong>免費，不用安裝任何東西。<br><strong>缺點：</strong>裁剪很花時間，沒有東西提醒你拍，到了三月很容易就失去動力。</p>
       <h2>在 MimoDays：一年早已排好順序</h2>
-      <p><a href="/zh-hant/">MimoDays</a> 是 iPhone 上的回憶日記，也能替你製作這類影片。製作短片時選擇「每天一秒」模式，MimoDays 會為一個月或一年的每一天取一個瞬間。不喜歡某天挑中的瞬間？手動換掉就好。</p>
+      <p><a href="/zh-hant/">MimoDays</a>是為 iPhone 和 iPad 設計的私人影片日記。製作短片時，選擇「每天一秒」，MimoDays 就會從這個月或這一年的每一天挑出一個瞬間。它挑的每一個瞬間，你都能更換。</p>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/year-movie-02-pick.jpg" alt="在 MimoDays 中為短片挑選瞬間" width="552" height="1200" loading="lazy"></figure>
-      <p>不過 MimoDays 不會要你按秒過日子。一個瞬間可以是最長一分鐘的影片、一張照片或幾句話，再加上筆記或語音筆記。所以同一年也能變成更完整的短片：短片 › 新短片，選好年份，內建編輯器就會把你的影片、說明文字、筆記和聲音串在一起。裁剪、調整順序、加入音樂，再匯出成 9:16、16:9 或方形。</p>
-      <p>瞬間是怎麼來的？在你選定的時段內，驚喜通知會在某個隨機時刻到來，你就在當下拍下四周的一切。多數人在平凡日子裡會忘了拍。驚喜正好解決這件事。</p>
+      <p>你也可以儲存最長一分鐘的影片、拍照片、寫幾句話或錄一則語音筆記。製作短片時，你可能會想完整保留一段生日祝福，或最愛歌曲的多幾秒鐘。打開「短片」›「新短片」並選擇年份。在編輯器裡，你可以修剪片段、調整順序、加上文字、貼圖和特效、挑選好幾首歌，再錄一段配音。匯出時可選 9:16、16:9 或正方形比例，而且沒有浮水印。</p>
+      <p>你選擇 MimoDays 可以送出驚喜通知的時段，確切時間是隨機的。你可能正在煮咖啡，或在等公車。如果正在忙，略過就好。</p>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/both-cameras-02-lock.jpg" alt="鎖定畫面上 MimoDays 的驚喜通知" width="552" height="1200" loading="lazy"></figure>
       <ul>
-        <li><strong>雙鏡頭同時拍攝：</strong>眼前的景象，加上小視窗裡的自己。</li>
+        <li><strong>雙鏡頭同時拍攝：</strong>**眼前的景象和當時的感受，都能在可同時使用兩個鏡頭的 iPhone 上捕捉到。</li>
         <li><strong>沒有連續天數。</strong>錯過一次驚喜，什麼也不會中斷。</li>
         <li><strong>私密。</strong>不需要帳號，沒有動態牆，沒有廣告。瞬間保存在自己的 iPhone 上。</li>
       </ul>
-      <p>免費，所有功能都開放，沒有訂閱。</p>
+      <p>所有功能都免費，沒有訂閱。如果願意，也可以留一點小費。</p>
       <p class="guide-store"><a class="store" href="https://apps.apple.com/app/id6835025354?ppid=dd16ece4-ff06-403b-9c75-1f901cbbc951"><img src="/assets/badges/app-store-zh-hant.svg" alt="在 App Store 下載" width="120" height="40"></a></p>
       <h2>第一週的小訣竅</h2>
       <ul>
         <li><strong>1 月 1 日就拍，就算只拍到天花板也好。</strong>開始比拍得怎樣更重要。</li>
         <li><strong>拍超過一秒。</strong>三到五秒，才有得挑。</li>
-        <li><strong>換點花樣。</strong>別每天拍同一張桌子。出去走走，拍拍人，拍拍天氣。</li>
-        <li><strong>保留聲音。</strong>一秒的笑聲或街道聲，就能說明很多。</li>
+        <li><strong>換個視角試試。</strong>如果你平常都拍書桌，試著拍拍走回家的路。</li>
+        <li><strong>保留聲音。</strong>有時候，正是背景裡的笑聲，把整個日子都帶了回來。</li>
         <li><strong>漏了一天？</strong>跳過，繼續拍。只有 340 天的影片，依然是你的一年。</li>
       </ul>
       <h2>常見問題</h2>
-      <p><strong>「每天一秒」影片有多長？</strong><br>一年大約六分鐘，一個月大約半分鐘多一點。</p>
+      <p><strong>「每天一秒」的影片有多長？</strong><br>一年大約六分鐘，一個月大約 28 到 31 秒。</p>
       <p><strong>1 月 1 日之後還能開始嗎？</strong><br>可以。任何一天開始，製作從那天起算的一年影片，或先從一個月的影片開始。</p>
-      <p><strong>一定要剛好一秒嗎？</strong><br>不用。很多人每天留一到兩秒，特別的日子就留長一點。在 MimoDays 編輯器裡，由你決定。</p>
+      <p><strong>一定要剛好一秒嗎？</strong><br>不用。大多數日子可以留一到兩秒，特別的日子再留長一點的片段。長度由你在 MimoDays 編輯器裡決定。</p>
 
-      <p><a href="/zh-hant/guides/">所有指南</a></p>
+      </div>
     </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">從 1 月 1 日開始記錄你的一年。</h2>
-          <p class="lead">免費，無訂閱，無帳戶。</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354?ppid=dd16ece4-ff06-403b-9c75-1f901cbbc951"><img src="/assets/badges/app-store-zh-hant.svg" alt="在 App Store 下載" width="120" height="40"></a>
+        <h2 class="h2" id="cards-title">延伸閱讀</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/coffee.webp" alt="" width="540" height="362" loading="lazy"><h3><a href="/zh-hant/guides/video-diary-iphone/">如何在 iPhone 上記錄影片日記</a></h3><p>iPhone 上輕鬆的影片日記：自帶的相機與照片、Apple Journal 和 MimoDays。拍什麼、拍多少，以及如何變成影片。</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/train.webp" alt="" width="440" height="319" loading="lazy"><h3><a href="/zh-hant/guides/1-second-everyday-alternatives/">1 Second Everyday 替代方案</a></h3><p>iPhone 上 1 Second Everyday 的替代方案：照片與 iMovie、Apple Journal、Day One 和 MimoDays。各自能做什麼、花費多少、適合誰。</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dinner.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/zh-hant/guides/private-bereal-for-yourself/">沒有好友的 BeReal：只屬於自己的私密 BeReal</a></h3><p>喜歡 BeReal 的點子，但不想把一天展示給朋友？如何保留驚喜和雙鏡頭拍攝，同時把瞬間留給自己。</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">從 1 月 1 日開始記錄你的一年。</h2>
+            <p class="lead">免費，無訂閱，無帳戶。</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354?ppid=dd16ece4-ff06-403b-9c75-1f901cbbc951"><img src="/assets/badges/app-store-zh-hant.svg" alt="在 App Store 下載" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

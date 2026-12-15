@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/compare/daylio/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/compare/daylio/">
@@ -57,7 +60,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MimoDays", "item": "https://mimodays.com/ka/"}, {"@type": "ListItem", "position": 2, "name": "შედარება", "item": "https://mimodays.com/ka/compare/"}, {"@type": "ListItem", "position": 3, "name": "MimoDays vs Daylio", "item": "https://mimodays.com/ka/compare/daylio/"}]}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">შინაარსზე გადასვლა</a>
 
   <header class="site-header">
@@ -83,63 +86,97 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">შედარება</p>
-      <h1>MimoDays vs Daylio</h1>
-      <p class="intro">Daylio განწყობის დღიურია: რამდენიმე შეხება განწყობისა და საქმიანობისთვის, შემდეგ კი დიაგრამები და სტატისტიკა. MimoDays თავად მომენტებს ინახავს: რა ნახე, ვისთან ერთად იყავი და როგორ ჟღერდა ყველაფერი.</p>
-      <h2>გვერდიგვერდ</h2>
-      <div class="compare-table cut" data-radius="24" data-amp="3" role="region" tabindex="0" aria-labelledby="compare-caption">
-        <table>
-          <caption class="visually-hidden" id="compare-caption">MimoDays და Daylio გვერდიგვერდ</caption>
-          <thead>
-            <tr><td></td><th scope="col">MimoDays</th><th scope="col">Daylio</th></tr>
-          </thead>
-          <tbody>
-              <tr><th scope="row">ფასი</th><td>უფასოა ყველა ფუნქცია. სურვილისამებრ შემოწირულობა არაფერს ხსნის.</td><td>უფასო. Premium გამოწერით, ან $59.99 სამუდამოდ.</td></tr>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/ka/compare/">შედარება</a></p>
+          <h1 class="h1" id="page-title">MimoDays vs Daylio</h1>
+          <p class="lead">Daylio-ში შეეხები და ჩაწერ, რას გრძნობ და რა გააკეთე. გრაფიკები დროთა განმავლობაში ნიმუშების შემჩნევაში გეხმარება. MimoDays-ში კი წვიმიანი გზა სახლისკენ გადაიღე და თვეებიც რომ გავიდეს, წვიმის ხმას ისევ მოისმენ.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/rain.webp" alt="" width="349" height="476"><img src="/assets/home/cake.webp" alt="" width="400" height="527"><img src="/assets/home/baking.webp" alt="" width="440" height="543"></div></div>
+      </div>
+    </section>
+
+    <section class="cmp" aria-labelledby="side-title">
+      <div class="wrap">
+        <h2 class="h2" id="side-title">გვერდიგვერდ</h2>
+        <div class="compare-table cut" data-radius="28" data-amp="4" role="region" tabindex="0" aria-labelledby="compare-caption">
+          <table>
+            <caption class="visually-hidden" id="compare-caption">MimoDays და Daylio გვერდიგვერდ</caption>
+            <thead>
+              <tr><td></td><th scope="col">MimoDays</th><th scope="col">Daylio</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">ფასი</th><td>ყველა ფუნქცია უფასოა. შემოწირულობა სურვილისამებრაა და არაფერს ხსნის.</td><td>უფასო. შეგიძლია Premium-ზე გამოწერა ან $59.99 ერთხელ გადაიხადო სამუდამო წვდომისთვის.</td></tr>
               <tr><th scope="row">საჭიროა ანგარიში</th><td>არა</td><td>არ არის ნახსენები</td></tr>
               <tr><th scope="row">სად ინახება მომენტები</th><td>შენს iPhone-ზე. სარეზერვო ასლები ფაილებია, რომლებსაც თავად ინახავ.</td><td>შენს ტელეფონზე, სურვილისამებრ სარეზერვო ასლით</td></tr>
-              <tr><th scope="row">შეხსენება შემთხვევით დროს</th><td>კი, იდეაც ესაა: სიურპრიზი შემთხვევით დროს</td><td>შეხსენებები; შემთხვევითი დრო არ არის ნახსენები</td></tr>
+              <tr><th scope="row">შეხსენება შემთხვევით დროს</th><td>კი, შენ მიერ არჩეულ საათებში, შემთხვევით დროს</td><td>შეხსენებები, ოღონდ შემთხვევითი დრო არ არის ნახსენები</td></tr>
               <tr><th scope="row">ორივე კამერა ერთდროულად</th><td>კი, იმ iPhone-ებზე, რომლებსაც ორივეს ერთად გამოყენება შეუძლიათ</td><td>არ არის ნახსენები</td></tr>
-              <tr><th scope="row">რისი შენახვა შეგიძლია</th><td>ფოტოები, ვიდეოები და მომენტები სიტყვებით, ჩანიშვნებითა და ხმოვანი ჩანაწერებით</td><td>განწყობები, საქმიანობები, ტექსტი, ფოტოები და ხმოვანი ჩანაწერები</td></tr>
-              <tr><th scope="row">ფილმები შენი მომენტებისგან</th><td>კი: თვე, წელი, ადგილი ან დროის ნებისმიერი მონაკვეთი</td><td>არ არის ნახსენები</td></tr>
+              <tr><th scope="row">რისი შენახვა შეგიძლია</th><td>ფოტოები, ვიდეოები, მომენტები სიტყვებით, ხმოვანი ჩანაწერები და განწყობები</td><td>განწყობები, საქმიანობები, ტექსტი, ფოტოები და ხმოვანი ჩანაწერები</td></tr>
+              <tr><th scope="row">ფილმები შენი მომენტებისგან</th><td>კი: თვე, წელი, მოგზაურობა ან ადგილი, მუსიკით, ტექსტით, ეფექტებითა და გახმოვანებით. წყლის ნიშნის გარეშე.</td><td>არ არის ნახსენები</td></tr>
               <tr><th scope="row">დღეში ერთი წამი</th><td>კი</td><td>არ არის ნახსენები</td></tr>
               <tr><th scope="row">ამ დღეს</th><td>კი</td><td>კი</td></tr>
               <tr><th scope="row">ადგილების რუკა</th><td>კი</td><td>არ არის ნახსენები</td></tr>
-              <tr><th scope="row">სოციალური ლენტი</th><td>არ არის</td><td>ლენტი არ არის. გაზიარება სხვა აპებში შეგიძლია.</td></tr>
+              <tr><th scope="row">სოციალური ლენტი</th><td>არ არის</td><td>ლენტი არ არის. ჩანაწერები სხვასაც შეგიძლია გაუზიარო.</td></tr>
               <tr><th scope="row">რეკლამა და თვალთვალი</th><td>არ არის</td><td>App Store-ის გვერდზე თვალთვალის ნიშნული არ არის</td></tr>
               <tr><th scope="row">მოწყობილობები</th><td>iPhone და iPad</td><td>iPhone, iPad, Apple Watch და Android</td></tr>
               <tr><th scope="row">ენები</th><td>22</td><td>47</td></tr>
-          </tbody>
-        </table>
+            </tbody>
+          </table>
+        </div>
+        <p class="compare-note">თითოეული აპის App Store-ის გვერდი და ვებსაიტი 2026 წლის 1 დეკემბერს შევამოწმე. ფასები აშშ დოლარშია. „არ არის ნახსენები“ ნიშნავს, რომ არც ერთ ადგილას ვერ ვიპოვე.</p>
       </div>
-      <p class="compare-note">შემოწმებულია 2026 წლის 1 დეკემბერს, თითოეული აპის App Store-ის გვერდსა და ვებსაიტზე. ფასები აშშ დოლარშია. „არ არის ნახსენები“ ნიშნავს, რომ ამის შესახებ არც App Store-ის გვერდზე და არც ვებსაიტზე არაფერი წერია.</p>
-      <h2>რაში ძლიერია Daylio</h2>
-      <ul>
-        <li>განწყობის აღნიშვნას წამები სჭირდება, დიაგრამები კი დროთა განმავლობაში კანონზომიერებებს აჩვენებს.</li>
-        <li>ის 47 ენაზეა ხელმისაწვდომი და Apple Watch-სა და Android-ზე მუშაობს.</li>
-      </ul>
-      <h2>რით განსხვავდება MimoDays</h2>
-      <ul>
-        <li>ის თავად მომენტს ინახავს: ფოტოს ან ვიდეოს ორივე კამერიდან, ჩანიშვნით ან შენი ხმით.</li>
-        <li>სიურპრიზი შემთხვევით დროს და არა დადგენილ საათზე.</li>
-        <li>ფილმები შენი მომენტებისგან, რუკა და კალენდარი.</li>
-        <li>ყველა ფუნქცია უფასოა.</li>
-      </ul>
-      <h2>რომელია შენთვის</h2>
-      <p>თუ გინდა განწყობას ადევნო თვალი და ციფრები ნახო, Daylio ამაში შესანიშნავია. თუ გინდა შენი დღეები ხელახლა ნახო და მოისმინო, სცადე MimoDays.</p>
-      <p class="compare-note">Daylio მისი მფლობელის სავაჭრო ნიშანია. MimoDays მასთან დაკავშირებული არ არის. რამე მოძველდა? მომწერე: <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>.</p>
-      <p><a href="/ka/compare/">ყველა შედარება</a></p>
-    </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    </section>
+
+    <section class="cmp-two">
+      <div class="wrap cmp-two__row">
+        <div class="cmp-card cmp-card--them cut" data-radius="30" data-amp="4">
+          <h2 class="h3">რაში ძლიერია Daylio</h2>
+          <ul>
+            <li>განწყობის აღნიშვნას წამები სჭირდება, დიაგრამები კი დროთა განმავლობაში კანონზომიერებებს აჩვენებს.</li>
+            <li>Daylio 47 ენაზეა ხელმისაწვდომი და Apple Watch-სა და Android-ზე მუშაობს.</li>
+          </ul>
+        </div>
+        <div class="cmp-card cmp-card--us cut" data-radius="30" data-amp="4">
+          <h2 class="h3">რით განსხვავდება MimoDays</h2>
+          <ul>
+            <li>მხარდაჭერილ iPhone-ებზე ორივე კამერის ერთდროულად გამოყენება შეგიძლია, რომ დაიჭირო ის, რაც დაინახე, და ის, რასაც გრძნობდი. თუ გინდა, რამდენიმე სიტყვა ან ხმოვანი ჩანაწერი დაამატე.</li>
+            <li>საათებს შენ ირჩევ. MimoDays ამ საათებში შემთხვევით დროს გიგზავნის სიურპრიზ-შეტყობინებას. დაკავებული ხარ? გამოტოვე. არაფერს კარგავ.</li>
+            <li>მოგზაურობა ფილმად შეგიძლია აქციო, რამდენიმე სიმღერა დაამატო და საკუთარი გახმოვანება ჩაწერო. დღიურს რუკაზე ან კალენდარზე გადახედვაც შეგიძლია.</li>
+            <li>ყველა ფუნქცია უფასოა.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="prose cmp-which">
+      <div class="wrap prose__col">
+        <h2>რომელია შენთვის</h2>
+        <p>თუ განწყობის აღრიცხვა და ნიმუშების გრაფიკებზე ნახვა გინდა, Daylio ამაში შესანიშნავია. თუ გირჩევნია დღეები ხელახლა ნახო და მოისმინო და მთელი თვე ფილმად აქციო, სცადე MimoDays.</p>
+        <p class="compare-note">Daylio მისი მფლობელის სავაჭრო ნიშანია. MimoDays მასთან დაკავშირებული არ არის. რამე მოძველდა? მომწერე: <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>.</p>
+      </div>
+    </section>
+
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">ერთი ჩვეულებრივი დღე. <br>ამბავი, რომლის შენახვაც ღირს.</h2>
-          <p class="lead">დაიწყე ცხოვრების პატარა ნაწილების შეგროვება MimoDays-ით.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-en.svg" alt="ჩამოტვირთეთ App Store-დან" width="120" height="40"></a>
-            <span class="hand">ნამდვილი ცხოვრებისთვის, არა მხოლოდ საუკეთესო კადრებისთვის.</span>
+        <h2 class="h2" id="cards-title">შემდეგ წაიკითხე</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/blossom.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/ka/compare/diarium/">MimoDays vs Diarium</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/picnic.webp" alt="" width="380" height="413" loading="lazy"><h3><a href="/ka/compare/apple-journal/">MimoDays vs Apple Journal</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/snow.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/ka/compare/1-second-everyday/">MimoDays vs 1 Second Everyday</a></h3></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">რა გინდა, რომ <br>დაიმახსოვრო დღევანდელი დღის შესახებ?</h2>
+            <p class="lead">დაიწყე ერთი პატარა ნაწილით.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-en.svg" alt="ჩამოტვირთეთ App Store-დან" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

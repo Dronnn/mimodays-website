@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/guides/video-diary-iphone/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/guides/video-diary-iphone/">
@@ -58,7 +61,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Як весці відэадзённік на iPhone", "inLanguage": "be", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Person", "name": "Andrew Maier"}, "publisher": {"@type": "Organization", "name": "MimoDays", "logo": "https://mimodays.com/assets/icon-512.png"}, "image": "https://mimodays.com/assets/social-card.jpg", "mainEntityOfPage": "https://mimodays.com/be/guides/video-diary-iphone/"}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">Перайсці да зместу</a>
 
   <header class="site-header">
@@ -84,14 +87,23 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide guide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Артыкул</p>
-      <h1>Як весці відэадзённік на iPhone</h1>
-      <p>Праз год амаль немагчыма ўспомніць, якім быў звычайны аўторак у сакавіку. Адпачынак і паездкі застануцца на фота, а будні сальюцца ў адно. Відэадзённік гэта выпраўляе: некалькі секунд у дзень, і ў цябе ёсць гісторыя свайго жыцця, якую можна пераглядзець.</p>
-      <p>Для гэтага не патрэбны штатыў, мантаж і вольны вечар. Хопіць iPhone і пары хвілін у дзень. Ніжэй тры спосабы, ад самага простага да самага зручнага, і парады, што здымаць.</p>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/be/guides/">Артыкулы</a></p>
+          <h1 class="h1" id="page-title">Як весці відэадзённік на iPhone</h1>
+          <p class="lead">Праз год ты, напэўна, успомніш свой адпачынак. А звычайны аўторак у сакавіку складаней успомніць. Некалькі секунд відэа вяртаюць шум дажджу па дарозе на працу ці размову за вячэрай.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/coffee.webp" alt="" width="540" height="362"><img src="/assets/home/dog.webp" alt="" width="319" height="464"><img src="/assets/home/market.webp" alt="" width="380" height="443"></div></div>
+      </div>
+    </section>
+
+    <article class="prose guide">
+      <div class="wrap prose__col">
+      <p>Пачаць можна з праграм, якія ўжо ёсць на тваім iPhone. Вось тры спосабы весці відэадзённік і некалькі ідэй, што здымаць.</p>
       <h2>Што такое відэадзённік і навошта ён патрэбны</h2>
-      <p>Відэадзённік — гэта кароткія відэа пра твае дні, знятыя па адным і захаваныя ў адным месцы. Не влог для падпісчыкаў, а запіс для сябе: што ты бачыў, дзе быў, пра што думаў.</p>
-      <p>Ён добры тым, што відэа запамінае больш, чым фота. Гук вуліцы, голас дзіцяці, святло ў пакоі, твой твар у той дзень. Праз некалькі гадоў менавіта такія дробязі кранаюць найбольш: «а, гэта была тая кватэра», «а тады яшчэ быў жывы кот».</p>
+      <p>Відэадзённік складаецца з кароткіх кліпаў, якія ты трымаеш для сябе. У адзін дзень можна зняць сваю дарогу дадому, а ў наступны расказаць пра тое, што ў цябе на думцы.</p>
+      <p>Часам у старым відэа лепш за ўсё тое, што ты ледзь заўважыў, калі здымаў. Ты здымаў ката, а на фоне чуваць, як тваё дзіця спрабуе сказаць яго імя.</p>
       <h2>Спосаб 1. Камера і Фота, без новых праграм</h2>
       <p>Самы просты варыянт, усё ўжо ёсць у iPhone.</p>
       <ol>
@@ -100,7 +112,7 @@
         <li>Адразу дадавай відэа ў альбом: націсні «Подзяліцца» › «Дадаць у альбом».</li>
         <li>У канцы месяца адкрый альбом і перагледзь усё запар. Калі хочаш фільм, сабяры ролікі ў <strong>iMovie</strong> (бясплатная праграма Apple) або ствары фільм прама ў Фота.</li>
       </ol>
-      <p><strong>Плюсы:</strong> бясплатна, нічога ставіць не трэба.<br><strong>Мінусы:</strong> лёгка забыць зняць, відэа губляюцца сярод сотняў іншых кадраў, а нататкі да іх захоўваць няма дзе. На практыцы такі дзённік часта сканчаецца на другім тыдні.</p>
+      <p><strong>Плюсы:</strong> бясплатна, нічога ставіць не трэба.<br><strong>Мінусы:</strong> лёгка забыць зняць, відэа губляюцца сярод сотняў іншых кадраў, а нататкі можна пакінуць толькі ў подпісе. На практыцы такі дзённік часта сканчаецца на другім тыдні.</p>
       <h2>Спосаб 2. Праграма Дзённік ад Apple</h2>
       <p>На iPhone з iOS 17.2 і навейшай версіяй ёсць праграма <strong>Дзённік</strong> (Journal). У запіс можна дадаць тэкст, фота, відэа і аўдыя, а напамінанні прыходзяць па раскладзе або ў час, які Дзённік падбірае па тваім распарадку.</p>
       <ol>
@@ -110,14 +122,14 @@
       </ol>
       <p><strong>Плюсы:</strong> бясплатна, убудавана, сінхранізуецца праз iCloud.<br><strong>Мінусы:</strong> гэта ў першую чаргу дзённік для пісьма. Фільма з запісаў ён не зробіць, а напамінанне прыходзіць у прадказальны час, калі ты звычайна дома.</p>
       <h2>Спосаб 3. MimoDays: дзённік, які сам нагадвае ў выпадковы момант</h2>
-      <p><a href="/be/">MimoDays</a> створаны менавіта для відэадзённіка звычайных дзён. Галоўная ідэя — сюрпрыз: у выпадковы момант у выбраныя табой гадзіны прыходзіць апавяшчэнне. Ты адкладаеш справы і здымаеш тое, што навокал, проста зараз. Так у дзённік трапляюць не пастаноўчыя кадры, а сапраўдныя моманты: чарга ў краме, абед, вечаровая прагулка.</p>
+      <p>У <a href="/be/">MimoDays</a> ты выбіраеш гадзіны, калі хочаш атрымаць напамін. Дакладны час застаецца сюрпрызам. Можа, ты стаіш у чарзе ў краме або якраз абедаеш. Знімі пару секунд таго, што адбываецца. Заняты? Прапусці.</p>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/diary-01-today.jpg" alt="Галоўны экран MimoDays: сённяшні момант і сюрпрыз дня" width="552" height="1200" loading="lazy"></figure>
       <p>Што яшчэ ўмее:</p>
       <ul>
-        <li><strong>Абедзве камеры адначасова.</strong> Тое, што перад табой, і твой твар у маленькім акенцы, у адным моманце. Праз год ты ўбачыш не толькі, дзе быў, але і якім быў.</li>
+        <li><strong>Абедзве камеры адначасова.</strong> На iPhone, якія гэта падтрымліваюць, можна зняць тое, што было перад табой, і тое, што ты адчуваў у гэты момант.</li>
         <li><strong>Відэа да хвіліны, фота і моманты словамі.</strong> Калі здымаць няма чаго, можна проста запісаць пару радкоў.</li>
-        <li><strong>Нататкі і галасавыя нататкі</strong> да кожнага моманту. Голас праз год слухаць цікавей, чым чытаць тэкст.</li>
-        <li><strong>Убудаваны відэарэдактар.</strong> Выберы месяц, год, месца ці любы адрэзак часу, і MimoDays сабярэ фільм з тваіх відэа, подпісаў, нататак і галасоў. Абрэж яго, змяні парадак, дадай музыку і экспартуй, напрыклад у 9:16 для Reels або Shorts.</li>
+        <li><strong>Нататкі і галасавыя нататкі.</strong> Калі хочацца гаварыць, а не друкаваць, запішы галасавую нататку. На iOS 26 або навейшай версіі MimoDays можа ператварыць яе ў тэкст на 17 мовах.</li>
+        <li><strong>Убудаваны рэдактар фільмаў.</strong> Зрабі фільм пра месяц, год, падарожжа або месца. Дадай тэкст, налепкі і эфекты, надай яму выгляд «Старая плёнка» або запішы голас за кадрам. Можна выкарыстаць колькі песень і экспартаваць фільм без вадзяных знакаў, у тым ліку ў 9:16 для Reels або Shorts.</li>
         <li><strong>Каляндар, карта і «У гэты дзень».</strong> Відаць, якія дні запоўнены, дзе ты быў і што адбывалася роўна год назад.</li>
         <li><strong>Прыватна.</strong> Без акаўнта, стужкі, рэкламы і адсочвання. Твае моманты застаюцца на тваім iPhone, а рэзервовая копія — гэта файл, які ты захоўваеш сам.</li>
       </ul>
@@ -125,7 +137,7 @@
       <p><strong>Заняты і не можаш зняць?</strong> Проста прапусці. Тут няма серый, якія шкада перарываць, і няма напамінанняў пра прапушчаны дзень.</p>
       <p class="guide-store"><a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-en.svg" alt="Спампуйце ў App Store" width="120" height="40"></a></p>
       <h2>Што здымаць у відэадзённік</h2>
-      <p>Самая частая праблема — «сёння нічога цікавага». Але цікавае якраз звычайнае. Некалькі ідэй:</p>
+      <p>У дні, калі нічога асаблівага не адбываецца, паспрабуй зняць тое, што бачыш так часта, што ўжо ледзь заўважаеш.</p>
       <ul>
         <li>від з твайго акна раніцай — праз год убачыш, як мяняліся поры года;</li>
         <li>тое, што ты еш ці гатуеш;</li>
@@ -140,12 +152,12 @@
         <li><strong>Здымай каротка.</strong> 5–15 секунд досыць. Доўгія відэа лень здымаць і лень пераглядаць.</li>
         <li><strong>Не чакай ідэальнага кадра.</strong> Нераўнамернае святло і смазаны рух — нармальна, гэта жывы дзень.</li>
         <li><strong>Пакідай гук.</strong> Ён вяртае ў момант мацней за малюнак.</li>
-        <li><strong>Дадавай пару слоў.</strong> Праз паўгода ты не ўспомніш, чаму гэта было важна.</li>
-        <li><strong>Не караць сябе за пропускі.</strong> Дзённік з прабеламі лепшы за кінуты.</li>
+        <li><strong>Дадай пару слоў.</strong> Праз паўгода «наш апошні сняданак у старой кватэры» можа растлумачыць, навошта ты зняў кухонны стол.</li>
+        <li><strong>Прапусці дзень, калі заняты.</strong> Вяртайся, калі захочаш.</li>
         <li><strong>Раз на месяц сабірай фільм.</strong> Гэта лепшая ўзнагарода: за хвіліну пераглядаеш цэлы месяц.</li>
       </ol>
       <h2>Як сабраць фільм з відэадзённіка</h2>
-      <p>У спосабе 1 ролікі давядзецца сабраць уручную ў iMovie. У MimoDays гэта робіцца за хвіліну: адкрый «Фільмы» › «Новы фільм», выберы перыяд — напрыклад, мінулы месяц, — і MimoDays сабярэ фільм з тваіх момантаў з датамі, месцамі і галасавымі нататкамі. Далей можна паправіць яго ў рэдактары і захаваць у Фота або падзяліцца.</p>
+      <p>Можна зрабіць фільм у «Фота» або сабраць кліпы ў iMovie. У MimoDays адкрый «Фільмы › Новы фільм» і выберы, напрыклад, мінулы месяц. MimoDays збярэ твае моманты разам. Потым можна дадаць музыку, запісаць голас за кадрам або паспрабаваць іншы выгляд, перш чым захаваць фільм або падзяліцца ім.</p>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/year-movie-01-editor.jpg" alt="Рэдактар фільмаў MimoDays: кліпы месяца на шкале часу" width="552" height="1200" loading="lazy"></figure>
       <p>Да Новага года атрымаецца фільм пра цэлы год — падарунак сабе, які ніхто іншы не зробіць.</p>
       <h2>Частыя пытанні</h2>
@@ -153,17 +165,28 @@
       <p><strong>Абавязкова здымаць кожны дзень?</strong><br>Не. Нават тры-чатыры моманты ў тыдзень складаюцца ў добрую гісторыю за год.</p>
       <p><strong>Хто ўбачыць мае відэа?</strong><br>У спосабах 1 і 3 — толькі ты. У MimoDays няма стужкі і акаўнта, моманты застаюцца на тваім iPhone.</p>
 
-      <p><a href="/be/guides/">Усе артыкулы</a></p>
+      </div>
     </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">Пачні відэадзённік сёння.</h2>
-          <p class="lead">Бясплатна, без акаўнта і рэкламы.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-en.svg" alt="Спампуйце ў App Store" width="120" height="40"></a>
+        <h2 class="h2" id="cards-title">Чытаць далей</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/train.webp" alt="" width="440" height="319" loading="lazy"><h3><a href="/be/guides/1-second-everyday-alternatives/">Аналогі 1 Second Everyday</a></h3><p>Чым замяніць 1 Second Everyday на iPhone: Фота і iMovie, Apple Journal, Day One і MimoDays. Што ўмее кожны, колькі каштуе і каму што падыдзе.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dinner.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/be/guides/private-bereal-for-yourself/">BeReal без сяброў: асабісты BeReal толькі для цябе</a></h3><p>Падабаецца ідэя BeReal, але не хочацца паказваць дзень сябрам? Як захаваць сюрпрыз і фота з дзвюх камер, але пакінуць моманты толькі сабе.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/market.webp" alt="" width="380" height="443" loading="lazy"><h3><a href="/be/guides/everyday-life-video-reels-tiktok/">Відэа пра звычайнае жыццё для TikTok, Reels і Stories</a></h3><p>Ролік «мой месяц» або «дзень з майго жыцця» для TikTok, Reels і Stories: матэрыял, мантаж у 9:16, гук, подпісы і фарматы, якія глядзяць.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">Пачні відэадзённік сёння.</h2>
+            <p class="lead">Бясплатна, без акаўнта і рэкламы.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-en.svg" alt="Спампуйце ў App Store" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

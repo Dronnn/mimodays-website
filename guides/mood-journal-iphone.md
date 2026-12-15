@@ -1,14 +1,14 @@
 ---
 slug: mood-journal-iphone
 order: 15
-published: 2099-12-31
+published: 2026-12-25
 title: Mood journal on iPhone: how to track your mood without a spreadsheet
 description: Three ways to keep a mood journal on iPhone: the built-in Health app, a few words a day, and moods attached to real moments. What to log, and how to see patterns.
 ---
 
 # How to keep a mood journal on iPhone
 
-A mood journal answers a simple question: how have I actually been? Not how you remember it at the end of a long week, but day by day. After a month you start to see what lifts you and what drags you down: sleep, people, places, the weather, work.
+At the end of a hard week, it’s easy to forget that Tuesday was lovely. A mood journal helps you remember how you felt each day. After a month, you might notice that you often feel better on days when you’ve slept well.
 
 Here are three ways to keep one on iPhone, from the most minimal to the most personal, and a few tips that make the habit stick.
 
@@ -18,9 +18,9 @@ You don’t need much. Every good mood journal comes down to three things:
 
 1. **How you feel**, on a short scale. Five steps is plenty: from great to heavy.
 2. **When**. A time of day matters: many people feel different in the morning and in the evening.
-3. **A little context**. One line, a tag, or a picture of where you were. Without context, a low day is just a dot. With it, you can see why.
+3. **A little context.** Add a tag, a photo or a few words about what happened. Even “slept badly last night” can help when you look back.
 
-Keep it short. A mood journal you fill in in ten seconds will last longer than a diary you need half an hour for.
+Keep it short. If an entry takes ten seconds instead of half an hour, you’re more likely to keep going.
 
 ## Option 1. State of Mind in the Health app
 
@@ -33,11 +33,11 @@ Since iOS 17 the Health app has a built-in mood log.
 You can also log from an Apple Watch with the Mindfulness app.
 
 **Good for:** quick taps, charts in Health, reminders.
-**Not so good for:** remembering what actually happened. A year later “Pleasant, work” tells you very little.
+**Not so good for:** remembering what actually happened. You can add a note, but a year later “Pleasant, work” and a line of text tell you little about the day.
 
 ## Option 2. A few words a day
 
-The oldest method works too: one line a day in Notes or any journal app. Start with a word for the mood, then one sentence about the day.
+Open Notes or any journal app and write one line a day. Start with a word for how you feel, then add a sentence about your day.
 
 *Calm. Long walk after lunch, finally finished the report.*
 
@@ -48,17 +48,17 @@ Add the same few tags each time, like #sleep, #friends or #work, and later you c
 
 ## Option 3. Moods attached to real moments
 
-The most personal way is to attach a mood to what you saw and did, not to an empty day. A photo of the street, a short video of your friends laughing, a voice note on the way home, each with how it felt.
+Say you took a short video of your friends laughing over dinner. You can save how you felt alongside the video. Or record a voice note on the way home while the evening is still fresh in your mind.
 
-This is how mood works in **MimoDays**, a private photo and video diary for iPhone and iPad. At a random moment within the hours you choose, a surprise notification arrives, and you capture what’s around you: a photo, a video, or a moment in words. When you save it, tap **Mood** and pick one of five: Joyful, Calm, Okay, Low or Heavy.
+**MimoDays** is a private photo and video diary for iPhone and iPad. You choose the hours, and the app sends you a surprise notification at a random time within them. Busy? Skip it. Otherwise, take a photo, record a video or write a few words. When you save the moment, tap **Mood** and choose one of five faces: Joyful, Calm, Okay, Low or Heavy.
 
-Only you set the mood. MimoDays never guesses it, and nothing leaves your phone: there’s no account and no tracking.
+You choose the mood yourself. MimoDays never guesses how you feel. Your diary stays on your phone. There’s no account and no tracking.
 
 Nothing to film? On Today, tap Add a moment, then Log a mood: pick one of the five faces and add a few words if you like.
 
 ![Log a mood in MimoDays: a Joyful card with a few words, a place and the time](/assets/guides/mood-01-log.jpg)
 
-Later, in Search, tap Filters, then Mood, to see all your calm moments or all your heavy days at once. Each mood stays with the moment it belongs to, so you see not only how you felt, but where you were and who you were with.
+Later, open Search, tap Filters, then Mood. Choose Calm, for example, and look through the moments you saved. You might find that quite a few were on walks with the same friend.
 
 MimoDays is free, with every feature open and no subscription.
 
@@ -70,15 +70,15 @@ After two or three weeks, look back:
 
 - **Which places and people come with your best moods?** Filter for Joyful and look at the pictures.
 - **When do the low days come?** Mondays, after short nights, in the evenings?
-- **What helped?** A walk, a call, a meal with someone. Do more of that on purpose.
+- **What helped?** If you often felt better after a walk, try making time for one this week.
 
-Don’t judge the entries. A mood journal isn’t a score. Low and heavy days are part of every honest record.
+Don’t judge the entries. It’s okay to have several Low or Heavy days in a row: they’re part of every honest record.
 
 ## Tips that keep the habit
 
-- **Log in the moment**, not from memory in the evening. Memory smooths everything into “fine”.
+- **Log how you feel while it’s fresh.** By bedtime, you might have forgotten how good you felt at lunch.
 - **Use the same scale** every time, so days can be compared.
-- **Keep one line of context.** It’s what turns a dot into a memory.
+- **Add a few words about what happened.** “First coffee with Anna in months” is enough.
 - **Miss a day? Just go on.** A journal with gaps is still far better than no journal.
 
 ## Frequently asked questions

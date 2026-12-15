@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/compare/bereal/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/compare/bereal/">
@@ -57,7 +60,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MimoDays", "item": "https://mimodays.com/hy/"}, {"@type": "ListItem", "position": 2, "name": "Համեմատություն", "item": "https://mimodays.com/hy/compare/"}, {"@type": "ListItem", "position": 3, "name": "MimoDays vs BeReal", "item": "https://mimodays.com/hy/compare/bereal/"}]}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">Անցնել բովանդակությանը</a>
 
   <header class="site-header">
@@ -83,63 +86,97 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Համեմատություն</p>
-      <h1>MimoDays vs BeReal</h1>
-      <p class="intro">BeReal-ն օրը մեկ անգամ բոլորին նույն ծանուցումն է ուղարկում և քո առջևի ու հետևի տեսախցիկների լուսանկարը կիսում է ընկերներիդ հետ։ MimoDays-ը վերցրել է անակնկալն և երկու տեսախցիկը, բայց պահը պահում է միայն քեզ համար։</p>
-      <h2>Կողք կողքի</h2>
-      <div class="compare-table cut" data-radius="24" data-amp="3" role="region" tabindex="0" aria-labelledby="compare-caption">
-        <table>
-          <caption class="visually-hidden" id="compare-caption">MimoDays-ն և BeReal-ը կողք կողքի</caption>
-          <thead>
-            <tr><td></td><th scope="col">MimoDays</th><th scope="col">BeReal</th></tr>
-          </thead>
-          <tbody>
-              <tr><th scope="row">Գին</th><td>Անվճար են բոլոր հնարավորությունները։ Կամավոր նվիրատվությունն ոչինչ չի բացում։</td><td>Անվճար, գովազդով։ ԱՄՆ-ում կա վճարովի No Ads տարբերակ։</td></tr>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/hy/compare/">Համեմատություն</a></p>
+          <h1 class="h1" id="page-title">MimoDays vs BeReal</h1>
+          <p class="lead">Օրը մեկ անգամ BeReal-ը քեզ անակնկալ ծանուցում է ուղարկում։ Երկու տեսախցիկով լուսանկար ես անում և կիսվում ընկերներիդ հետ։ MimoDays-ը քեզ նույն անակնկալն է տալիս, բայց պահը մնում է քո անձնական օրագրում։ Այն iPhone-ներում, որոնք դա աջակցում են, երկու տեսախցիկներն էլ նկարում են այն, ինչ դիմացդ էր, և այն, թե ինչպես էիր զգում։</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/dinner.webp" alt="" width="349" height="383"><img src="/assets/home/coffee.webp" alt="" width="540" height="362"><img src="/assets/home/hike.webp" alt="" width="440" height="458"></div></div>
+      </div>
+    </section>
+
+    <section class="cmp" aria-labelledby="side-title">
+      <div class="wrap">
+        <h2 class="h2" id="side-title">Կողք կողքի</h2>
+        <div class="compare-table cut" data-radius="28" data-amp="4" role="region" tabindex="0" aria-labelledby="compare-caption">
+          <table>
+            <caption class="visually-hidden" id="compare-caption">MimoDays-ն և BeReal-ը կողք կողքի</caption>
+            <thead>
+              <tr><td></td><th scope="col">MimoDays</th><th scope="col">BeReal</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Գին</th><td>Բոլոր հնարավորություններն անվճար են։ Կամավոր նվիրատվությունը պարտադիր չէ և ոչինչ չի բացում։</td><td>Անվճար, գովազդով։ ԱՄՆ-ում կա վճարովի No Ads տարբերակ։</td></tr>
               <tr><th scope="row">Անհրաժեշտ է հաշիվ</th><td>Ոչ</td><td>Այո․ հեռախոսահամար, անուն, էլ․ փոստ և ծննդյան ամսաթիվ</td></tr>
               <tr><th scope="row">Որտեղ են պահվում պահերը</th><td>Քո iPhone-ում։ Պահուստային պատճենները ֆայլեր են, որոնք դու ես պահում։</td><td>BeReal-ի սերվերներում</td></tr>
-              <tr><th scope="row">Հիշեցում պատահական պահի</th><td>Այո, հենց դա է գաղափարը․ անակնկալ պատահական պահի</td><td>Այո, օրը մեկ անգամ, հրապարակելու համար՝ երկու րոպե</td></tr>
+              <tr><th scope="row">Հիշեցում պատահական պահի</th><td>Այո, պատահական ժամանակ՝ քո ընտրած ժամերի ընթացքում</td><td>Այո, օրը մեկ անգամ՝ ժամանակին հրապարակելու համար երկու րոպե․ ուշ հրապարակելը նույնպես թույլատրվում է</td></tr>
               <tr><th scope="row">Երկու տեսախցիկ միաժամանակ</th><td>Այո, այն iPhone-ներում, որոնք կարող են երկուսն էլ միասին օգտագործել</td><td>Այո</td></tr>
-              <tr><th scope="row">Ինչ կարող ես պահել</th><td>Լուսանկարներ, տեսանյութեր և պահեր բառերով՝ գրառումներով և ձայնային գրառումներով</td><td>Լուսանկարներ և տեսանյութեր՝ մակագրություններով</td></tr>
-              <tr><th scope="row">Ֆիլմեր քո պահերից</th><td>Այո․ ամիս, տարի, վայր կամ ցանկացած ժամանակահատված</td><td>Նշված չէ</td></tr>
+              <tr><th scope="row">Ինչ կարող ես պահել</th><td>Լուսանկարներ, տեսանյութեր, բառերով պահեր, ձայնային գրառումներ և տրամադրություններ</td><td>Լուսանկարներ և տեսանյութեր՝ մակագրություններով</td></tr>
+              <tr><th scope="row">Ֆիլմեր քո պահերից</th><td>Այո․ ամիս, տարի, ճանապարհորդություն կամ վայր՝ երաժշտությամբ, տեքստով, էֆեկտներով և ձայնադրումներով։ Առանց ջրանիշի։</td><td>Նշված չէ</td></tr>
               <tr><th scope="row">Մեկ վայրկյան օրական</th><td>Այո</td><td>Նշված չէ</td></tr>
               <tr><th scope="row">Այս օրը</th><td>Այո</td><td>Քո հրապարակումների Memories արխիվ</td></tr>
               <tr><th scope="row">Վայրերի քարտեզ</th><td>Այո</td><td>Նշված չէ</td></tr>
-              <tr><th scope="row">Սոցիալական լրահոս</th><td>Չկա</td><td>Այո․ ընկերներ, բացահայտումների լրահոս և զրուցարան</td></tr>
+              <tr><th scope="row">Սոցիալական լրահոս</th><td>Չկա</td><td>Այո․ ընկերներ, «Ընկերների ընկերներ» և զրուցարան</td></tr>
               <tr><th scope="row">Գովազդ և հետևում</th><td>Չկա</td><td>Գովազդ անվճար տարբերակում</td></tr>
               <tr><th scope="row">Սարքեր</th><td>iPhone և iPad</td><td>iPhone և Android</td></tr>
               <tr><th scope="row">Լեզուներ</th><td>22</td><td>Ստուգված չէ</td></tr>
-          </tbody>
-        </table>
+            </tbody>
+          </table>
+        </div>
+        <p class="compare-note">Ստուգել եմ յուրաքանչյուր հավելվածի App Store-ի էջը և կայքը 2026 թ․ դեկտեմբերի 1-ին։ Գները ԱՄՆ դոլարով են։ «Նշված չէ» նշանակում է, որ ո՛չ App Store-ի էջում, ո՛չ կայքում դրա մասին ոչինչ չեմ գտել։</p>
       </div>
-      <p class="compare-note">Ստուգված է 2026 թ․ դեկտեմբերի 1-ին՝ յուրաքանչյուր հավելվածի App Store-ի էջում և կայքում։ Գները ԱՄՆ դոլարով են։ «Նշված չէ» նշանակում է, որ ո՛չ App Store-ի էջում, ո՛չ կայքում դրա մասին ոչինչ չի ասվում։</p>
-      <h2>Ինչում է ուժեղ BeReal-ը</h2>
-      <ul>
-        <li>Այն ստեղծված է ընկերների համար․ տեսնում ես, թե ինչ են նրանք անում հենց հիմա։</li>
-        <li>Այն հայտնի է իր ամենօրյա ծանուցումով և առջևի ու հետևի տեսախցիկներով արված լուսանկարով։</li>
-      </ul>
-      <h2>Ինչով է MimoDays-ը տարբերվում</h2>
-      <ul>
-        <li>Այն միայն քեզ համար է․ ո՛չ ընկերներ, ո՛չ լրահոս, ո՛չ հետևորդներ, ո՛չ հավանումներ։</li>
-        <li>Առանց հաշվի, գովազդի և հետևման։ Քո պահերը մնում են քո iPhone-ում։</li>
-        <li>Երկու րոպեում շտապելու կարիք չկա։ Զբաղվա՞ծ ես։ Բաց թող, ոչինչ չի կորչի։</li>
-        <li>Տեսանյութեր, գրառումներ և ձայնային գրառումներ, պահերը դառնում են ֆիլմեր, կան նաև «Այս օրը» և քարտեզ։</li>
-      </ul>
-      <h2>Որն է քեզ համար</h2>
-      <p>Եթե ուզում ես օրդ կիսել ընկերների հետ, BeReal-ը հենց դրա համար է ստեղծված։ Եթե ուզում ես նույն անակնկալը, բայց անձնական օրագիր, որը միայն քոնն է, փորձիր MimoDays-ը։</p>
-      <p class="compare-note">BeReal-ն իր սեփականատիրոջ ապրանքային նշանն է։ MimoDays-ը դրա հետ կապված չէ։ Ինչ-որ բան հնացե՞լ է։ Գրիր <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a> հասցեին։</p>
-      <p><a href="/hy/compare/">Բոլոր համեմատությունները</a></p>
-    </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    </section>
+
+    <section class="cmp-two">
+      <div class="wrap cmp-two__row">
+        <div class="cmp-card cmp-card--them cut" data-radius="30" data-amp="4">
+          <h2 class="h3">Ինչում է ուժեղ BeReal-ը</h2>
+          <ul>
+            <li>Ընկերներիդ օրվանից մի փոքրիկ պատառիկ ես տեսնում՝ նույնիսկ եթե նրանք պարզապես ընթրիք են պատրաստում։</li>
+            <li>Դու և ընկերներդ ստանում եք նույն ամենօրյա անակնկալը։ Երկու տեսախցիկներն էլ նկարում են պահը։</li>
+          </ul>
+        </div>
+        <div class="cmp-card cmp-card--us cut" data-radius="30" data-amp="4">
+          <h2 class="h3">Ինչով է MimoDays-ը տարբերվում</h2>
+          <ul>
+            <li>Ուրիշ ոչ ոք չի տեսնում քո օրագիրը։ Լրահոս չկա, որին պետք է հետևես։</li>
+            <li>Քո պահերը մնում են քո iPhone-ում։ Հաշիվ պետք չէ, իսկ հավելվածում գովազդ կամ վերլուծական գործիքներ չկան։</li>
+            <li>Երկու րոպեի ժամանակաչափ չկա։ Զբաղվա՞ծ ես։ Բաց թող՝ ոչինչ չի կորչի։</li>
+            <li>Կարող ես տեսանյութ նկարել, գրառում գրել կամ ձայնային գրառում թողնել։ Ամիսը կամ ճանապարհորդությունը վերածիր ֆիլմի և ավելացրու երաժշտություն կամ ձայնադրում։ Կարող ես նաև հին պահերը գտնել քարտեզի վրա կամ նորից տեսնել «Այս օրը» բաժնում։</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="prose cmp-which">
+      <div class="wrap prose__col">
+        <h2>Որն է քեզ համար</h2>
+        <p>Ընտրիր BeReal-ը, եթե ուզում ես տեսնել, թե ինչ են անում ընկերներդ, և կիսվել նրանց հետ քո օրով։ Ընտրիր MimoDays-ը, եթե նախընտրում ես այդ պահերը պահել քեզ համար և ֆիլմ սարքել, որ մեկ տարի անց դիտես։</p>
+        <p class="compare-note">BeReal-ն իր սեփականատիրոջ ապրանքային նշանն է։ MimoDays-ը դրա հետ կապված չէ։ Ինչ-որ բան հնացե՞լ է։ Գրիր <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a> հասցեին։</p>
+      </div>
+    </section>
+
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">Մի սովորական օր։ <br>Պահելու արժանի պատմություն։</h2>
-          <p class="lead">Սկսիր MimoDays-ի հետ հավաքել կյանքիդ փոքրիկ պատառները։</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-en.svg" alt="Ներբեռնեք App Store-ից" width="120" height="40"></a>
-            <span class="hand">Իրական կյանքի համար, ոչ միայն լավագույն կադրերի։</span>
+        <h2 class="h2" id="cards-title">Կարդա նաև</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/coffee.webp" alt="" width="540" height="362" loading="lazy"><h3><a href="/hy/compare/day-one/">MimoDays vs Day One</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/train.webp" alt="" width="440" height="319" loading="lazy"><h3><a href="/hy/compare/journey/">MimoDays vs Journey</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/rain.webp" alt="" width="349" height="476" loading="lazy"><h3><a href="/hy/compare/daylio/">MimoDays vs Daylio</a></h3></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">Ի՞նչ կուզենաս<br>հիշել այսօրվա մասին։</h2>
+            <p class="lead">Սկսիր մեկ փոքրիկ պատառից։</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-en.svg" alt="Ներբեռնեք App Store-ից" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

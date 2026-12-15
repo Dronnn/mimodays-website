@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/guides/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/guides/">
@@ -57,7 +60,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MimoDays", "item": "https://mimodays.com/ru/"}, {"@type": "ListItem", "position": 2, "name": "Статьи: видеодневник, фильмы и повседневные моменты", "item": "https://mimodays.com/ru/guides/"}]}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">Перейти к содержимому</a>
 
   <header class="site-header">
@@ -83,33 +86,43 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Статьи</p>
-      <h1>Статьи: видеодневник, фильмы и повседневные моменты</h1>
-      <p class="intro">Как вести видеодневник на iPhone, сделать фильм о своём месяце или годе и сохранить повседневные моменты только для себя.</p>
-      <ul class="compare-list">
-        <li class="compare-list__item cut" data-radius="22" data-amp="3"><a href="/ru/guides/video-diary-iphone/">Как вести видеодневник на iPhone</a></li>
-        <li class="compare-list__item cut" data-radius="22" data-amp="3"><a href="/ru/guides/1-second-everyday-alternatives/">Альтернативы 1 Second Everyday</a></li>
-        <li class="compare-list__item cut" data-radius="22" data-amp="3"><a href="/ru/guides/private-bereal-for-yourself/">BeReal без друзей: личный BeReal только для себя</a></li>
-        <li class="compare-list__item cut" data-radius="22" data-amp="3"><a href="/ru/guides/everyday-life-video-reels-tiktok/">Видео об обычной жизни для TikTok, Reels и Stories</a></li>
-        <li class="compare-list__item cut" data-radius="22" data-amp="3"><a href="/ru/guides/year-in-review-video-iphone/">Как сделать видео с итогами года на iPhone</a></li>
-        <li class="compare-list__item cut" data-radius="22" data-amp="3"><a href="/ru/guides/dual-camera-iphone/">Две камеры на iPhone: фронтальная и основная одновременно</a></li>
-        <li class="compare-list__item cut" data-radius="22" data-amp="3"><a href="/ru/guides/video-diary-prompts/">30 идей для видеодневника про обычные дни</a></li>
-        <li class="compare-list__item cut" data-radius="22" data-amp="3"><a href="/ru/guides/private-diary-app-iphone/">Как вести личный дневник на iPhone</a></li>
-        <li class="compare-list__item cut" data-radius="22" data-amp="3"><a href="/ru/guides/photo-a-day-challenge/">Фото каждый день: челлендж 2027</a></li>
-        <li class="compare-list__item cut" data-radius="22" data-amp="3"><a href="/ru/guides/1-second-a-day-video/">Как сделать видео «Одна секунда в день» за 2027 год</a></li>
-      </ul>
-    </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Статьи</p>
+          <h1 class="h1" id="page-title">Статьи: видеодневник, фильмы и повседневные моменты</h1>
+          <p class="lead">Как вести видеодневник на iPhone, сделать фильм о своём месяце или годе и сохранить повседневные моменты только для себя.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/rain.webp" alt="" width="349" height="476"><img src="/assets/home/picnic.webp" alt="" width="380" height="413"><img src="/assets/home/cake.webp" alt="" width="400" height="527"></div></div>
+      </div>
+    </section>
+
+    <section class="reads reads--list">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">Обычный день. <br>История на память.</h2>
-          <p class="lead">Начни собирать кусочки жизни с MimoDays.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-ru.svg" alt="Загрузите в App Store" width="120" height="40"></a>
-            <span class="hand">Для настоящей жизни, а не подборки лучших кадров.</span>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/coffee.webp" alt="" width="540" height="362" loading="lazy"><h3><a href="/ru/guides/video-diary-iphone/">Как вести видеодневник на iPhone</a></h3><p>Видеодневник на iPhone без лишних усилий: Камера и Фото, Apple Journal и MimoDays. Что снимать, сколько и как собрать из него фильм.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/train.webp" alt="" width="440" height="319" loading="lazy"><h3><a href="/ru/guides/1-second-everyday-alternatives/">Альтернативы 1 Second Everyday</a></h3><p>Чем заменить 1 Second Everyday на iPhone: Фото и iMovie, Apple Journal, Day One и MimoDays. Что умеет каждое, сколько стоит и кому что подойдёт.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dinner.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/ru/guides/private-bereal-for-yourself/">BeReal без друзей: личный BeReal только для себя</a></h3><p>Нравится идея BeReal, но не хочется показывать день друзьям? Как сохранить сюрприз и фото с двух камер, но оставить моменты только себе.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/market.webp" alt="" width="380" height="443" loading="lazy"><h3><a href="/ru/guides/everyday-life-video-reels-tiktok/">Видео об обычной жизни для TikTok, Reels и Stories</a></h3><p>Ролик «мой месяц» или «день из жизни» для TikTok, Reels и Stories: где взять кадры, как собрать их в 9:16, звук, подписи и форматы, которые смотрят.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/snow.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/ru/guides/year-in-review-video-iphone/">Как сделать видео с итогами года на iPhone</a></h3><p>Три способа сделать видео «мой год» на iPhone: воспоминание в Фото, iMovie вручную и MimoDays. Где найти клипы, какой длины делать, музыка и подписи.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/hike.webp" alt="" width="440" height="458" loading="lazy"><h3><a href="/ru/guides/dual-camera-iphone/">Две камеры на iPhone: фронтальная и основная одновременно</a></h3><p>Может ли iPhone снимать фронтальной и основной камерой сразу? Что умеет встроенная Камера, как снять оба ракурса в одном кадре и что снимать.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/rain.webp" alt="" width="349" height="476" loading="lazy"><h3><a href="/ru/guides/video-diary-prompts/">30 идей для видеодневника про обычные дни</a></h3><p>30 простых идей для видеодневника на обычные дни: утро, улица, люди, дом, чувства и времена года. Плюс советы, как ими пользоваться, чтобы привычка прижилась.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/cat.webp" alt="" width="440" height="475" loading="lazy"><h3><a href="/ru/guides/private-diary-app-iphone/">Как вести личный дневник на iPhone</a></h3><p>Что на самом деле значит «приватный» для дневника на iPhone: где живут записи, аккаунты, трекеры и блокировки. Встроенные варианты и чек-лист.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/blossom.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/ru/guides/photo-a-day-challenge/">Фото каждый день: челлендж 2027</a></h3><p>Как провести челлендж «одно фото в день» в 2027 году: простые правила, 31 задание на январь, где хранить фото на iPhone и как продержаться после второй недели.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dog.webp" alt="" width="319" height="464" loading="lazy"><h3><a href="/ru/guides/1-second-a-day-video/">Как сделать видео «Одна секунда в день» за 2027 год</a></h3><p>Как сделать видео «Одна секунда в день» с 1 января: вручную с Камерой, Фото и iMovie или в MimoDays. И советы на первую неделю.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">Что тебе хочется <br>запомнить о сегодняшнем дне?</h2>
+            <p class="lead">Начни с одного маленького кусочка.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-ru.svg" alt="Загрузите в App Store" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

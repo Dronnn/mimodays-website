@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/compare/day-one/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/compare/day-one/">
@@ -57,7 +60,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MimoDays", "item": "https://mimodays.com/pl/"}, {"@type": "ListItem", "position": 2, "name": "Porównaj", "item": "https://mimodays.com/pl/compare/"}, {"@type": "ListItem", "position": 3, "name": "MimoDays vs Day One", "item": "https://mimodays.com/pl/compare/day-one/"}]}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">Przejdź do treści</a>
 
   <header class="site-header">
@@ -83,25 +86,34 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Porównanie</p>
-      <h1>MimoDays vs Day One</h1>
-      <p class="intro">Day One to znany dziennik do pisania, z synchronizacją na wielu urządzeniach. MimoDays to dziennik, w którym najważniejszy jest aparat: niespodzianka prosi o szybkie ujęcie, a chwile stają się filmami.</p>
-      <h2>Zestawienie</h2>
-      <div class="compare-table cut" data-radius="24" data-amp="3" role="region" tabindex="0" aria-labelledby="compare-caption">
-        <table>
-          <caption class="visually-hidden" id="compare-caption">MimoDays i Day One w zestawieniu</caption>
-          <thead>
-            <tr><td></td><th scope="col">MimoDays</th><th scope="col">Day One</th></tr>
-          </thead>
-          <tbody>
-              <tr><th scope="row">Cena</th><td>Za darmo, wszystkie funkcje. Dobrowolny napiwek niczego nie odblokowuje.</td><td>Darmowy plan Basic. Silver kosztuje $49.99 rocznie, Gold $74.99 rocznie.</td></tr>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/pl/compare/">Porównaj</a></p>
+          <h1 class="h1" id="page-title">MimoDays vs Day One</h1>
+          <p class="lead">Day One to dziennik do pisania. Wpis możesz zacząć na telefonie i dokończyć na Macu. MimoDays to dziennik wideo. Zaskakuje cię przypomnieniem, żebyś sfilmował kawałek swojego dnia. Później możesz zamienić te klipy w film.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/coffee.webp" alt="" width="540" height="362"><img src="/assets/home/train.webp" alt="" width="440" height="319"><img src="/assets/home/blossom.webp" alt="" width="349" height="383"></div></div>
+      </div>
+    </section>
+
+    <section class="cmp" aria-labelledby="side-title">
+      <div class="wrap">
+        <h2 class="h2" id="side-title">Zestawienie</h2>
+        <div class="compare-table cut" data-radius="28" data-amp="4" role="region" tabindex="0" aria-labelledby="compare-caption">
+          <table>
+            <caption class="visually-hidden" id="compare-caption">MimoDays i Day One w zestawieniu</caption>
+            <thead>
+              <tr><td></td><th scope="col">MimoDays</th><th scope="col">Day One</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Cena</th><td>Wszystkie funkcje są za darmo. Napiwek jest dobrowolny i niczego nie odblokowuje.</td><td>Darmowy plan Basic. Silver kosztuje $49.99 rocznie, Gold $74.99 rocznie.</td></tr>
               <tr><th scope="row">Wymaga konta</th><td>Nie</td><td>Do synchronizacji i kopii zapasowych</td></tr>
               <tr><th scope="row">Gdzie są twoje chwile</th><td>Na twoim iPhonie. Kopie zapasowe to pliki, które zachowujesz.</td><td>W chmurze Day One, z szyfrowaniem end-to-end</td></tr>
-              <tr><th scope="row">Przypomnienie w losowej chwili</th><td>Tak, właśnie o to chodzi: niespodzianka w losowej chwili</td><td>Przypomnienia; o losowej porze nie wspomniano</td></tr>
+              <tr><th scope="row">Przypomnienie w losowej chwili</th><td>Tak, o losowej porze w wybranych przez ciebie godzinach</td><td>Przypomnienia, ale o losowej porze nie wspomniano</td></tr>
               <tr><th scope="row">Oba aparaty naraz</th><td>Tak, na iPhone’ach, które mogą używać obu naraz</td><td>Nie wspomniano</td></tr>
-              <tr><th scope="row">Co możesz zachować</th><td>Zdjęcia, wideo i chwile słowami, z notatkami i notatkami głosowymi</td><td>Tekst i zdjęcia; wideo i audio w płatnym planie</td></tr>
-              <tr><th scope="row">Filmy z twoich chwil</th><td>Tak: miesiąc, rok, miejsce lub dowolny okres</td><td>Nie wspomniano</td></tr>
+              <tr><th scope="row">Co możesz zachować</th><td>Zdjęcia, wideo, chwile słowami, notatki głosowe i nastroje</td><td>Tekst i zdjęcia; wideo i audio w płatnym planie</td></tr>
+              <tr><th scope="row">Filmy z twoich chwil</th><td>Tak: miesiąc, rok, podróż lub miejsce, z muzyką, tekstem, efektami i lektorem. Bez znaku wodnego.</td><td>Nie wspomniano</td></tr>
               <tr><th scope="row">Jedna sekunda dziennie</th><td>Tak</td><td>Nie wspomniano</td></tr>
               <tr><th scope="row">Tego dnia</th><td>Tak</td><td>Tak</td></tr>
               <tr><th scope="row">Mapa miejsc</th><td>Tak</td><td>Tak</td></tr>
@@ -109,38 +121,63 @@
               <tr><th scope="row">Reklamy i śledzenie</th><td>Brak</td><td>Brak etykiety śledzenia na stronie w App Store</td></tr>
               <tr><th scope="row">Urządzenia</th><td>iPhone i iPad</td><td>iPhone, iPad, Mac, Android, przeglądarka i nie tylko</td></tr>
               <tr><th scope="row">Języki</th><td>22</td><td>26</td></tr>
-          </tbody>
-        </table>
+            </tbody>
+          </table>
+        </div>
+        <p class="compare-note">Sprawdzono 1 grudnia 2026 r. na stronie każdej aplikacji w App Store i na jej witrynie. Ceny w dolarach amerykańskich. „Nie wspomniano” oznacza, że nie udało się znaleźć tej informacji w żadnym z tych źródeł.</p>
       </div>
-      <p class="compare-note">Sprawdzono 1 grudnia 2026 r. na stronie każdej aplikacji w App Store i na jej witrynie. Ceny w dolarach amerykańskich. „Nie wspomniano” oznacza, że żadne z tych źródeł nic o tym nie mówi.</p>
-      <h2>Mocne strony Day One</h2>
-      <ul>
-        <li>To jeden z najbardziej znanych dzienników. W USA ma 4,8 gwiazdki z 119 tys. ocen.</li>
-        <li>Synchronizuje się między iPhone’em, iPadem, Makiem, Androidem i przeglądarką.</li>
-        <li>Możesz udostępnić dziennik wybranym osobom.</li>
-      </ul>
-      <h2>Co MimoDays robi inaczej</h2>
-      <ul>
-        <li>Nie musisz siadać do pisania. Niespodzianka prosi, by szybko uwiecznić to, co cię otacza.</li>
-        <li>Oba aparaty naraz: scena i twoja twarz w jednej chwili.</li>
-        <li>Filmy z twoich chwil.</li>
-        <li>Wideo i notatki głosowe są bezpłatne, jak każda funkcja. Bez konta.</li>
-      </ul>
-      <h2>Która aplikacja jest dla ciebie</h2>
-      <p>Jeśli piszesz długie wpisy i chcesz je mieć na każdym urządzeniu, Day One się sprawdzi. Jeśli wolisz łapać małe chwile na bieżąco i później obejrzeć je jako film, wypróbuj MimoDays.</p>
-      <p class="compare-note">Day One jest znakiem towarowym swojego właściciela. MimoDays nie jest z nim powiązane. Coś jest nieaktualne? Napisz na <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>.</p>
-      <p><a href="/pl/compare/">Wszystkie porównania</a></p>
-    </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    </section>
+
+    <section class="cmp-two">
+      <div class="wrap cmp-two__row">
+        <div class="cmp-card cmp-card--them cut" data-radius="30" data-amp="4">
+          <h2 class="h3">Mocne strony Day One</h2>
+          <ul>
+            <li>Day One ma 4,8 gwiazdki z 119 tys. ocen w amerykańskim App Store.</li>
+            <li>Synchronizuje się między iPhone’em, iPadem, Makiem, Androidem i przeglądarką.</li>
+            <li>Możesz udostępnić dziennik wybranym osobom.</li>
+          </ul>
+        </div>
+        <div class="cmp-card cmp-card--us cut" data-radius="30" data-amp="4">
+          <h2 class="h3">Co MimoDays robi inaczej</h2>
+          <ul>
+            <li>Ty wybierasz godziny. MimoDays wybiera losową porę i przypomina ci, żebyś sfilmował to, co cię otacza. Zajęty? Pomiń. Niczego nie tracisz.</li>
+            <li>Oba aparaty naraz: to, co przed tobą, i to, co czułeś, w jednej chwili.</li>
+            <li>Zamień miesiąc albo podróż w film. Dodaj ulubione piosenki, opowiedz historię własnym głosem albo spraw, żeby nad ostatnią sceną padał śnieg.</li>
+            <li>Możesz bezpłatnie nagrywać wideo i notatki głosowe. Nie potrzebujesz konta.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="prose cmp-which">
+      <div class="wrap prose__col">
+        <h2>Która aplikacja jest dla ciebie</h2>
+        <p>Jeśli lubisz pisać długie wpisy i czytać je na różnych urządzeniach, Day One będzie dobrym wyborem. Jeśli wolisz sfilmować kilka sekund drogi do domu i obejrzeć razem cały miesiąc takich spacerów, wypróbuj MimoDays.</p>
+        <p class="compare-note">Day One jest znakiem towarowym swojego właściciela. MimoDays nie jest z nim powiązane. Coś jest nieaktualne? Napisz na <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>.</p>
+      </div>
+    </section>
+
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">Zwykły dzień. <br>Historia warta zachowania.</h2>
-          <p class="lead">Zacznij zbierać małe chwile z MimoDays.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-pl.svg" alt="Pobierz z App Store" width="120" height="40"></a>
-            <span class="hand">Dla prawdziwego życia, nie tylko najlepszych ujęć.</span>
+        <h2 class="h2" id="cards-title">Czytaj dalej</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/train.webp" alt="" width="440" height="319" loading="lazy"><h3><a href="/pl/compare/journey/">MimoDays vs Journey</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/rain.webp" alt="" width="349" height="476" loading="lazy"><h3><a href="/pl/compare/daylio/">MimoDays vs Daylio</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/blossom.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/pl/compare/diarium/">MimoDays vs Diarium</a></h3></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">Co chcesz <br>zapamiętać z dzisiejszego dnia?</h2>
+            <p class="lead">Zacznij od jednego małego kawałka.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-pl.svg" alt="Pobierz z App Store" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

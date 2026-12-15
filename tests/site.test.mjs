@@ -158,7 +158,8 @@ test('the first screen stays light', () => {
   const shared = size('assets/site.css') + size('assets/site.js') + size('assets/lang.js') + size('assets/theme.js');
   for (const [file, text] of html) {
     const poster = text.includes('class="home') ? size('assets/home.css') + size('assets/home.js') + (text.includes('class="movie') ? size('assets/home/hero-poster.webp') : 0) : 0;
-    const total = statSync(file).size + shared + poster;
+    const pages = text.includes('/assets/pages.css') ? size('assets/pages.css') : 0;
+    const total = statSync(file).size + shared + poster + pages;
     assert.ok(total < 250 * 1024, `${urlPath(file)}: ${Math.round(total / 1024)} KB`);
   }
 });
@@ -204,7 +205,7 @@ test('the sitemap lists every page and only real ones', () => {
 
 test('the stylesheet and scripts kept for a year are always asked for by version', () => {
   const headers = readFileSync(join(pub, '_headers'), 'utf8');
-  for (const name of ['site.css', 'site.js', 'home.css', 'home.js', 'lang.js', 'theme.js']) {
+  for (const name of ['site.css', 'site.js', 'home.css', 'home.js', 'pages.css', 'lang.js', 'theme.js']) {
     assert.match(headers, new RegExp(`/assets/${name.replace('.', '\\.')}\\n  ! Cache-Control\\n  Cache-Control: public, max-age=31536000, immutable`), name);
     for (const [file, text] of html) {
       for (const m of text.matchAll(new RegExp(`/assets/${name.replace('.', '\\.')}[^"]*`, 'g'))) {

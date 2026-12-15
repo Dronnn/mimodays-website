@@ -8,17 +8,17 @@ description: How to do a photo a day challenge in 2027: simple rules, 31 prompts
 
 # Photo a day challenge 2027
 
-One photo every day for a year. It sounds simple, and it is, until about the second week of January, when the excitement is gone and the days start to look the same. Most people quit right there.
+Take one photo every day for a year. By the second week of January, you might be looking at your breakfast and thinking, “I’ve already taken this photo three times.”
 
-Here’s how to set up a photo a day challenge that survives February: rules that don’t punish you, 31 prompts for the first month, and a place to keep it all.
+Here are a few simple rules for your photo a day challenge, 31 ideas for January and a couple of places to keep your photos.
 
 ## Simple rules that work
 
 - **One photo, any photo.** It doesn’t have to be good. It has to be from today.
-- **Today, not someday.** A photo from your camera roll taken last week doesn’t count. That’s the whole point.
-- **Missed a day? Move on.** Don’t fill gaps with fake photos and don’t start over. A year with 300 photos is a great year.
-- **Add one line.** What it is and why. In a year, the photo without words won’t mean much.
-- **Look back once a month.** Seeing a whole month together is what keeps you going.
+- **Choose a photo from today.** If you already took one this morning, you can use it.
+- **Missed a day?** Leave it blank and take a photo today. A year with 300 photos is a great year.
+- **Add one line.** Write down something the photo can’t tell you. “Dad made these pancakes for the first time in years.”
+- **Look back once a month.** At the end of January, scroll through your photos and see what you’d already forgotten.
 
 ## 31 prompts for January
 
@@ -56,22 +56,22 @@ Here’s how to set up a photo a day challenge that survives February: rules tha
 
 ## Where to keep the photos
 
-**An album in Photos.** Make an album called “2027”, add one photo a day, and write a caption by swiping up on the photo. Free and simple. The downside: nothing reminds you, and the album sits among thousands of other photos.
+**An album in Photos.** Make an album called “2027” and add one photo a day. Swipe up on a photo to write a caption. It’s free. You’ll need to set your own reminder, and the photos will still appear in your main library.
 
-**A separate app.** A dedicated place keeps the challenge apart from screenshots and receipts, and can remind you, show your days on a calendar, and make something from the year at the end.
+**A separate app.** Your daily photos stay separate from screenshots and receipts. Some apps can remind you to take a photo, show your photos on a calendar and turn the year into a movie.
 
 ## A photo a day, chosen by chance: MimoDays
 
-[MimoDays](/) adds a twist to the challenge. Instead of you deciding when to take the photo, a surprise notification arrives at a random moment within the hours you choose. You capture what’s around you, right then. No staging, no waiting for something interesting: the challenge becomes a real portrait of your days.
+In [MimoDays](/), you choose the hours and the app sends you a notification at a random time. You might be waiting for a bus or making dinner. Take a photo of whatever’s in front of you. Busy? Skip it.
 
 ![Every day in its place: the MimoDays calendar for a month with a moment on each day](/assets/guides/diary-02-calendar.jpg)
 
-- **Photos or videos up to a minute,** with both cameras at once if your iPhone supports it, or a moment in words.
+- **Take a photo, record a video or write a few words.** Videos can be up to a minute long. On supported iPhones, you can use both cameras at once to capture what was in front of you and how it felt.
 - **A caption, a note or a voice note** with every moment.
-- **A calendar** that marks the days you caught something, so you see your year fill up.
+- **A calendar** that shows which days you saved a moment. Tap a day to look back.
 - **An optional reminder at a fixed time** on a day without a moment, if you want one.
 - **No streaks.** Skip a day, nothing breaks.
-- **A movie of the year.** On December 31, open Movies › New movie, pick 2027, and MimoDays makes a movie from your moments. Or use One second per day mode: one moment for each day.
+- **A movie of the year.** On December 31, open Movies › New movie and pick 2027. MimoDays makes a movie from your moments. You can add a few songs, record a voice-over and put captions on your favorite days. For a shorter movie, try One second per day mode.
 
 It’s free, with every feature open, no account and no ads. Your photos stay on your iPhone.
 
@@ -83,7 +83,7 @@ It’s free, with every feature open, no account and no ads. Your photos stay on
 - **Use prompts** when you’re stuck, and ignore them when you’re not.
 - **Change the angle,** not the subject: from above, very close, through a window.
 - **Find a partner.** Do it with a friend and swap one photo a week.
-- **Remember the goal.** You’re not building a portfolio. You’re keeping a year.
+- **Think about what you’ll miss.** Even the view from your kitchen window might look different next year.
 
 ## Frequently asked questions
 
@@ -91,10 +91,10 @@ It’s free, with every feature open, no account and no ads. Your photos stay on
 No. Your iPhone is more than enough. The challenge is about the habit, not the gear.
 
 **Can I start later than January 1?**
-Yes. Start on any day. A year from that day is still a year.
+Yes. If you start on March 10, take your last photo on March 9 next year.
 
 **Can I post my photos?**
-Sure, if you want to. But you don’t have to: a challenge just for yourself is often more honest.
+Sure. You can share them with friends, post them online or keep the whole year to yourself.
 
 ---
 

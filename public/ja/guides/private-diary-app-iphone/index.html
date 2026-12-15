@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/guides/private-diary-app-iphone/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/guides/private-diary-app-iphone/">
@@ -58,7 +61,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "iPhoneでプライベートな日記をつける方法", "inLanguage": "ja", "datePublished": "2026-12-15", "dateModified": "2026-12-15", "author": {"@type": "Person", "name": "Andrew Maier"}, "publisher": {"@type": "Organization", "name": "MimoDays", "logo": "https://mimodays.com/assets/icon-512.png"}, "image": "https://mimodays.com/assets/social-card.jpg", "mainEntityOfPage": "https://mimodays.com/ja/guides/private-diary-app-iphone/"}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">本文へスキップ</a>
 
   <header class="site-header">
@@ -84,20 +87,29 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide guide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">ガイド</p>
-      <h1>iPhoneでプライベートな日記をつける方法</h1>
-      <p>日記は、正直に書けてこそ意味があります。でも、ほかに誰が読むかもしれないと思うと、正直になるのは難しいものです。iPhoneを手に取った誰か、あなたの記録をサーバに保存する企業、何を書いているかを知る広告ネットワーク。</p>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/ja/guides/">ガイド</a></p>
+          <h1 class="h1" id="page-title">iPhoneでプライベートな日記をつける方法</h1>
+          <p class="lead">日記は、正直に書けてこそ意味があります。でも、ほかに誰が読むかもしれないと思うと、正直になるのは難しいものです。iPhoneを手に取った誰か、あなたの記録をサーバに保存する企業、何を書いているかを知る広告ネットワーク。</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/cat.webp" alt="" width="440" height="475"><img src="/assets/home/coffee.webp" alt="" width="540" height="362"><img src="/assets/home/rain.webp" alt="" width="349" height="476"></div></div>
+      </div>
+    </section>
+
+    <article class="prose guide">
+      <div class="wrap prose__col">
       <p>iPhoneの日記にとって「プライベート」とは実際どういうことか、今あるアプリでできること、そしてどんな日記アプリにも使える短いチェックリストを紹介します。</p>
       <h2>日記をプライベートにする条件</h2>
       <p>App Storeのページに書かれた「プライベート」は、まったく違う意味のことがあります。次の4つの質問で見分けられます。</p>
       <ol>
         <li><strong>記録はどこに保存されますか？</strong>自分のiPhoneの中？ それともアプリ開発者のサーバ？</li>
-        <li><strong>アカウントは必要ですか？</strong>アカウントが必要なら、記録はどこかでメールアドレスや電話番号と結びついています。</li>
-        <li><strong>広告やトラッカーはありますか？</strong>広告や解析があれば、利用に関するデータがiPhoneの外に出ています。</li>
+        <li><strong>アカウントは必要ですか？</strong>書き始める前に、どんな個人情報を入力しなければならないか確認しましょう。</li>
+        <li><strong>広告やトラッカーはありますか？</strong>アプリが、使い方について広告主や解析サービスにどんな情報を伝えているか確認しましょう。</li>
         <li><strong>ロックできますか？</strong>ロックを解除したiPhoneを手に取った人が、日記を開けられないようにすべきです。</li>
       </ol>
-      <p>4つすべてに共通するいい答えは、iPhoneの中、アカウントなし、トラッカーなし、Face IDによるロックです。</p>
+      <p>日記をiPhoneの中に残したいなら、アカウントなしで使えて、トラッカーがなく、Face IDでロックできるアプリを探しましょう。</p>
       <h2>方法1. 「メモ」のロック機能</h2>
       <p>一番シンプルなプライベート日記は、もうiPhoneの中にあります。</p>
       <ol>
@@ -110,49 +122,60 @@
       <p>iOS 18以降なら、ほぼどのアプリでもロックできます。アイコンを長押しして「Face IDを要求」を選びます。Appleの<strong>Journal</strong>アプリでも、使っている日記アプリでもできます。</p>
       <p>いい追加の防御にはなりますが、ほかの質問には答えてくれません。記録がどこに保存されるのか、アカウントがあるのかどうかです。</p>
       <h2>方法3. MimoDays：iPhoneの中にとどまる日記</h2>
-      <p><a href="/ja/">MimoDays</a>は、プライバシーを中心に作られた思い出日記で、4つの質問すべてにこう答えます。</p>
+      <p>この4つの質問に、<a href="/ja/">MimoDays</a>はこう答えます：</p>
       <ul>
         <li><strong>iPhoneの中。</strong>モーメントはデバイス内に保存され、MimoDaysのサーバには保存されません。</li>
         <li><strong>アカウントなし。</strong>アプリを開いてすぐ始められます。登録も、メールアドレスも、電話番号も必要ありません。</li>
         <li>アプリには<strong>広告、解析、第三者のトラッカーはありません。</strong>ウェブサイトは訪問数を数えるだけで、Cookie は使いません。</li>
-        <li><strong>アプリロック</strong>で、すべてをFace IDの向こう側に守れます。</li>
+        <li><strong>アプリロック。</strong>Face IDやパターンでアプリ全体にロックをかけられます。ひとつのモーメントや1日、コレクション単位でロックすることもできます。</li>
       </ul>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/diary-05-viewer.jpg" alt="プライベート。フィードも、気負いもなし：MimoDaysでモーメントを見る" width="552" height="1200" loading="lazy"></figure>
-      <p>それに、ちょっと変わった日記でもあります。選んだ時間帯のなかで思いがけないときにサプライズの通知が届き、周りの様子を撮ります。写真、最大1分のビデオ、または言葉で残すモーメント。メモや音声メモも添えられます。場所は残したいときだけ保存され、精度も自分で選べます。</p>
-      <p>バックアップもプライベートな方法で。「設定」›「バックアップ」でバックアップファイルを作り、自分で選んだ場所に保存します。「ファイル」、iCloud Drive、またはコンピュータへ。ほかの誰もコピーを持ちません。</p>
+      <p>MimoDaysからサプライズの通知が届く時間帯を選びます。通知はランダムな時間に届きます。忙しいときはスキップして大丈夫、何も失いません。時間ができたら、写真を撮ったり、最長1分のビデオを撮ったり、ひとこと書いたりして、必要なら音声メモを添えましょう。場所は残したいときだけ保存され、どれくらいの精度で残すかも自分で選べます。</p>
+      <p>「設定」›「バックアップ」を開くと、日記を1つのファイルとして保存できます。保存先は「ファイル」、iCloud Drive、パソコンの中から自分で選べます。</p>
       <p>MimoDaysは無料です。すべての機能が使えて、サブスクリプションはありません。</p>
       <p class="guide-store"><a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-ja.svg" alt="App Storeからダウンロード" width="120" height="40"></a></p>
       <h2>どんな日記アプリにも使えるチェックリスト</h2>
       <p>アプリに日記を預ける前に、確認しましょう。</p>
       <ul>
-        <li>App Storeのページにある<strong>「アプリのプライバシー」の項目</strong>。「データは収集されません」とあれば安心です。「あなたにリンクされたデータ」は、その逆の意味です。</li>
+        <li><strong>アプリのプライバシー。</strong>App Storeのページで「データは収集されません」と書かれているか確認しましょう。「あなたにリンクされたデータ」とあれば、アプリがどんなデータを、なぜ収集しているか確かめてください。</li>
         <li><strong>登録。</strong>ひとことも書く前にメールアドレスや電話番号を求められたら、記録はアカウントと結びついています。</li>
-        <li><strong>書き出し。</strong>すべての記録を、自分の手元に残るファイルとして書き出せますか？ できないなら、その日記はアプリのものです。</li>
+        <li><strong>書き出し。</strong>アプリをやめても手元に残せるファイルとして、すべての記録を保存できますか？</li>
         <li><strong>ロック。</strong>アプリ内蔵のロックを。少なくともiOSの「Face IDを要求」をオンにしましょう。</li>
         <li><strong>通知。</strong>ロック画面に記録の内容が表示されないことを確認しましょう。</li>
       </ul>
       <h2>役に立つ小さな習慣</h2>
       <ul>
         <li>iPhoneを置いたらすぐロックされるように設定しましょう。</li>
-        <li>失ったら困ることは、バックアップなしで書かないように。1〜2か月に1回はバックアップを取りましょう。</li>
+        <li>日記のバックアップは、1〜2か月に一度は取りましょう。iPhoneをなくしても取り出せる場所に、コピーを保存しておきましょう。</li>
         <li>家族とiPadを共有しているなら、そちらでも日記をロックしましょう。</li>
       </ul>
       <h2>よくある質問</h2>
       <p><strong>AppleのJournalアプリはプライベートですか？</strong><br>Journalはプライバシーに配慮して作られ、ロックもできます。iCloudで同期するため、記録はApple Accountと結びつきます。</p>
-      <p><strong>iPhoneをなくしたら、MimoDaysの日記はどうなりますか？</strong><br>最後のバックアップに入っているものは安全です。新しいiPhoneにMimoDaysをインストールし、「設定」›「バックアップ」を開いて、バックアップファイルから復元してください。</p>
+      <p><strong>iPhoneをなくしたら、MimoDaysの日記はどうなりますか？</strong><br>なくしたiPhone以外の場所にバックアップを保存していれば、そのファイルからすべてを取り戻せます。新しいiPhoneにMimoDaysをインストールし、「設定」›「バックアップ」を開いて、ファイルから復元してください。</p>
       <p><strong>書かずに日記をつけられますか？</strong><br>はい。MimoDaysでは、モーメントは写真やビデオだけでもよく、テキストの代わりに音声メモを添えられます。</p>
       <p class="compare-note"><em>JournalはApple Inc.の商標です。MimoDaysはAppleと提携していません。</em></p>
-      <p><a href="/ja/guides/">すべてのガイド</a></p>
+      </div>
     </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">自分のものとして残る日記を。</h2>
-          <p class="lead">無料、アカウントも広告もなし。</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-ja.svg" alt="App Storeからダウンロード" width="120" height="40"></a>
+        <h2 class="h2" id="cards-title">次に読む</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/blossom.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/ja/guides/photo-a-day-challenge/">1日1枚写真チャレンジ2027</a></h3><p>2027年に1日1枚写真チャレンジをする方法：シンプルなルール、1月の31のお題、iPhoneで写真を残す場所、2週目以降も続けるコツ。</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dog.webp" alt="" width="319" height="464" loading="lazy"><h3><a href="/ja/guides/1-second-a-day-video/">2027年の「1日1秒」ビデオの作り方</a></h3><p>1月1日から「1日1秒」ビデオを作る方法：カメラ、写真、iMovieを使って手作業で作るか、MimoDaysで作るか。最初の1週間のヒントも紹介します。</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/coffee.webp" alt="" width="540" height="362" loading="lazy"><h3><a href="/ja/guides/video-diary-iphone/">iPhoneでビデオ日記をつける方法</a></h3><p>手間をかけずにiPhoneでビデオ日記をつける方法：カメラと写真、Apple Journal、MimoDays。何を撮るか、どのくらい撮るか、どうムービーにするか。</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">自分のものとして残る日記を。</h2>
+            <p class="lead">無料、アカウントも広告もなし。</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-ja.svg" alt="App Storeからダウンロード" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

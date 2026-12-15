@@ -8,15 +8,15 @@ description: A video diary on iPhone without much effort: Camera and Photos, App
 
 # How to keep a video diary on iPhone
 
-A year from now it’s almost impossible to remember what an ordinary Tuesday in March was like. Holidays and trips stay in your photos, but everyday life blurs into one. A video diary fixes that: a few seconds a day, and you have the story of your life to watch again.
+A year from now, you’ll probably remember your holiday. An ordinary Tuesday in March is harder to remember. A few seconds of video can bring back the sound of the rain on your way to work or what you talked about over dinner.
 
-You don’t need a tripod, editing skills or a free evening. An iPhone and a couple of minutes a day are enough. Below are three ways, from the simplest to the most convenient, and tips on what to film.
+You can start with the apps already on your iPhone. Here are three ways to keep a video diary and a few ideas for what to film.
 
 ## What a video diary is and why keep one
 
-A video diary is a set of short videos about your days, filmed one at a time and kept in one place. Not a vlog for followers, but a record for yourself: what you saw, where you were, what you were thinking about.
+A video diary is a collection of short clips you keep for yourself. You might film your walk home one day and talk about something on your mind the next.
 
-It works because video remembers more than a photo. The sound of the street, a child’s voice, the light in the room, your face that day. Years later it’s these small things that hit hardest: “oh, that was the old flat”, “oh, the cat was still with us then”.
+Sometimes the best part of an old video is something you barely noticed when you filmed it. You were filming the cat, and in the background you can hear your child trying to say its name.
 
 ## Way 1. Camera and Photos, no new apps
 
@@ -28,7 +28,7 @@ The simplest option, and everything is already on your iPhone.
 4. At the end of the month open the album and watch it all in a row. If you want a movie, put the clips together in **iMovie** (Apple’s free app) or make a movie right in Photos.
 
 **Pros:** free, nothing to install.
-**Cons:** it’s easy to forget to film, the videos get lost among hundreds of other shots, and there’s nowhere to keep notes with them. In practice this kind of diary often ends in week two.
+**Cons:** it’s easy to forget to film, the videos get lost among hundreds of other shots, and a caption is the only place for notes. In practice this kind of diary often ends in week two.
 
 ## Way 2. Apple’s Journal app
 
@@ -43,16 +43,16 @@ iPhones with iOS 17.2 or later have the **Journal** app. An entry can hold text,
 
 ## Way 3. MimoDays: a diary that reminds you at a random moment
 
-[MimoDays](/) is made for exactly this: a video diary of ordinary days. The main idea is the surprise: at a random moment within the hours you choose, a notification arrives. You put things aside and film what’s around you, right now. So your diary gets real moments, not staged shots: the queue at the shop, lunch, an evening walk.
+In [MimoDays](/), you choose the hours when you’d like a reminder. The exact time is a surprise. You might be in the queue at the shop or halfway through lunch. Film a few seconds of whatever’s happening. Busy? Skip it.
 
 ![The MimoDays Today screen with today’s moment and the day’s surprise](/assets/guides/diary-01-today.jpg)
 
 What else it does:
 
-- **Both cameras at once.** What’s in front of you and your face in a small window, in one moment. A year later you’ll see not only where you were, but who you were.
+- **Both cameras at once.** On iPhones that support it, you can capture what was in front of you and how it felt to be there.
 - **Videos up to a minute, photos and moments in words.** When there’s nothing to film, you can just write a couple of lines.
-- **Notes and voice notes** with every moment. A voice is more interesting to hear a year later than text is to read.
-- **A built-in video editor.** Pick a month, a year, a place or any span of time, and MimoDays makes a movie from your videos, captions, notes and voices. Trim it, change the order, add music and export it, for example in 9:16 for Reels or Shorts.
+- **Notes and voice notes.** If you’d rather talk than type, record a voice note. On iOS 26 or later, MimoDays can write it down for you in 17 languages.
+- **A built-in movie editor.** Make a movie of a month, a year, a trip or a place. Add text, stickers and effects, give it an old film look or record a voice-over. You can use several songs and export the movie without a watermark, including in 9:16 for Reels or Shorts.
 - **Calendar, map and On This Day.** See which days are filled, where you’ve been and what happened exactly a year ago.
 - **Private.** No account, no feed, no ads and no tracking. Your moments stay on your iPhone, and a backup is a file you keep yourself.
 
@@ -64,7 +64,7 @@ MimoDays is free, every feature is open, and there’s no subscription. It works
 
 ## What to film for a video diary
 
-The most common problem is “nothing interesting happened today”. But the ordinary is exactly what’s interesting. A few ideas:
+On days when nothing much happens, try filming something you see so often you hardly notice it anymore.
 
 - the view from your window in the morning — a year later you’ll see the seasons change;
 - what you eat or cook;
@@ -79,13 +79,13 @@ The most common problem is “nothing interesting happened today”. But the ord
 1. **Keep it short.** 5–15 seconds is enough. Long videos are a chore to film and a chore to watch.
 2. **Don’t wait for the perfect shot.** Uneven light and blurry motion are fine — it’s a real day.
 3. **Keep the sound.** It takes you back to the moment more than the picture does.
-4. **Add a few words.** In six months you won’t remember why it mattered.
-5. **Don’t punish yourself for gaps.** A diary with gaps beats an abandoned one.
+4. **Add a few words.** Six months from now, “our last breakfast in the old flat” might explain why you filmed a kitchen table.
+5. **Skip a day if you’re busy.** Pick up again whenever you feel like it.
 6. **Make a movie once a month.** It’s the best reward: a whole month in a minute.
 
 ## How to turn a video diary into a movie
 
-In Way 1 you have to put the clips together by hand in iMovie. In MimoDays it takes a minute: open Movies › New movie, pick a period — say, last month — and MimoDays makes a movie from your moments with their dates, places and voice notes. Then you can fine-tune it in the editor and save it to Photos or share it.
+You can make a movie in Photos or put the clips together yourself in iMovie. In MimoDays, open Movies › New movie and choose last month, for example. MimoDays puts your moments together. You can then add music, record a voice-over or try a different look before you save or share the movie.
 
 ![The MimoDays movie editor with a month of clips on the timeline](/assets/guides/year-movie-01-editor.jpg)
 

@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/compare/bereal/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/compare/bereal/">
@@ -57,7 +60,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MimoDays", "item": "https://mimodays.com/ar/"}, {"@type": "ListItem", "position": 2, "name": "مقارنة", "item": "https://mimodays.com/ar/compare/"}, {"@type": "ListItem", "position": 3, "name": "MimoDays مقابل BeReal", "item": "https://mimodays.com/ar/compare/bereal/"}]}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">انتقل إلى المحتوى</a>
 
   <header class="site-header">
@@ -83,63 +86,97 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">مقارنة</p>
-      <h1>MimoDays مقابل BeReal</h1>
-      <p class="intro">يرسل BeReal الإشعار نفسه إلى الجميع مرة واحدة يوميًا، ويشارك صورتك الأمامية والخلفية مع أصدقائك. يستعير MimoDays المفاجأة والكاميرتين، لكنه يحتفظ باللحظة لك وحدك.</p>
-      <h2>جنبًا إلى جنب</h2>
-      <div class="compare-table cut" data-radius="24" data-amp="3" role="region" tabindex="0" aria-labelledby="compare-caption">
-        <table>
-          <caption class="visually-hidden" id="compare-caption">MimoDays وBeReal جنبًا إلى جنب</caption>
-          <thead>
-            <tr><td></td><th scope="col">MimoDays</th><th scope="col">BeReal</th></tr>
-          </thead>
-          <tbody>
-              <tr><th scope="row">السعر</th><td>مجاني، بكل ميزاته. الإكرامية الاختيارية لا تفتح أي شيء.</td><td>مجاني، مع إعلانات. خيار No Ads مدفوع في الولايات المتحدة.</td></tr>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/ar/compare/">مقارنة</a></p>
+          <h1 class="h1" id="page-title">MimoDays مقابل BeReal</h1>
+          <p class="lead">مرة واحدة في اليوم، يرسل إليك BeReal إشعارًا مفاجئًا. تلتقط صورة بالكاميرتين وتشاركها مع الأصدقاء. يمنحك MimoDays المفاجأة نفسها، لكن اللحظة تبقى في يومياتك الخاصة. وعلى أجهزة iPhone المدعومة، تلتقط الكاميرتان ما كان أمامك وكيف كان الشعور.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/dinner.webp" alt="" width="349" height="383"><img src="/assets/home/coffee.webp" alt="" width="540" height="362"><img src="/assets/home/hike.webp" alt="" width="440" height="458"></div></div>
+      </div>
+    </section>
+
+    <section class="cmp" aria-labelledby="side-title">
+      <div class="wrap">
+        <h2 class="h2" id="side-title">جنبًا إلى جنب</h2>
+        <div class="compare-table cut" data-radius="28" data-amp="4" role="region" tabindex="0" aria-labelledby="compare-caption">
+          <table>
+            <caption class="visually-hidden" id="compare-caption">MimoDays وBeReal جنبًا إلى جنب</caption>
+            <thead>
+              <tr><td></td><th scope="col">MimoDays</th><th scope="col">BeReal</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">السعر</th><td>كل الميزات مجانية. الإكرامية اختيارية ولا تفتح أي شيء.</td><td>مجاني، مع إعلانات. خيار No Ads مدفوع في الولايات المتحدة.</td></tr>
               <tr><th scope="row">يتطلب حسابًا</th><td>لا</td><td>نعم: رقم الهاتف والاسم والبريد الإلكتروني وتاريخ الميلاد</td></tr>
               <tr><th scope="row">أين تُحفظ لحظاتك</th><td>على جهاز iPhone الخاص بك. النسخ الاحتياطية ملفات تحتفظ بها أنت.</td><td>على خوادم BeReal</td></tr>
-              <tr><th scope="row">تذكير في لحظة عشوائية</th><td>نعم، هذه هي الفكرة: مفاجأة في لحظة عشوائية</td><td>نعم، مرة يوميًا، مع دقيقتين للنشر</td></tr>
+              <tr><th scope="row">تذكير في لحظة عشوائية</th><td>نعم، في وقت عشوائي ضمن الساعات التي تختارها</td><td>نعم، مرة يوميًا، مع دقيقتين للنشر في الوقت المحدد؛ والنشر المتأخر مسموح</td></tr>
               <tr><th scope="row">الكاميرتان معًا</th><td>نعم، على أجهزة iPhone التي تدعم استخدامهما معًا</td><td>نعم</td></tr>
-              <tr><th scope="row">ما يمكنك الاحتفاظ به</th><td>صور وفيديوهات ولحظات بالكلمات، مع ملاحظات وملاحظات صوتية</td><td>صور وفيديوهات مع تعليقات</td></tr>
-              <tr><th scope="row">أفلام من لحظاتك</th><td>نعم: شهر، أو سنة، أو مكان، أو أي فترة زمنية</td><td>غير مذكور</td></tr>
+              <tr><th scope="row">ما يمكنك الاحتفاظ به</th><td>صور وفيديوهات ولحظات بالكلمات وملاحظات صوتية وحالات مزاجية</td><td>صور وفيديوهات مع تعليقات</td></tr>
+              <tr><th scope="row">أفلام من لحظاتك</th><td>نعم: شهر أو سنة أو رحلة أو مكان، مع الموسيقى والنصوص والمؤثرات والتعليقات الصوتية. بلا علامة مائية.</td><td>غير مذكور</td></tr>
               <tr><th scope="row">ثانية واحدة في اليوم</th><td>نعم</td><td>غير مذكور</td></tr>
               <tr><th scope="row">في مثل هذا اليوم</th><td>نعم</td><td>أرشيف «الذكريات» لمنشوراتك</td></tr>
               <tr><th scope="row">خريطة الأماكن</th><td>نعم</td><td>غير مذكور</td></tr>
-              <tr><th scope="row">موجز اجتماعي</th><td>لا يوجد</td><td>نعم: الأصدقاء، وموجز للاستكشاف، ودردشة</td></tr>
+              <tr><th scope="row">موجز اجتماعي</th><td>لا يوجد</td><td>نعم: الأصدقاء، وأصدقاء الأصدقاء، والدردشة</td></tr>
               <tr><th scope="row">الإعلانات والتتبّع</th><td>لا يوجد</td><td>إعلانات في التطبيق المجاني</td></tr>
               <tr><th scope="row">الأجهزة</th><td>iPhone وiPad</td><td>iPhone وAndroid</td></tr>
               <tr><th scope="row">اللغات</th><td>22</td><td>لم يُتحقَّق منه</td></tr>
-          </tbody>
-        </table>
+            </tbody>
+          </table>
+        </div>
+        <p class="compare-note">تحققت من صفحة كل تطبيق على App Store وموقعه الإلكتروني في ١ ديسمبر ٢٠٢٦. الأسعار بالدولار الأمريكي. «غير مذكور» يعني أنني لم أجده في أي منهما.</p>
       </div>
-      <p class="compare-note">تم التحقق في ١ ديسمبر ٢٠٢٦ من صفحة كل تطبيق على App Store وموقعه الإلكتروني. الأسعار بالدولار الأمريكي. «غير مذكور» يعني أن أيًا منهما لم يذكر شيئًا عن ذلك.</p>
-      <h2>نقاط قوة BeReal</h2>
-      <ul>
-        <li>صُمّم للأصدقاء: ترى ما يفعلونه الآن بالضبط.</li>
-        <li>الإشعار اليومي والصورة الأمامية والخلفية هما ما يشتهر به.</li>
-      </ul>
-      <h2>ما يفعله MimoDays بشكل مختلف</h2>
-      <ul>
-        <li>إنه لك وحدك: بلا أصدقاء، ولا موجز، ولا متابعين، ولا إعجابات.</li>
-        <li>بلا حساب، ولا إعلانات، ولا تتبّع. تبقى لحظاتك على جهاز iPhone الخاص بك.</li>
-        <li>لا استعجال خلال دقيقتين. مشغول؟ تجاوزها، فلن تخسر شيئًا.</li>
-        <li>فيديوهات وملاحظات وملاحظات صوتية، وتتحول اللحظات إلى أفلام، مع «في مثل هذا اليوم» وخريطة.</li>
-      </ul>
-      <h2>أيهما يناسبك</h2>
-      <p>إذا كنت تريد مشاركة يومك مع الأصدقاء، فـ BeReal مصمَّم لذلك. وإذا كنت تريد المفاجأة نفسها، لكن في يوميات خاصة لك وحدك، فجرّب MimoDays.</p>
-      <p class="compare-note">BeReal علامة تجارية لمالكها. MimoDays غير تابع له. هل هناك معلومة قديمة؟ راسلني على <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>.</p>
-      <p><a href="/ar/compare/">كل المقارنات</a></p>
-    </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    </section>
+
+    <section class="cmp-two">
+      <div class="wrap cmp-two__row">
+        <div class="cmp-card cmp-card--them cut" data-radius="30" data-amp="4">
+          <h2 class="h3">نقاط قوة BeReal</h2>
+          <ul>
+            <li>تلمح من يوم أصدقائك، حتى لو كانوا فقط يعدّون العشاء.</li>
+            <li>تصلك أنت وأصدقاؤك المفاجأة اليومية نفسها. وتلتقط الكاميرتان اللحظة.</li>
+          </ul>
+        </div>
+        <div class="cmp-card cmp-card--us cut" data-radius="30" data-amp="4">
+          <h2 class="h3">ما يفعله MimoDays بشكل مختلف</h2>
+          <ul>
+            <li>لا يرى أحد غيرك يومياتك. ولا يوجد موجز عليك متابعته.</li>
+            <li>تبقى لحظاتك على جهاز iPhone الخاص بك. ولا تحتاج إلى حساب، والتطبيق بلا إعلانات أو تحليلات.</li>
+            <li>لا يوجد مؤقت بدقيقتين. مشغول؟ تجاوزها، فلن يضيع شيء.</li>
+            <li>يمكنك تسجيل فيديو، أو كتابة ملاحظة، أو ترك ملاحظة صوتية. وحوّل شهرًا أو رحلة إلى فيلم، وأضف الموسيقى أو تعليقًا صوتيًا. يمكنك أيضًا العثور على لحظاتك القديمة على الخريطة أو رؤيتها من جديد في «في مثل هذا اليوم».</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="prose cmp-which">
+      <div class="wrap prose__col">
+        <h2>أيهما يناسبك</h2>
+        <p>اختر BeReal إذا أردت رؤية ما يفعله أصدقاؤك ومشاركة يومك معهم. واختر MimoDays إذا كنت تفضّل الاحتفاظ بتلك اللحظات لنفسك وصنع فيلم تشاهده بعد سنة.</p>
+        <p class="compare-note">BeReal علامة تجارية لمالكها. MimoDays غير تابع له. هل هناك معلومة قديمة؟ راسلني على <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>.</p>
+      </div>
+    </section>
+
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">يوم عادي. <br>حكاية تستحق أن تبقى.</h2>
-          <p class="lead">ابدأ بجمع تفاصيل حياتك الصغيرة مع MimoDays.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-en.svg" alt="حمّله من App Store" width="120" height="40"></a>
-            <span class="hand">للحياة كما هي، لا لأجمل لقطاتها فقط.</span>
+        <h2 class="h2" id="cards-title">اقرأ التالي</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/coffee.webp" alt="" width="540" height="362" loading="lazy"><h3><a href="/ar/compare/day-one/">MimoDays مقابل Day One</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/train.webp" alt="" width="440" height="319" loading="lazy"><h3><a href="/ar/compare/journey/">MimoDays مقابل Journey</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/rain.webp" alt="" width="349" height="476" loading="lazy"><h3><a href="/ar/compare/daylio/">MimoDays مقابل Daylio</a></h3></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">ما الذي يستحق أن يبقى <br>من اليوم في ذاكرتك؟</h2>
+            <p class="lead">البداية بقطعة صغيرة واحدة.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-en.svg" alt="حمّله من App Store" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

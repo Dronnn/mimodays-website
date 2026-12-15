@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/guides/1-second-a-day-video/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/guides/1-second-a-day-video/">
@@ -58,7 +61,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Hoe je een video van één seconde per dag maakt voor 2027", "inLanguage": "nl", "datePublished": "2026-12-07", "dateModified": "2026-12-07", "author": {"@type": "Person", "name": "Andrew Maier"}, "publisher": {"@type": "Organization", "name": "MimoDays", "logo": "https://mimodays.com/assets/icon-512.png"}, "image": "https://mimodays.com/assets/social-card.jpg", "mainEntityOfPage": "https://mimodays.com/nl/guides/1-second-a-day-video/"}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">Ga naar inhoud</a>
 
   <header class="site-header">
@@ -84,16 +87,25 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide guide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Handleiding</p>
-      <h1>Hoe je een video van één seconde per dag maakt voor 2027</h1>
-      <p>Het idee is simpel: film elke dag een klein stukje, bewaar ongeveer een seconde van elke dag, en op 31 december heb je een video van je hele jaar van zes minuten. Leuk om naar te kijken, en het verandert hoe je naar je dagen kijkt.</p>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/nl/guides/">Handleidingen</a></p>
+          <h1 class="h1" id="page-title">Hoe je een video van één seconde per dag maakt voor 2027</h1>
+          <p class="lead">Het idee is simpel: film elke dag een klein stukje, bewaar ongeveer een seconde van elke dag, en op 31 december heb je een video van je hele jaar van zes minuten.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/dog.webp" alt="" width="319" height="464"><img src="/assets/home/snow.webp" alt="" width="349" height="383"><img src="/assets/home/sea.webp" alt="" width="480" height="347"></div></div>
+      </div>
+    </section>
+
+    <article class="prose guide">
+      <div class="wrap prose__col">
       <p>Wil je op 1 januari beginnen? Zo doe je het met de hand, zo doe je het in een app, en zo kom je door de eerste week heen.</p>
       <h2>Zo werkt het</h2>
       <ul>
-        <li><strong>Film elke dag.</strong> Een paar seconden is genoeg, maar film meer dan één seconde: de beste seconde kies je later.</li>
-        <li><strong>Eén seconde per dag.</strong> 365 dagen van één seconde is ongeveer zes minuten. Kort genoeg om te kijken, lang genoeg om het jaar te onthouden.</li>
-        <li><strong>Geen perfecte shots.</strong> De magie zit in het gewone: het ontbijt, de woon-werkroute, het raam, een vriend die lacht.</li>
+        <li><strong>Film een paar seconden.</strong> Welke seconde je wilt bewaren, kies je later.</li>
+        <li><strong>Eén seconde per dag.</strong> Een clip van elk van de 365 dagen is samen ongeveer zes minuten.</li>
+        <li><strong>Vergeet de perfecte shots.</strong> Film het uitzicht uit je busraam of een vriend die lacht aan het ontbijt.</li>
       </ul>
       <h2>Met de hand: Camera, Foto’s en iMovie</h2>
       <ol>
@@ -104,42 +116,53 @@
       </ol>
       <p><strong>Goed:</strong> gratis, niets te installeren.<br><strong>Niet zo goed:</strong> bijknippen kost tijd, niets herinnert je eraan te filmen, en in maart ben je de draad makkelijk kwijt.</p>
       <h2>In MimoDays: het jaar staat al op volgorde</h2>
-      <p><a href="/nl/">MimoDays</a> is een herinneringsdagboek voor iPhone, en het kan dit soort video’s voor je maken. Kies de modus Eén seconde per dag als je een film maakt: MimoDays neemt één moment voor elke dag van een maand of een jaar. Bevalt het moment dat het voor een dag koos niet? Vervang het dan met de hand.</p>
+      <p><a href="/nl/">MimoDays</a> is een privévideodagboek voor iPhone en iPad. Als je een film maakt, kies je Eén seconde per dag. MimoDays kiest één moment uit elke dag van de maand of het jaar. Je kunt elke keuze van de app veranderen.</p>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/year-movie-02-pick.jpg" alt="De momenten voor een film kiezen in MimoDays" width="552" height="1200" loading="lazy"></figure>
-      <p>Maar MimoDays dwingt je niet om per seconde te leven. Een moment kan een video van maximaal een minuut zijn, een foto of een paar woorden, met een notitie of een spraaknotitie. Hetzelfde jaar kan dus ook een uitgebreidere film worden: Films › Nieuwe film, kies het jaar, en de ingebouwde bewerker zet je video’s, bijschriften, notities en stemmen in elkaar. Knip bij, verander de volgorde, voeg muziek toe en exporteer in 9:16, 16:9 of vierkant.</p>
-      <p>Hoe komen die momenten erin? Op een willekeurig moment binnen de uren die je kiest, komt er een verrassingsmelding, en leg je vast wat er op dat moment om je heen is. De meeste mensen vergeten te filmen op gewone dagen. Een verrassing lost dat op.</p>
+      <p>Je kunt ook video’s van maximaal een minuut opslaan, foto’s maken, een paar woorden schrijven of een spraaknotitie opnemen. Als je je film maakt, wil je misschien een hele verjaardagswens bewaren of een paar extra seconden van je favoriete liedje. Open Films › Nieuwe film en kies het jaar. In de bewerker kun je clips inkorten, verplaatsen, tekst, stickers en effecten toevoegen, meerdere liedjes kiezen en een voice-over inspreken. Exporteer in 9:16, 16:9 of vierkant, zonder watermerk.</p>
+      <p>Jij kiest de uren waarin MimoDays je een verrassingsmelding mag sturen. Het exacte tijdstip is willekeurig. Misschien ben je koffie aan het zetten of sta je op de bus te wachten. Heb je het druk? Sla hem dan over.</p>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/both-cameras-02-lock.jpg" alt="Een MimoDays-verrassingsmelding op het toegangsscherm" width="552" height="1200" loading="lazy"></figure>
       <ul>
-        <li><strong>Beide camera’s tegelijk:</strong> de scène en je gezicht in een klein venster.</li>
+        <li><strong>Beide camera’s tegelijk:</strong>** wat er voor je was en hoe het voelde, op iPhones die beide camera’s samen kunnen gebruiken.</li>
         <li><strong>Geen reeksen.</strong> Een gemiste verrassing breekt niets.</li>
         <li><strong>Privé.</strong> Geen account, geen feed, geen advertenties. Je momenten blijven op je iPhone.</li>
       </ul>
-      <p>Het is gratis, alle functies staan open en er is geen abonnement.</p>
+      <p>Alle functies zijn gratis. Er is geen abonnement. Een fooi geven mag, als je wilt.</p>
       <p class="guide-store"><a class="store" href="https://apps.apple.com/app/id6835025354?ppid=dd16ece4-ff06-403b-9c75-1f901cbbc951"><img src="/assets/badges/app-store-nl.svg" alt="Download in de App Store" width="120" height="40"></a></p>
       <h2>Tips voor de eerste week</h2>
       <ul>
         <li><strong>Film op 1 januari, al is het alleen het plafond.</strong> Beginnen is belangrijker dan de opname.</li>
         <li><strong>Film meer dan één seconde.</strong> Met drie tot vijf seconden heb je iets om uit te kiezen.</li>
-        <li><strong>Varieer.</strong> Film niet elke dag hetzelfde bureau. Ga naar buiten, film mensen, film het weer.</li>
-        <li><strong>Bewaar het geluid.</strong> Een seconde van een lach of van een straat zegt veel.</li>
+        <li><strong>Probeer eens een ander beeld.</strong> Film je meestal je bureau, probeer dan eens de wandeling naar huis te filmen.</li>
+        <li><strong>Bewaar het geluid.</strong> Soms is het juist de lach op de achtergrond die de hele dag weer terugbrengt.</li>
         <li><strong>Een dag gemist?</strong> Sla hem over en ga door. Een video met 340 dagen is nog steeds jouw jaar.</li>
       </ul>
       <h2>Veelgestelde vragen</h2>
-      <p><strong>Hoe lang is een video van één seconde per dag?</strong><br>Ongeveer zes minuten voor een jaar, iets meer dan een halve minuut voor een maand.</p>
+      <p><strong>Hoe lang is een video van één seconde per dag?</strong><br>Ongeveer zes minuten voor een jaar, of 28 tot 31 seconden voor een maand.</p>
       <p><strong>Kan ik na 1 januari beginnen?</strong><br>Ja. Begin op een dag die je uitkomt en maak een video van een jaar vanaf die dag, of begin met een video van één maand.</p>
-      <p><strong>Moet ik precies één seconde gebruiken?</strong><br>Nee. Veel mensen bewaren één of twee seconden per dag, of langere clips voor bijzondere dagen. In de bewerker van MimoDays beslis jij het.</p>
+      <p><strong>Moet ik precies één seconde gebruiken?</strong><br>Nee. Je kunt van de meeste dagen één of twee seconden bewaren en een langere clip bewaren voor een bijzondere dag. De lengte kies je in de bewerker van MimoDays.</p>
 
-      <p><a href="/nl/guides/">Alle handleidingen</a></p>
+      </div>
     </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">Begin je jaar op 1 januari.</h2>
-          <p class="lead">Gratis, geen abonnement, geen account.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354?ppid=dd16ece4-ff06-403b-9c75-1f901cbbc951"><img src="/assets/badges/app-store-nl.svg" alt="Download in de App Store" width="120" height="40"></a>
+        <h2 class="h2" id="cards-title">Lees hierna</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/coffee.webp" alt="" width="540" height="362" loading="lazy"><h3><a href="/nl/guides/video-diary-iphone/">Hoe je een videodagboek bijhoudt op je iPhone</a></h3><p>Een videodagboek op je iPhone zonder moeite: Camera en Foto’s, Apple Journal en MimoDays. Wat je filmt, hoeveel, en hoe je er een film van maakt.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/train.webp" alt="" width="440" height="319" loading="lazy"><h3><a href="/nl/guides/1-second-everyday-alternatives/">Alternatieven voor 1 Second Everyday</a></h3><p>Wat je in plaats van 1 Second Everyday op je iPhone kunt gebruiken: Foto’s en iMovie, Apple Journal, Day One en MimoDays. Wat elk doet en kost.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dinner.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/nl/guides/private-bereal-for-yourself/">BeReal zonder vrienden: je eigen BeReal, alleen voor jezelf</a></h3><p>Leuk, dat BeReal-idee, maar je dag niet aan vrienden laten zien? Houd de verrassing en de opname met twee camera’s, maar houd je momenten voor jezelf.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">Begin je jaar op 1 januari.</h2>
+            <p class="lead">Gratis, geen abonnement, geen account.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354?ppid=dd16ece4-ff06-403b-9c75-1f901cbbc951"><img src="/assets/badges/app-store-nl.svg" alt="Download in de App Store" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/guides/photo-a-day-challenge/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/guides/photo-a-day-challenge/">
@@ -58,7 +61,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "«Күніне бір фото» челленджі 2027", "inLanguage": "kk", "datePublished": "2026-12-09", "dateModified": "2026-12-09", "author": {"@type": "Person", "name": "Andrew Maier"}, "publisher": {"@type": "Organization", "name": "MimoDays", "logo": "https://mimodays.com/assets/icon-512.png"}, "image": "https://mimodays.com/assets/social-card.jpg", "mainEntityOfPage": "https://mimodays.com/kk/guides/photo-a-day-challenge/"}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">Мазмұнға өту</a>
 
   <header class="site-header">
@@ -84,18 +87,27 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide guide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Нұсқаулық</p>
-      <h1>«Күніне бір фото» челленджі 2027</h1>
-      <p>Бір жыл бойы күн сайын бір фото. Қарапайым көрінеді, шынымен де солай, қаңтардың екінші аптасында қызығушылық сейіліп, күндер бір-біріне ұқсай бастағанша. Көбісі дәл сонда тастап кетеді.</p>
-      <p>Міне, ақпанға дейін жететін «күніне бір фото» челленджін қалай ұйымдастыруға болады: өзіңді жазаламайтын ережелер, алғашқы айға 31 тапсырма және бәрін сақтайтын орын.</p>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/kk/guides/">Нұсқаулықтар</a></p>
+          <h1 class="h1" id="page-title">«Күніне бір фото» челленджі 2027</h1>
+          <p class="lead">Бір жыл бойы күн сайын бір фото түсір. Қаңтардың екінші аптасында таңғы асыңа қарап, «Бұл фотолы үшінші рет түсіріп тұрмын ғой» деп ойлауың мүмкін.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/blossom.webp" alt="" width="349" height="383"><img src="/assets/home/dog.webp" alt="" width="319" height="464"><img src="/assets/home/baking.webp" alt="" width="440" height="543"></div></div>
+      </div>
+    </section>
+
+    <article class="prose guide">
+      <div class="wrap prose__col">
+      <p>Міне, «күніне бір фото» челленджіңе арналған бірнеше қарапайым ереже, қаңтарға 31 идея және фотоларыңды сақтайтын бір-екі орын.</p>
       <h2>Жұмыс істейтін қарапайым ережелер</h2>
       <ul>
         <li><strong>Бір фото, кез келген фото.</strong> Ол керемет болуы міндетті емес. Ол бүгін түсірілген болуы керек.</li>
-        <li><strong>Бүгін, кейін емес.</strong> Өткен аптада камера орамыңда түсірілген фото есептелмейді. Бар мәні де осында.</li>
-        <li><strong>Күнді өткізіп алдың ба? Жалғастыра бер.</strong> Бос орындарды жалған фотолармен толтырма және қайтадан бастама. 300 фотосы бар жыл — тамаша жыл.</li>
-        <li><strong>Бір жол қос.</strong> Бұл не және неге. Бір жылдан кейін сөзсіз фото көп нәрсені білдірмейді.</li>
-        <li><strong>Айына бір рет артқа қара.</strong> Тұтас айды бірге көру — жалғастыруға күш беретін нәрсе.</li>
+        <li><strong>Бүгін түсірген фотоңды таңда.</strong> Бүгін таңертең фото түсіріп қойған болсаң, соны пайдалана аласың.</li>
+        <li><strong>Бір күнді өткізіп алдың ба?</strong> Оны бос қалдырып, бүгін фото түсір. 300 фотосы бар жыл да тамаша жыл.</li>
+        <li><strong>Бір жол қос.</strong> Фото айта алмайтын нәрсені жаз. «Әкем бұл құймақты бірнеше жылдан кейін алғаш рет пісірді».</li>
+        <li><strong>Айына бір рет артқа қара.</strong> Қаңтардың соңында фотоларыңды парақтап, қандайын ұмытып кеткеніңді көр.</li>
       </ul>
       <h2>Қаңтарға арналған 31 тапсырма</h2>
       <ol>
@@ -132,18 +144,18 @@
         <li>Қаңтардың соңғы жарығы.</li>
       </ol>
       <h2>Фотоларды қайда сақтау керек</h2>
-      <p><strong>Фотолардағы альбом.</strong> «2027» деген альбом жасап, күн сайын бір фото қос, ал жазу үшін фотоны жоғары қарай сырғыз. Тегін және қарапайым. Минусы: ештеңе еске салмайды, альбом мыңдаған басқа фотоның арасында қалады.</p>
-      <p><strong>Бөлек қолданба.</strong> Арнайы орын челленджді скриншоттар мен түбіртектерден бөлек ұстайды, еске сала алады, күндеріңді күнтізбеде көрсетеді және жыл соңында бірдеңе жасай алады.</p>
+      <p><strong>Фотолардағы альбом.</strong> «2027» деген альбом жасап, күн сайын бір фото қос. Фотоны жоғары сырғытып, жазба жаза аласың. Бұл тегін. Еске салуды өзің орнатуың керек, ал фотолар негізгі кітапханаңда да көріне береді.</p>
+      <p><strong>Бөлек қолданба.</strong> Күнделікті фотоларың скриншоттар мен түбіртектерден бөлек тұрады. Кейбір қолданбалар фото түсіруді еске салады, фотоларыңды күнтізбеде көрсетеді және жылды фильмге айналдырады.</p>
       <h2>Күніне бір фото, кездейсоқ сәтте: MimoDays</h2>
-      <p><a href="/kk/">MimoDays</a> челленджге өз ерекшелігін қосады. Фотоны қашан түсіруді өзің шешпейсің: өзің таңдаған сағаттар аралығында кездейсоқ сәтте тосын сый хабарландыруы келеді. Дәл сол мезетте айналаңдағыны түсіресің. Қойылым да, қызықты бірдеңені күту де жоқ: челлендж күндеріңнің шынайы портретіне айналады.</p>
+      <p><a href="/kk/">MimoDays</a> қолданбасында сағаттарды өзің таңдайсың, ал қолданба кездейсоқ уақытта хабарлама жібереді. Ол сәтте автобус күтіп тұрсаң немесе кешкі ас әзірлеп жатсаң болады. Алдыңдағының бәрін фотоға түсір. Қолың тимей ме? Өткізіп жібер.</p>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/diary-02-calendar.jpg" alt="Әр күн өз орнында: әр күні бір сәті бар айға арналған MimoDays күнтізбесі" width="552" height="1200" loading="lazy"></figure>
       <ul>
-        <li><strong>Фото немесе бір минутқа дейінгі бейнелер,</strong> iPhone-ың қолдаса екі камерамен бір уақытта, немесе сөзбен жазылған сәт.</li>
+        <li><strong>Фото түсір, бейне жаз немесе бірнеше сөз жаз.</strong> Бейнелер бір минутқа дейін болуы мүмкін. Қолдайтын iPhone үлгілерінде екі камераны бір уақытта пайдаланып, алдыңдағыны және соның қалай сезілгенін түсіре аласың.</li>
         <li><strong>Жазу, жазба немесе дауыстық жазба</strong> әр сәтке.</li>
-        <li><strong>Күнтізбе</strong> бірдеңе түсірген күндеріңді белгілейді, сонда жылыңның қалай толатынын көресің.</li>
+        <li><strong>Күнтізбе</strong> сәт сақтаған күндеріңді көрсетеді. Артқа қарау үшін күнді түрт.</li>
         <li><strong>Қаласаң, сәт жоқ күні белгіленген уақытта еске салу</strong>.</li>
         <li><strong>Қатарынан түсірген күндер жоқ.</strong> Бір күнді өткізіп жіберсең, ештеңе бұзылмайды.</li>
-        <li><strong>Жыл фильмі.</strong> 31 желтоқсанда Фильмдер › Жаңа фильм бөлімін ашып, 2027 жылды таңда, сонда MimoDays сәттеріңнен фильм жасайды. Немесе «Күніне бір секунд» режимін қолдан: әр күнге бір сәт.</li>
+        <li><strong>Жыл туралы фильм.</strong> 31 желтоқсанда Фильмдер › Жаңа фильм бөлімін ашып, 2027 жылды таңда. MimoDays сәттеріңнен фильм жасайды. Бірнеше ән қосып, дауыс үстінен сөйлеп, сүйікті күндеріңе жазулар қоя аласың. Қысқарақ фильм керек болса, «Күніне бір секунд» режимін байқап көр.</li>
       </ul>
       <p>Бұл тегін: барлық мүмкіндік ашық, аккаунт та, жарнама да жоқ. Фотоларың iPhone-ыңда қалады.</p>
       <p class="guide-store"><a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-en.svg" alt="App Store-дан жүктеп алыңыз" width="120" height="40"></a></p>
@@ -153,24 +165,35 @@
         <li><strong>Тұрып қалғанда тапсырмаларды қолдан</strong>, ал керек болмаса, оларды елеме.</li>
         <li><strong>Ракурсты өзгерт,</strong> нысанды емес: жоғарыдан, тым жақыннан, терезе арқылы.</li>
         <li><strong>Серіктес тап.</strong> Достыңмен бірге істеп, аптасына бір фотодан алмасып отыр.</li>
-        <li><strong>Мақсатты ұмытпа.</strong> Сен портфолио жинап жатқан жоқсың. Сен бір жылды сақтап жатсың.</li>
+        <li><strong>Нені сағынатыныңды ойла.</strong> Тіпті ас үй терезеңнен көрінетін көрініс те келесі жылы басқаша көрінуі мүмкін.</li>
       </ul>
       <h2>Жиі қойылатын сұрақтар</h2>
       <p><strong>Маған жақсы камера керек пе?</strong><br>Жоқ. iPhone-ың жетіп артылады. Челлендж техника туралы емес, әдет туралы.</p>
-      <p><strong>1 қаңтардан кейін бастауға бола ма?</strong><br>Иә. Кез келген күні баста. Сол күннен бастап бір жыл — бәрібір бір жыл.</p>
-      <p><strong>Фотоларымды жариялай аламын ба?</strong><br>Әрине, қаласаң. Бірақ міндетті емес: тек өзің үшін жасалған челлендж көбіне шынайырақ.</p>
+      <p><strong>1 қаңтардан кейін бастауға бола ма?</strong><br>Иә. 10 наурызда бастасаң, соңғы фотоңды келесі жылдың 9 наурызында түсір.</p>
+      <p><strong>Фотоларымды жариялай аламын ба?</strong><br>Әрине. Оларды достарыңмен бөлісе аласың, интернетке сала аласың немесе бүкіл жылды өзіңе ғана қалдыра аласың.</p>
 
-      <p><a href="/kk/guides/">Барлық нұсқаулықтар</a></p>
+      </div>
     </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">«Күніне бір фото» жылыңды баста.</h2>
-          <p class="lead">Тегін, аккаунтсыз, жарнамасыз.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-en.svg" alt="App Store-дан жүктеп алыңыз" width="120" height="40"></a>
+        <h2 class="h2" id="cards-title">Әрі қарай оқу</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dog.webp" alt="" width="319" height="464" loading="lazy"><h3><a href="/kk/guides/1-second-a-day-video/">2027 жылдың «күніне бір секунд» бейнесін қалай жасауға болады</a></h3><p>1 қаңтардан бастап «күніне бір секунд» бейнесін қалай жасауға болады: Камера, Фотолар және iMovie-мен қолмен немесе MimoDays-та. Сонымен қатар алғашқы аптаға кеңестер.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/coffee.webp" alt="" width="540" height="362" loading="lazy"><h3><a href="/kk/guides/video-diary-iphone/">iPhone-да бейнекүнделік қалай жүргізіледі</a></h3><p>iPhone-дағы бейнекүнделік оңай: Камера және Фотолар, Apple Journal және MimoDays. Не түсіру керек, қанша және оны фильмге қалай айналдыру керек.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/train.webp" alt="" width="440" height="319" loading="lazy"><h3><a href="/kk/guides/1-second-everyday-alternatives/">1 Second Everyday баламалары</a></h3><p>iPhone-да 1 Second Everyday орнына не қолдану керек: Фотолар және iMovie, Apple Journal, Day One және MimoDays. Әрқайсысы не істейді, қанша тұрады.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">«Күніне бір фото» жылыңды баста.</h2>
+            <p class="lead">Тегін, аккаунтсыз, жарнамасыз.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-en.svg" alt="App Store-дан жүктеп алыңыз" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

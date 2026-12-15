@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/guides/1-second-a-day-video/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/guides/1-second-a-day-video/">
@@ -58,7 +61,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Comment faire une vidéo « une seconde par jour » de 2027", "inLanguage": "fr", "datePublished": "2026-12-07", "dateModified": "2026-12-07", "author": {"@type": "Person", "name": "Andrew Maier"}, "publisher": {"@type": "Organization", "name": "MimoDays", "logo": "https://mimodays.com/assets/icon-512.png"}, "image": "https://mimodays.com/assets/social-card.jpg", "mainEntityOfPage": "https://mimodays.com/fr/guides/1-second-a-day-video/"}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">Aller au contenu</a>
 
   <header class="site-header">
@@ -84,16 +87,25 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide guide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Guide</p>
-      <h1>Comment faire une vidéo « une seconde par jour » de 2027</h1>
-      <p>L’idée est simple : filme un peu chaque jour, garde environ une seconde de chaque journée, et le 31 décembre tu as une vidéo de toute ton année qui dure six minutes. C’est agréable à regarder, et ça change ta façon de voir tes journées.</p>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/fr/guides/">Guides</a></p>
+          <h1 class="h1" id="page-title">Comment faire une vidéo « une seconde par jour » de 2027</h1>
+          <p class="lead">L’idée est simple : filme un peu chaque jour, garde environ une seconde de chaque journée, et le 31 décembre, tu as une vidéo de toute ton année qui tient en six minutes.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/dog.webp" alt="" width="319" height="464"><img src="/assets/home/snow.webp" alt="" width="349" height="383"><img src="/assets/home/sea.webp" alt="" width="480" height="347"></div></div>
+      </div>
+    </section>
+
+    <article class="prose guide">
+      <div class="wrap prose__col">
       <p>Si tu veux commencer le 1er janvier, voici comment faire à la main, comment faire dans une app, et comment passer la première semaine.</p>
       <h2>Comment ça marche</h2>
       <ul>
-        <li><strong>Filme chaque jour.</strong> Quelques secondes suffisent, mais filme plus d’une seconde : tu choisiras la meilleure plus tard.</li>
-        <li><strong>Une seconde par jour.</strong> 365 jours d’une seconde, ça fait environ six minutes. Assez court pour être regardé, assez long pour se souvenir de l’année.</li>
-        <li><strong>Pas de plans parfaits.</strong> La magie est dans l’ordinaire : le petit-déjeuner, le trajet, la fenêtre, un ami qui rit.</li>
+        <li><strong>Filme quelques secondes.</strong> Tu choisiras plus tard la seconde que tu veux garder.</li>
+        <li><strong>Une seconde par jour.</strong> Un clip pour chacun des 365 jours, et le total fait environ six minutes.</li>
+        <li><strong>Oublie les plans parfaits.</strong> Filme la vue depuis la fenêtre de ton bus ou un ami qui rit au petit-déjeuner.</li>
       </ul>
       <h2>À la main : appareil photo, Photos et iMovie</h2>
       <ol>
@@ -104,42 +116,53 @@
       </ol>
       <p><strong>Les plus :</strong> gratuit, rien à installer.<br><strong>Les moins :</strong> couper prend du temps, rien ne te rappelle de filmer, et on perd facilement le fil en mars.</p>
       <h2>Dans MimoDays : l’année est déjà dans l’ordre</h2>
-      <p><a href="/fr/">MimoDays</a> est un journal de souvenirs pour iPhone, et il peut faire ce genre de vidéo pour toi. Choisis le mode Une seconde par jour quand tu crées un film : MimoDays prend un moment pour chaque jour d’un mois ou d’une année. Le moment choisi pour un jour ne te plaît pas ? Remplace-le à la main.</p>
+      <p><a href="/fr/">MimoDays</a> est un journal vidéo privé pour iPhone et iPad. Quand tu fais un film, choisis Une seconde par jour. MimoDays sélectionne un moment pour chaque jour du mois ou de l’année. Tu peux changer n’importe lequel de ses choix.</p>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/year-movie-02-pick.jpg" alt="Choisir les moments d’un film dans MimoDays" width="552" height="1200" loading="lazy"></figure>
-      <p>Mais MimoDays ne te fait pas vivre à la seconde. Un moment peut être une vidéo allant jusqu’à une minute, une photo ou quelques mots, avec une note ou une note vocale. La même année peut donc aussi devenir un film plus complet : Films › Nouveau film, choisis l’année, et l’éditeur intégré assemble tes vidéos, tes légendes, tes notes et tes voix. Coupe, change l’ordre, ajoute de la musique et exporte en 9:16, 16:9 ou carré.</p>
-      <p>Comment les moments arrivent-ils ? À un moment aléatoire dans les heures que tu choisis, une notification surprise arrive, et tu captures ce qui t’entoure tout de suite. La plupart des gens oublient de filmer les jours ordinaires. Une surprise règle ça.</p>
+      <p>Tu peux aussi garder des vidéos jusqu’à une minute, prendre des photos, écrire quelques mots ou enregistrer une note vocale. Au moment de faire ton film, tu auras peut-être envie de garder tout un message d’anniversaire ou quelques secondes de plus de ta chanson préférée. Ouvre Films › Nouveau film et choisis l’année. Dans l’éditeur, tu peux couper des clips, les déplacer, ajouter du texte, des autocollants et des effets, choisir plusieurs chansons et enregistrer une voix off. Exporte en 9:16, 16:9 ou carré, sans filigrane.</p>
+      <p>Tu choisis les heures pendant lesquelles MimoDays peut t’envoyer une notification surprise. L’heure exacte est aléatoire. Tu seras peut-être en train de faire du café ou d’attendre le bus. Si tu es occupé, passe ton tour.</p>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/both-cameras-02-lock.jpg" alt="Une notification surprise de MimoDays sur l’écran verrouillé" width="552" height="1200" loading="lazy"></figure>
       <ul>
-        <li><strong>Les deux caméras à la fois :</strong> la scène et ton visage dans une petite fenêtre.</li>
+        <li><strong>Les deux caméras à la fois :</strong>** ce qui était devant toi et ce que tu ressentais, sur les iPhone qui peuvent utiliser les deux caméras ensemble.</li>
         <li><strong>Pas de séries.</strong> Une surprise manquée ne casse rien.</li>
         <li><strong>Privé.</strong> Pas de compte, pas de fil, pas de pub. Tes moments restent sur ton iPhone.</li>
       </ul>
-      <p>C’est gratuit, toutes les fonctionnalités sont débloquées et il n’y a pas d’abonnement.</p>
+      <p>Toutes les fonctionnalités sont gratuites. Il n’y a pas d’abonnement. Tu peux laisser un pourboire si tu en as envie.</p>
       <p class="guide-store"><a class="store" href="https://apps.apple.com/app/id6835025354?ppid=dd16ece4-ff06-403b-9c75-1f901cbbc951"><img src="/assets/badges/app-store-fr.svg" alt="Télécharger dans l’App Store" width="120" height="40"></a></p>
       <h2>Conseils pour la première semaine</h2>
       <ul>
         <li><strong>Filme le 1er janvier, même si ce n’est que le plafond.</strong> Commencer compte plus que le plan.</li>
         <li><strong>Filme plus d’une seconde.</strong> Trois à cinq secondes te donnent de quoi choisir.</li>
-        <li><strong>Varie.</strong> Ne filme pas le même bureau tous les jours. Sors, filme des gens, filme le temps qu’il fait.</li>
-        <li><strong>Garde le son.</strong> Une seconde de rire ou de rue dit beaucoup.</li>
+        <li><strong>Essaie un autre point de vue.</strong> Si tu films souvent ton bureau, essaie de filmer le chemin du retour.</li>
+        <li><strong>Garde le son.</strong> Parfois, c’est le rire en arrière-plan qui fait revenir toute la journée.</li>
         <li><strong>Tu as manqué un jour ?</strong> Passe et continue. Une vidéo avec 340 jours reste ton année.</li>
       </ul>
       <h2>Questions fréquentes</h2>
-      <p><strong>Combien de temps dure une vidéo « une seconde par jour » ?</strong><br>Environ six minutes pour un an, un peu plus de trente secondes pour un mois.</p>
+      <p><strong>Combien de temps dure une vidéo « une seconde par jour » ?</strong><br>Environ six minutes pour un an, ou 28 à 31 secondes pour un mois.</p>
       <p><strong>Puis-je commencer après le 1er janvier ?</strong><br>Oui. Commence n’importe quel jour et fais une vidéo d’un an à partir de cette date, ou commence par une vidéo d’un mois.</p>
-      <p><strong>Faut-il exactement une seconde ?</strong><br>Non. Beaucoup gardent une ou deux secondes par jour, ou des clips plus longs pour les jours spéciaux. Dans l’éditeur MimoDays, c’est toi qui décides.</p>
+      <p><strong>Faut-il exactement une seconde ?</strong><br>Non. Tu peux garder une ou deux secondes pour la plupart des jours et réserver un clip plus long à une journée spéciale. C’est toi qui choisis la durée dans l’éditeur MimoDays.</p>
 
-      <p><a href="/fr/guides/">Tous les guides</a></p>
+      </div>
     </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">Commence ton année le 1er janvier.</h2>
-          <p class="lead">Gratuit, sans abonnement ni compte.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354?ppid=dd16ece4-ff06-403b-9c75-1f901cbbc951"><img src="/assets/badges/app-store-fr.svg" alt="Télécharger dans l’App Store" width="120" height="40"></a>
+        <h2 class="h2" id="cards-title">À lire ensuite</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/coffee.webp" alt="" width="540" height="362" loading="lazy"><h3><a href="/fr/guides/video-diary-iphone/">Comment tenir un vidéojournal sur iPhone</a></h3><p>Un vidéojournal sur iPhone sans trop d’effort : Caméra et Photos, Apple Journal et MimoDays. Quoi filmer, combien, et comment en faire un film.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/train.webp" alt="" width="440" height="319" loading="lazy"><h3><a href="/fr/guides/1-second-everyday-alternatives/">Alternatives à 1 Second Everyday</a></h3><p>Quoi utiliser au lieu de 1 Second Everyday sur iPhone : Photos et iMovie, Apple Journal, Day One et MimoDays. Ce que chacun fait et son prix.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dinner.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/fr/guides/private-bereal-for-yourself/">BeReal sans amis : un BeReal privé rien que pour toi</a></h3><p>L’idée de BeReal te plaît mais tu ne veux pas montrer ta journée à tes amis ? Garde la surprise et la prise à deux caméras, et tes moments pour toi.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">Commence ton année le 1er janvier.</h2>
+            <p class="lead">Gratuit, sans abonnement ni compte.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354?ppid=dd16ece4-ff06-403b-9c75-1f901cbbc951"><img src="/assets/badges/app-store-fr.svg" alt="Télécharger dans l’App Store" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

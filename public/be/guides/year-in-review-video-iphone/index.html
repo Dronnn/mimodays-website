@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/guides/year-in-review-video-iphone/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/guides/year-in-review-video-iphone/">
@@ -58,7 +61,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Як зняць відэа пра вынікі года на iPhone", "inLanguage": "be", "datePublished": "2026-12-05", "dateModified": "2026-12-05", "author": {"@type": "Person", "name": "Andrew Maier"}, "publisher": {"@type": "Organization", "name": "MimoDays", "logo": "https://mimodays.com/assets/icon-512.png"}, "image": "https://mimodays.com/assets/social-card.jpg", "mainEntityOfPage": "https://mimodays.com/be/guides/year-in-review-video-iphone/"}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">Перайсці да зместу</a>
 
   <header class="site-header">
@@ -84,11 +87,20 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide guide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Артыкул</p>
-      <h1>Як зняць відэа пра вынікі года на iPhone</h1>
-      <p>Дзесьці ў тваім тэлефоне ўвесь год: паездка, дзень нараджэння, першы снег, сотня кубкаў кавы. Сабраныя разам, яны становяцца кароткім фільмам, які прыемна глядзець у навагоднюю ноч і яшчэ прыемней праз пяць гадоў.</p>
-      <p>Вось тры спосабы зрабіць яго на iPhone, ад самага хуткага да самага асабістага, а яшчэ — што зрабіць перад пачаткам і як зрабіць відэа, якое хочацца даглядзець да канца.</p>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/be/guides/">Артыкулы</a></p>
+          <h1 class="h1" id="page-title">Як зняць відэа пра вынікі года на iPhone</h1>
+          <p class="lead">На тваім iPhone, напэўна, ужо дастаткова матэрыялу для кароткага фільма пра год. Там першы снег, дзень нараджэння, можа, сотня кубкаў кавы. Праз пяць гадоў ты, магчыма, узрадуешся, што зняў і тыя ціхія раніцы.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/snow.webp" alt="" width="349" height="383"><img src="/assets/home/cake.webp" alt="" width="400" height="527"><img src="/assets/home/blossom.webp" alt="" width="349" height="383"></div></div>
+      </div>
+    </section>
+
+    <article class="prose guide">
+      <div class="wrap prose__col">
+      <p>Можна дазволіць «Фота» сабраць фільм, адрэдагаваць яго ў iMovie або ўзяць моманты, якія ты захаваў у MimoDays.</p>
       <h2>Перад пачаткам: знайдзі свае кадры</h2>
       <p>Большая частка працы — не мантаж, а пошук патрэбных кліпаў.</p>
       <ol>
@@ -99,59 +111,70 @@
       <p>Імкніся да 2–4 кароткіх кліпаў на месяц. Гэта 25–50 кавалкаў — дастаткова для відэа на адну-дзве хвіліны.</p>
       <h2>Спосаб 1. Успамін у Фота: адзін націск</h2>
       <p>Фота самі ствараюць успаміны: кароткія фільмы з музыкай, сабраныя з тваіх фота і відэа. Адкрый Фота, знайдзі раздзел «Успаміны» і пашукай успамін пра гэты год або ствары свой: на новых iPhone можна апісаць жаданае словамі, напрыклад «мой 2026».</p>
-      <p><strong>Плюсы:</strong> хутка, бясплатна, ужо ёсць на тваім iPhone.<br><strong>Мінусы:</strong> кадры выбіраюць Фота, і ты амаль не можаш іх правіць: мала кантролю над парадкам, даўжынёй кліпаў і подпісамі. Адчуваецца як альбом, а не твая гісторыя.</p>
+      <p><strong>Плюсы:</strong> хутка, бясплатна, ужо ёсць на тваім iPhone.<br><strong>Мінусы:</strong> кадры выбіраюць «Фота». Ты мала ўплываеш на іх парадак, даўжыню кожнага кліпа і подпісы.</p>
       <h2>Спосаб 2. iMovie: поўны кантроль, уручную</h2>
       <p>iMovie — бясплатны відэарэдактар ад Apple.</p>
       <ol>
         <li>Ствары новы фільм і дадай абранае за год.</li>
-        <li>Пастаў іх па парадку. Прасцей за ўсё — па месяцах.</li>
+        <li>Пастаў кліпы па парадку. Прасцей за ўсё пачаць са студзеня і ісці па ўсім годзе.</li>
         <li>Абрэж кожны кліп да 1–3 секунд. Даўжэйшыя пакінь толькі для важных момантаў.</li>
         <li>Дадай тытр у пачатку, а даты і месцы — як подпісы там, дзе яны дапамагаюць.</li>
         <li>Дадай музыку і экспартуй у Фота.</li>
       </ol>
       <p><strong>Плюсы:</strong> ты вырашаеш усё.<br><strong>Мінусы:</strong> гэта цэлы вечар, часам два. Абрэзка пяцідзесяці кліпаў па адным — самая павольная частка.</p>
       <h2>Спосаб 3. MimoDays: год ужо ў парадку</h2>
-      <p><a href="/be/">MimoDays</a> — дзённік успамінаў, які збірае твой год, пакуль ты жывеш. У выпадковы момант у выбраныя табой гадзіны прыходзіць апавяшчэнне-сюрпрыз. Ты здымаеш тое, што навокал, — фота або відэа да хвіліны — і дадаеш пару слоў або галасавую нататку, калі хочаш. Кожны момант захоўвае сваю дату і, калі хочаш, месца.</p>
-      <p>Таму ў снежні не трэба нічога шукаць. Адкрый «Фільмы» › «Новы фільм», выберы год, і MimoDays збярэ фільм з тваіх момантаў: відэа, фота, подпісы, нататкі і галасавыя нататкі, з датамі і месцамі.</p>
+      <p><a href="/be/">MimoDays</a> — гэта прыватны відэадзённік. Ты выбіраеш гадзіны, а праграма сюрпрызам прысылае апавяшчэнне ў выпадковы час. Зрабі фота або запішы відэа да хвіліны. Можна дадаць пару слоў або галасавую нататку. Заняты? Прапусці. У кожнага моманту, які ты захаваў, ёсць дата і, калі хочаш, месца.</p>
+      <p>У снежні твае моманты ўжо ў парадку. Адкрый «Фільмы › Новы фільм» і выберы год. MimoDays збірае фільм з тваіх відэа, фота, подпісаў, нататак і галасавых нататак, з датамі і месцамі.</p>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/year-movie-02-pick.jpg" alt="Выбар момантаў для фільма ў MimoDays" width="552" height="1200" loading="lazy"></figure>
       <p>Далей папраў яго ва ўбудаваным рэдактары:</p>
       <ul>
         <li>абрэж кліпы і змяні іх парадак;</li>
         <li>папраў подпісы;</li>
-        <li>дадай музыку;</li>
+        <li>выкарыстаць колькі песень, запісаць голас за кадрам або дадаць эфект «Снег»;</li>
         <li>экспартуй у 9:16 для TikTok, Reels і Shorts, 16:9 для тэлевізара або YouTube ці квадрат.</li>
       </ul>
-      <p>Можна таксама дадаць фота і відэа з медыятэкі, уключаючы Live Photos, каб год не пачынаўся з нуля. У дзень, калі моманту яшчэ няма, MimoDays нават прапануе тое, што ты зняў у гэты дзень.</p>
+      <p>Яшчэ можна імпартаваць фота, Live Photos і відэа, якія ты зняў раней сёлета. Выберы дзень без запісу, і MimoDays прапануе фота і відэа з таго дня.</p>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/year-movie-01-editor.jpg" alt="Рэдактар фільмаў MimoDays: кліпы месяца на шкале часу" width="552" height="1200" loading="lazy"></figure>
-      <p>MimoDays бясплатны: усе функцыі адкрытыя, падпіскі і акаўнта няма. Твае моманты застаюцца на тваім iPhone.</p>
+      <p>Усе функцыі MimoDays бясплатныя. Акаўнт і падпіска не патрэбныя. Твае моманты застаюцца на тваім iPhone.</p>
       <p class="guide-store"><a class="store" href="https://apps.apple.com/app/id6835025354?ppid=dd16ece4-ff06-403b-9c75-1f901cbbc951"><img src="/assets/badges/app-store-en.svg" alt="Спампуйце ў App Store" width="120" height="40"></a></p>
       <h2>Як зрабіць яго вартым прагляду</h2>
       <ul>
         <li><strong>Рабі каротка.</strong> Адной-двух хвілін за год цалкам дастаткова. Калі сумняваешся — выразай.</li>
-        <li><strong>Пачні з лепшага кадра.</strong> Першыя тры секунды вырашаюць, ці будуць людзі глядзець далей.</li>
-        <li><strong>Пакінь трохі жывога гуку.</strong> Смех, хвалі, голас. Музыка паверх усяго робіць відэа падобным на рэкламу.</li>
-        <li><strong>Звычайныя дні важныя.</strong> Паездка — гэта выдатна, але менавіта аўторкавы сняданак захочацца ўбачыць праз пяць гадоў.</li>
+        <li><strong>Пачні з лепшага кадра.</strong> Першыя тры секунды аддай таму, што любіш, напрыклад сабаку, які скача ў мора.</li>
+        <li><strong>Пакінь трохі жывога гуку.</strong> Прыцішы музыку на некалькі секунд, каб пачуць чыйсьці смех або хвалі, што б'юцца аб бераг.</li>
+        <li><strong>Не абмінай звычайныя дні.</strong> Пакінь пару секунд для сняданку ў аўторак або дарогі дадому з працы. Праз пяць гадоў ты можаш забыцца, якімі былі тыя раніцы і вячоры.</li>
         <li><strong>Дадай даты або месяцы.</strong> Невялікі подпіс накшталт «сакавік» дапамагае сачыць за ходам.</li>
         <li><strong>Выберы фармат да пачатку.</strong> Вертыкальны 9:16 для Stories і Reels, гарызантальны 16:9 для тэлевізара за сямейным сталом.</li>
       </ul>
       <h2>Калі пачынаеш у снежні</h2>
-      <p>Мала кадраў за гэты год у тваім тэлефоне? Нічога страшнага. Здымай штодня хоць штосьці маленькае да 31 снежня і зрабі фільм пра снежань. Само па сабе гэта ўжо добрае відэа, а да наступнага года будзе цэлы год.</p>
+      <p>Калі відэа яшчэ мала, зрабі фільм пра снежань. Знімі агні на сваёй вуліцы або кагосьці, хто пакуе падарунак. Некалькіх кліпаў да 31 снежня хопіць для пачатку.</p>
       <h2>Частыя пытанні</h2>
       <p><strong>Якой даўжыні рабіць відэа пра вынікі года?</strong><br>Адна-дзве хвіліны для Instagram або TikTok. Для сям'і на тэлевізары падыходзіць да пяці хвілін.</p>
       <p><strong>Можна зрабіць гэта бясплатна?</strong><br>Так. Фота, iMovie і MimoDays — усё бясплатна.</p>
       <p><strong>Можна дадаць музыку?</strong><br>Так, у iMovie і ў рэдактары MimoDays. Калі выкладаеш у TikTok або Instagram, дадавай музыку ў самой праграме, дзе публікуеш: там ёсць трэкі, дазволеныя да выкарыстання.</p>
 
-      <p><a href="/be/guides/">Усе артыкулы</a></p>
+      </div>
     </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">Зрабі свой фільм пра год.</h2>
-          <p class="lead">Бясплатна, без падпіскі і акаўнта.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354?ppid=dd16ece4-ff06-403b-9c75-1f901cbbc951"><img src="/assets/badges/app-store-en.svg" alt="Спампуйце ў App Store" width="120" height="40"></a>
+        <h2 class="h2" id="cards-title">Чытаць далей</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/hike.webp" alt="" width="440" height="458" loading="lazy"><h3><a href="/be/guides/dual-camera-iphone/">Дзве камеры на iPhone: франтальная і асноўная адначасова</a></h3><p>Ці можа iPhone здымаць франтальнай і асноўнай камерай адначасова? Што ўмее ўбудаваная Камера, як зняць абодва ракурсы ў адным кадры і што здымаць.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/rain.webp" alt="" width="349" height="476" loading="lazy"><h3><a href="/be/guides/video-diary-prompts/">30 падказак для відэадзённіка на звычайныя дні</a></h3><p>30 простых падказак для відэадзённіка на звычайныя дні: раніцы, вуліца, людзі, дом, пачуцці і поры года. А яшчэ як імі карыстацца, каб звычка замацавалася.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/cat.webp" alt="" width="440" height="475" loading="lazy"><h3><a href="/be/guides/private-diary-app-iphone/">Як весці асабісты дзённік на iPhone</a></h3><p>Што насамрэч значыць «прыватны» для праграмы-дзённіка на iPhone: дзе жывуць запісы, акаўнты, трэкеры і блакіроўкі. Убудаваныя варыянты і чэк-ліст.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">Зрабі свой фільм пра год.</h2>
+            <p class="lead">Бясплатна, без падпіскі і акаўнта.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354?ppid=dd16ece4-ff06-403b-9c75-1f901cbbc951"><img src="/assets/badges/app-store-en.svg" alt="Спампуйце ў App Store" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

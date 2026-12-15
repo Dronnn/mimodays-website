@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/guides/private-diary-app-iphone/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/guides/private-diary-app-iphone/">
@@ -58,7 +61,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "كيف تحتفظ بيوميات خاصة على iPhone", "inLanguage": "ar", "datePublished": "2026-12-15", "dateModified": "2026-12-15", "author": {"@type": "Person", "name": "Andrew Maier"}, "publisher": {"@type": "Organization", "name": "MimoDays", "logo": "https://mimodays.com/assets/icon-512.png"}, "image": "https://mimodays.com/assets/social-card.jpg", "mainEntityOfPage": "https://mimodays.com/ar/guides/private-diary-app-iphone/"}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">انتقل إلى المحتوى</a>
 
   <header class="site-header">
@@ -84,20 +87,29 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide guide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">دليل</p>
-      <h1>كيف تحتفظ بيوميات خاصة على iPhone</h1>
-      <p>لا تعمل اليوميات إلا إذا استطعت أن تكون صادقًا فيها. ويصعب أن تكون صادقًا عندما لا تكون متأكدًا ممن قد يقرأها: شخص يلتقط هاتفك، أو شركة تحتفظ بتدويناتك على خوادمها، أو شبكة إعلانات تعرف عمّا تكتب.</p>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/ar/guides/">الأدلة</a></p>
+          <h1 class="h1" id="page-title">كيف تحتفظ بيوميات خاصة على iPhone</h1>
+          <p class="lead">لا تعمل اليوميات إلا إذا استطعت أن تكون صادقًا فيها. ويصعب أن تكون صادقًا عندما لا تكون متأكدًا ممن قد يقرأها: شخص يلتقط هاتفك، أو شركة تحتفظ بتدويناتك على خوادمها، أو شبكة إعلانات تعرف عمّا تكتب.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/cat.webp" alt="" width="440" height="475"><img src="/assets/home/coffee.webp" alt="" width="540" height="362"><img src="/assets/home/rain.webp" alt="" width="349" height="476"></div></div>
+      </div>
+    </section>
+
+    <article class="prose guide">
+      <div class="wrap prose__col">
       <p>إليك ما تعنيه «الخصوصية» فعلًا ليوميات على iPhone، وما يمكنك فعله بالتطبيقات الموجودة لديك، وقائمة تحقق قصيرة لأي تطبيق يوميات.</p>
       <h2>ما الذي يجعل اليوميات خاصة</h2>
       <p>كلمة «خاص» في صفحة تطبيق على App Store قد تعني أشياء مختلفة جدًا. أربعة أسئلة توضح الأمر:</p>
       <ol>
         <li><strong>أين تُحفظ التدوينات؟</strong> على جهاز iPhone الخاص بك، أم على خوادم صانع التطبيق؟</li>
-        <li><strong>هل تحتاج إلى حساب؟</strong> الحساب يعني أن تدويناتك مرتبطة ببريدك الإلكتروني أو رقم هاتفك في مكان ما.</li>
-        <li><strong>هل توجد إعلانات أو أدوات تتبّع؟</strong> الإعلانات والتحليلات تعني أن بيانات استخدامك تغادر الهاتف.</li>
+        <li><strong>هل تحتاج إلى حساب؟</strong> تحقق من البيانات الشخصية التي عليك تقديمها قبل أن تبدأ الكتابة.</li>
+        <li><strong>هل توجد إعلانات أو أدوات تتبّع؟</strong> تحقق مما يخبر به التطبيق المعلنين أو خدمات التحليلات عن طريقة استخدامك له.</li>
         <li><strong>هل يمكنك قفلها؟</strong> أي شخص يلتقط هاتفك غير المقفل يجب ألا يستطيع فتح يومياتك.</li>
       </ol>
-      <p>الإجابة الجيدة على الأسئلة الأربعة كلها: على جهاز iPhone الخاص بك، بلا حساب، وبلا أدوات تتبّع، وقفل بـ Face ID.</p>
+      <p>إذا كنت تريد الاحتفاظ بيومياتك على جهاز iPhone الخاص بك، فابحث عن تطبيق يعمل بلا حساب، ولا يحتوي على أدوات تتبّع، ويتيح لك قفله بـ Face ID.</p>
       <h2>الخيار 1. «الملاحظات» مع ملاحظة مقفلة</h2>
       <p>أبسط يوميات خاصة موجودة بالفعل على جهاز iPhone الخاص بك.</p>
       <ol>
@@ -110,49 +122,60 @@
       <p>منذ iOS 18 يمكنك قفل أي تطبيق تقريبًا. المس أيقونته مع الاستمرار، ثم اختر «طلب Face ID». يعمل هذا مع تطبيق <strong>Journal</strong> من Apple أيضًا، ومع أي تطبيق يوميات تستخدمه.</p>
       <p>هذه طبقة إضافية جيدة، لكنها لا تجيب عن الأسئلة الأخرى: أين تُخزن التدوينات، وهل يوجد حساب.</p>
       <h2>الخيار 3. MimoDays: يوميات تبقى على هاتفك</h2>
-      <p><a href="/ar/">MimoDays</a> يوميات ذكريات مبنية حول الخصوصية، وتجيب عن الأسئلة الأربعة كلها بالطريقة نفسها:</p>
+      <p>وهكذا يجيب <a href="/ar/">MimoDays</a> عن الأسئلة الأربعة:</p>
       <ul>
         <li><strong>على جهاز iPhone الخاص بك.</strong> تعيش اللحظات على جهازك، لا على خادم لـ MimoDays.</li>
         <li><strong>بلا حساب.</strong> افتح التطبيق وابدأ. لا حاجة إلى التسجيل، ولا بريد إلكتروني، ولا رقم هاتف.</li>
         <li><strong>بلا إعلانات، ولا تحليلات، ولا أدوات تتبّع تابعة لجهات خارجية</strong> في التطبيق. أما الموقع فيحسب الزيارات فقط، بلا ملفات تعريف الارتباط.</li>
-        <li><strong>قفل التطبيق</strong> يُبقي كل شيء خلف Face ID.</li>
+        <li><strong>قفل التطبيق.</strong> استخدم Face ID أو النمط لقفل التطبيق كله. يمكنك أيضًا قفل لحظة واحدة أو يوم أو مجموعة.</li>
       </ul>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/diary-05-viewer.jpg" alt="خاص. بلا موجز. بلا ضغوط: مشاهدة لحظة في MimoDays" width="552" height="1200" loading="lazy"></figure>
-      <p>وهي أيضًا نوع مختلف من اليوميات. في لحظة عشوائية ضمن الساعات التي تختارها، يصلك إشعار مفاجأة، وتلتقط ما حولك: صورة، أو فيديو يصل إلى دقيقة، أو لحظة بالكلمات. أضف ملاحظة أو ملاحظة صوتية. يُحفظ المكان فقط إن أردت، وأنت تختار مدى دقته.</p>
-      <p>تعمل النسخ الاحتياطية بطريقة خاصة أيضًا: في الإعدادات › النسخ الاحتياطي تنشئ ملف نسخة احتياطية وتحفظه حيث تختار، في «الملفات» أو iCloud Drive أو على كمبيوتر. لا يحتفظ أحد غيرك بنسخة.</p>
+      <p>أنت تختار الساعات التي يمكن لـ MimoDays أن يفاجئك فيها بإشعار. يصلك في وقت عشوائي. مشغول؟ تجاوزها، فلا يضيع شيء. وعندما تتوفر لديك دقيقة، التقط صورة، أو سجّل فيديو حتى دقيقة، أو اكتب بضع كلمات، وأضف ملاحظة صوتية إن أردت. لا يُحفظ المكان إلا إذا أردت ذلك، وأنت تختار درجة دقته.</p>
+      <p>انتقل إلى الإعدادات › النسخ الاحتياطي لحفظ يومياتك في ملف واحد. وأنت تختار مكان الاحتفاظ به: في «الملفات»، أو على iCloud Drive، أو على كمبيوتر.</p>
       <p>MimoDays مجاني، وكل الميزات مفتوحة، وبلا اشتراك.</p>
       <p class="guide-store"><a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-en.svg" alt="حمّله من App Store" width="120" height="40"></a></p>
       <h2>قائمة تحقق لأي تطبيق يوميات</h2>
       <p>قبل أن تأتمن تطبيقًا على يومياتك، تحقق من:</p>
       <ul>
-        <li><strong>قسم خصوصية التطبيق</strong> في صفحته على App Store. «لم يتم جمع بيانات» هو ما تريد رؤيته. «بيانات مرتبطة بك» تعني العكس.</li>
+        <li><strong>خصوصية التطبيق.</strong> ابحث عن «لم يتم جمع بيانات» في صفحة التطبيق على App Store. وإذا رأيت «بيانات مرتبطة بك»، فتحقق من البيانات التي يجمعها التطبيق ولماذا.</li>
         <li><strong>التسجيل.</strong> إذا طلب بريدًا إلكترونيًا أو رقم هاتف قبل أن تكتب كلمة، فتدويناتك مرتبطة بحساب.</li>
-        <li><strong>التصدير.</strong> هل يمكنك إخراج كل تدويناتك في ملف تحتفظ به؟ إن لم تستطع، فيومياتك تنتمي إلى التطبيق.</li>
+        <li><strong>التصدير.</strong> هل يمكنك حفظ كل تدويناتك في ملف تحتفظ به إذا توقفت عن استخدام التطبيق؟</li>
         <li><strong>قفل.</strong> قفل مدمج، أو على الأقل «طلب Face ID» في iOS.</li>
         <li><strong>الإشعارات.</strong> تأكد من أنها لا تعرض تدويناتك على شاشة القفل.</li>
       </ul>
       <h2>عادات صغيرة تساعد</h2>
       <ul>
         <li>اضبط جهاز iPhone على القفل سريعًا عندما تضعه.</li>
-        <li>لا تكتب أشياء تكره فقدانها دون نسخة احتياطية. أنشئ واحدة كل شهر أو شهرين.</li>
+        <li>انسخ يومياتك احتياطيًا كل شهر أو شهرين. واحتفظ بنسخة في مكان يمكنك الوصول إليه حتى لو فقدت هاتفك.</li>
         <li>إذا كنت تشارك iPad مع العائلة، فاقفل اليوميات هناك أيضًا.</li>
       </ul>
       <h2>أسئلة شائعة</h2>
       <p><strong>هل تطبيق Journal من Apple خاص؟</strong><br>صُنع Journal مع مراعاة الخصوصية ويمكن قفله. يُزامن عبر iCloud، مما يعني أن تدويناتك مرتبطة بحساب Apple الخاص بك.</p>
-      <p><strong>ماذا يحدث ليوميات MimoDays إذا فقدت هاتفي؟</strong><br>كل ما في آخر نسخة احتياطية آمن. على iPhone جديد، ثبّت MimoDays، وافتح الإعدادات › النسخ الاحتياطي واستعد من ملف النسخة الاحتياطية.</p>
+      <p><strong>ماذا يحدث ليوميات MimoDays إذا فقدت هاتفي؟</strong><br>إذا حفظت نسخة احتياطية في مكان غير هاتفك المفقود، يمكنك استعادة كل ما في ذلك الملف. ثبّت MimoDays على جهاز iPhone الجديد، وافتح الإعدادات › النسخ الاحتياطي واستعد من الملف.</p>
       <p><strong>هل يمكنني الاحتفاظ بيوميات دون كتابة؟</strong><br>نعم. في MimoDays يمكن أن تكون اللحظة مجرد صورة أو فيديو، مع ملاحظة صوتية بدلًا من النص.</p>
       <p class="compare-note"><em>Journal علامة تجارية لشركة Apple Inc. MimoDays غير تابع لـ Apple.</em></p>
-      <p><a href="/ar/guides/">كل الأدلة</a></p>
+      </div>
     </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">احتفظ بيوميات تبقى لك.</h2>
-          <p class="lead">مجانًا، بلا حساب، بلا إعلانات.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-en.svg" alt="حمّله من App Store" width="120" height="40"></a>
+        <h2 class="h2" id="cards-title">اقرأ التالي</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/blossom.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/ar/guides/photo-a-day-challenge/">تحدي «صورة كل يوم» 2027</a></h3><p>كيف تخوض تحدي «صورة كل يوم» في 2027: قواعد بسيطة، و31 فكرة لشهر يناير، وأين تحتفظ بالصور على iPhone، وكيف تواصل بعد الأسبوع الثاني.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dog.webp" alt="" width="319" height="464" loading="lazy"><h3><a href="/ar/guides/1-second-a-day-video/">كيف تصنع فيديو «ثانية واحدة في اليوم» عن 2027</a></h3><p>كيف تصنع فيديو «ثانية واحدة في اليوم» من 1 يناير: يدويًا بالكاميرا والصور وiMovie، أو في MimoDays. مع نصائح للأسبوع الأول.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/coffee.webp" alt="" width="540" height="362" loading="lazy"><h3><a href="/ar/guides/video-diary-iphone/">كيف تُمسك يوميات فيديو على iPhone</a></h3><p>يوميات فيديو على iPhone دون جهد كبير: الكاميرا والصور، وApple Journal، وMimoDays. ماذا تصوّر، وكم، وكيف تحوّله إلى فيلم.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">احتفظ بيوميات تبقى لك.</h2>
+            <p class="lead">مجانًا، بلا حساب، بلا إعلانات.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-en.svg" alt="حمّله من App Store" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

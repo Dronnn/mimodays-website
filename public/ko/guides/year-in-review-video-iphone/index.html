@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/guides/year-in-review-video-iphone/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/guides/year-in-review-video-iphone/">
@@ -58,7 +61,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "iPhone으로 1년 돌아보기 영상 만드는 법", "inLanguage": "ko", "datePublished": "2026-12-05", "dateModified": "2026-12-05", "author": {"@type": "Person", "name": "Andrew Maier"}, "publisher": {"@type": "Organization", "name": "MimoDays", "logo": "https://mimodays.com/assets/icon-512.png"}, "image": "https://mimodays.com/assets/social-card.jpg", "mainEntityOfPage": "https://mimodays.com/ko/guides/year-in-review-video-iphone/"}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">본문으로 건너뛰기</a>
 
   <header class="site-header">
@@ -84,11 +87,20 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide guide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">가이드</p>
-      <h1>iPhone으로 1년 돌아보기 영상 만드는 법</h1>
-      <p>휴대폰 어딘가에 1년이 통째로 있어요. 여행, 생일, 첫눈, 수백 잔의 커피. 모아 놓으면 짧은 영화가 돼요. 새해 전날 밤에 보기 좋고, 5년 뒤엔 더 좋은.</p>
-      <p>iPhone에서 만드는 세 가지 방법을 가장 빠른 것부터 가장 나다운 것까지 알려드릴게요. 시작 전에 할 일과 끝까지 보고 싶은 영상으로 만드는 법도 함께요.</p>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/ko/guides/">가이드</a></p>
+          <h1 class="h1" id="page-title">iPhone으로 1년 돌아보기 영상 만드는 법</h1>
+          <p class="lead">iPhone 안에 1년을 담은 짧은 영상을 만들 재료가 이미 충분할지도 몰라요. 첫눈, 생일, 어쩌면 커피 백 잔도 있겠죠. 5년 뒤에는 그 조용한 아침들까지 찍어 두길 잘했다고 느낄지도 몰라요.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/snow.webp" alt="" width="349" height="383"><img src="/assets/home/cake.webp" alt="" width="400" height="527"><img src="/assets/home/blossom.webp" alt="" width="349" height="383"></div></div>
+      </div>
+    </section>
+
+    <article class="prose guide">
+      <div class="wrap prose__col">
+      <p>사진 앱이 무비를 만들어 주게 하거나, iMovie에서 직접 편집하거나, MimoDays에 모아 둔 순간들을 쓸 수 있어요.</p>
       <h2>시작 전에: 촬영물 찾기</h2>
       <p>일의 대부분은 편집이 아니에요. 맞는 클립을 찾는 거죠.</p>
       <ol>
@@ -99,59 +111,70 @@
       <p>한 달에 짧은 클립 2~4개를 목표로 하세요. 25~50개면 1~2분 영상에 충분해요.</p>
       <h2>방법 1. 사진의 추억: 한 번의 탭</h2>
       <p>사진 앱은 추억을 스스로 만들어요. 사진과 동영상으로 음악이 깔린 짧은 무비를 만들죠. 사진을 열고 추억 섹션에서 올해의 추억을 찾거나 직접 만들어 보세요. 최근 iPhone에서는 원하는 걸 말로 설명할 수 있어요. 예를 들어 “나의 2026”처럼요.</p>
-      <p><strong>장점:</strong> 빠르고, 무료이고, iPhone에 이미 있어요.<br><strong>단점:</strong> 사진이 장면을 고르고 편집은 거의 못 해요. 순서, 각 클립의 길이, 캡션을 조절하기 어려워요. 내 이야기가 아니라 앨범 같은 느낌이에요.</p>
+      <p><strong>장점:</strong> 빠르고, 무료이고, iPhone에 이미 있어요.<br><strong>단점:</strong> 사진 앱이 장면을 골라요. 순서나 각 클립의 길이, 캡션을 내 마음대로 조절하기 어려워요.</p>
       <h2>방법 2. iMovie: 완전한 제어, 직접</h2>
       <p>iMovie는 Apple의 무료 동영상 편집기예요.</p>
       <ol>
         <li>새 무비를 만들고 1년 중 즐겨찾기를 추가하세요.</li>
-        <li>순서를 맞추세요. 월별로 하는 게 가장 간단해요.</li>
+        <li>클립을 순서대로 정리해 보세요. 가장 쉬운 방법은 1월부터 시작해 한 해를 차례로 따라가는 거예요.</li>
         <li>각 클립을 1~3초로 다듬으세요. 긴 클립은 중요한 순간에만 남기세요.</li>
         <li>시작에 제목을 넣고, 도움이 될 때는 날짜나 장소를 캡션으로 넣으세요.</li>
         <li>음악을 더하고 사진으로 내보내세요.</li>
       </ol>
       <p><strong>장점:</strong> 모든 걸 직접 정해요.<br><strong>단점:</strong> 저녁 하나, 때로는 둘이 걸려요. 클립 50개를 하나씩 다듬는 게 느린 부분이에요.</p>
       <h2>방법 3. MimoDays: 1년이 이미 순서대로</h2>
-      <p><a href="/ko/">MimoDays</a>는 살아가는 동안 1년을 모아 주는 추억 일기예요. 정해 둔 시간대 안에서 무작위로 서프라이즈 알림이 와요. 주변을 찍으세요. 사진이나 최대 1분 동영상에 원하면 몇 마디나 음성 메모를 더하면 돼요. 모든 순간에 날짜가 남고, 원하면 장소도 남아요.</p>
-      <p>그래서 12월에는 아무것도 찾을 필요가 없어요. 무비 › 새 무비를 열고 연도를 고르면, MimoDays가 동영상, 사진, 캡션, 메모, 음성 메모를 날짜, 장소와 함께 모아 무비를 만들어요.</p>
+      <p><a href="/ko/">MimoDays</a> 는 비공개 영상 일기예요. 시간대를 정하면 앱이 무작위 시간에 서프라이즈 알림을 보내요. 사진을 찍거나 최대 1분까지 동영상을 녹화하세요. 몇 마디 글이나 음성 메모를 더할 수 있어요. 바쁘면 건너뛰세요. 저장한 모든 순간에는 날짜가, 원한다면 장소도 함께 남아요.</p>
+      <p>12월이 되면 순간들은 이미 순서대로 정리돼 있어요. 무비 › 새 무비를 열고 연도를 골라 보세요. MimoDays가 동영상, 사진, 캡션, 메모, 음성 메모를 날짜와 장소와 함께 모아 무비로 만들어 줘요.</p>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/year-movie-02-pick.jpg" alt="MimoDays에서 무비에 쓸 순간 고르기" width="552" height="1200" loading="lazy"></figure>
       <p>그다음 내장 편집기에서 다듬으세요.</p>
       <ul>
         <li>클립을 다듬고 순서를 바꾸고;</li>
         <li>캡션을 조정하고;</li>
-        <li>음악을 더하고;</li>
+        <li>노래 여러 곡을 쓰거나, 보이스오버를 녹음하거나, 눈이 내리는 효과를 더하기;</li>
         <li>TikTok, Reels, Shorts용 9:16, TV나 YouTube용 16:9, 또는 정사각형으로 내보내세요.</li>
       </ul>
-      <p>라이브러리에서 사진과 동영상, Live Photo까지 가져올 수 있으니 1년을 꼭 처음부터 시작하지 않아도 돼요. 아직 순간이 없는 날에는 MimoDays가 그날 찍은 것을 제안하기도 해요.</p>
+      <p>올해 들어 찍어 둔 사진과 Live Photos, 동영상을 가져올 수도 있어요. 기록이 없는 날을 고르면 MimoDays가 그날의 사진과 동영상을 제안해 줘요.</p>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/year-movie-01-editor.jpg" alt="타임라인에 한 달 클립이 있는 MimoDays 무비 편집기" width="552" height="1200" loading="lazy"></figure>
-      <p>MimoDays는 무료이고, 모든 기능이 열려 있으며, 구독도 계정도 없어요. 순간은 iPhone에 그대로 있어요.</p>
+      <p>MimoDays의 모든 기능이 무료예요. 계정도 구독도 필요 없어요. 순간은 내 iPhone에 그대로 있어요.</p>
       <p class="guide-store"><a class="store" href="https://apps.apple.com/app/id6835025354?ppid=dd16ece4-ff06-403b-9c75-1f901cbbc951"><img src="/assets/badges/app-store-ko.svg" alt="App Store에서 다운로드" width="120" height="40"></a></p>
       <h2>끝까지 보고 싶은 영상으로 만드는 법</h2>
       <ul>
         <li><strong>짧게 만드세요.</strong> 1년이라면 1~2분이면 충분해요. 고민되면 빼세요.</li>
-        <li><strong>가장 좋은 장면으로 시작하세요.</strong> 첫 3초가 계속 볼지 말지를 결정해요.</li>
-        <li><strong>진짜 소리를 남기세요.</strong> 웃음, 파도, 목소리. 모든 걸 음악으로 덮으면 광고처럼 느껴져요.</li>
-        <li><strong>평범한 날이 중요해요.</strong> 여행도 좋지만, 5년 뒤 다시 보고 싶은 건 화요일의 아침 식사예요.</li>
+        <li><strong>가장 좋은 장면으로 시작하세요.</strong> 첫 3초에는 바다에 뛰어드는 강아지처럼 정말 좋아하는 장면을 보여 주세요.</li>
+        <li><strong>진짜 소리를 남겨 두세요.</strong> 몇 초간 음악을 낮춰서 누군가의 웃음소리나 파도가 해안에 부딪히는 소리를 들려주세요.</li>
+        <li><strong>평범한 날도 넣으세요.</strong> 화요일의 아침 식사나 퇴근길 몇 초를 남겨 두세요. 5년 뒤에는 그런 아침과 저녁이 어땠는지 잊고 있을지도 몰라요.</li>
         <li><strong>날짜나 월을 넣으세요.</strong> “3월” 같은 작은 캡션이 보는 사람이 따라오는 데 도움 돼요.</li>
         <li><strong>시작 전에 비율을 고르세요.</strong> Stories와 Reels용 세로 9:16, 가족 식탁의 TV용 가로 16:9.</li>
       </ul>
       <h2>12월에 시작한다면</h2>
-      <p>휴대폰에 올해 것이 별로 없나요? 괜찮아요. 12월 31일까지 매일 작은 것을 찍어 12월 무비를 만드세요. 그 자체로 좋은 영상이고, 내년엔 1년 전체가 모여요.</p>
+      <p>아직 찍어 둔 영상이 별로 없다면 12월에 관한 무비를 만들어 보세요. 동네의 불빛이나 선물을 포장하는 모습을 찍어 보세요. 지금부터 12월 31일까지 클립 몇 개면 시작하기에 충분해요.</p>
       <h2>자주 묻는 질문</h2>
       <p><strong>1년 돌아보기 영상은 얼마나 길어야 하나요?</strong><br>Instagram이나 TikTok용은 1~2분. 가족이 TV로 볼 때는 5분까지 괜찮아요.</p>
       <p><strong>돈을 내지 않고 만들 수 있나요?</strong><br>네. 사진, iMovie, MimoDays 모두 무료예요.</p>
       <p><strong>음악을 넣을 수 있나요?</strong><br>네, iMovie와 MimoDays 편집기에서 넣을 수 있어요. TikTok이나 Instagram에 올린다면 올리는 앱에서 음악을 추가하세요. 써도 되는 음원이 있어요.</p>
 
-      <p><a href="/ko/guides/">모든 가이드</a></p>
+      </div>
     </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">나만의 1년 무비를 만드세요.</h2>
-          <p class="lead">무료, 구독도 계정도 없어요.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354?ppid=dd16ece4-ff06-403b-9c75-1f901cbbc951"><img src="/assets/badges/app-store-ko.svg" alt="App Store에서 다운로드" width="120" height="40"></a>
+        <h2 class="h2" id="cards-title">다음 글</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/hike.webp" alt="" width="440" height="458" loading="lazy"><h3><a href="/ko/guides/dual-camera-iphone/">iPhone 두 카메라: 전면과 후면을 동시에</a></h3><p>iPhone으로 전면과 후면 카메라를 동시에 찍을 수 있을까요? 기본 카메라로 할 수 있는 것, 두 화면을 한 번에 담는 법, 무엇을 찍을지 알아보세요.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/rain.webp" alt="" width="349" height="476" loading="lazy"><h3><a href="/ko/guides/video-diary-prompts/">평범한 날을 위한 비디오 일기 아이디어 30가지</a></h3><p>평범한 날을 위한 비디오 일기 아이디어 30가지: 아침, 거리, 사람, 집, 마음, 계절. 습관으로 이어지는 활용법까지.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/cat.webp" alt="" width="440" height="475" loading="lazy"><h3><a href="/ko/guides/private-diary-app-iphone/">iPhone에서 비공개 일기 쓰는 법</a></h3><p>iPhone 일기 앱에서 “비공개”의 진짜 의미: 기록이 있는 곳, 계정, 추적 도구, 잠금. 기본 앱으로 하는 방법과 체크리스트.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">나만의 1년 무비를 만드세요.</h2>
+            <p class="lead">무료, 구독도 계정도 없어요.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354?ppid=dd16ece4-ff06-403b-9c75-1f901cbbc951"><img src="/assets/badges/app-store-ko.svg" alt="App Store에서 다운로드" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

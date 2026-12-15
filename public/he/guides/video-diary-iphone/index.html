@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/guides/video-diary-iphone/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/guides/video-diary-iphone/">
@@ -58,7 +61,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "איך לנהל יומן וידאו ב-iPhone", "inLanguage": "he", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Person", "name": "Andrew Maier"}, "publisher": {"@type": "Organization", "name": "MimoDays", "logo": "https://mimodays.com/assets/icon-512.png"}, "image": "https://mimodays.com/assets/social-card.jpg", "mainEntityOfPage": "https://mimodays.com/he/guides/video-diary-iphone/"}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">דילוג לתוכן</a>
 
   <header class="site-header">
@@ -84,14 +87,23 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide guide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">מדריך</p>
-      <h1>איך לנהל יומן וידאו ב-iPhone</h1>
-      <p>בעוד שנה יהיה כמעט בלתי אפשרי להיזכר איך נראה יום שלישי רגיל בחודש מרץ. חגים ונסיעות נשארים בתמונות שלכם, אבל חיי היומיום מתמזגים זה בזה. יומן וידאו פותר את הבעיה הזו: כמה שניות ביום, ויש לכם את סיפור חייכם לצפייה חוזרת.</p>
-      <p>אתם לא צריכים חצובה, כישורי עריכה או ערב פנוי. אייפון וכמה דקות ביום זה מספיק. בהמשך מפורטות שלוש דרכים, מהפשוטה ביותר ועד לנוחה ביותר, וכן טיפים לגבי מה לצלם.</p>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/he/guides/">מדריכים</a></p>
+          <h1 class="h1" id="page-title">איך לנהל יומן וידאו ב-iPhone</h1>
+          <p class="lead">בעוד שנה כנראה תזכרו את החופשה שלכם. יום שלישי רגיל במרץ קשה יותר לזכור. כמה שניות של וידאו יכולות להחזיר את הצליל של הגשם בדרך לעבודה או את מה שדיברתם עליו בארוחת הערב.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/coffee.webp" alt="" width="540" height="362"><img src="/assets/home/dog.webp" alt="" width="319" height="464"><img src="/assets/home/market.webp" alt="" width="380" height="443"></div></div>
+      </div>
+    </section>
+
+    <article class="prose guide">
+      <div class="wrap prose__col">
+      <p>אפשר להתחיל עם האפליקציות שכבר נמצאות ב־iPhone שלכם. הנה שלוש דרכים לנהל יומן וידאו וכמה רעיונות למה לצלם.</p>
       <h2>מהו יומן וידאו ולמה כדאי לנהל אחד כזה</h2>
-      <p>יומן וידאו הוא אוסף של סרטונים קצרים על הימים שלכם, שצולמו בזה אחר זה ונשמרים במקום אחד. לא וולוג לעוקבים, אלא תיעוד בשביל עצמכם: מה ראיתם, איפה הייתם, על מה חשבתם.</p>
-      <p>זה עובד כי סרטון זוכר יותר מתמונה. קול הרחוב, קולו של ילד, האור בחדר, הפנים שלכם באותו יום. שנים מאוחר יותר, אלה הדברים הקטנים האלה שנוגעים בנו הכי עמוק: "אה, זו הייתה הדירה הישנה", "אה, החתול עדיין היה איתנו אז".</p>
+      <p>יומן וידאו הוא אוסף של קליפים קצרים ששומרים לעצמכם. יום אחד תצלמו את ההליכה הביתה, ויום אחר תדברו על משהו שמעסיק אתכם.</p>
+      <p>לפעמים החלק הטוב ביותר בסרטון ישן הוא דווקא משהו שכמעט לא שמתם לב אליו כשצילמתם. צילמתם את החתול, וברקע שומעים את הילד שלכם מנסה לומר את השם שלו.</p>
       <h2>דרך 1. מצלמה ותמונות, ללא אפליקציות חדשות</h2>
       <p>האפשרות הפשוטה ביותר, והכול כבר נמצא באייפון שלכם.</p>
       <ol>
@@ -100,7 +112,7 @@
         <li>הוספת הסרטון לאלבום באופן מיידי: הקישו על 'שיתוף' › 'הוספה לאלבום'.</li>
         <li>בסוף החודש פתחו את האלבום וצפו בכל התמונות ברצף. אם אתם רוצים סרט, הרכיבו את הקליפים <strong>ב-iMovie</strong> (האפליקציה החינמית של Apple) או צרו סרט ישירות ב'תמונות'.</li>
       </ol>
-      <p><strong>יתרונות:</strong> בחינם, אין צורך להתקין כלום.<br><strong>חסרונות:</strong> קל לשכוח לצלם, הסרטונים הולכים לאיבוד בין מאות צילומים אחרים, ואין מקום לשמור הערות יחד איתם. בפועל, יומן מסוג זה מסתיים לרוב בשבוע השני.</p>
+      <p><strong>יתרונות:</strong> בחינם, אין צורך להתקין כלום.<br><strong>חסרונות:</strong> קל לשכוח לצלם, הסרטונים הולכים לאיבוד בין מאות צילומים אחרים, וכיתוב הוא המקום היחיד להערות. בפועל, יומן מסוג זה מסתיים לרוב בשבוע השני.</p>
       <h2>דרך 2. אפליקציית היומן של Apple</h2>
       <p>ב-iPhones עם iOS 17.2 ואילך מותקנת אפליקציית <strong>Journal</strong>. רשומה יכולה להכיל טקסט, תמונות, סרטונים ושמע, ותזכורות מגיעות לפי לוח זמנים או בזמן ש'יומן' בוחר מתוך השגרה שלכם.</p>
       <ol>
@@ -110,14 +122,14 @@
       </ol>
       <p><strong>יתרונות:</strong> חינמית, מובנית, מסתנכרנת דרך iCloud.<br><strong>חסרונות:</strong> זה קודם כל יומן לכתיבה. הוא לא יעשה סרט מהרשומות שלכם, והתזכורת מגיעה בזמן צפוי, כשאתם בדרך כלל בבית.</p>
       <h2>דרך 3. MimoDays: יומן שמזכיר לכם ברגע אקראי</h2>
-      <p><a href="/he/">MimoDays</a> נוצר בדיוק בשביל זה: יומן וידאו של ימים רגילים. הרעיון המרכזי הוא ההפתעה: ברגע אקראי בתוך שעות שתבחרו, תתקבל הודעה. אתם מניחים את הדברים בצד ומצלמים את מה שסביבכם, ממש עכשיו. כך היומן שלכם יתעד רגעים אמיתיים, לא תמונות מבוימות: התור בחנות, ארוחת הצהריים, טיול ערב.</p>
+      <p>ב־<a href="/he/">MimoDays</a>, אתם בוחרים את השעות שבהן תרצו לקבל תזכורת. השעה המדויקת היא הפתעה. אולי אתם בתור בחנות או באמצע ארוחת הצהריים. צלמו כמה שניות ממה שקורה. עסוקים? אפשר לדלג.</p>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/diary-01-today.jpg" alt="מסך &quot;היום&quot; של MimoDays עם רגע היום והפתעת היום" width="552" height="1200" loading="lazy"></figure>
       <p>מה עוד הוא עושה:</p>
       <ul>
-        <li><strong>שתי המצלמות בו-זמנית.</strong> מה שנמצא מולכם והפנים שלכם בחלון קטן, ברגע אחד. שנה מאוחר יותר תראו לא רק איפה הייתם, אלא גם מי הייתם.</li>
+        <li><strong>שתי המצלמות בו־זמנית.</strong> ב־iPhone שתומך בכך, אתה יכול לתפוס את מה שהיה מולך ואיך זה הרגיש להיות שם.</li>
         <li><strong>סרטונים באורך של עד דקה, תמונות ורגעים במילים.</strong> כשאין מה לצלם, אפשר פשוט לכתוב כמה שורות.</li>
-        <li><strong>הערות והערות קוליות</strong> בכל רגע. מעניין יותר לשמוע קול שנה לאחר מכן מאשר לקרוא טקסט.</li>
-        <li><strong>עורך סרטונים מובנה.</strong> בחרו חודש, שנה, מקום או כל פרק זמן, ו-MimoDays תכין סרט מהסרטונים, הכיתובים, ההערות והקולות שלכם. אפשר לקצר אותו, לשנות את הסדר, להוסיף מוזיקה ולייצא אותו, למשל בפורמט 9:16 עבור רילס או שורטס.</li>
+        <li><strong>הערות והערות קוליות.</strong> אם אתם מעדיפים לדבר מאשר להקליד, הקליטו הערה קולית. ב־iOS 26 ואילך, MimoDays יכולה לתמלל אותה עבורכם ב־17 שפות.</li>
+        <li><strong>עורך סרטים מובנה.</strong> הכינו סרט מחודש, שנה, טיול או מקום. הוסיפו טקסט, מדבקות ואפקטים, תנו לו מראה של סרט ישן או הקליטו קריינות. אפשר להשתמש בכמה שירים ולייצא את הסרט בלי סימן מים, גם ב־9:16 ל־Reels או ל־Shorts.</li>
         <li><strong>לוח שנה, מפה ו'ביום זה'.</strong> ראו אילו ימים מלאים, איפה הייתם ומה בדיוק קרה לפני שנה.</li>
         <li><strong>פרטי.</strong> ללא חשבון, ללא פיד, ללא פרסומות וללא מעקב. הרגעים שלכם נשארים ב-iPhone שלכם, והגיבוי הוא קובץ שאתם שומרים לעצמכם.</li>
       </ul>
@@ -125,7 +137,7 @@
       <p><strong>עסוקים ואין לכם אפשרות לצלם?</strong> פשוט אפשר לדלג על זה. אין רצפים שעלולים להיקטע ואין תזכורות על יום שהוחמץ.</p>
       <p class="guide-store"><a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-he.svg" alt="הורידו מ-App Store" width="120" height="40"></a></p>
       <h2>מה לצלם עבור יומן וידאו</h2>
-      <p>הבעיה הנפוצה ביותר היא "שום דבר מעניין לא קרה היום". אבל דווקא הדברים הרגילים הם המעניינים. הנה כמה רעיונות:</p>
+      <p>בימים שבהם לא קורה כמעט כלום, נסו לצלם משהו שאתם רואים כל כך הרבה פעמים שכמעט כבר לא שמים לב אליו.</p>
       <ul>
         <li>הנוף מהחלון שלכם בבוקר – שנה מאוחר יותר תראו את עונות השנה משתנות;</li>
         <li>מה אתם אוכלים או מבשלים;</li>
@@ -140,12 +152,12 @@
         <li><strong>שמרו על קיצור.</strong> 5–15 שניות זה מספיק. סרטונים ארוכים הם מטרד לצלם ומטרד לצפייה.</li>
         <li><strong>אל תחכו לצילום המושלם.</strong> תאורה לא אחידה ותנועה מטושטשת זה בסדר — זה יום אמיתי.</li>
         <li><strong>שמרו על הסאונד.</strong> הוא מחזיר אתכם לרגע יותר מהתמונה.</li>
-        <li><strong>הוסיפו כמה מילים.</strong> בעוד שישה חודשים לא תזכרו למה זה היה חשוב.</li>
-        <li><strong>אל תענישו את עצמכם על פערים.</strong> יומן עם פערים עדיף על אחד שננטש.</li>
+        <li><strong>הוסיפו כמה מילים.</strong> בעוד שישה חודשים, “ארוחת הבוקר האחרונה שלנו בדירה הישנה” אולי תסביר למה צילמתם שולחן מטבח.</li>
+        <li><strong>אפשר לדלג על יום אם עסוקים.</strong> ממשיכים מאיפה שהפסקתם מתי שבא לכם.</li>
         <li><strong>צרו סרט פעם בחודש.</strong> זו התגמול הטוב ביותר: חודש שלם בדקה.</li>
       </ol>
       <h2>איך להפוך יומן וידאו לסרט</h2>
-      <p>בדרך צריך להרכיב את הקליפים ביד ב זה בחרו תקופה ו תכין סרט מהרגעים MimoDays</p>
+      <p>אפשר להכין סרט בתמונות או לחבר את הקליפים בעצמכם ב־iMovie. ב־MimoDays פתחו את סרטים › סרט חדש ובחרו למשל את החודש שעבר. MimoDays מחברת את הרגעים שלכם. אחר כך אפשר להוסיף מוזיקה, להקליט קריינות או לנסות מראה אחר לפני ששומרים או משתפים את הסרט.</p>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/year-movie-01-editor.jpg" alt="עורך הסרטים של MimoDays עם חודש של קליפים על ציר הזמן" width="552" height="1200" loading="lazy"></figure>
       <p>עד ראש השנה יהיה לך סרט על שנה שלמה – מתנה לעצמך שאיש אחר לא יכול היה ליצור.</p>
       <h2>שאלות נפוצות</h2>
@@ -153,17 +165,28 @@
       <p><strong>האם חייבים לצלם כל יום?</strong><br>לא. אפילו שלושה או ארבעה רגעים בשבוע מצטברים לסיפור טוב על פני שנה.</p>
       <p><strong>מי יראה את הסרטונים שלי?</strong><br>בדרכים 1 ו-3, רק אתה. ב-MimoDays אין פיד ואין חשבון.</p>
 
-      <p><a href="/he/guides/">כל המדריכים</a></p>
+      </div>
     </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">התחל את יומן הווידאו שלך היום.</h2>
-          <p class="lead">בחינם, ללא חשבון, ללא פרסומות.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-he.svg" alt="הורידו מ-App Store" width="120" height="40"></a>
+        <h2 class="h2" id="cards-title">קראו עוד</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/train.webp" alt="" width="440" height="319" loading="lazy"><h3><a href="/he/guides/1-second-everyday-alternatives/">חלופות ל־1 Second Everyday</a></h3><p>מה להשתמש במקום 1 Second Everyday ב-iPhone: תמונות ו-iMovie, Apple Journal, Day One ו-MimoDays. מה כל אחת עושה וכמה היא עולה.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dinner.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/he/guides/private-bereal-for-yourself/">BeReal בלי חברים: BeReal פרטי רק עבורך</a></h3><p>אוהבים את הרעיון של BeReal אבל לא רוצים להראות לחברים את היום? איך לשמור על ההפתעה ועל הצילום בשתי המצלמות, אבל לשמור את הרגעים לעצמכם.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/market.webp" alt="" width="380" height="443" loading="lazy"><h3><a href="/he/guides/everyday-life-video-reels-tiktok/">סרטון על חיים יומיומיים ל־TikTok, ל־Reels ול־Stories</a></h3><p>סרטון "החודש שלי" או "יום בחיי" ל-TikTok, Reels ו-Stories: צילומים, הרכבה בפורמט 9:16, סאונד, כיתובים ופורמטים שאנשים צופים בהם.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">התחל את יומן הווידאו שלך היום.</h2>
+            <p class="lead">בחינם, ללא חשבון, ללא פרסומות.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-he.svg" alt="הורידו מ-App Store" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

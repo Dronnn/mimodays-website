@@ -391,9 +391,9 @@ def stamp_assets():
     """Assets are cached for a week: each page asks for its stylesheet and scripts by their content, so a new
     version reaches visitors at once."""
     import hashlib
-    names = ["site.css", "site.js", "home.css", "home.js", "lang.js", "theme.js"]
+    names = ["site.css", "site.js", "home.css", "home.js", "pages.css", "lang.js", "theme.js"]
     stamps = {n: hashlib.sha256((PUBLIC / "assets" / n).read_bytes()).hexdigest()[:10] for n in names}
-    pattern = re.compile(r'(/assets/(site\.css|site\.js|home\.css|home\.js|lang\.js|theme\.js))(\?v=[0-9a-f]+)?"')
+    pattern = re.compile(r'(/assets/(site\.css|site\.js|home\.css|home\.js|pages\.css|lang\.js|theme\.js))(\?v=[0-9a-f]+)?"')
     for page in PUBLIC.rglob("*.html"):
         text = page.read_text()
         new = pattern.sub(lambda m: f'{m.group(1)}?v={stamps[m.group(2)]}"', text)

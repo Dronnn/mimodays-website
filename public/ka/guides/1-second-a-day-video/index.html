@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/guides/1-second-a-day-video/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/guides/1-second-a-day-video/">
@@ -58,7 +61,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "როგორ გააკეთო „დღეში ერთი წამი“ ვიდეო 2027 წლისთვის", "inLanguage": "ka", "datePublished": "2026-12-07", "dateModified": "2026-12-07", "author": {"@type": "Person", "name": "Andrew Maier"}, "publisher": {"@type": "Organization", "name": "MimoDays", "logo": "https://mimodays.com/assets/icon-512.png"}, "image": "https://mimodays.com/assets/social-card.jpg", "mainEntityOfPage": "https://mimodays.com/ka/guides/1-second-a-day-video/"}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">შინაარსზე გადასვლა</a>
 
   <header class="site-header">
@@ -84,16 +87,25 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide guide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">სტატია</p>
-      <h1>როგორ გააკეთო „დღეში ერთი წამი“ ვიდეო 2027 წლისთვის</h1>
-      <p>იდეა მარტივია: ყოველდღე ცოტას იღებ, ყოველი დღიდან დაახლოებით ერთ წამს ინახავ და 31 დეკემბერს მთელი წლის ექვსწუთიანი ვიდეო გაქვს. სასიამოვნოა საყურებლად და ცვლის იმას, როგორ უყურებ შენს დღეებს.</p>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/ka/guides/">სტატიები</a></p>
+          <h1 class="h1" id="page-title">როგორ გააკეთო „დღეში ერთი წამი“ ვიდეო 2027 წლისთვის</h1>
+          <p class="lead">იდეა მარტივია: ყოველდღე ცოტას იღებ, ყოველი დღიდან დაახლოებით ერთ წამს ინახავ და 31 დეკემბერს მთელი წლის ექვსწუთიანი ვიდეო გაქვს.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/dog.webp" alt="" width="319" height="464"><img src="/assets/home/snow.webp" alt="" width="349" height="383"><img src="/assets/home/sea.webp" alt="" width="480" height="347"></div></div>
+      </div>
+    </section>
+
+    <article class="prose guide">
+      <div class="wrap prose__col">
       <p>თუ 1 იანვრიდან გინდა დაწყება, აი, როგორ გააკეთო ეს ხელით, როგორ — აპში და როგორ გაუძლო პირველ კვირას.</p>
       <h2>როგორ მუშაობს</h2>
       <ul>
-        <li><strong>გადაიღე ყოველდღე.</strong> რამდენიმე წამი საკმარისია, მაგრამ ერთ წამზე მეტი გადაიღე: საუკეთესო წამს მოგვიანებით აირჩევ.</li>
-        <li><strong>დღეში ერთი წამი.</strong> 365 დღე ერთი წამით დაახლოებით ექვსი წუთია. საკმარისად მოკლე საყურებლად, საკმარისად გრძელი, რომ წელი გაიხსენო.</li>
-        <li><strong>სრულყოფილი კადრები არ გჭირდება.</strong> ჯადოქრობა ჩვეულებრივშია: საუზმე, გზა სამსახურისკენ, ფანჯარა, მეგობრის სიცილი.</li>
+        <li><strong>გადაიღე რამდენიმე წამი.</strong> რომელი წამის შენახვაც გინდა, მოგვიანებით აირჩევ.</li>
+        <li><strong>დღეში ერთი წამი.</strong> 365 დღიდან თითო კლიპი დაახლოებით ექვს წუთს იძლევა.</li>
+        <li><strong>დაივიწყე სრულყოფილი კადრები.</strong> გადაიღე ხედი ავტობუსის ფანჯრიდან ან მეგობარი, რომელიც საუზმეზე იცინის.</li>
       </ul>
       <h2>ხელით: კამერა, Photos და iMovie</h2>
       <ol>
@@ -104,42 +116,53 @@
       </ol>
       <p><strong>კარგი:</strong> უფასოა, არაფერია დასაყენებელი.<br><strong>არც ისე კარგი:</strong> შემოჭრა დროს იღებს, არავინ გახსენებს გადაღებას და მარტში ადვილად კარგავ ძაფს.</p>
       <h2>MimoDays-ში: წელი უკვე დალაგებულია</h2>
-      <p><a href="/ka/">MimoDays</a> iPhone-ისთვის შექმნილი მოგონებების დღიურია და ასეთ ვიდეოს შენთვის მოამზადებს. ფილმის შექმნისას აირჩიე რეჟიმი „დღეში ერთი წამი“: MimoDays თვის ან წლის თითოეული დღისთვის ერთ მომენტს იღებს. არ მოგწონს დღისთვის არჩეული მომენტი? ხელით შეცვალე.</p>
+      <p><a href="/ka/">MimoDays</a> არის პირადი ვიდეო დღიური iPhone-ისა და iPad-ისთვის. ფილმის გაკეთებისას აირჩიე „დღეში ერთი წამი“. MimoDays თვის ან წლის ყოველი დღიდან ერთ მომენტს ირჩევს. მისი არჩევანი ნებისმიერ დროს შეგიძლია შეცვალო.</p>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/year-movie-02-pick.jpg" alt="მომენტების არჩევა ფილმისთვის MimoDays-ში" width="552" height="1200" loading="lazy"></figure>
-      <p>მაგრამ MimoDays არ გაიძულებს წამებით იცხოვრო. მომენტი შეიძლება იყოს ერთ წუთამდე ვიდეო, ფოტო ან რამდენიმე სიტყვა, ჩანიშვნით ან ხმოვანი ჩანაწერით. ამიტომ იგივე წელი უფრო სრულ ფილმადაც იქცევა: ფილმები › ახალი ფილმი, აირჩიე წელი და ჩაშენებული რედაქტორი შენს ვიდეოებს, წარწერებს, ჩანიშვნებსა და ხმებს ერთად აწყობს. შემოჭერი, შეცვალე თანმიმდევრობა, დაამატე მუსიკა და გაიტანე 9:16, 16:9 ან კვადრატულ ფორმატში.</p>
-      <p>როგორ ხვდება მომენტები იქ? შენ მიერ არჩეულ საათებში, შემთხვევით დროს, სიურპრიზის შეტყობინება მოდის და მაშინვე იღებ, რაც შენ გარშემოა. ჩვეულებრივ დღეებში გადაღება უმეტესობას ავიწყდება. სიურპრიზი ამას აგვარებს.</p>
+      <p>ასევე შეგიძლია ერთ წუთამდე ვიდეოების შენახვა, ფოტოების გადაღება, რამდენიმე სიტყვის დაწერა ან ხმოვანი ჩანაწერის გაკეთება. ფილმის გაკეთებისას შეიძლება მთელი დაბადების დღის სურვილიც მოგინდეს შეინახო ან საყვარელი სიმღერის რამდენიმე დამატებითი წამიც. გახსენი ფილმები › ახალი ფილმი და აირჩიე წელი. რედაქტორში კლიპები შეგიძლია მოჭრა, გადაადგილება, ტექსტის, სტიკერებისა და ეფექტების დამატება, რამდენიმე სიმღერის არჩევა და გახმოვანების ჩაწერა. გაიტანე 9:16, 16:9 ან კვადრატულ ფორმატში, წყლის ნიშნის გარეშე.</p>
+      <p>შენ ირჩევ საათებს, რომლებშიც MimoDays შეიძლება სიურპრიზ-შეტყობინება გამოგიგზავნოს. ზუსტი დრო შემთხვევითია. შეიძლება ყავას ამზადებდე ან ავტობუსს ელოდებოდე. თუ დაკავებული ხარ, გამოტოვე.</p>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/both-cameras-02-lock.jpg" alt="MimoDays-ის სიურპრიზის შეტყობინება ჩაკეტილ ეკრანზე" width="552" height="1200" loading="lazy"></figure>
       <ul>
-        <li><strong>ორივე კამერა ერთდროულად:</strong> ხედი და შენი სახე პატარა ფანჯარაში.</li>
+        <li><strong>ორივე კამერა ერთდროულად:</strong>** ის, რასაც წინ ხედავდი, და რასაც გრძნობდი, iPhone-ებზე, რომლებსაც ორივე კამერის ერთად გამოყენება შეუძლიათ.</li>
         <li><strong>უწყვეტი სერიების გარეშე.</strong> გამოტოვებული სიურპრიზი არაფერს არღვევს.</li>
         <li><strong>პირადი.</strong> არც ანგარიში, არც ლენტი, არც რეკლამა. შენი მომენტები შენს iPhone-ზე რჩება.</li>
       </ul>
-      <p>უფასოა, ყველა ფუნქცია ღიაა და გამოწერა არ არის.</p>
+      <p>ყველა ფუნქცია უფასოა. გამოწერა არ არის. თუ გინდა, შემოწირულობა დატოვე.</p>
       <p class="guide-store"><a class="store" href="https://apps.apple.com/app/id6835025354?ppid=dd16ece4-ff06-403b-9c75-1f901cbbc951"><img src="/assets/badges/app-store-en.svg" alt="ჩამოტვირთეთ App Store-დან" width="120" height="40"></a></p>
       <h2>რჩევები პირველი კვირისთვის</h2>
       <ul>
         <li><strong>გადაიღე 1 იანვარს, თუნდაც მხოლოდ ჭერი.</strong> დაწყება კადრზე მნიშვნელოვანია.</li>
         <li><strong>ერთ წამზე მეტი გადაიღე.</strong> სამი-ხუთი წამი არჩევანს გაძლევს.</li>
-        <li><strong>მრავალფეროვნად გადაიღე.</strong> ყოველდღე ერთსა და იმავე მაგიდას ნუ იღებ. გადი გარეთ, გადაიღე ადამიანები, ამინდი.</li>
-        <li><strong>შეინარჩუნე ხმა.</strong> ერთი წამი სიცილი ან ქუჩა ბევრს ამბობს.</li>
+        <li><strong>სცადე სხვა ხედი.</strong> თუ ჩვეულებრივ მაგიდას იღებ, სცადე სახლისკენ გზის გადაღება.</li>
+        <li><strong>შეინარჩუნე ხმა.</strong> ზოგჯერ სწორედ ფონზე გაჟონილი სიცილი გაგახსენებს მთელ დღეს.</li>
         <li><strong>გამოტოვე დღე?</strong> გამოტოვე და გააგრძელე. 340 დღიანი ვიდეო მაინც შენი წელია.</li>
       </ul>
       <h2>ხშირად დასმული კითხვები</h2>
-      <p><strong>რამდენი ხან გრძელდება „დღეში ერთი წამი“ ვიდეო?</strong><br>წლისთვის დაახლოებით ექვსი წუთი, თვისთვის — ნახევარ წუთზე ცოტა მეტი.</p>
+      <p><strong>რამდენი ხანი გრძელდება „დღეში ერთი წამის“ ვიდეო?</strong><br> წლისთვის დაახლოებით ექვსი წუთი, თვისთვის კი 28-დან 31 წამამდე.</p>
       <p><strong>შემიძლია 1 იანვრის შემდეგ დაწყება?</strong><br>კი. დაიწყე ნებისმიერ დღეს და გააკეთე წლის ვიდეო იმ დღიდან, ან დაიწყე ერთი თვის ვიდეოთი.</p>
-      <p><strong>ზუსტად ერთი წამი უნდა გამოვიყენო?</strong><br>არა. ბევრი დღეში ერთ ან ორ წამს ინახავს, განსაკუთრებული დღეებისთვის კი უფრო გრძელ კლიპებს. MimoDays-ის რედაქტორში შენ წყვეტ.</p>
+      <p><strong>ზუსტად ერთი წამი უნდა გამოვიყენო?</strong><br> არა. უმეტეს დღეებიდან ერთი ან ორი წამის შენახვა შეგიძლია, განსაკუთრებული დღისთვის კი უფრო გრძელი კლიპი დატოვე. სიგრძეს MimoDays-ის რედაქტორში შენ ირჩევ.</p>
 
-      <p><a href="/ka/guides/">ყველა სტატია</a></p>
+      </div>
     </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">დაიწყე შენი წელი 1 იანვარს.</h2>
-          <p class="lead">უფასო, გამოწერის და ანგარიშის გარეშე.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354?ppid=dd16ece4-ff06-403b-9c75-1f901cbbc951"><img src="/assets/badges/app-store-en.svg" alt="ჩამოტვირთეთ App Store-დან" width="120" height="40"></a>
+        <h2 class="h2" id="cards-title">შემდეგ წაიკითხე</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/coffee.webp" alt="" width="540" height="362" loading="lazy"><h3><a href="/ka/guides/video-diary-iphone/">როგორ აწარმოო ვიდეოდღიური iPhone-ზე</a></h3><p>ვიდეოდღიური iPhone-ზე მარტივად: კამერა და Photos, Apple Journal და MimoDays. რა გადაიღო, რამდენი და როგორ აქციო ის ფილმად.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/train.webp" alt="" width="440" height="319" loading="lazy"><h3><a href="/ka/guides/1-second-everyday-alternatives/">1 Second Everyday-ის ალტერნატივები</a></h3><p>რით ჩაანაცვლო 1 Second Everyday iPhone-ზე: Photos და iMovie, Apple Journal, Day One და MimoDays. რას აკეთებს თითოეული და რა ღირს.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dinner.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/ka/guides/private-bereal-for-yourself/">BeReal მეგობრების გარეშე: პირადი BeReal მხოლოდ შენთვის</a></h3><p>მოგწონს BeReal-ის იდეა, მაგრამ არ გინდა შენი დღე მეგობრებს უჩვენო? როგორ შეინარჩუნო სიურპრიზი და ორკამერიანი კადრი, მაგრამ მომენტები მხოლოდ შენთვის დატოვო.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">დაიწყე შენი წელი 1 იანვარს.</h2>
+            <p class="lead">უფასო, გამოწერის და ანგარიშის გარეშე.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354?ppid=dd16ece4-ff06-403b-9c75-1f901cbbc951"><img src="/assets/badges/app-store-en.svg" alt="ჩამოტვირთეთ App Store-დან" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

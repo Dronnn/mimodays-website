@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/compare/diarium/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/compare/diarium/">
@@ -57,7 +60,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MimoDays", "item": "https://mimodays.com/sv/"}, {"@type": "ListItem", "position": 2, "name": "Jämför", "item": "https://mimodays.com/sv/compare/"}, {"@type": "ListItem", "position": 3, "name": "MimoDays vs Diarium", "item": "https://mimodays.com/sv/compare/diarium/"}]}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">Hoppa till innehållet</a>
 
   <header class="site-header">
@@ -83,63 +86,97 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Jämför</p>
-      <h1>MimoDays vs Diarium</h1>
-      <p class="intro">Diarium är en privat dagbok på många plattformar, utan konto och utan abonnemang. MimoDays är lika privat och lägger till en överraskning vid en slumpmässig tidpunkt, båda kamerorna och filmer.</p>
-      <h2>Sida vid sida</h2>
-      <div class="compare-table cut" data-radius="24" data-amp="3" role="region" tabindex="0" aria-labelledby="compare-caption">
-        <table>
-          <caption class="visually-hidden" id="compare-caption">MimoDays och Diarium sida vid sida</caption>
-          <thead>
-            <tr><td></td><th scope="col">MimoDays</th><th scope="col">Diarium</th></tr>
-          </thead>
-          <tbody>
-              <tr><th scope="row">Pris</th><td>Gratis, alla funktioner. Frivillig dricks låser inte upp något.</td><td>Gratis. Pro kostar $14.99 en gång, inget abonnemang.</td></tr>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/sv/compare/">Jämför</a></p>
+          <h1 class="h1" id="page-title">MimoDays vs Diarium</h1>
+          <p class="lead">Diarium låter dig föra en privat dagbok på telefonen eller datorn. Du behöver inget konto och ingen prenumeration. MimoDays är en privat videodagbok för iPhone och iPad. Appen överraskar dig med en påminnelse om att spela in lite av din dag.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/blossom.webp" alt="" width="349" height="383"><img src="/assets/home/market.webp" alt="" width="380" height="443"><img src="/assets/home/cat.webp" alt="" width="440" height="475"></div></div>
+      </div>
+    </section>
+
+    <section class="cmp" aria-labelledby="side-title">
+      <div class="wrap">
+        <h2 class="h2" id="side-title">Sida vid sida</h2>
+        <div class="compare-table cut" data-radius="28" data-amp="4" role="region" tabindex="0" aria-labelledby="compare-caption">
+          <table>
+            <caption class="visually-hidden" id="compare-caption">MimoDays och Diarium sida vid sida</caption>
+            <thead>
+              <tr><td></td><th scope="col">MimoDays</th><th scope="col">Diarium</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Pris</th><td>Alla funktioner är gratis. Dricks är frivilligt och låser inte upp något.</td><td>Gratis. Pro kostar $14.99 som engångsköp. Inget abonnemang.</td></tr>
               <tr><th scope="row">Konto krävs</th><td>Nej</td><td>Nej</td></tr>
               <tr><th scope="row">Var dina ögonblick finns</th><td>På din iPhone. Säkerhetskopior är filer som du själv sparar.</td><td>På din enhet; synkning till ditt eget moln med Pro</td></tr>
-              <tr><th scope="row">En påminnelse vid en slumpmässig tidpunkt</th><td>Ja, det är hela idén: en överraskning vid en slumpmässig tidpunkt</td><td>En daglig påminnelse vid en tid du väljer</td></tr>
+              <tr><th scope="row">En påminnelse vid en slumpmässig tidpunkt</th><td>Ja, vid en slumpmässig tidpunkt inom de timmar du väljer</td><td>En daglig påminnelse vid en tid du väljer</td></tr>
               <tr><th scope="row">Båda kamerorna samtidigt</th><td>Ja, på iPhone-modeller som kan använda båda samtidigt</td><td>Nämns inte</td></tr>
-              <tr><th scope="row">Vad du kan spara</th><td>Bilder, videor och ögonblick i ord, med anteckningar och röstanteckningar</td><td>Text, bilder, videor och ljud</td></tr>
-              <tr><th scope="row">Filmer av dina ögonblick</th><td>Ja: en månad, ett år, en plats eller vilken period du vill</td><td>Nämns inte</td></tr>
+              <tr><th scope="row">Vad du kan spara</th><td>Bilder, videor, ögonblick i ord, röstanteckningar och humör</td><td>Text, bilder, videor och ljud</td></tr>
+              <tr><th scope="row">Filmer av dina ögonblick</th><td>Ja: en månad, ett år, en resa eller en plats, med musik, text, effekter och voice-over. Ingen vattenstämpel.</td><td>Nämns inte</td></tr>
               <tr><th scope="row">En sekund om dagen</th><td>Ja</td><td>Nämns inte</td></tr>
               <tr><th scope="row">Den här dagen</th><td>Ja</td><td>Ja</td></tr>
               <tr><th scope="row">Karta över platser</th><td>Ja</td><td>Ja</td></tr>
-              <tr><th scope="row">Socialt flöde</th><td>Inget</td><td>Inget flöde. Du kan dela utåt.</td></tr>
+              <tr><th scope="row">Socialt flöde</th><td>Inget</td><td>Inget flöde. Du kan dela inlägg med andra.</td></tr>
               <tr><th scope="row">Reklam och spårning</th><td>Inget</td><td>Ingen reklam</td></tr>
               <tr><th scope="row">Enheter</th><td>iPhone och iPad</td><td>iPhone, iPad, Mac, Android och Windows</td></tr>
               <tr><th scope="row">Språk</th><td>22</td><td>36</td></tr>
-          </tbody>
-        </table>
+            </tbody>
+          </table>
+        </div>
+        <p class="compare-note">Jag kontrollerade varje apps App Store-sida och webbplats den 1 december 2026. Priserna anges i amerikanska dollar. ”Nämns inte” betyder att jag inte hittade det på någon av platserna.</p>
       </div>
-      <p class="compare-note">Kontrollerat den 1 december 2026 på varje apps App Store-sida och webbplats. Priserna anges i amerikanska dollar. ”Nämns inte” betyder att ingen av dem säger något om det.</p>
-      <h2>Det här gör Diarium bra</h2>
-      <ul>
-        <li>Appen fungerar på Windows och Android, och även på Apples enheter.</li>
-        <li>Med Pro synkar den via ett moln som du redan använder.</li>
-      </ul>
-      <h2>Det här gör MimoDays annorlunda</h2>
-      <ul>
-        <li>En överraskning vid en slumpmässig tidpunkt i stället för en påminnelse vid en fast tid.</li>
-        <li>Båda kamerorna samtidigt: scenen och ditt ansikte i ett och samma ögonblick.</li>
-        <li>Filmer av dina ögonblick.</li>
-        <li>Alla funktioner är gratis, det finns inget att låsa upp.</li>
-      </ul>
-      <h2>Vilken passar dig</h2>
-      <p>Om du skriver på en Windows-dator eller en Android-telefon följer Diarium med dit. Om dina dagar händer på din iPhone och du vill fånga dem med en överraskning och göra en film av dem, prova MimoDays.</p>
-      <p class="compare-note">Diarium är ett varumärke som tillhör sin ägare. MimoDays är inte anslutet till det. Är något inaktuellt? Skriv till <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>.</p>
-      <p><a href="/sv/compare/">Alla jämförelser</a></p>
-    </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    </section>
+
+    <section class="cmp-two">
+      <div class="wrap cmp-two__row">
+        <div class="cmp-card cmp-card--them cut" data-radius="30" data-amp="4">
+          <h2 class="h3">Det här gör Diarium bra</h2>
+          <ul>
+            <li>Appen fungerar på Windows och Android, och även på Apples enheter.</li>
+            <li>Med Pro kan du synka din dagbok via en molntjänst som du redan använder.</li>
+          </ul>
+        </div>
+        <div class="cmp-card cmp-card--us cut" data-radius="30" data-amp="4">
+          <h2 class="h3">Det här gör MimoDays annorlunda</h2>
+          <ul>
+            <li>Du väljer timmarna. MimoDays väljer en slumpmässig tid att skicka en påminnelse till dig. Upptagen? Hoppa över. Du förlorar ingenting.</li>
+            <li>Båda kamerorna samtidigt: det som var framför dig och hur det kändes, i ett och samma ögonblick.</li>
+            <li>Förvandla en månad eller en resa till en film. Lägg till dina favoritlåtar, berätta historien med din egen röst eller lägg till snö över den sista scenen.</li>
+            <li>Alla funktioner är gratis, det finns inget att låsa upp.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="prose cmp-which">
+      <div class="wrap prose__col">
+        <h2>Vilken passar dig</h2>
+        <p>Om du gillar att skriva på telefonen och avsluta ett inlägg på din Windows-dator passar Diarium bra. Om du hellre filmar små ögonblick på din iPhone och gör en film av din månad, prova MimoDays.</p>
+        <p class="compare-note">Diarium är ett varumärke som tillhör sin ägare. MimoDays är inte anslutet till det. Är något inaktuellt? Skriv till <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>.</p>
+      </div>
+    </section>
+
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">En alldeles vanlig dag. <br>En berättelse att spara.</h2>
-          <p class="lead">Börja samla livets små bitar med MimoDays.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-sv.svg" alt="Hämta i App Store" width="120" height="40"></a>
-            <span class="hand">För det verkliga livet, inte bara höjdpunkterna.</span>
+        <h2 class="h2" id="cards-title">Läs härnäst</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/picnic.webp" alt="" width="380" height="413" loading="lazy"><h3><a href="/sv/compare/apple-journal/">MimoDays vs Apple Journal</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/snow.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/sv/compare/1-second-everyday/">MimoDays vs 1 Second Everyday</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dinner.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/sv/compare/bereal/">MimoDays vs BeReal</a></h3></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">Vad vill du <br>minnas från idag?</h2>
+            <p class="lead">Börja med en liten bit.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-sv.svg" alt="Hämta i App Store" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

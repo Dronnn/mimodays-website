@@ -8,15 +8,15 @@ description: How to make a “1 second a day” video from January 1: by hand wi
 
 # How to make a 1 second a day video of 2027
 
-The idea is simple: film a little every day, keep about a second of each day, and on December 31 you have a video of your whole year that lasts six minutes. It’s fun to watch, and it changes how you see your days.
+The idea is simple: film a little every day, keep about a second of each day, and on December 31 you have a six-minute video of your whole year.
 
 If you want to start on January 1, here’s how to do it by hand, how to do it in an app, and how to get through the first week.
 
 ## How it works
 
-- **Film every day.** A few seconds is enough, but film more than one second: you’ll pick the best second later.
-- **One second per day.** 365 days of one second is about six minutes. Short enough to watch, long enough to remember the year.
-- **No perfect shots.** The magic is in the ordinary: breakfast, the commute, the window, a friend laughing.
+- **Film a few seconds.** You’ll pick the second you want to keep later.
+- **One second per day.** A clip from each of the 365 days adds up to about six minutes.
+- **Forget about perfect shots.** Film the view from your bus window or a friend laughing over breakfast.
 
 ## By hand: Camera, Photos and iMovie
 
@@ -30,21 +30,21 @@ If you want to start on January 1, here’s how to do it by hand, how to do it i
 
 ## In MimoDays: the year is already in order
 
-[MimoDays](/) is a memory journal for iPhone, and it can make this kind of video for you. Choose One second per day mode when you make a movie: MimoDays takes one moment for each day of a month or a year. Don’t like the moment it picked for a day? Swap it by hand.
+[MimoDays](/) is a private video diary for iPhone and iPad. When you make a movie, choose One second per day. MimoDays picks one moment from each day of the month or year. You can change any of its picks.
 
 ![Choosing the moments for a movie in MimoDays](/assets/guides/year-movie-02-pick.jpg)
 
-But MimoDays doesn’t make you live by the second. A moment can be a video up to a minute, a photo or a few words, with a note or a voice note. So the same year can also become a fuller movie: Movies › New movie, pick the year, and the built-in editor puts your videos, captions, notes and voices together. Trim, change the order, add music, and export in 9:16, 16:9 or square.
+You can also save videos up to a minute long, take photos, write a few words or record a voice note. When you make your movie, you might want to keep a whole birthday wish or a few extra seconds of a favorite song. Open Movies › New movie and pick the year. In the editor, you can trim clips, move them around, add text, stickers and effects, choose several songs and record a voice-over. Export in 9:16, 16:9 or square, with no watermark.
 
-How do the moments get there? At a random moment within the hours you choose, a surprise notification arrives, and you capture what’s around you right then. Most people forget to film on ordinary days. A surprise solves that.
+You choose the hours when MimoDays can send you a surprise notification. The exact time is random. You might be making coffee or waiting for the bus. If you’re busy, skip it.
 
 ![A MimoDays surprise notification on the Lock Screen](/assets/guides/both-cameras-02-lock.jpg)
 
-- **Both cameras at once:** the scene and your face in a small window.
+- **Both cameras at once:**** what was in front of you and how it felt, on iPhones that can use both cameras together.
 - **No streaks.** A missed surprise breaks nothing.
 - **Private.** No account, no feed, no ads. Your moments stay on your iPhone.
 
-It’s free, with every feature open and no subscription.
+Every feature is free. There’s no subscription. You can leave a tip if you like.
 
 [[store]]
 
@@ -52,20 +52,20 @@ It’s free, with every feature open and no subscription.
 
 - **Film on January 1, even if it’s just the ceiling.** Starting matters more than the shot.
 - **Film more than a second.** Three to five seconds gives you something to choose from.
-- **Mix it up.** Don’t film the same desk every day. Go outside, film people, film the weather.
-- **Keep the sound.** A second of a laugh or a street says a lot.
+- **Try a different view.** If you usually film your desk, try filming the walk home.
+- **Keep the sound.** Sometimes it’s the laugh in the background that brings the whole day back.
 - **Missed a day?** Skip it and keep going. A video with 340 days is still your year.
 
 ## Frequently asked questions
 
 **How long is a 1 second a day video?**
-About six minutes for a year, a bit over half a minute for a month.
+About six minutes for a year, or 28 to 31 seconds for a month.
 
 **Can I start after January 1?**
 Yes. Start any day and make a video of a year from that day, or start with a video of one month.
 
 **Do I have to use exactly one second?**
-No. Many people keep one or two seconds per day, or longer clips for special days. In the MimoDays editor you decide.
+No. You can keep one or two seconds from most days and leave a longer clip for a special day. You choose the length in the MimoDays editor.
 
 ---
 

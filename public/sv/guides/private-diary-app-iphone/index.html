@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/guides/private-diary-app-iphone/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/guides/private-diary-app-iphone/">
@@ -58,7 +61,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Hur du för en privat dagbok på iPhone", "inLanguage": "sv", "datePublished": "2026-12-15", "dateModified": "2026-12-15", "author": {"@type": "Person", "name": "Andrew Maier"}, "publisher": {"@type": "Organization", "name": "MimoDays", "logo": "https://mimodays.com/assets/icon-512.png"}, "image": "https://mimodays.com/assets/social-card.jpg", "mainEntityOfPage": "https://mimodays.com/sv/guides/private-diary-app-iphone/"}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">Hoppa till innehållet</a>
 
   <header class="site-header">
@@ -84,20 +87,29 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide guide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Guide</p>
-      <h1>Hur du för en privat dagbok på iPhone</h1>
-      <p>En dagbok fungerar bara om du kan vara ärlig i den. Och det är svårt att vara ärlig när du inte vet vem mer som kan läsa den: någon som tar upp din telefon, ett företag med dina inlägg på sina servrar, ett annonsnätverk som vet vad du skriver om.</p>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/sv/guides/">Guider</a></p>
+          <h1 class="h1" id="page-title">Hur du för en privat dagbok på iPhone</h1>
+          <p class="lead">En dagbok fungerar bara om du kan vara ärlig i den. Och det är svårt att vara ärlig när du inte vet vem mer som kan läsa den: någon som tar upp din telefon, ett företag med dina inlägg på sina servrar, ett annonsnätverk som vet vad du skriver om.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/cat.webp" alt="" width="440" height="475"><img src="/assets/home/coffee.webp" alt="" width="540" height="362"><img src="/assets/home/rain.webp" alt="" width="349" height="476"></div></div>
+      </div>
+    </section>
+
+    <article class="prose guide">
+      <div class="wrap prose__col">
       <p>Här är vad ”privat” faktiskt betyder för en dagbok på iPhone, vad du kan göra med apparna du redan har och en kort checklista för vilken dagboksapp som helst.</p>
       <h2>Vad som gör en dagbok privat</h2>
       <p>”Privat” på en App Store-sida kan betyda väldigt olika saker. Fyra frågor reder ut det:</p>
       <ol>
         <li><strong>Var finns inläggen?</strong> På din iPhone, eller på apptillverkarens servrar?</li>
-        <li><strong>Behöver du ett konto?</strong> Ett konto betyder att dina inlägg är kopplade till din e-post eller ditt telefonnummer någonstans.</li>
-        <li><strong>Finns det reklam eller spårare?</strong> Reklam och analys betyder att data om din användning lämnar telefonen.</li>
+        <li><strong>Behöver du ett konto?</strong> Kolla vilka personuppgifter du måste lämna innan du kan börja skriva.</li>
+        <li><strong>Finns det reklam eller spårare?</strong> Kolla vad appen berättar för annonsörer eller analysföretag om hur du använder den.</li>
         <li><strong>Kan du låsa den?</strong> Den som tar upp din upplåsta telefon ska inte kunna öppna din dagbok.</li>
       </ol>
-      <p>Ett bra svar på alla fyra är: på din iPhone, inget konto, inga spårare, ett lås med Face ID.</p>
+      <p>Om du vill behålla din dagbok på din iPhone kan du leta efter en app som fungerar utan konto, inte har några spårare och låter dig låsa den med Face ID.</p>
       <h2>Alternativ 1. Anteckningar med en låst anteckning</h2>
       <p>Den enklaste privata dagboken finns redan på din iPhone.</p>
       <ol>
@@ -110,49 +122,60 @@
       <p>Sedan iOS 18 kan du låsa nästan vilken app som helst. Håll fingret på appens ikon och välj Kräv Face ID. Det fungerar även för Apples app <strong>Journal</strong> och för vilken dagboksapp du än använder.</p>
       <p>Det är ett bra extra lager, men det svarar inte på de andra frågorna: var inläggen lagras och om det finns ett konto.</p>
       <h2>Alternativ 3. MimoDays: en dagbok som stannar på din telefon</h2>
-      <p><a href="/sv/">MimoDays</a> är en minnesdagbok byggd kring integritet, och den svarar på alla fyra frågorna på samma sätt:</p>
+      <p>Så här svarar <a href="/sv/">MimoDays</a> på de fyra frågorna:</p>
       <ul>
         <li><strong>På din iPhone.</strong> Ögonblicken finns på din enhet, inte på någon MimoDays-server.</li>
         <li><strong>Inget konto.</strong> Öppna appen och börja. Inget att registrera sig för, ingen e-post, inget telefonnummer.</li>
         <li><strong>Ingen reklam, ingen analys, inga spårare från tredje part</strong> i appen. Webbplatsen räknar bara besök, utan cookies.</li>
-        <li><strong>Applås</strong> håller allt bakom Face ID.</li>
+        <li><strong>Applås.</strong> Använd Face ID eller ett mönster för att låsa hela appen. Du kan också låsa ett enskilt ögonblick, en dag eller en samling.</li>
       </ul>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/diary-05-viewer.jpg" alt="Privat. Inget flöde. Ingen press: att titta på ett ögonblick i MimoDays" width="552" height="1200" loading="lazy"></figure>
-      <p>Det är också en annan sorts dagbok. Vid en slumpmässig tidpunkt inom de timmar du väljer kommer en överraskningsnotis, och du fångar det du har omkring dig: en bild, en video på upp till en minut eller ett ögonblick i ord. Lägg till en anteckning eller en röstanteckning. Platsen sparas bara om du vill, och du väljer hur exakt den ska vara.</p>
-      <p>Säkerhetskopior fungerar också på det privata sättet: i Inställningar › Säkerhetskopia skapar du en säkerhetskopiefil och sparar den där du väljer, i Filer, iCloud Drive eller på en dator. Ingen annan har en kopia.</p>
+      <p>Du väljer under vilka timmar MimoDays får överraska dig med en notis. Den kommer vid en slumpmässig tidpunkt. Upptagen? Hoppa över, inget går förlorat. När du har en minut kan du ta ett foto, spela in en video på upp till en minut eller skriva några ord, och lägga till en röstanteckning om du vill. Platsen sparas bara om du själv vill, och du väljer hur exakt den ska vara.</p>
+      <p>Gå till Inställningar › Säkerhetskopia för att spara din dagbok som en enda fil. Du väljer var den ska ligga: i Filer, på iCloud Drive eller på en dator.</p>
       <p>MimoDays är gratis, med alla funktioner öppna och ingen prenumeration.</p>
       <p class="guide-store"><a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-sv.svg" alt="Hämta i App Store" width="120" height="40"></a></p>
       <h2>En checklista för vilken dagboksapp som helst</h2>
       <p>Innan du anförtror en app din dagbok, kontrollera:</p>
       <ul>
-        <li><strong>Avsnittet Appintegritet</strong> på appens App Store-sida. ”Data samlas inte in” är vad du vill se. ”Data som länkas till dig” betyder det motsatta.</li>
+        <li><strong>Appintegritet.</strong> Leta efter ”Data samlas inte in” på App Store-sidan. Om du ser ”Data som länkas till dig” kan du kolla vilka data appen samlar in och varför.</li>
         <li><strong>Registrering.</strong> Om appen ber om en e-postadress eller ett telefonnummer innan du kan skriva ett ord är dina inlägg kopplade till ett konto.</li>
-        <li><strong>Export.</strong> Kan du få ut alla dina inlägg i en fil som du behåller? Om inte tillhör din dagbok appen.</li>
+        <li><strong>Export.</strong> Kan du spara alla dina inlägg i en fil som du behåller även om du slutar använda appen?</li>
         <li><strong>Ett lås.</strong> Ett inbyggt lås, eller åtminstone iOS-funktionen Kräv Face ID.</li>
         <li><strong>Notiser.</strong> Se till att de inte visar dina inlägg på låsskärmen.</li>
       </ul>
       <h2>Små vanor som hjälper</h2>
       <ul>
         <li>Ställ in din iPhone så att den låses snabbt när du lägger ifrån dig den.</li>
-        <li>Skriv inte saker som du skulle avsky att förlora utan en säkerhetskopia. Gör en varje eller varannan månad.</li>
+        <li>Säkerhetskopiera din dagbok varje eller varannan månad. Ha en kopia någonstans där du kommer åt den även om du tappar bort telefonen.</li>
         <li>Om du delar en iPad med familjen, lås dagboken där också.</li>
       </ul>
       <h2>Vanliga frågor</h2>
       <p><strong>Är Apples app Journal privat?</strong><br>Journal är gjord med integritet i åtanke och kan låsas. Den synkas via iCloud, vilket betyder att dina inlägg är kopplade till ditt Apple-konto.</p>
-      <p><strong>Vad händer med min dagbok i MimoDays om jag tappar bort telefonen?</strong><br>Allt som finns i din senaste säkerhetskopia är säkert. Installera MimoDays på en ny iPhone, öppna Inställningar › Säkerhetskopia och återställ från säkerhetskopian.</p>
+      <p><strong>Vad händer med min dagbok i MimoDays om jag tappar bort telefonen?</strong><br>Om du har sparat en säkerhetskopia någon annanstans än på den borttappade telefonen kan du få tillbaka allt som finns i filen. Installera MimoDays på din nya iPhone, öppna Inställningar › Säkerhetskopia och återställ från filen.</p>
       <p><strong>Kan jag föra dagbok utan att skriva?</strong><br>Ja. I MimoDays kan ett ögonblick vara bara en bild eller en video, med en röstanteckning i stället för text.</p>
       <p class="compare-note"><em>Journal är ett varumärke som tillhör Apple Inc. MimoDays är inte anslutet till Apple.</em></p>
-      <p><a href="/sv/guides/">Alla guider</a></p>
+      </div>
     </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">För en dagbok som förblir din.</h2>
-          <p class="lead">Gratis, inget konto, ingen reklam.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-sv.svg" alt="Hämta i App Store" width="120" height="40"></a>
+        <h2 class="h2" id="cards-title">Läs härnäst</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/blossom.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/sv/guides/photo-a-day-challenge/">Utmaningen ett foto om dagen 2027</a></h3><p>Så här gör du utmaningen ett foto om dagen 2027: enkla regler, 31 idéer för januari, var du förvarar fotona på iPhone och hur du håller igång efter vecka två.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dog.webp" alt="" width="319" height="464" loading="lazy"><h3><a href="/sv/guides/1-second-a-day-video/">Hur du gör en video med en sekund om dagen från 2027</a></h3><p>Hur du gör en video med en sekund om dagen från den 1 januari: för hand med Kameran, Foto och iMovie, eller i MimoDays. Plus tips för första veckan.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/coffee.webp" alt="" width="540" height="362" loading="lazy"><h3><a href="/sv/guides/video-diary-iphone/">Hur du för en videodagbok på iPhone</a></h3><p>En videodagbok på iPhone utan ansträngning: Kameran och Foto, Apple Journal och MimoDays. Vad du filmar, hur mycket, och hur det blir en film.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">För en dagbok som förblir din.</h2>
+            <p class="lead">Gratis, inget konto, ingen reklam.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-sv.svg" alt="Hämta i App Store" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

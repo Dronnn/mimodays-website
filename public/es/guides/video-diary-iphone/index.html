@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/guides/video-diary-iphone/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/guides/video-diary-iphone/">
@@ -58,7 +61,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Cómo llevar un videodiario en el iPhone", "inLanguage": "es", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Person", "name": "Andrew Maier"}, "publisher": {"@type": "Organization", "name": "MimoDays", "logo": "https://mimodays.com/assets/icon-512.png"}, "image": "https://mimodays.com/assets/social-card.jpg", "mainEntityOfPage": "https://mimodays.com/es/guides/video-diary-iphone/"}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">Saltar al contenido</a>
 
   <header class="site-header">
@@ -84,14 +87,23 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide guide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Guía</p>
-      <h1>Cómo llevar un videodiario en el iPhone</h1>
-      <p>Dentro de un año es casi imposible recordar cómo era un martes cualquiera de marzo. Las vacaciones y los viajes se quedan en tus fotos, pero la vida cotidiana se difumina. Un videodiario lo arregla: unos segundos al día y tienes la historia de tu vida para volver a verla.</p>
-      <p>No necesitas trípode, habilidades de edición ni una tarde libre. Un iPhone y un par de minutos al día bastan. Abajo tienes tres formas, de la más sencilla a la más cómoda, y consejos sobre qué filmar.</p>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/es/guides/">Guías</a></p>
+          <h1 class="h1" id="page-title">Cómo llevar un videodiario en el iPhone</h1>
+          <p class="lead">Dentro de un año, probablemente recordarás tus vacaciones. Un martes cualquiera de marzo es más difícil de recordar. Unos segundos de video pueden traer de vuelta el sonido de la lluvia de camino al trabajo o de qué hablasteis en la cena.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/coffee.webp" alt="" width="540" height="362"><img src="/assets/home/dog.webp" alt="" width="319" height="464"><img src="/assets/home/market.webp" alt="" width="380" height="443"></div></div>
+      </div>
+    </section>
+
+    <article class="prose guide">
+      <div class="wrap prose__col">
+      <p>Puedes empezar con las apps que ya tienes en tu iPhone. Aquí tienes tres formas de llevar un diario en video y algunas ideas sobre qué filmar.</p>
       <h2>Qué es un videodiario y por qué llevar uno</h2>
-      <p>Un videodiario es un conjunto de videos cortos sobre tus días, filmados uno a uno y guardados en un mismo sitio. No un vlog para seguidores, sino un registro para ti: lo que viste, dónde estabas, en qué pensabas.</p>
-      <p>Funciona porque el video recuerda más que una foto. El sonido de la calle, la voz de un niño, la luz de la habitación, tu cara ese día. Años después son estas pequeñas cosas las que más te llegan: “ah, ese era el piso de antes”, “ah, entonces el gato todavía estaba con nosotros”.</p>
+      <p>Un diario en video es una colección de clips cortos que guardas para ti. Un día puedes filmar tu vuelta a casa y al siguiente hablar de algo que te ronda la cabeza.</p>
+      <p>A veces lo mejor de un video antiguo es algo que apenas notaste cuando lo filmaste. Estabas filmando al gato y, de fondo, se oye a tu hijo o hija intentando decir su nombre.</p>
       <h2>Forma 1. Cámara y Fotos, sin apps nuevas</h2>
       <p>La opción más sencilla, y todo ya está en tu iPhone.</p>
       <ol>
@@ -100,7 +112,7 @@
         <li>Añade el video al álbum enseguida: toca Compartir › Añadir a álbum.</li>
         <li>A final de mes abre el álbum y míralo todo seguido. Si quieres una película, junta los clips en <strong>iMovie</strong> (la app gratis de Apple) o haz una película directamente en Fotos.</li>
       </ol>
-      <p><strong>Ventajas:</strong> gratis, nada que instalar.<br><strong>Inconvenientes:</strong> es fácil olvidarse de filmar, los videos se pierden entre cientos de otras tomas y no hay dónde guardar notas con ellos. En la práctica este tipo de diario suele acabar en la segunda semana.</p>
+      <p><strong>Ventajas:</strong> gratis, nada que instalar.<br><strong>Inconvenientes:</strong> es fácil olvidarse de filmar, los videos se pierden entre cientos de otras tomas y la leyenda es el único sitio para las notas. En la práctica, este tipo de diario suele acabar en la segunda semana.</p>
       <h2>Forma 2. La app Diario de Apple</h2>
       <p>Los iPhone con iOS 17.2 o posterior tienen la app <strong>Diario</strong>. Una entrada puede contener texto, fotos, videos y audio, y los recordatorios llegan según un horario o a una hora que Diario elige a partir de tu rutina.</p>
       <ol>
@@ -110,14 +122,14 @@
       </ol>
       <p><strong>Ventajas:</strong> gratis, integrado, se sincroniza por iCloud.<br><strong>Inconvenientes:</strong> es un diario para escribir ante todo. No hará una película a partir de tus entradas, y el recordatorio llega a una hora predecible, cuando sueles estar en casa.</p>
       <h2>Forma 3. MimoDays: un diario que te recuerda en un momento al azar</h2>
-      <p><a href="/es/">MimoDays</a> está hecho justo para esto: un videodiario de días normales. La idea principal es la sorpresa: en un momento al azar dentro de las horas que elijas, llega una notificación. Dejas lo que estás haciendo y filmas lo que te rodea, ahora mismo. Así tu diario recoge momentos reales, no tomas preparadas: la cola en la tienda, la comida, un paseo por la tarde.</p>
+      <p>En <a href="/es/">MimoDays</a>, tú eliges las horas en las que quieres recibir un recordatorio. La hora exacta es una sorpresa. Puede que estés en la cola de la tienda o a mitad de la comida. Filma unos segundos de lo que esté pasando. ¿Ocupado? Sáltatelo.</p>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/diary-01-today.jpg" alt="La pantalla Hoy de MimoDays con el momento de hoy y la sorpresa del día" width="552" height="1200" loading="lazy"></figure>
       <p>Qué más hace:</p>
       <ul>
-        <li><strong>Las dos cámaras a la vez.</strong> Lo que tienes delante y tu cara en una pequeña ventana, en un solo momento. Un año después verás no solo dónde estabas, sino quién eras.</li>
+        <li><strong>Las dos cámaras a la vez.</strong> En los iPhone compatibles, puedes capturar lo que tenías delante y cómo te sentiste al estar ahí.</li>
         <li><strong>Videos de hasta un minuto, fotos y momentos con palabras.</strong> Cuando no hay nada que filmar, puedes escribir un par de líneas.</li>
-        <li><strong>Notas y notas de voz</strong> con cada momento. Un año después, es más interesante oír una voz que leer un texto.</li>
-        <li><strong>Un editor de video integrado.</strong> Elige un mes, un año, un lugar o cualquier periodo, y MimoDays hace una película a partir de tus videos, leyendas, notas y voces. Recórtala, cambia el orden, añade música y expórtala, por ejemplo en 9:16 para Reels o Shorts.</li>
+        <li><strong>Notas y notas de voz.</strong> Si prefieres hablar a escribir, graba una nota de voz. En iOS 26 o posterior, MimoDays puede transcribirla por ti en 17 idiomas.</li>
+        <li><strong>Un editor de películas integrado.</strong> Haz una película de un mes, un año, un viaje o un lugar. Añade texto, pegatinas y efectos, dale un estilo de película antigua o graba una voz en off. Puedes usar varias canciones y exportar la película sin marca de agua, también en 9:16 para Reels o Shorts.</li>
         <li><strong>Calendario, mapa y Un día como hoy.</strong> Ve qué días tienes momentos, dónde has estado y qué pasó exactamente hace un año.</li>
         <li><strong>Privado.</strong> Sin cuenta, sin feed, sin anuncios ni seguimiento. Tus momentos se quedan en tu iPhone, y una copia de seguridad es un archivo que guardas tú mismo.</li>
       </ul>
@@ -125,7 +137,7 @@
       <p><strong>¿Ocupado y no puedes filmar?</strong> Sáltatelo. No hay rachas que romper ni recordatorios por un día perdido.</p>
       <p class="guide-store"><a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-es.svg" alt="Descargar en el App Store" width="120" height="40"></a></p>
       <h2>Qué filmar para un videodiario</h2>
-      <p>El problema más común es “hoy no pasó nada interesante”. Pero lo cotidiano es justo lo interesante. Algunas ideas:</p>
+      <p>Los días en que no pasa gran cosa, prueba a filmar algo que ves tan a menudo que ya casi ni te fijas.</p>
       <ul>
         <li>la vista desde tu ventana por la mañana: un año después verás cómo cambian las estaciones;</li>
         <li>lo que comes o cocinas;</li>
@@ -140,12 +152,12 @@
         <li><strong>Mantenlo corto.</strong> 5-15 segundos bastan. Los videos largos son un engorro: cuesta filmarlos y verlos.</li>
         <li><strong>No esperes el plano perfecto.</strong> La luz desigual y el movimiento borroso están bien: es un día real.</li>
         <li><strong>Conserva el sonido.</strong> Te devuelve al momento más que la imagen.</li>
-        <li><strong>Añade unas palabras.</strong> En seis meses no recordarás por qué importaba.</li>
-        <li><strong>No te castigues por los huecos.</strong> Un diario con huecos es mejor que uno abandonado.</li>
+        <li><strong>Añade unas palabras.</strong> Dentro de seis meses, “nuestro último desayuno en el viejo piso” puede explicar por qué filmaste una mesa de cocina.</li>
+        <li><strong>Si estás ocupado, sáltate un día.</strong> Retoma cuando te apetezca.</li>
         <li><strong>Haz una película una vez al mes.</strong> Es la mejor recompensa: un mes entero en un minuto.</li>
       </ol>
       <h2>Cómo convertir un videodiario en una película</h2>
-      <p>En la Forma 1 tienes que juntar los clips a mano en iMovie. En MimoDays se tarda un minuto: abre Películas › Nueva película, elige un periodo, por ejemplo el mes pasado, y MimoDays hace una película a partir de tus momentos con sus fechas, lugares y notas de voz. Luego puedes ajustarla en el editor y guardarla en Fotos o compartirla.</p>
+      <p>Puedes hacer una película en Fotos o montar los clips tú mismo en iMovie. En MimoDays, abre Películas › Nueva película y elige, por ejemplo, el mes pasado. MimoDays junta tus momentos. Después puedes añadir música, grabar una voz en off o probar otro estilo antes de guardar o compartir la película.</p>
       <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="/assets/guides/year-movie-01-editor.jpg" alt="El editor de películas de MimoDays con los clips de un mes en la línea de tiempo" width="552" height="1200" loading="lazy"></figure>
       <p>Para Año Nuevo tendrás una película de un año entero: un regalo para ti que nadie más podría hacer.</p>
       <h2>Preguntas frecuentes</h2>
@@ -153,17 +165,28 @@
       <p><strong>¿Tengo que filmar todos los días?</strong><br>No. Incluso tres o cuatro momentos a la semana dan para una buena historia a lo largo de un año.</p>
       <p><strong>¿Quién verá mis videos?</strong><br>En las Formas 1 y 3, solo tú. MimoDays no tiene feed ni cuenta, y tus momentos se quedan en tu iPhone.</p>
 
-      <p><a href="/es/guides/">Todas las guías</a></p>
+      </div>
     </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">Empieza tu videodiario hoy.</h2>
-          <p class="lead">Gratis, sin cuenta ni anuncios.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-es.svg" alt="Descargar en el App Store" width="120" height="40"></a>
+        <h2 class="h2" id="cards-title">Lee a continuación</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/train.webp" alt="" width="440" height="319" loading="lazy"><h3><a href="/es/guides/1-second-everyday-alternatives/">Alternativas a 1 Second Everyday</a></h3><p>Qué usar en lugar de 1 Second Everyday en el iPhone: Fotos e iMovie, Apple Journal, Day One y MimoDays. Qué hace cada uno y cuánto cuesta.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dinner.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/es/guides/private-bereal-for-yourself/">BeReal sin amigos: un BeReal privado solo para ti</a></h3><p>¿Te gusta BeReal pero no quieres enseñar tu día a tus amigos? Cómo mantener la sorpresa y la toma con dos cámaras y guardar tus momentos para ti.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/market.webp" alt="" width="380" height="443" loading="lazy"><h3><a href="/es/guides/everyday-life-video-reels-tiktok/">Un video de la vida cotidiana para TikTok, Reels y Stories</a></h3><p>Cómo hacer un vídeo «mi mes» o «un día en mi vida» para TikTok, Reels y Stories: material, montaje en 9:16, sonido, rótulos y formatos que se ven.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">Empieza tu videodiario hoy.</h2>
+            <p class="lead">Gratis, sin cuenta ni anuncios.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-es.svg" alt="Descargar en el App Store" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

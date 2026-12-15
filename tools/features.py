@@ -34,9 +34,6 @@ def badge():
 
 def page(title, description, path, main, faq=()):
     text = shell(title, description, path, main + "\n" + section("last"), "/features/")
-    text = text.replace("<body>", '<body class="home fpage">', 1)
-    text = re.sub(r'(  <link rel="stylesheet" href="/assets/site\.css[^>]*>\n)', r'\1  <link rel="stylesheet" href="/assets/home.css">\n', text)
-    text = re.sub(r'(  <script src="/assets/site\.js[^>]*></script>\n)', r'\1  <script src="/assets/home.js" defer></script>\n', text)
     write(PUBLIC / path.strip("/") / "index.html", text)
 
 

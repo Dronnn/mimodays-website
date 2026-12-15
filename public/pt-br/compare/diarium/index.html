@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/compare/diarium/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/compare/diarium/">
@@ -57,7 +60,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MimoDays", "item": "https://mimodays.com/pt-br/"}, {"@type": "ListItem", "position": 2, "name": "Comparar", "item": "https://mimodays.com/pt-br/compare/"}, {"@type": "ListItem", "position": 3, "name": "MimoDays vs Diarium", "item": "https://mimodays.com/pt-br/compare/diarium/"}]}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">Pular para o conteúdo</a>
 
   <header class="site-header">
@@ -83,63 +86,97 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Comparar</p>
-      <h1>MimoDays vs Diarium</h1>
-      <p class="intro">O Diarium é um diário privado em várias plataformas, sem conta e sem assinatura. O MimoDays compartilha essa privacidade e acrescenta uma surpresa em um momento aleatório, as duas câmeras e filmes.</p>
-      <h2>Lado a lado</h2>
-      <div class="compare-table cut" data-radius="24" data-amp="3" role="region" tabindex="0" aria-labelledby="compare-caption">
-        <table>
-          <caption class="visually-hidden" id="compare-caption">MimoDays e Diarium lado a lado</caption>
-          <thead>
-            <tr><td></td><th scope="col">MimoDays</th><th scope="col">Diarium</th></tr>
-          </thead>
-          <tbody>
-              <tr><th scope="row">Preço</th><td>Grátis, com todos os recursos. Uma gorjeta opcional não desbloqueia nada.</td><td>Grátis. O Pro custa $14.99 em pagamento único, sem assinatura.</td></tr>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/pt-br/compare/">Comparar</a></p>
+          <h1 class="h1" id="page-title">MimoDays vs Diarium</h1>
+          <p class="lead">O Diarium permite manter um diário privado no celular ou no computador. Você não precisa de conta nem de assinatura. O MimoDays é um diário em vídeo privado para iPhone e iPad. Ele surpreende você com um lembrete para gravar um pouco do seu dia.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/blossom.webp" alt="" width="349" height="383"><img src="/assets/home/market.webp" alt="" width="380" height="443"><img src="/assets/home/cat.webp" alt="" width="440" height="475"></div></div>
+      </div>
+    </section>
+
+    <section class="cmp" aria-labelledby="side-title">
+      <div class="wrap">
+        <h2 class="h2" id="side-title">Lado a lado</h2>
+        <div class="compare-table cut" data-radius="28" data-amp="4" role="region" tabindex="0" aria-labelledby="compare-caption">
+          <table>
+            <caption class="visually-hidden" id="compare-caption">MimoDays e Diarium lado a lado</caption>
+            <thead>
+              <tr><td></td><th scope="col">MimoDays</th><th scope="col">Diarium</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Preço</th><td>Todos os recursos são grátis. A gorjeta é opcional e não desbloqueia nada.</td><td>Grátis. O Pro custa $14.99 em pagamento único. Sem assinatura.</td></tr>
               <tr><th scope="row">Precisa de conta</th><td>Não</td><td>Não</td></tr>
               <tr><th scope="row">Onde ficam seus momentos</th><td>No seu iPhone. Os backups são arquivos que você guarda.</td><td>No seu dispositivo; sincronização com sua própria nuvem no Pro</td></tr>
-              <tr><th scope="row">Um lembrete em um momento aleatório</th><td>Sim, essa é a ideia: uma surpresa em um momento aleatório</td><td>Um lembrete diário no horário que você escolher</td></tr>
+              <tr><th scope="row">Um lembrete em um momento aleatório</th><td>Sim, em um horário aleatório dentro das horas que você escolher</td><td>Um lembrete diário no horário que você escolher</td></tr>
               <tr><th scope="row">As duas câmeras ao mesmo tempo</th><td>Sim, nos iPhones que podem usar as duas juntas</td><td>Não mencionado</td></tr>
-              <tr><th scope="row">O que você pode guardar</th><td>Fotos, vídeos e momentos em palavras, com notas e notas de voz</td><td>Texto, fotos, vídeos e áudio</td></tr>
-              <tr><th scope="row">Filmes feitos com seus momentos</th><td>Sim: um mês, um ano, um lugar ou qualquer período</td><td>Não mencionado</td></tr>
+              <tr><th scope="row">O que você pode guardar</th><td>Fotos, vídeos, momentos em palavras, notas de voz e estados de humor</td><td>Texto, fotos, vídeos e áudio</td></tr>
+              <tr><th scope="row">Filmes feitos com seus momentos</th><td>Sim: um mês, um ano, uma viagem ou um lugar, com música, texto, efeitos e narrações. Sem marca d'água.</td><td>Não mencionado</td></tr>
               <tr><th scope="row">Um segundo por dia</th><td>Sim</td><td>Não mencionado</td></tr>
               <tr><th scope="row">Neste dia</th><td>Sim</td><td>Sim</td></tr>
               <tr><th scope="row">Mapa de lugares</th><td>Sim</td><td>Sim</td></tr>
-              <tr><th scope="row">Feed social</th><td>Nenhum</td><td>Sem feed. Você pode compartilhar fora do app.</td></tr>
+              <tr><th scope="row">Feed social</th><td>Nenhum</td><td>Sem feed. Você pode compartilhar registros com outras pessoas.</td></tr>
               <tr><th scope="row">Anúncios e rastreamento</th><td>Nenhum</td><td>Sem anúncios</td></tr>
               <tr><th scope="row">Dispositivos</th><td>iPhone e iPad</td><td>iPhone, iPad, Mac, Android e Windows</td></tr>
               <tr><th scope="row">Idiomas</th><td>22</td><td>36</td></tr>
-          </tbody>
-        </table>
+            </tbody>
+          </table>
+        </div>
+        <p class="compare-note">Verifiquei a página de cada app na App Store e o site de cada um em 1º de dezembro de 2026. Os preços estão em dólares americanos. “Não mencionado” significa que não encontrei essa informação em nenhum dos dois.</p>
       </div>
-      <p class="compare-note">Verificado em 1º de dezembro de 2026 na página de cada app na App Store e no site de cada um. Preços em dólares americanos. “Não mencionado” significa que nenhum dos dois diz nada sobre isso.</p>
-      <h2>Onde o Diarium se destaca</h2>
-      <ul>
-        <li>Funciona no Windows e no Android, além dos dispositivos Apple.</li>
-        <li>Com o Pro, sincroniza por uma nuvem que você já usa.</li>
-      </ul>
-      <h2>O que o MimoDays faz de diferente</h2>
-      <ul>
-        <li>Uma surpresa em um momento aleatório em vez de um lembrete em horário fixo.</li>
-        <li>As duas câmeras ao mesmo tempo: a cena e o seu rosto no mesmo momento.</li>
-        <li>Filmes feitos com seus momentos.</li>
-        <li>Todos os recursos são gratuitos, sem nada para desbloquear.</li>
-      </ul>
-      <h2>Qual é para você</h2>
-      <p>Se você escreve em um PC com Windows ou em um celular Android, o Diarium vai junto. Se seus dias acontecem no iPhone e você quer capturá-los de surpresa e transformá-los em um filme, experimente o MimoDays.</p>
-      <p class="compare-note">O Diarium é uma marca comercial do seu proprietário. O MimoDays não tem vínculo com ele. Algo desatualizado? Escreva para <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>.</p>
-      <p><a href="/pt-br/compare/">Todas as comparações</a></p>
-    </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    </section>
+
+    <section class="cmp-two">
+      <div class="wrap cmp-two__row">
+        <div class="cmp-card cmp-card--them cut" data-radius="30" data-amp="4">
+          <h2 class="h3">Onde o Diarium se destaca</h2>
+          <ul>
+            <li>Funciona no Windows e no Android, além dos dispositivos Apple.</li>
+            <li>Com o Pro, você pode sincronizar seu diário por um serviço de nuvem que você já usa.</li>
+          </ul>
+        </div>
+        <div class="cmp-card cmp-card--us cut" data-radius="30" data-amp="4">
+          <h2 class="h3">O que o MimoDays faz de diferente</h2>
+          <ul>
+            <li>Você escolhe as horas. O MimoDays escolhe um horário aleatório para enviar um lembrete para você. Sem tempo? Pule. Você não perde nada.</li>
+            <li>As duas câmeras ao mesmo tempo: o que estava à sua frente e como você se sentiu, em um só momento.</li>
+            <li>Transforme um mês ou uma viagem em um filme. Adicione suas músicas favoritas, conte a história com a sua própria voz ou deixe cair Neve na última cena.</li>
+            <li>Todos os recursos são gratuitos, sem nada para desbloquear.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="prose cmp-which">
+      <div class="wrap prose__col">
+        <h2>Qual é para você</h2>
+        <p>Se você gosta de escrever no celular e terminar um registro em um PC com Windows, o Diarium combina com você. Se prefere filmar pequenos momentos no iPhone e fazer um filme do seu mês, experimente o MimoDays.</p>
+        <p class="compare-note">O Diarium é uma marca comercial do seu proprietário. O MimoDays não tem vínculo com ele. Algo desatualizado? Escreva para <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a>.</p>
+      </div>
+    </section>
+
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">Um dia comum. <br>Uma história para guardar.</h2>
-          <p class="lead">Comece a guardar os pedacinhos da vida com o MimoDays.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-pt-br.svg" alt="Baixar na App Store" width="120" height="40"></a>
-            <span class="hand">Feito para a vida real, não só para os melhores momentos.</span>
+        <h2 class="h2" id="cards-title">Leia a seguir</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/picnic.webp" alt="" width="380" height="413" loading="lazy"><h3><a href="/pt-br/compare/apple-journal/">MimoDays vs Apple Journal</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/snow.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/pt-br/compare/1-second-everyday/">MimoDays vs 1 Second Everyday</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dinner.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/pt-br/compare/bereal/">MimoDays vs BeReal</a></h3></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">O que você gostaria <br>de lembrar sobre hoje?</h2>
+            <p class="lead">Comece com um pedacinho.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-pt-br.svg" alt="Baixar na App Store" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>

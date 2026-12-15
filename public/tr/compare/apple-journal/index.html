@@ -26,7 +26,10 @@
   <script src="/assets/theme.js?v=0dba330580"></script>
   <!-- /i18n:theme -->
   <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=9f95c10d2a">
   <script src="/assets/site.js?v=805b921281" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
   <!-- i18n:alternates -->
   <link rel="alternate" hreflang="en" href="https://mimodays.com/compare/apple-journal/">
   <link rel="alternate" hreflang="de" href="https://mimodays.com/de/compare/apple-journal/">
@@ -57,7 +60,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MimoDays", "item": "https://mimodays.com/tr/"}, {"@type": "ListItem", "position": 2, "name": "Karşılaştır", "item": "https://mimodays.com/tr/compare/"}, {"@type": "ListItem", "position": 3, "name": "MimoDays vs Apple Journal", "item": "https://mimodays.com/tr/compare/apple-journal/"}]}</script>
   <!-- /i18n:breadcrumbs -->
 </head>
-<body>
+<body class="home fpage">
   <a class="skip" href="#main">İçeriğe geç</a>
 
   <header class="site-header">
@@ -83,25 +86,34 @@
   </header>
 
   <main id="main">
-    <article class="doc doc--wide">
-      <p class="eyebrow"><img src="/assets/star.svg" alt="MimoDays" aria-hidden="true">Karşılaştır</p>
-      <h1>MimoDays vs Apple Journal</h1>
-      <p class="intro">Apple'ın Journal uygulaması iPhone'la birlikte gelir ve gününe bakarak ne hakkında yazabileceğini önerir. MimoDays ise rastgele bir anda sorar ve sahneyi iki kamerayla saklar.</p>
-      <h2>Yan yana</h2>
-      <div class="compare-table cut" data-radius="24" data-amp="3" role="region" tabindex="0" aria-labelledby="compare-caption">
-        <table>
-          <caption class="visually-hidden" id="compare-caption">MimoDays ve Apple Journal yan yana</caption>
-          <thead>
-            <tr><td></td><th scope="col">MimoDays</th><th scope="col">Apple Journal</th></tr>
-          </thead>
-          <tbody>
-              <tr><th scope="row">Fiyat</th><td>Ücretsiz, tüm özellikler. İsteğe bağlı bahşiş hiçbir şeyin kilidini açmaz.</td><td>Ücretsiz, iPhone'un bir parçası</td></tr>
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/tr/compare/">Karşılaştır</a></p>
+          <h1 class="h1" id="page-title">MimoDays vs Apple Journal</h1>
+          <p class="lead">Apple'ın Günlük uygulaması iPhone'unla birlikte gelir ve gününden, hakkında yazabileceğin şeyler önerir. MimoDays de bu önerileri kullanabilir. Ayrıca rastgele bir zamanda hatırlatma gönderir. Destekleyen iPhone modellerinde iki kamera, gördüklerini ve bunun sana ne hissettirdiğini yakalayabilir.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/picnic.webp" alt="" width="380" height="413"><img src="/assets/home/snowdog.webp" alt="" width="319" height="439"><img src="/assets/home/coffee.webp" alt="" width="540" height="362"></div></div>
+      </div>
+    </section>
+
+    <section class="cmp" aria-labelledby="side-title">
+      <div class="wrap">
+        <h2 class="h2" id="side-title">Yan yana</h2>
+        <div class="compare-table cut" data-radius="28" data-amp="4" role="region" tabindex="0" aria-labelledby="compare-caption">
+          <table>
+            <caption class="visually-hidden" id="compare-caption">MimoDays ve Apple Journal yan yana</caption>
+            <thead>
+              <tr><td></td><th scope="col">MimoDays</th><th scope="col">Apple Journal</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Fiyat</th><td>Her özellik ücretsiz. Bahşiş isteğe bağlıdır ve hiçbir şeyin kilidini açmaz.</td><td>Ücretsiz, iPhone'un bir parçası</td></tr>
               <tr><th scope="row">Hesap gerekir mi</th><td>Hayır</td><td>iCloud eşzamanlaması için bir Apple Hesabı</td></tr>
-              <tr><th scope="row">Anların nerede saklanır</th><td>iPhone'unda. Yedekler senin sakladığın dosyalardır.</td><td>iCloud</td></tr>
-              <tr><th scope="row">Rastgele bir anda hatırlatma</th><td>Evet, bütün fikir bu: rastgele bir anda bir sürpriz</td><td>Bir programa göre ya da rutininden seçtiği saatlerde hatırlatmalar; rastgele değil</td></tr>
+              <tr><th scope="row">Anların nerede saklanır</th><td>iPhone'unda. Yedekler senin sakladığın dosyalardır.</td><td>iPhone'unda, isteğe bağlı iCloud eşzamanlamasıyla</td></tr>
+              <tr><th scope="row">Rastgele bir anda hatırlatma</th><td>Evet, seçtiğin saatler içinde rastgele bir zamanda</td><td>Planlı hatırlatmalar ya da rutinine dayalı hatırlatmalar. Zamanlama rastgele değil.</td></tr>
               <tr><th scope="row">Aynı anda iki kamera</th><td>Evet, ikisini birlikte kullanabilen iPhone modellerinde</td><td>Belirtilmemiş</td></tr>
-              <tr><th scope="row">Neleri saklayabilirsin</th><td>Notlu ve sesli notlu fotoğraf, video ve kelimelerle anlar</td><td>Metin, fotoğraf, video ve ses</td></tr>
-              <tr><th scope="row">Anlarından filmler</th><td>Evet: bir ay, bir yıl, bir yer veya herhangi bir zaman aralığı</td><td>Belirtilmemiş</td></tr>
+              <tr><th scope="row">Neleri saklayabilirsin</th><td>Fotoğraflar, videolar, kelimelerle anlar, sesli notlar ve ruh halleri</td><td>Metin, fotoğraf, video ve ses</td></tr>
+              <tr><th scope="row">Anlarından filmler</th><td>Evet: bir ay, bir yıl, bir gezi ya da bir yer; müzik, metin, efektler ve seslendirmeyle. Filigran yok.</td><td>Belirtilmemiş</td></tr>
               <tr><th scope="row">Günde bir saniye</th><td>Evet</td><td>Belirtilmemiş</td></tr>
               <tr><th scope="row">Tarihte bugün</th><td>Evet</td><td>Belirtilmemiş</td></tr>
               <tr><th scope="row">Yer haritası</th><td>Evet</td><td>Evet</td></tr>
@@ -109,38 +121,63 @@
               <tr><th scope="row">Reklam ve takip</th><td>Yok</td><td>App Store sayfasında takip etiketi yok</td></tr>
               <tr><th scope="row">Aygıtlar</th><td>iPhone ve iPad</td><td>iPhone, iPad ve Mac</td></tr>
               <tr><th scope="row">Diller</th><td>22</td><td>Kontrol edilmedi</td></tr>
-          </tbody>
-        </table>
+            </tbody>
+          </table>
+        </div>
+        <p class="compare-note">Her uygulamanın App Store sayfasını ve web sitesini 1 Aralık 2026'da kontrol ettim. Fiyatlar ABD doları cinsindendir. “Belirtilmemiş” ise bunu ikisinde de bulamadığım anlamına gelir.</p>
       </div>
-      <p class="compare-note">Her uygulamanın App Store sayfasında ve web sitesinde 1 Aralık 2026'da kontrol edildi. Fiyatlar ABD doları cinsindendir. “Belirtilmemiş”, ikisinde de bu konuda bir şey söylenmediği anlamına gelir.</p>
-      <h2>Apple Journal'ın güçlü yanları</h2>
-      <ul>
-        <li>Zaten iPhone'unda ve ücretsiz.</li>
-        <li>Günlük Önerileri, gününü yazacak fikirlere dönüştürür.</li>
-        <li>Kayıtlar iCloud üzerinden eşzamanlanır.</li>
-      </ul>
-      <h2>MimoDays neyi farklı yapar</h2>
-      <ul>
-        <li>Rastgele bir anda sürpriz, yani an planlanmış değildir.</li>
-        <li>Aynı anda iki kamera ve anlarından filmler.</li>
-        <li>“Tarihte bugün”, takvim ve Koleksiyonlar.</li>
-        <li>MimoDays de bir Günlük Önerisinden an başlatabilir.</li>
-      </ul>
-      <h2>Hangisi sana göre</h2>
-      <p>Çoğunlukla yazıyorsan ve bunun yerleşik olmasını istiyorsan Apple Journal hemen elinin altında. Anın kendisini yakalamak ve yılını bir film olarak izlemek istiyorsan MimoDays'i dene.</p>
-      <p class="compare-note">Apple Journal, sahibinin ticari markasıdır. MimoDays'in onunla bir bağlantısı yoktur. Güncel olmayan bir şey mi var? <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a> adresine yaz.</p>
-      <p><a href="/tr/compare/">Tüm karşılaştırmalar</a></p>
-    </article>
-    <section class="final final--plain" aria-labelledby="final-title">
+    </section>
+
+    <section class="cmp-two">
+      <div class="wrap cmp-two__row">
+        <div class="cmp-card cmp-card--them cut" data-radius="30" data-amp="4">
+          <h2 class="h3">Apple Journal'ın güçlü yanları</h2>
+          <ul>
+            <li>Ücretsiz ve iPhone'unla birlikte gelir.</li>
+            <li>Günlük Önerileri, ziyaret ettiğin bir yer gibi yazabileceğin bir şey önerebilir.</li>
+            <li>Kayıtlar iCloud üzerinden eşzamanlanabilir.</li>
+          </ul>
+        </div>
+        <div class="cmp-card cmp-card--us cut" data-radius="30" data-amp="4">
+          <h2 class="h3">MimoDays neyi farklı yapar</h2>
+          <ul>
+            <li>Saatleri sen seçersin. MimoDays sana hatırlatmak için rastgele bir zaman seçer. Meşgul müsün? Geç gitsin.</li>
+            <li>Destekleyen iPhone modellerinde iki kamerayı aynı anda kullanarak önündekini ve bunun sana nasıl hissettirdiğini yakalayabilirsin. Sonra bir gezinin filmini yapabilir, müzik ekleyebilir ya da kendi seslendirmeni kaydedebilirsin.</li>
+            <li>Bir ayı ya da bir geziyi filme dönüştür. Birkaç şarkı ekle, seslendirme kaydet ya da ona eski film havası ver.</li>
+            <li>MimoDays'te bir kayda başlamak için Apple'ın Günlük Önerileri'ni de kullanabilirsin.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="prose cmp-which">
+      <div class="wrap prose__col">
+        <h2>Hangisi sana göre</h2>
+        <p>Gününü yazmayı seviyorsan Apple'ın Günlük uygulaması zaten iPhone'unda. Küçük anları çekip müzik ve kendi sesinle bir filme dönüştürmek istiyorsan MimoDays'i dene.</p>
+        <p class="compare-note">Apple Journal, sahibinin ticari markasıdır. MimoDays'in onunla bir bağlantısı yoktur. Güncel olmayan bir şey mi var? <a href="mailto:mimodays@mrmaier.com">mimodays@mrmaier.com</a> adresine yaz.</p>
+      </div>
+    </section>
+
+    <section class="reads" aria-labelledby="cards-title">
       <div class="wrap">
-        <div class="final__panel cut" data-amp="4" data-radius="36">
-          <img src="/assets/star.svg" alt="MimoDays" aria-hidden="true" width="17">
-          <h2 class="h2" id="final-title">Sıradan bir gün. <br>Saklamaya değer bir hikâye.</h2>
-          <p class="lead">MimoDays ile hayatın küçük parçalarını biriktirmeye başla.</p>
-          <div class="cta-row">
-            <a class="store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-tr.svg" alt="App Store’dan İndirin" width="120" height="40"></a>
-            <span class="hand">En iyi anları sergilemek için değil, hayatın kendisi için.</span>
+        <h2 class="h2" id="cards-title">Sonraki yazı</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/snow.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/tr/compare/1-second-everyday/">MimoDays vs 1 Second Everyday</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/dinner.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/tr/compare/bereal/">MimoDays vs BeReal</a></h3></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/coffee.webp" alt="" width="540" height="362" loading="lazy"><h3><a href="/tr/compare/day-one/">MimoDays vs Day One</a></h3></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">Bugünle ilgili <br>neyi hatırlamak istersin?</h2>
+            <p class="lead">Küçük bir parçayla başla.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-tr.svg" alt="App Store’dan İndirin" width="150" height="50" loading="lazy"></a></div>
           </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
         </div>
       </div>
     </section>
