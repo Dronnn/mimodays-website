@@ -21,7 +21,7 @@ PUBLIC = ROOT / "public"
 I18N = ROOT / "i18n"
 SITE = "https://mimodays.com"
 # The day the pages last changed for readers or search (sitemap lastmod): set it when their texts change.
-UPDATED = "2026-12-14"
+UPDATED = "2026-12-15"
 # Cloudflare Web Analytics (the site mimodays.com, added by hand: no-transform keeps Cloudflare from adding it): counts visits without cookies; public/_headers lets only its beacon in.
 ANALYTICS = ('<!-- i18n:analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" '
              """data-cf-beacon='{"token": "2186fbebbad44d60b2a0423bd4247046"}'></script><!-- /i18n:analytics -->""")
