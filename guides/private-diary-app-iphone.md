@@ -1,7 +1,7 @@
 ---
 slug: private-diary-app-iphone
 order: 9
-published: 2099-12-31
+published: 2026-12-15
 title: Diary app with a lock on iPhone: how to keep a private diary
 description: What “private” really means for a diary app on iPhone: where entries live, accounts, trackers and locks. Built-in options and a checklist.
 ---
@@ -46,7 +46,7 @@ It’s a good extra layer, but it doesn’t answer the other questions: where th
 
 - **On your iPhone.** Moments live on your device, not on a MimoDays server.
 - **No account.** Open the app and start. Nothing to sign up for, no email, no phone number.
-- **No ads, no analytics, no third-party trackers,** in the app or on its website.
+- **No ads, no analytics, no third-party trackers** in the app. The website only counts visits, without cookies.
 - **App Lock** keeps everything behind Face ID.
 
 ![Private. No feed. No pressure: watching a moment in MimoDays](/assets/guides/diary-05-viewer.jpg)
