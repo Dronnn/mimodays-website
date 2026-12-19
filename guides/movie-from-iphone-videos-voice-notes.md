@@ -1,7 +1,7 @@
 ---
 slug: movie-from-iphone-videos-voice-notes
 order: 8
-published: 2026-12-17
+published: 2026-12-19
 title: How to make a movie from iPhone videos, voice notes and notes
 description: How to turn iPhone clips, photos, notes and voice notes into one movie: by hand in iMovie, or in minutes in MimoDays. Pacing, sound and captions.
 ---
