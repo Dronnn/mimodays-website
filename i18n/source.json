@@ -998,7 +998,7 @@
  "<a href=\"/guides/photo-a-day-challenge/\">365 photo challenge 2027</a>": {
   "page": "guides/index.html"
  },
- "A photo prompt for every day of 2027 on one calendar, with a theme for each month. Start on any date, phone only, nothing to buy.": {
+ "A 365 photo challenge for 2027: a photo a day and a full list of ideas, one for every date on the calendar. Start any day with just your phone.": {
   "page": "guides/index.html"
  },
  "<a href=\"/guides/1-second-a-day-video/\">How to make a 1 second a day video of 2027</a>": {
@@ -1007,7 +1007,7 @@
  "How to make a “1 second a day” video from January 1: by hand with Camera, Photos and iMovie, or in MimoDays. Plus tips for the first week.": {
   "page": "guides/index.html"
  },
- "A photo a day for a month: 31 simple prompts, a few rules that keep it easy, and how to keep going after week two. Phone only, start any day.": {
+ "Try a 30-day photo challenge with 30 easy photo ideas and a few simple rules. Start any day with just your phone.": {
   "page": "guides/index.html"
  },
  "How-to guides for a video diary on iPhone: what to film, how to make a movie of your month or year, private alternatives to BeReal and 1 Second Everyday.": {
@@ -1928,16 +1928,16 @@
  "The MimoDays movie editor with a month of clips on the timeline": {
   "page": "guides/1-second-everyday-alternatives/index.html"
  },
- "30-day photo challenge: 31 prompts for January or any month": {
+ "30-day photo challenge: 30 photo ideas for a month": {
   "page": "guides/30-day-photo-challenge/index.html"
  },
  "30-day photo challenge": {
   "page": "guides/30-day-photo-challenge/index.html"
  },
- "Take one photo every day for a month. Thirty days is short enough to finish and long enough to start noticing what you walk past every day.": {
+ "Take one photo every day for a month. A month is short enough to finish and long enough to start noticing what you walk past every day.": {
   "page": "guides/30-day-photo-challenge/index.html"
  },
- "Here are a few simple rules for your photo a day challenge, <a href=\"#prompts\">31 ideas for January</a> and a couple of places to keep your photos.": {
+ "Here are a few simple rules for your photo a day challenge, <a href=\"#prompts\">30 photo ideas</a> and a couple of places to keep your photos.": {
   "page": "guides/30-day-photo-challenge/index.html"
  },
  "Simple rules that work": {
@@ -1958,16 +1958,16 @@
  "<strong>Look back on the last day.</strong> Scroll through your photos and see what you’d already forgotten.": {
   "page": "guides/30-day-photo-challenge/index.html"
  },
- "31 prompts for January": {
+ "30 photo prompts for a month": {
   "page": "guides/30-day-photo-challenge/index.html"
  },
- "Starting in another month? Begin with prompt 1 on any day.": {
+ "Start on any day with prompt 1.": {
   "page": "guides/30-day-photo-challenge/index.html"
  },
- "<a href=\"/assets/guides/prompts/photo-prompts-january-en.png\" download>Save the 31 prompts to your phone as a picture</a>": {
+ "<a href=\"/assets/guides/prompts/photo-prompts-30-days-en.png\" download>Save the 30 prompts to your phone as a picture</a>": {
   "page": "guides/30-day-photo-challenge/index.html"
  },
- "The first thing you see on January 1.": {
+ "The first thing you see in the morning.": {
   "page": "guides/30-day-photo-challenge/index.html"
  },
  "Your breakfast.": {
@@ -2051,13 +2051,10 @@
  "Your face, no filter.": {
   "page": "guides/30-day-photo-challenge/index.html"
  },
- "The same view as on January 3.": {
+ "The same view as on day 3.": {
   "page": "guides/30-day-photo-challenge/index.html"
  },
  "Something you want to remember about this month.": {
-  "page": "guides/30-day-photo-challenge/index.html"
- },
- "The last light of January.": {
   "page": "guides/30-day-photo-challenge/index.html"
  },
  "How to keep going after week two": {
@@ -2081,10 +2078,10 @@
  "Where to keep the photos": {
   "page": "guides/30-day-photo-challenge/index.html"
  },
- "<strong>An album in Photos.</strong> Make an album called “2027” and add one photo a day. Swipe up on a photo to write a caption. It’s free. You’ll need to set your own reminder, and the photos will still appear in your main library.": {
+ "<strong>An album in Photos.</strong> Make an album called “My photo month” and add one photo a day. Swipe up on a photo to write a caption. It’s free. You’ll need to set your own reminder, and the photos will still appear in your main library.": {
   "page": "guides/30-day-photo-challenge/index.html"
  },
- "<strong>A separate app.</strong> Your daily photos stay separate from screenshots and receipts. Some apps can remind you to take a photo, show your photos on a calendar and turn the year into a movie.": {
+ "<strong>A separate app.</strong> Your daily photos stay separate from screenshots and receipts. Some apps can remind you to take a photo, show your photos on a calendar and turn your month into a movie.": {
   "page": "guides/30-day-photo-challenge/index.html"
  },
  "A photo a day, chosen by chance: MimoDays": {
@@ -2108,7 +2105,7 @@
  "<strong>No streaks.</strong> Skip a day, nothing breaks.": {
   "page": "guides/30-day-photo-challenge/index.html"
  },
- "<strong>A movie of the year.</strong> On December 31, open Movies › New movie and pick 2027. MimoDays makes a movie from your moments. You can add a few songs, record a voice-over and put captions on your favorite days. For a shorter movie, try One second per day mode.": {
+ "<strong>A movie of your month.</strong> When you finish, open Movies › New movie and pick your dates. MimoDays makes a movie from your moments. You can add a few songs, record a voice-over and put captions on your favorite days. For a shorter movie, try One second per day mode.": {
   "page": "guides/30-day-photo-challenge/index.html"
  },
  "It’s free, with every feature open, no account and no ads. Your photos stay on your iPhone.": {
@@ -2117,13 +2114,13 @@
  "<strong>Do I need a good camera?</strong><br>No. Your iPhone is more than enough. The challenge is about the habit, not the gear.": {
   "page": "guides/30-day-photo-challenge/index.html"
  },
- "<strong>What comes after the 30 days?</strong><br>Keep going with the <a href=\"/guides/photo-a-day-challenge/\">365 photo challenge</a>: a prompt for every day of the year.": {
+ "<strong>What comes after the month?</strong><br>Keep going with the <a href=\"/guides/photo-a-day-challenge/\">365 photo challenge</a>: a prompt for every day of the year.": {
   "page": "guides/30-day-photo-challenge/index.html"
  },
  "<strong>Can I post my photos?</strong><br>Sure. You can share them with friends, post them online or keep them to yourself.": {
   "page": "guides/30-day-photo-challenge/index.html"
  },
- "Start your 30 days.": {
+ "Start your photo month.": {
   "page": "guides/30-day-photo-challenge/index.html"
  },
  "Free, no account, no ads.": {

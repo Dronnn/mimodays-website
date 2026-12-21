@@ -4,7 +4,7 @@ order: 13
 published: 2026-12-09
 updated: 2026-12-21
 title: 365 photo challenge 2027: a prompt for every day of the year
-description: A photo prompt for every day of 2027 on one calendar, with a theme for each month. Start on any date, phone only, nothing to buy.
+description: A 365 photo challenge for 2027: a photo a day and a full list of ideas, one for every date on the calendar. Start any day with just your phone.
 ---
 
 # 365 photo challenge 2027
