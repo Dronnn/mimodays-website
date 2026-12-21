@@ -34,9 +34,13 @@ PAGES = ["index.html", "support/index.html", "privacy-policy/index.html", "terms
 ENGLISH_ONLY = [p.relative_to(PUBLIC).as_posix() for p in sorted(PUBLIC.glob("features/*/index.html"))]
 # Guides are articles: their publication date for search results (Article), by slug.
 GUIDE_DATES = {}
+GUIDE_CHANGED = {}  # "updated:" in the front matter: the day a guide was rewritten
 for _md in sorted((ROOT / "guides").glob("*.md")):
     _front = _md.read_text().split("\n---\n", 1)[0]
     GUIDE_DATES[re.search(r"^slug: (.*)$", _front, re.M).group(1)] = re.search(r"^published: (.*)$", _front, re.M).group(1)
+    _slug = re.search(r"^slug: (.*)$", _front, re.M).group(1)
+    _updated = re.search(r"^updated: (.*)$", _front, re.M)
+    GUIDE_CHANGED[_slug] = _updated.group(1) if _updated else GUIDE_DATES[_slug]
 
 # (path, hreflang, native name, right to left), in the app's order.
 LANGS = [
@@ -305,7 +309,7 @@ def breadcrumbs(text, path, page):
     if slug:
         hreflang = next(h for p, h, *_ in LANGS if p == path)
         scripts.append({"@context": "https://schema.org", "@type": "Article", "headline": trail[-1][0],
-                        "inLanguage": hreflang, "datePublished": GUIDE_DATES[slug], "dateModified": GUIDE_DATES[slug],
+                        "inLanguage": hreflang, "datePublished": GUIDE_DATES[slug], "dateModified": GUIDE_CHANGED[slug],
                         "author": {"@type": "Person", "name": "Andrew Maier"},
                         "publisher": {"@type": "Organization", "name": "MimoDays", "logo": f"{SITE}/assets/icon-512.png"},
                         "image": f"{SITE}/assets/social-card.jpg", "mainEntityOfPage": trail[-1][1]})
@@ -429,7 +433,7 @@ def build():
         slug = page.split("/")[1] if page.startswith("guides/") else ""
         links = "".join(f'<xhtml:link rel="alternate" hreflang="{h}" href="{page_url(q, page)}"/>'
                         for q, h, *_ in LANGS if not hidden(q, page) and page not in ENGLISH_ONLY)
-        entries.append(f"  <url><loc>{page_url(p, page)}</loc><lastmod>{max(UPDATED, GUIDE_DATES.get(slug, UPDATED))}</lastmod>{links}</url>\n")
+        entries.append(f"  <url><loc>{page_url(p, page)}</loc><lastmod>{max(UPDATED, GUIDE_CHANGED.get(slug, UPDATED))}</lastmod>{links}</url>\n")
     (PUBLIC / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
         'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "".join(entries) + "</urlset>\n")
