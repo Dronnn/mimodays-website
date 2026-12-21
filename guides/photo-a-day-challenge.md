@@ -24,6 +24,8 @@ Here are a few simple rules for your photo a day challenge, [31 ideas for Januar
 
 Starting later, or just want a 30-day challenge? Begin with prompt 1 on any day.
 
+[Save the 31 prompts to your phone as a picture](/assets/guides/prompts/photo-prompts-january-en.png)
+
 1. The first thing you see on January 1.
 2. Your breakfast.
 3. The view from your window.

@@ -206,6 +206,8 @@ OG_LOCALE = {
 
 
 def localized_href(href, path):
+    if href.startswith("/assets/guides/prompts/") and href.endswith("-en.png"):
+        return href.removesuffix("-en.png") + f"-{path}.png"  # each language downloads its own prompt image
     if not href.startswith("/") or href.startswith(("/assets/", "/apple-touch-icon")) or f"{href[1:]}index.html" in ENGLISH_ONLY:
         return href
     return f"/{path}{href}"
