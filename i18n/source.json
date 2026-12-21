@@ -320,13 +320,13 @@
  "<img src=\"/assets/star.svg\" alt=\"MimoDays\" aria-hidden=\"true\">Guides": {
   "page": "index.html"
  },
+ "<a href=\"/guides/travel-diary-iphone-map/\">Travel diary on iPhone with a map</a>": {
+  "page": "index.html"
+ },
  "<a href=\"/guides/movie-from-iphone-videos-voice-notes/\">How to make a movie from your iPhone videos, voice notes and notes</a>": {
   "page": "index.html"
  },
  "<a href=\"/guides/memory-journal-ideas/\">Memory journal ideas: 25 prompts for ordinary days</a>": {
-  "page": "index.html"
- },
- "<a href=\"/guides/private-diary-app-iphone/\">How to keep a private diary on iPhone</a>": {
   "page": "index.html"
  },
  "<a href=\"/guides/\">All guides</a>": {
@@ -980,10 +980,16 @@
  "How to turn iPhone clips, photos, notes and voice notes into one movie: by hand in iMovie, or in minutes in MimoDays. Pacing, sound and captions.": {
   "page": "guides/index.html"
  },
+ "<a href=\"/guides/private-diary-app-iphone/\">How to keep a private diary on iPhone</a>": {
+  "page": "guides/index.html"
+ },
  "What “private” really means for a diary app on iPhone: where entries live, accounts, trackers and locks. Built-in options and a checklist.": {
   "page": "guides/index.html"
  },
  "What a memory journal is, why we forget ordinary days, and 25 simple prompts to keep them. Paper or phone, and a habit without pressure.": {
+  "page": "guides/index.html"
+ },
+ "How to keep a travel diary on iPhone without spending your trip on it: one moment a day, places on a map, voice notes, and a movie of the trip at the end.": {
   "page": "guides/index.html"
  },
  "<a href=\"/guides/photo-a-day-challenge/\">Photo a day challenge 2027</a>": {
@@ -3007,6 +3013,129 @@
  },
  "Private. No feed. No pressure: watching a moment in MimoDays": {
   "page": "guides/private-diary-app-iphone/index.html"
+ },
+ "Travel journal app with a map on iPhone: one moment a day": {
+  "page": "guides/travel-diary-iphone-map/index.html"
+ },
+ "Travel diary on iPhone with a map": {
+  "page": "guides/travel-diary-iphone-map/index.html"
+ },
+ "You come home from a trip with a thousand photos. A month later, you can’t tell which beach was which. A pin on a map and a sentence about the afternoon you spent there can help.": {
+  "page": "guides/travel-diary-iphone-map/index.html"
+ },
+ "You can keep a travel diary in the time it takes to wait for your coffee.": {
+  "page": "guides/travel-diary-iphone-map/index.html"
+ },
+ "Keep it to one moment a day": {
+  "page": "guides/travel-diary-iphone-map/index.html"
+ },
+ "Take as many photos as you like. In the evening, pick one moment you’d like to remember.": {
+  "page": "guides/travel-diary-iphone-map/index.html"
+ },
+ "One short video or photo.": {
+  "page": "guides/travel-diary-iphone-map/index.html"
+ },
+ "One sentence, like “We missed the last bus and walked home along the beach.”": {
+  "page": "guides/travel-diary-iphone-map/index.html"
+ },
+ "The place, so you can find it again on a map.": {
+  "page": "guides/travel-diary-iphone-map/index.html"
+ },
+ "After ten days, you’ll have ten moments to look back on. If you miss a day, that’s fine too.": {
+  "page": "guides/travel-diary-iphone-map/index.html"
+ },
+ "What to film on a trip": {
+  "page": "guides/travel-diary-iphone-map/index.html"
+ },
+ "<strong>The first view</strong> of each new place: the hotel window, the station, the street.": {
+  "page": "guides/travel-diary-iphone-map/index.html"
+ },
+ "<strong>Food,</strong> especially the thing you’ll never find at home.": {
+  "page": "guides/travel-diary-iphone-map/index.html"
+ },
+ "<strong>People:</strong> the person who gave you directions, your travel companion asleep on the train.": {
+  "page": "guides/travel-diary-iphone-map/index.html"
+ },
+ "<strong>Sound:</strong> a market, a street musician, waves, a language you don’t speak.": {
+  "page": "guides/travel-diary-iphone-map/index.html"
+ },
+ "<strong>The way there:</strong> roads, planes, ferries. They’re half the trip.": {
+  "page": "guides/travel-diary-iphone-map/index.html"
+ },
+ "<strong>How it felt</strong> to finally see the sea after six hours on a train.": {
+  "page": "guides/travel-diary-iphone-map/index.html"
+ },
+ "The simple way: Photos and its map": {
+  "page": "guides/travel-diary-iphone-map/index.html"
+ },
+ "Your iPhone already knows where most photos were taken, and <strong>Photos</strong> can show them on a map. For a light travel diary:": {
+  "page": "guides/travel-diary-iphone-map/index.html"
+ },
+ "Make an album for the trip.": {
+  "page": "guides/travel-diary-iphone-map/index.html"
+ },
+ "Each evening, add the one shot of the day to it.": {
+  "page": "guides/travel-diary-iphone-map/index.html"
+ },
+ "Write a caption on the photo: swipe up on it and add a line.": {
+  "page": "guides/travel-diary-iphone-map/index.html"
+ },
+ "<strong>Good:</strong> nothing to install.<br><strong>Not so good:</strong> the album mixes with everything else, captions are easy to forget, and the memory movie Photos can make from the album is put together for you, without your notes or voice.": {
+  "page": "guides/travel-diary-iphone-map/index.html"
+ },
+ "A travel diary with a map: MimoDays": {
+  "page": "guides/travel-diary-iphone-map/index.html"
+ },
+ "<a href=\"/\">MimoDays</a> is a private video diary for iPhone and iPad. You can find a day from your trip on the map or turn the whole trip into a movie.": {
+  "page": "guides/travel-diary-iphone-map/index.html"
+ },
+ "<strong>A map of your trip.</strong> You decide whether to save a location and how precise it should be. Later, tap a spot on the map to see what you recorded there.": {
+  "page": "guides/travel-diary-iphone-map/index.html"
+ },
+ "<strong>Voice notes.</strong> Say a few words while you wait for the ferry. When you listen back, you’ll hear the waves too.": {
+  "page": "guides/travel-diary-iphone-map/index.html"
+ },
+ "<strong>The camera in one press</strong> from the Lock Screen, Control Center, Siri or the Action button, so you don’t miss the moment.": {
+  "page": "guides/travel-diary-iphone-map/index.html"
+ },
+ "<strong>A movie of the trip.</strong> Open Movies › New movie and choose the dates or the place. MimoDays puts your moments together into a movie, with captions, voice notes and places. You can trim clips, move them around, add a few songs or record a voice-over. Save it in 9:16 for Stories or 16:9 for the TV at home, with no watermark.": {
+  "page": "guides/travel-diary-iphone-map/index.html"
+ },
+ "<strong>Private.</strong> No account, no feed, no ads, and your moments stay on your iPhone. Nobody sees where you are unless you send them something.": {
+  "page": "guides/travel-diary-iphone-map/index.html"
+ },
+ "Tips for the road": {
+  "page": "guides/travel-diary-iphone-map/index.html"
+ },
+ "<strong>Turn off surprises if you need to.</strong> In MimoDays you choose the hours and days; on a busy travel day, pause them in Settings › Surprises.": {
+  "page": "guides/travel-diary-iphone-map/index.html"
+ },
+ "<strong>Save battery.</strong> Short clips use little power; long 4K videos use a lot.": {
+  "page": "guides/travel-diary-iphone-map/index.html"
+ },
+ "<strong>Back up before you fly home.</strong> A lost phone shouldn’t mean a lost trip. In MimoDays, make a backup in Settings › Backup.": {
+  "page": "guides/travel-diary-iphone-map/index.html"
+ },
+ "<strong>Think before you post locations.</strong> If you share moments publicly, don’t tag your home or your hotel while you’re still there.": {
+  "page": "guides/travel-diary-iphone-map/index.html"
+ },
+ "<strong>Does a travel diary app need internet?</strong><br>No. MimoDays saves moments on your iPhone, so you can capture them with no signal at all.": {
+  "page": "guides/travel-diary-iphone-map/index.html"
+ },
+ "<strong>Can I make a movie of just one trip?</strong><br>Yes. Pick the dates of the trip, or the place, when you create a new movie.": {
+  "page": "guides/travel-diary-iphone-map/index.html"
+ },
+ "<strong>Will my location be shared with anyone?</strong><br>No. In MimoDays the place is kept only on your iPhone, and only if you choose to save it.": {
+  "page": "guides/travel-diary-iphone-map/index.html"
+ },
+ "Bring home more than photos.": {
+  "page": "guides/travel-diary-iphone-map/index.html"
+ },
+ "Remember where it happened: the MimoDays map of moments with recent places": {
+  "page": "guides/travel-diary-iphone-map/index.html"
+ },
+ "MimoDays recording with both cameras at once, with a dog in the main view and a reaction in the small window": {
+  "page": "guides/travel-diary-iphone-map/index.html"
  },
  "How to keep a video diary on iPhone: three ways and what to film": {
   "page": "guides/video-diary-iphone/index.html"
