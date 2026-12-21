@@ -10,7 +10,7 @@ description: How to do a photo a day challenge in 2027: simple rules, 31 prompts
 
 Take one photo every day for a year. By the second week of January, you might be looking at your breakfast and thinking, “I’ve already taken this photo three times.”
 
-Here are a few simple rules for your photo a day challenge, 31 ideas for January and a couple of places to keep your photos.
+Here are a few simple rules for your photo a day challenge, [31 ideas for January](#prompts) and a couple of places to keep your photos.
 
 ## Simple rules that work
 
@@ -20,7 +20,9 @@ Here are a few simple rules for your photo a day challenge, 31 ideas for January
 - **Add one line.** Write down something the photo can’t tell you. “Dad made these pancakes for the first time in years.”
 - **Look back once a month.** At the end of January, scroll through your photos and see what you’d already forgotten.
 
-## 31 prompts for January
+## 31 prompts for January {#prompts}
+
+Starting later, or just want a 30-day challenge? Begin with prompt 1 on any day.
 
 1. The first thing you see on January 1.
 2. Your breakfast.
@@ -54,6 +56,14 @@ Here are a few simple rules for your photo a day challenge, 31 ideas for January
 30. Something you want to remember about this month.
 31. The last light of January.
 
+## How to keep going after week two
+
+- **Lower the bar.** A boring photo is still a photo. Tuesday’s mug is fine.
+- **Use prompts** when you’re stuck, and ignore them when you’re not.
+- **Change the angle,** not the subject: from above, very close, through a window.
+- **Find a partner.** Do it with a friend and swap one photo a week.
+- **Think about what you’ll miss.** Even the view from your kitchen window might look different next year.
+
 ## Where to keep the photos
 
 **An album in Photos.** Make an album called “2027” and add one photo a day. Swipe up on a photo to write a caption. It’s free. You’ll need to set your own reminder, and the photos will still appear in your main library.
@@ -76,14 +86,6 @@ In [MimoDays](/), you choose the hours and the app sends you a notification at a
 It’s free, with every feature open, no account and no ads. Your photos stay on your iPhone.
 
 [[store]]
-
-## How to keep going after week two
-
-- **Lower the bar.** A boring photo is still a photo. Tuesday’s mug is fine.
-- **Use prompts** when you’re stuck, and ignore them when you’re not.
-- **Change the angle,** not the subject: from above, very close, through a window.
-- **Find a partner.** Do it with a friend and swap one photo a week.
-- **Think about what you’ll miss.** Even the view from your kitchen window might look different next year.
 
 ## Frequently asked questions
 

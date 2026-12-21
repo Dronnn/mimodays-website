@@ -976,7 +976,6 @@
  "<strong>Do I have to film every day?</strong><br>No. You can make a good video with 15–20 moments from the whole month. If you’re busy, skip the notification. You won’t lose anything.": "<strong>ყოველდღე უნდა გადავიღო?</strong><br> არა. კარგი ვიდეო მთელი თვის 15–20 მომენტითაც კეთდება. თუ დაკავებული ხარ, შეტყობინება გამოტოვე. არაფერს დაკარგავ.",
  "MimoDays filming a dog and the person’s reaction in a small window": "MimoDays იღებს ძაღლს და ადამიანის რეაქციას პატარა ფანჯარაში",
  "Take one photo every day for a year. By the second week of January, you might be looking at your breakfast and thinking, “I’ve already taken this photo three times.”": "ერთი ფოტო ყოველდღე, მთელი წელი. იანვრის მეორე კვირისთვის უკვე შეიძლება საუზმეს შეხედო და გაიფიქრო: „ეს ფოტო უკვე სამჯერ გადამიღია“.",
- "Here are a few simple rules for your photo a day challenge, 31 ideas for January and a couple of places to keep your photos.": "აი, რამდენიმე მარტივი წესი შენი „დღეში ერთი ფოტო“ გამოწვევისთვის, 31 იდეა იანვრისთვის და რამდენიმე ადგილი, სადაც ფოტოებს შეინახავ.",
  "<strong>Choose a photo from today.</strong> If you already took one this morning, you can use it.": "<strong>აირჩიე დღევანდელი ფოტო.</strong> თუ დილით უკვე გადაიღე, ის გამოიყენე.",
  "<strong>Missed a day?</strong> Leave it blank and take a photo today. A year with 300 photos is a great year.": "<strong>დღე გამოგრჩა?</strong> ცარიელი დატოვე და დღეს გადაიღე ფოტო. 300 ფოტოიანი წელი შესანიშნავი წელია.",
  "<strong>Add one line.</strong> Write down something the photo can’t tell you. “Dad made these pancakes for the first time in years.”": "<strong>დაამატე ერთი სტრიქონი.</strong> დაწერე რამე, რასაც ფოტო ვერ გეტყვის. „მამამ ეს ბლინები წლების შემდეგ პირველად გააკეთა“.",
@@ -1204,5 +1203,7 @@
  "<strong>Will my location be shared with anyone?</strong><br>No. In MimoDays the place is kept only on your iPhone, and only if you choose to save it.": "<strong>ჩემი მდებარეობა ვინმეს გაუზიარდება?</strong><br>არა. MimoDays-ში ადგილი მხოლოდ შენს iPhone-ზე ინახება და მხოლოდ მაშინ, თუ მის შენახვას აირჩევ.",
  "Bring home more than photos.": "სახლში ფოტოებზე მეტი წამოიღე.",
  "Remember where it happened: the MimoDays map of moments with recent places": "გაიხსენე, სად მოხდა: MimoDays-ის მომენტების რუკა ბოლო ადგილებით",
- "MimoDays recording with both cameras at once, with a dog in the main view and a reaction in the small window": "MimoDays ორივე კამერით ერთდროულად იწერს: მთავარ ხედში ძაღლია, პატარა ფანჯარაში კი რეაქცია."
+ "MimoDays recording with both cameras at once, with a dog in the main view and a reaction in the small window": "MimoDays ორივე კამერით ერთდროულად იწერს: მთავარ ხედში ძაღლია, პატარა ფანჯარაში კი რეაქცია.",
+ "Here are a few simple rules for your photo a day challenge, <a href=\"#prompts\">31 ideas for January</a> and a couple of places to keep your photos.": "აი, რამდენიმე მარტივი წესი შენი „დღეში ერთი ფოტო“ გამოწვევისთვის, <a href=\"#prompts\">31 იდეა იანვრისთვის</a> და რამდენიმე ადგილი, სადაც ფოტოებს შეინახავ.",
+ "Starting later, or just want a 30-day challenge? Begin with prompt 1 on any day.": "გვიან იწყებ, თუ უბრალოდ 30-დღიანი გამოწვევა გინდა? ნებისმიერ დღეს დაიწყე პირველი იდეით."
 }

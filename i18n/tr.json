@@ -976,7 +976,6 @@
  "<strong>Do I have to film every day?</strong><br>No. You can make a good video with 15–20 moments from the whole month. If you’re busy, skip the notification. You won’t lose anything.": "<strong>Her gün çekmek zorunda mıyım?</strong><br>Hayır. Bütün aydan 15–20 anla da güzel bir video yapabilirsin. Meşgulsen bildirimi es geç. Hiçbir şey kaybetmezsin.",
  "MimoDays filming a dog and the person’s reaction in a small window": "MimoDays'in bir köpeği ve küçük bir pencerede kişinin tepkisini çektiği görüntü",
  "Take one photo every day for a year. By the second week of January, you might be looking at your breakfast and thinking, “I’ve already taken this photo three times.”": "Bir yıl boyunca her gün bir fotoğraf çek. Ocak ayının ikinci haftasına geldiğinde kahvaltına bakıp “Bu fotoğrafı üç kez çektim bile” diye düşünüyor olabilirsin.",
- "Here are a few simple rules for your photo a day challenge, 31 ideas for January and a couple of places to keep your photos.": "İşte günde bir fotoğraf çekme challenge'in için birkaç basit kural, ocak ayı için 31 fikir ve fotoğraflarını saklayabileceğin birkaç yer.",
  "<strong>Choose a photo from today.</strong> If you already took one this morning, you can use it.": "<strong>Bugünden bir fotoğraf seç.</strong> Bu sabah zaten bir tane çektiysen onu kullanabilirsin.",
  "<strong>Missed a day?</strong> Leave it blank and take a photo today. A year with 300 photos is a great year.": "<strong>Bir günü mü kaçırdın?</strong> Boş bırak ve bugün bir fotoğraf çek. 300 fotoğraflı bir yıl harika bir yıldır.",
  "<strong>Add one line.</strong> Write down something the photo can’t tell you. “Dad made these pancakes for the first time in years.”": "<strong>Bir satır ekle.</strong> Fotoğrafın sana anlatamayacağı bir şey yaz. “Babam yıllar sonra ilk kez pankek yaptı.”",
@@ -1204,5 +1203,7 @@
  "<strong>Will my location be shared with anyone?</strong><br>No. In MimoDays the place is kept only on your iPhone, and only if you choose to save it.": "<strong>Konumum kimseyle paylaşılacak mı?</strong><br>Hayır. MimoDays'te yer yalnızca iPhone'unda saklanır ve yalnızca sen kaydetmeyi seçersen.",
  "Bring home more than photos.": "Evine fotoğraftan fazlasını götür.",
  "Remember where it happened: the MimoDays map of moments with recent places": "Nerede olduğunu hatırla: son yerlerin işaretlendiği MimoDays an haritası",
- "MimoDays recording with both cameras at once, with a dog in the main view and a reaction in the small window": "MimoDays’in aynı anda iki kamerayla kaydı; ana görünümde bir köpek, küçük pencerede bir tepki."
+ "MimoDays recording with both cameras at once, with a dog in the main view and a reaction in the small window": "MimoDays’in aynı anda iki kamerayla kaydı; ana görünümde bir köpek, küçük pencerede bir tepki.",
+ "Here are a few simple rules for your photo a day challenge, <a href=\"#prompts\">31 ideas for January</a> and a couple of places to keep your photos.": "İşte günde bir fotoğraf çekme challenge'in için birkaç basit kural, <a href=\"#prompts\">ocak ayı için 31 fikir</a> ve fotoğraflarını saklayabileceğin birkaç yer.",
+ "Starting later, or just want a 30-day challenge? Begin with prompt 1 on any day.": "Daha sonra mı başlıyorsun, yoksa sadece 30 günlük bir challenge mı istiyorsun? Herhangi bir gün 1. öneriyle başla."
 }

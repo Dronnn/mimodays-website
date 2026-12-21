@@ -479,7 +479,9 @@ def guide_body(body, store):
       </div>""")
         elif m := re.match(r"^(#{1,2}) (.*)$", line):
             tag = "h1" if len(m.group(1)) == 1 else "h2"
-            out.append(f"      <{tag}>{inline(m.group(2))}</{tag}>")
+            text, anchor = re.match(r"^(.*?)(?: \{#([a-z0-9-]+)\})?$", m.group(2)).groups()
+            ident = f' id="{anchor}"' if anchor else ""
+            out.append(f"      <{tag}{ident}>{inline(text)}</{tag}>")
             i += 1
         elif re.match(r"^- ", line) or re.match(r"^\d+\. ", line):
             ordered = bool(re.match(r"^\d+\. ", line))

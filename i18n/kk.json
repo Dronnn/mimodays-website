@@ -976,7 +976,6 @@
  "<strong>Do I have to film every day?</strong><br>No. You can make a good video with 15–20 moments from the whole month. If you’re busy, skip the notification. You won’t lose anything.": "<strong>Күн сайын түсіруім керек пе?</strong><br>Жоқ. Бүкіл айдан 15–20 сәт жинап, жақсы бейне жасай аласың. Қолың тимей жатса, хабарламаны өткізіп жібер. Ештеңе жоғалтпайсың.",
  "MimoDays filming a dog and the person’s reaction in a small window": "MimoDays итті және кішкентай терезедегі адамның реакциясын түсіріп жатыр",
  "Take one photo every day for a year. By the second week of January, you might be looking at your breakfast and thinking, “I’ve already taken this photo three times.”": "Бір жыл бойы күн сайын бір фото түсір. Қаңтардың екінші аптасында таңғы асыңа қарап, «Бұл фотолы үшінші рет түсіріп тұрмын ғой» деп ойлауың мүмкін.",
- "Here are a few simple rules for your photo a day challenge, 31 ideas for January and a couple of places to keep your photos.": "Міне, «күніне бір фото» челленджіңе арналған бірнеше қарапайым ереже, қаңтарға 31 идея және фотоларыңды сақтайтын бір-екі орын.",
  "<strong>Choose a photo from today.</strong> If you already took one this morning, you can use it.": "<strong>Бүгін түсірген фотоңды таңда.</strong> Бүгін таңертең фото түсіріп қойған болсаң, соны пайдалана аласың.",
  "<strong>Missed a day?</strong> Leave it blank and take a photo today. A year with 300 photos is a great year.": "<strong>Бір күнді өткізіп алдың ба?</strong> Оны бос қалдырып, бүгін фото түсір. 300 фотосы бар жыл да тамаша жыл.",
  "<strong>Add one line.</strong> Write down something the photo can’t tell you. “Dad made these pancakes for the first time in years.”": "<strong>Бір жол қос.</strong> Фото айта алмайтын нәрсені жаз. «Әкем бұл құймақты бірнеше жылдан кейін алғаш рет пісірді».",
@@ -1204,5 +1203,7 @@
  "<strong>Will my location be shared with anyone?</strong><br>No. In MimoDays the place is kept only on your iPhone, and only if you choose to save it.": "<strong>Менің орным біреуге бөлісіле ме?</strong><br>Жоқ. MimoDays-та орын тек iPhone-ыңда сақталады және тек өзің сақтауды таңдасаң ғана.",
  "Bring home more than photos.": "Үйге фотодан артық нәрсе әкел.",
  "Remember where it happened: the MimoDays map of moments with recent places": "Қайда болғанын есте сақта: жақын орындар көрсетілген MimoDays сәттер картасы",
- "MimoDays recording with both cameras at once, with a dog in the main view and a reaction in the small window": "MimoDays екі камерамен бір уақытта түсіріп жатыр: негізгі көріністе ит, кішкентай терезеде реакция."
+ "MimoDays recording with both cameras at once, with a dog in the main view and a reaction in the small window": "MimoDays екі камерамен бір уақытта түсіріп жатыр: негізгі көріністе ит, кішкентай терезеде реакция.",
+ "Here are a few simple rules for your photo a day challenge, <a href=\"#prompts\">31 ideas for January</a> and a couple of places to keep your photos.": "Міне, «күніне бір фото» челленджіңе арналған бірнеше қарапайым ереже, <a href=\"#prompts\">қаңтарға 31 идея</a> және фотоларыңды сақтайтын бір-екі орын.",
+ "Starting later, or just want a 30-day challenge? Begin with prompt 1 on any day.": "Кейінірек бастайсың ба, әлде жай ғана 30 күндік челлендж қалайсың ба? Кез келген күні 1-тапсырмадан баста."
 }

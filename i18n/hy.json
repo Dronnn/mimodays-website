@@ -976,7 +976,6 @@
  "<strong>Do I have to film every day?</strong><br>No. You can make a good video with 15–20 moments from the whole month. If you’re busy, skip the notification. You won’t lose anything.": "<strong>Ամեն օր պե՞տք է նկարեմ։</strong><br>Ո՛չ։ Ամբողջ ամսվա 15–20 պահից էլ լավ տեսանյութ կարող ես սարքել։ Եթե զբաղված ես, բաց թող ծանուցումը։ Ոչինչ չես կորցնի։",
  "MimoDays filming a dog and the person’s reaction in a small window": "MimoDays-ը նկարում է շանը, իսկ մարդու արձագանքը երևում է փոքրիկ պատուհանում",
  "Take one photo every day for a year. By the second week of January, you might be looking at your breakfast and thinking, “I’ve already taken this photo three times.”": "Ամեն օր մեկ լուսանկար՝ մի ամբողջ տարի։ Մինչև հունվարի երկրորդ շաբաթը գուցե նայես նախաճաշիդ և մտածես՝ «Այս լուսանկարն արդեն երեք անգամ եմ արել»։",
- "Here are a few simple rules for your photo a day challenge, 31 ideas for January and a couple of places to keep your photos.": "Ահա մի քանի պարզ կանոն «օրական մեկ լուսանկար» մարտահրավերի համար, 31 գաղափար հունվարի համար և մի երկու տեղ, որտեղ կարող ես պահել լուսանկարներդ։",
  "<strong>Choose a photo from today.</strong> If you already took one this morning, you can use it.": "<strong>Ընտրիր այսօրվա լուսանկարը։</strong> Եթե արդեն մեկը նկարել ես այսօր առավոտյան, կարող ես այն օգտագործել։",
  "<strong>Missed a day?</strong> Leave it blank and take a photo today. A year with 300 photos is a great year.": "<strong>Բաց թողե՞լ ես մի օր։</strong> Դատարկ թող և այսօր լուսանկարիր։ 300 լուսանկարով տարին հիանալի տարի է։",
  "<strong>Add one line.</strong> Write down something the photo can’t tell you. “Dad made these pancakes for the first time in years.”": "<strong>Ավելացրու մեկ տող։</strong> Գրիր այն, ինչ լուսանկարը չի կարող պատմել։ «Հայրիկը տարիներ անց առաջին անգամ այս նրբաբլիթներն է պատրաստել»։",
@@ -1204,5 +1203,7 @@
  "<strong>Will my location be shared with anyone?</strong><br>No. In MimoDays the place is kept only on your iPhone, and only if you choose to save it.": "<strong>Իմ տեղադրությունը որևէ մեկի հետ կկիսվի՞։</strong><br>Ո՛չ։ MimoDays-ում վայրը պահվում է միայն քո iPhone-ում և միայն եթե ընտրես պահել այն։",
  "Bring home more than photos.": "Տուն բեր ավելին, քան լուսանկարները։",
  "Remember where it happened: the MimoDays map of moments with recent places": "Հիշիր, թե որտեղ է պատահել․ MimoDays-ի պահերի քարտեզը՝ վերջին վայրերով",
- "MimoDays recording with both cameras at once, with a dog in the main view and a reaction in the small window": "MimoDays-ը նկարահանում է միանգամից երկու տեսախցիկով․ հիմնական կադրում շուն է, իսկ փոքրիկ պատուհանում՝ արձագանք։"
+ "MimoDays recording with both cameras at once, with a dog in the main view and a reaction in the small window": "MimoDays-ը նկարահանում է միանգամից երկու տեսախցիկով․ հիմնական կադրում շուն է, իսկ փոքրիկ պատուհանում՝ արձագանք։",
+ "Here are a few simple rules for your photo a day challenge, <a href=\"#prompts\">31 ideas for January</a> and a couple of places to keep your photos.": "Ահա մի քանի պարզ կանոն «օրական մեկ լուսանկար» մարտահրավերի համար, <a href=\"#prompts\">31 գաղափար հունվարի համար</a> և մի երկու տեղ, որտեղ կարող ես պահել լուսանկարներդ։",
+ "Starting later, or just want a 30-day challenge? Begin with prompt 1 on any day.": "Ավելի ուշ ես սկսում, թե՞ ուղղակի 30-օրյա մարտահրավեր ես ուզում։ Ցանկացած օր սկսիր առաջին հուշումից։"
 }

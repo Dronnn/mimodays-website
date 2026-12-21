@@ -976,7 +976,6 @@
  "<strong>Do I have to film every day?</strong><br>No. You can make a good video with 15–20 moments from the whole month. If you’re busy, skip the notification. You won’t lose anything.": "<strong>هل عليّ التصوير كل يوم؟</strong><br>لا. يمكنك صنع فيديو جيد بـ 15–20 لحظة من الشهر كله. وإن كنت مشغولًا، فتجاوز الإشعار. فلن تخسر شيئًا.",
  "MimoDays filming a dog and the person’s reaction in a small window": "يصوّر MimoDays كلبًا وردّ فعل الشخص في نافذة صغيرة",
  "Take one photo every day for a year. By the second week of January, you might be looking at your breakfast and thinking, “I’ve already taken this photo three times.”": "التقط صورة واحدة كل يوم لمدة سنة. وبحلول الأسبوع الثاني من يناير، قد تنظر إلى فطورك وتفكر: «لقد التقطت هذه الصورة ثلاث مرات بالفعل».",
- "Here are a few simple rules for your photo a day challenge, 31 ideas for January and a couple of places to keep your photos.": "إليك بضع قواعد بسيطة لتحدي «صورة كل يوم»، و31 فكرة لشهر يناير، ومكانين للاحتفاظ بصورك.",
  "<strong>Choose a photo from today.</strong> If you already took one this morning, you can use it.": "<strong>اختر صورة من اليوم.</strong> إذا كانت قد التقطت واحدة هذا الصباح، فيمكنك استخدامها.",
  "<strong>Missed a day?</strong> Leave it blank and take a photo today. A year with 300 photos is a great year.": "<strong>فاتك يوم؟</strong> اتركه فارغًا والتقط صورة اليوم. سنة فيها 300 صورة هي سنة رائعة.",
  "<strong>Add one line.</strong> Write down something the photo can’t tell you. “Dad made these pancakes for the first time in years.”": "<strong>أضف سطرًا واحدًا.</strong> اكتب شيئًا لا تستطيع الصورة إخبارك به. «أعدّ أبي هذه الفطائر لأول مرة منذ سنوات».",
@@ -1204,5 +1203,7 @@
  "<strong>Will my location be shared with anyone?</strong><br>No. In MimoDays the place is kept only on your iPhone, and only if you choose to save it.": "<strong>هل سيُشارك موقعي مع أي شخص؟</strong><br>لا. في MimoDays يُحفظ المكان على جهاز iPhone الخاص بك فقط، وفقط إذا اخترت حفظه.",
  "Bring home more than photos.": "عُد إلى البيت بأكثر من الصور.",
  "Remember where it happened: the MimoDays map of moments with recent places": "تذكّر أين حدث: خريطة MimoDays للحظات مع أحدث الأماكن",
- "MimoDays recording with both cameras at once, with a dog in the main view and a reaction in the small window": "MimoDays يسجّل بالكاميرتين معًا، وكلب في المشهد الرئيسي وردّ فعل في النافذة الصغيرة."
+ "MimoDays recording with both cameras at once, with a dog in the main view and a reaction in the small window": "MimoDays يسجّل بالكاميرتين معًا، وكلب في المشهد الرئيسي وردّ فعل في النافذة الصغيرة.",
+ "Here are a few simple rules for your photo a day challenge, <a href=\"#prompts\">31 ideas for January</a> and a couple of places to keep your photos.": "إليك بضع قواعد بسيطة لتحدي «صورة كل يوم»، و<a href=\"#prompts\">31 فكرة لشهر يناير</a>، ومكانين للاحتفاظ بصورك.",
+ "Starting later, or just want a 30-day challenge? Begin with prompt 1 on any day.": "تبدأ متأخرًا أو تريد فقط تحديًا لمدة 30 يومًا؟ ابدأ بالفكرة رقم 1 في أي يوم."
 }

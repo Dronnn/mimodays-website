@@ -976,7 +976,6 @@
  "<strong>Do I have to film every day?</strong><br>No. You can make a good video with 15–20 moments from the whole month. If you’re busy, skip the notification. You won’t lose anything.": "<strong>必須每天拍嗎？</strong><br>不用。整個月有 15 到 20 個瞬間，就能做出很棒的影片。如果正在忙，略過通知就好，什麼也不會失去。",
  "MimoDays filming a dog and the person’s reaction in a small window": "MimoDays 拍攝狗狗，小視窗裡是主人的反應",
  "Take one photo every day for a year. By the second week of January, you might be looking at your breakfast and thinking, “I’ve already taken this photo three times.”": "一年裡每天拍一張照片。到了一月的第二週，你可能正盯著自己的早餐想：「這張照片我已經拍過三次了。」",
- "Here are a few simple rules for your photo a day challenge, 31 ideas for January and a couple of places to keep your photos.": "以下是每日一照挑戰的幾個簡單規則、一月的 31 個拍照靈感，以及幾個保存照片的地方。",
  "<strong>Choose a photo from today.</strong> If you already took one this morning, you can use it.": "<strong>挑一張今天的照片。</strong>如果早上已經拍過，直接用那張也可以。",
  "<strong>Missed a day?</strong> Leave it blank and take a photo today. A year with 300 photos is a great year.": "<strong>漏了一天？</strong>留白就好，今天再拍一張。一年有 300 張照片，就是很棒的一年。",
  "<strong>Add one line.</strong> Write down something the photo can’t tell you. “Dad made these pancakes for the first time in years.”": "<strong>加一行字。</strong>寫下照片沒辦法告訴你的事。「爸爸好幾年沒做鬆餅了，今天又做了一次。」",
@@ -1204,5 +1203,7 @@
  "<strong>Will my location be shared with anyone?</strong><br>No. In MimoDays the place is kept only on your iPhone, and only if you choose to save it.": "<strong>我的位置會被分享出去嗎？</strong><br>不會。在 MimoDays 中，地點只保存在自己的 iPhone 上，而且只有你選擇儲存時才會記錄。",
  "Bring home more than photos.": "帶回家的，不只是照片。",
  "Remember where it happened: the MimoDays map of moments with recent places": "記得在哪裡發生：MimoDays 的瞬間地圖與最近地點",
- "MimoDays recording with both cameras at once, with a dog in the main view and a reaction in the small window": "MimoDays 用雙鏡頭同時錄影，主畫面是一隻狗，小視窗裡則是拍攝者的反應"
+ "MimoDays recording with both cameras at once, with a dog in the main view and a reaction in the small window": "MimoDays 用雙鏡頭同時錄影，主畫面是一隻狗，小視窗裡則是拍攝者的反應",
+ "Here are a few simple rules for your photo a day challenge, <a href=\"#prompts\">31 ideas for January</a> and a couple of places to keep your photos.": "以下是每日一照挑戰的幾個簡單規則、<a href=\"#prompts\">一月的 31 個拍照靈感</a>，以及幾個保存照片的地方。",
+ "Starting later, or just want a 30-day challenge? Begin with prompt 1 on any day.": "晚一點才開始，或者只想做 30 天挑戰？哪一天都可以從題目 1 開始。"
 }

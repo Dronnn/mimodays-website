@@ -976,7 +976,6 @@
  "<strong>Do I have to film every day?</strong><br>No. You can make a good video with 15–20 moments from the whole month. If you’re busy, skip the notification. You won’t lose anything.": "<strong>Абавязкова здымаць кожны дзень?</strong><br> Не. Добры ролік можна зрабіць з 15–20 момантаў за ўвесь месяц. Калі заняты, прапусці апавяшчэнне. Ты нічога не страціш.",
  "MimoDays filming a dog and the person’s reaction in a small window": "MimoDays здымае сабаку і рэакцыю чалавека ў маленькім акенцы",
  "Take one photo every day for a year. By the second week of January, you might be looking at your breakfast and thinking, “I’ve already taken this photo three times.”": "Рабі адно фота ў дзень на працягу года. Ужо на другім тыдні студзеня можаш глядзець на свой сняданак і думаць: «Я ўжо тройчы зняў гэтае фота».",
- "Here are a few simple rules for your photo a day challenge, 31 ideas for January and a couple of places to keep your photos.": "Вось некалькі простых правіл для твайго чэленджа «фота ў дзень», 31 ідэя на студзень і пара месцаў, дзе захоўваць свае фота.",
  "<strong>Choose a photo from today.</strong> If you already took one this morning, you can use it.": "<strong>Выберы фота за сёння.</strong> Калі ўжо зрабіў адно раніцай, можна выкарыстаць яго.",
  "<strong>Missed a day?</strong> Leave it blank and take a photo today. A year with 300 photos is a great year.": "<strong>Прапусціў дзень?</strong> Пакінь яго пустым і зрабі фота сёння. Год з 300 фота таксама выдатны.",
  "<strong>Add one line.</strong> Write down something the photo can’t tell you. “Dad made these pancakes for the first time in years.”": "<strong>Дадай адзін радок.</strong> Напішы тое, чаго фота не раскажа. «Тата ўпершыню за шмат гадоў напёк такіх блінцоў».",
@@ -1204,5 +1203,7 @@
  "<strong>Will my location be shared with anyone?</strong><br>No. In MimoDays the place is kept only on your iPhone, and only if you choose to save it.": "<strong>Маё месцазнаходжанне перадаецца камусьці?</strong><br>Не. У MimoDays месца захоўваецца толькі на тваім iPhone і толькі калі ты вырашыш яго захаваць.",
  "Bring home more than photos.": "Прывязі дадому больш, чым фота.",
  "Remember where it happened: the MimoDays map of moments with recent places": "Успомні, дзе гэта было: карта момантаў MimoDays з нядаўнімі месцамі",
- "MimoDays recording with both cameras at once, with a dog in the main view and a reaction in the small window": "MimoDays запісвае абедзвюма камерамі адначасова: у галоўным кадры сабака, а ў маленькім акенцы рэакцыя."
+ "MimoDays recording with both cameras at once, with a dog in the main view and a reaction in the small window": "MimoDays запісвае абедзвюма камерамі адначасова: у галоўным кадры сабака, а ў маленькім акенцы рэакцыя.",
+ "Here are a few simple rules for your photo a day challenge, <a href=\"#prompts\">31 ideas for January</a> and a couple of places to keep your photos.": "Вось некалькі простых правіл для твайго чэленджа «фота ў дзень», <a href=\"#prompts\">31 ідэя на студзень</a> і пара месцаў, дзе захоўваць свае фота.",
+ "Starting later, or just want a 30-day challenge? Begin with prompt 1 on any day.": "Пачынаеш пазней ці хочаш проста чэлендж на 30 дзён? У любы дзень пачні з першай падказкі."
 }

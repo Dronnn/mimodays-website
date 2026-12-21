@@ -976,7 +976,6 @@
  "<strong>Do I have to film every day?</strong><br>No. You can make a good video with 15–20 moments from the whole month. If you’re busy, skip the notification. You won’t lose anything.": "<strong>毎日撮影する必要がありますか？</strong><br>いいえ。ひと月に15〜20モーメントあれば、いい動画が作れます。忙しいときは通知をスキップして大丈夫。何も失いません。",
  "MimoDays filming a dog and the person’s reaction in a small window": "犬と、小さなウインドウに映る人の反応を撮影するMimoDays",
  "Take one photo every day for a year. By the second week of January, you might be looking at your breakfast and thinking, “I’ve already taken this photo three times.”": "1年間、毎日1枚の写真を撮る。1月の2週目には、朝ごはんを見ながら「この写真、もう3回撮った」と思っているかもしれません。",
- "Here are a few simple rules for your photo a day challenge, 31 ideas for January and a couple of places to keep your photos.": "1日1枚写真チャレンジを続けるためのシンプルなルールと、1月の31のアイデア、写真の保存先をいくつか紹介します。",
  "<strong>Choose a photo from today.</strong> If you already took one this morning, you can use it.": "<strong>今日の写真を1枚選びましょう。</strong>今朝すでに撮っているなら、それを使ってもかまいません。",
  "<strong>Missed a day?</strong> Leave it blank and take a photo today. A year with 300 photos is a great year.": "<strong>撮り忘れた日は？</strong>空白のままで大丈夫。今日の写真を撮りましょう。300枚の1年も、素晴らしい1年です。",
  "<strong>Add one line.</strong> Write down something the photo can’t tell you. “Dad made these pancakes for the first time in years.”": "<strong>ひとこと添えましょう。</strong>写真だけでは伝わらないことを書き留めます。たとえば「お父さんが何年かぶりにホットケーキを焼いてくれた」のように。",
@@ -1204,5 +1203,7 @@
  "<strong>Will my location be shared with anyone?</strong><br>No. In MimoDays the place is kept only on your iPhone, and only if you choose to save it.": "<strong>位置情報は誰かに共有されますか？</strong><br>いいえ。MimoDaysでは、場所はiPhoneの中にだけ、しかも保存を選んだときだけ残ります。",
  "Bring home more than photos.": "写真よりも多くを、持ち帰ろう。",
  "Remember where it happened: the MimoDays map of moments with recent places": "どこで起きたかを忘れない：最近の場所が並ぶMimoDaysのモーメント地図",
- "MimoDays recording with both cameras at once, with a dog in the main view and a reaction in the small window": "2つのカメラを同時に使ってMimoDaysで撮影している様子。メインの画面には犬、小さなウィンドウにはリアクションが映っています。"
+ "MimoDays recording with both cameras at once, with a dog in the main view and a reaction in the small window": "2つのカメラを同時に使ってMimoDaysで撮影している様子。メインの画面には犬、小さなウィンドウにはリアクションが映っています。",
+ "Here are a few simple rules for your photo a day challenge, <a href=\"#prompts\">31 ideas for January</a> and a couple of places to keep your photos.": "1日1枚写真チャレンジを続けるためのシンプルなルールと、<a href=\"#prompts\">1月の31のアイデア</a>、写真の保存先をいくつか紹介します。",
+ "Starting later, or just want a 30-day challenge? Begin with prompt 1 on any day.": "後から始める場合や、30日間だけのチャレンジにしたい場合は、好きな日に、最初のお題から始めましょう。"
 }
