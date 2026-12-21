@@ -320,13 +320,13 @@
  "<img src=\"/assets/star.svg\" alt=\"MimoDays\" aria-hidden=\"true\">Guides": {
   "page": "index.html"
  },
+ "<a href=\"/guides/30-day-photo-challenge/\">30-day photo challenge</a>": {
+  "page": "index.html"
+ },
  "<a href=\"/guides/travel-diary-iphone-map/\">Travel diary on iPhone with a map</a>": {
   "page": "index.html"
  },
  "<a href=\"/guides/movie-from-iphone-videos-voice-notes/\">How to make a movie from your iPhone videos, voice notes and notes</a>": {
-  "page": "index.html"
- },
- "<a href=\"/guides/memory-journal-ideas/\">Memory journal ideas: 25 prompts for ordinary days</a>": {
   "page": "index.html"
  },
  "<a href=\"/guides/\">All guides</a>": {
@@ -986,22 +986,28 @@
  "What “private” really means for a diary app on iPhone: where entries live, accounts, trackers and locks. Built-in options and a checklist.": {
   "page": "guides/index.html"
  },
+ "<a href=\"/guides/memory-journal-ideas/\">Memory journal ideas: 25 prompts for ordinary days</a>": {
+  "page": "guides/index.html"
+ },
  "What a memory journal is, why we forget ordinary days, and 25 simple prompts to keep them. Paper or phone, and a habit without pressure.": {
   "page": "guides/index.html"
  },
  "How to keep a travel diary on iPhone without spending your trip on it: one moment a day, places on a map, voice notes, and a movie of the trip at the end.": {
   "page": "guides/index.html"
  },
- "<a href=\"/guides/photo-a-day-challenge/\">Photo a day challenge 2027</a>": {
+ "<a href=\"/guides/photo-a-day-challenge/\">365 photo challenge 2027</a>": {
   "page": "guides/index.html"
  },
- "How to do a photo a day challenge in 2027: simple rules, 31 prompts for January, where to keep the photos on iPhone, and how to keep going after week two.": {
+ "A photo prompt for every day of 2027 on one calendar, with a theme for each month. Start on any date, phone only, nothing to buy.": {
   "page": "guides/index.html"
  },
  "<a href=\"/guides/1-second-a-day-video/\">How to make a 1 second a day video of 2027</a>": {
   "page": "guides/index.html"
  },
  "How to make a “1 second a day” video from January 1: by hand with Camera, Photos and iMovie, or in MimoDays. Plus tips for the first week.": {
+  "page": "guides/index.html"
+ },
+ "A photo a day for a month: 31 simple prompts, a few rules that keep it easy, and how to keep going after week two. Phone only, start any day.": {
   "page": "guides/index.html"
  },
  "How-to guides for a video diary on iPhone: what to film, how to make a movie of your month or year, private alternatives to BeReal and 1 Second Everyday.": {
@@ -1922,6 +1928,210 @@
  "The MimoDays movie editor with a month of clips on the timeline": {
   "page": "guides/1-second-everyday-alternatives/index.html"
  },
+ "30-day photo challenge: 31 prompts for January or any month": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "30-day photo challenge": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "Take one photo every day for a month. Thirty days is short enough to finish and long enough to start noticing what you walk past every day.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "Here are a few simple rules for your photo a day challenge, <a href=\"#prompts\">31 ideas for January</a> and a couple of places to keep your photos.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "Simple rules that work": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "<strong>One photo, any photo.</strong> It doesn’t have to be good. It has to be from today.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "<strong>Choose a photo from today.</strong> If you already took one this morning, you can use it.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "<strong>Missed a day?</strong> Leave it blank and take a photo today. A month with 25 photos is a great month.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "<strong>Add one line.</strong> Write down something the photo can’t tell you. “Dad made these pancakes for the first time in years.”": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "<strong>Look back on the last day.</strong> Scroll through your photos and see what you’d already forgotten.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "31 prompts for January": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "Starting in another month? Begin with prompt 1 on any day.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "<a href=\"/assets/guides/prompts/photo-prompts-january-en.png\" download>Save the 31 prompts to your phone as a picture</a>": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "The first thing you see on January 1.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "Your breakfast.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "The view from your window.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "Something you’re grateful for.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "Your shoes.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "A street you walk down every day.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "The sky right now.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "Something red.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "Your desk or workplace.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "A cup of something warm.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "Your hands doing something.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "A shadow.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "Something old.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "Someone you love, doing something ordinary.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "A reflection.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "What you’re reading.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "The weather, whatever it is.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "Something small up close.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "Your favorite corner at home.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "A door.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "Something that made you laugh.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "Your commute.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "Lights at night.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "A pet, yours or someone else’s.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "Your dinner.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "Something you made.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "A sign or a word you noticed.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "Your face, no filter.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "The same view as on January 3.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "Something you want to remember about this month.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "The last light of January.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "How to keep going after week two": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "<strong>Lower the bar.</strong> A boring photo is still a photo. Tuesday’s mug is fine.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "<strong>Use prompts</strong> when you’re stuck, and ignore them when you’re not.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "<strong>Change the angle,</strong> not the subject: from above, very close, through a window.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "<strong>Find a partner.</strong> Do it with a friend and swap one photo a week.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "<strong>Think about what you’ll miss.</strong> Even the view from your kitchen window might look different next year.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "Where to keep the photos": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "<strong>An album in Photos.</strong> Make an album called “2027” and add one photo a day. Swipe up on a photo to write a caption. It’s free. You’ll need to set your own reminder, and the photos will still appear in your main library.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "<strong>A separate app.</strong> Your daily photos stay separate from screenshots and receipts. Some apps can remind you to take a photo, show your photos on a calendar and turn the year into a movie.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "A photo a day, chosen by chance: MimoDays": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "In <a href=\"/\">MimoDays</a>, you choose the hours and the app sends you a notification at a random time. You might be waiting for a bus or making dinner. Take a photo of whatever’s in front of you. Busy? Skip it.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "<strong>Take a photo, record a video or write a few words.</strong> Videos can be up to a minute long. On supported iPhones, you can use both cameras at once to capture what was in front of you and how it felt.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "<strong>A caption, a note or a voice note</strong> with every moment.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "<strong>A calendar</strong> that shows which days you saved a moment. Tap a day to look back.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "<strong>An optional reminder at a fixed time</strong> on a day without a moment, if you want one.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "<strong>No streaks.</strong> Skip a day, nothing breaks.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "<strong>A movie of the year.</strong> On December 31, open Movies › New movie and pick 2027. MimoDays makes a movie from your moments. You can add a few songs, record a voice-over and put captions on your favorite days. For a shorter movie, try One second per day mode.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "It’s free, with every feature open, no account and no ads. Your photos stay on your iPhone.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "<strong>Do I need a good camera?</strong><br>No. Your iPhone is more than enough. The challenge is about the habit, not the gear.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "<strong>What comes after the 30 days?</strong><br>Keep going with the <a href=\"/guides/photo-a-day-challenge/\">365 photo challenge</a>: a prompt for every day of the year.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "<strong>Can I post my photos?</strong><br>Sure. You can share them with friends, post them online or keep them to yourself.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "Start your 30 days.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "Free, no account, no ads.": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
+ "Every day in its place: the MimoDays calendar for a month with a moment on each day": {
+  "page": "guides/30-day-photo-challenge/index.html"
+ },
  "Dual camera on iPhone: film with the front and back camera at once": {
   "page": "guides/dual-camera-iphone/index.html"
  },
@@ -2040,9 +2250,6 @@
   "page": "guides/dual-camera-iphone/index.html"
  },
  "Keep the moment and how you felt in it.": {
-  "page": "guides/dual-camera-iphone/index.html"
- },
- "Free, no account, no ads.": {
   "page": "guides/dual-camera-iphone/index.html"
  },
  "The MimoDays camera with both cameras: a dog in front and a face in the small window": {
@@ -2522,205 +2729,1219 @@
  "Turn your moments into a movie.": {
   "page": "guides/movie-from-iphone-videos-voice-notes/index.html"
  },
- "365 photo challenge 2027: a photo a day, rules and 31 prompts": {
+ "365 photo challenge 2027: a prompt for every day of the year": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "Photo a day challenge 2027": {
+ "365 photo challenge 2027": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "Take one photo every day for a year. By the second week of January, you might be looking at your breakfast and thinking, “I’ve already taken this photo three times.”": {
+ "What did you do on a random Tuesday in March? Most of us have no idea. Take one photo a day for 365 days, and next year you will. Here's an idea for every one of them.": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "Here are a few simple rules for your photo a day challenge, <a href=\"#prompts\">31 ideas for January</a> and a couple of places to keep your photos.": {
+ "Tap a date on the calendar to see its prompt. Start today, wherever you are in the year. If the prompt doesn't fit your day, photograph whatever does.": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "Simple rules that work": {
+ "Today’s prompt": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "<strong>One photo, any photo.</strong> It doesn’t have to be good. It has to be from today.": {
+ "<a href=\"#january\">January</a> · <a href=\"#february\">February</a> · <a href=\"#march\">March</a> · <a href=\"#april\">April</a> · <a href=\"#may\">May</a> · <a href=\"#june\">June</a> · <a href=\"#july\">July</a> · <a href=\"#august\">August</a> · <a href=\"#september\">September</a> · <a href=\"#october\">October</a> · <a href=\"#november\">November</a> · <a href=\"#december\">December</a>": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "<strong>Choose a photo from today.</strong> If you already took one this morning, you can use it.": {
+ "Want something shorter first? Try the <a href=\"/guides/30-day-photo-challenge/\">30-day photo challenge</a>.": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "<strong>Missed a day?</strong> Leave it blank and take a photo today. A year with 300 photos is a great year.": {
+ "January: Small beginnings": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "<strong>Add one line.</strong> Write down something the photo can’t tell you. “Dad made these pancakes for the first time in years.”": {
+ "New year, small starts. Nothing here needs a big resolution.": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "<strong>Look back once a month.</strong> At the end of January, scroll through your photos and see what you’d already forgotten.": {
+ "The first page of something new": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "31 prompts for January": {
+ "Your first walk of the year": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "Starting later, or just want a 30-day challenge? Begin with prompt 1 on any day.": {
+ "A to-do list for this week": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "<a href=\"/assets/guides/prompts/photo-prompts-january-en.png\" download>Save the 31 prompts to your phone as a picture</a>": {
+ "The new year written for the first time": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "The first thing you see on January 1.": {
+ "A plant putting out a new leaf": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "Your breakfast.": {
+ "A freshly made bed": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "The view from your window.": {
+ "A freshly opened package": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "Something you’re grateful for.": {
+ "Something you started and haven't finished": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "Your shoes.": {
+ "A clean sink": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "A street you walk down every day.": {
+ "A new habit, in one picture": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "The sky right now.": {
+ "Your keys on their hook": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "Something red.": {
+ "A pencil, freshly sharpened": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "Your desk or workplace.": {
+ "Something you fixed": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "A cup of something warm.": {
+ "A tidy drawer": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "Your hands doing something.": {
+ "A seed, a sprout or a bud": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "A shadow.": {
+ "Something you're learning": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "Something old.": {
+ "An empty table before a meal": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "Someone you love, doing something ordinary.": {
+ "A bag packed for the day": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "A reflection.": {
+ "Something in its new place": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "What you’re reading.": {
+ "A glass of water, just poured": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "The weather, whatever it is.": {
+ "A sunrise or the first light you see": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "Something small up close.": {
+ "A blank wall that could be something": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "Your favorite corner at home.": {
+ "A shelf after a clean-up": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "A door.": {
+ "A first try at something": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "Something that made you laugh.": {
+ "An open notebook": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "Your commute.": {
+ "A candle before you light it": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "Lights at night.": {
+ "The view when you step outside": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "A pet, yours or someone else’s.": {
+ "A message you're glad you got": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "Your dinner.": {
+ "A recipe you haven't tried yet": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "Something you made.": {
+ "Tomorrow's clothes laid out": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "A sign or a word you noticed.": {
+ "Proof that you kept going this month": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "Your face, no filter.": {
+ "February: Close up": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "The same view as on January 3.": {
+ "How close can you get before an ordinary thing becomes a mystery?": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "Something you want to remember about this month.": {
+ "The inside of a flower": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "The last light of January.": {
+ "A drop of water": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "How to keep going after week two": {
+ "The edge of a coin": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "<strong>Lower the bar.</strong> A boring photo is still a photo. Tuesday’s mug is fine.": {
+ "A leaf's veins": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "<strong>Use prompts</strong> when you’re stuck, and ignore them when you’re not.": {
+ "The seeds in a piece of fruit": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "<strong>Change the angle,</strong> not the subject: from above, very close, through a window.": {
+ "A zipper": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "<strong>Find a partner.</strong> Do it with a friend and swap one photo a week.": {
+ "A button": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "<strong>Think about what you’ll miss.</strong> Even the view from your kitchen window might look different next year.": {
+ "The holes in a slice of bread": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "Where to keep the photos": {
+ "Salt or sugar crystals": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "<strong>An album in Photos.</strong> Make an album called “2027” and add one photo a day. Swipe up on a photo to write a caption. It’s free. You’ll need to set your own reminder, and the photos will still appear in your main library.": {
+ "Bubbles in a drink": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "<strong>A separate app.</strong> Your daily photos stay separate from screenshots and receipts. Some apps can remind you to take a photo, show your photos on a calendar and turn the year into a movie.": {
+ "The bristles of a brush": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "A photo a day, chosen by chance: MimoDays": {
+ "A feather": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "In <a href=\"/\">MimoDays</a>, you choose the hours and the app sends you a notification at a random time. You might be waiting for a bus or making dinner. Take a photo of whatever’s in front of you. Busy? Skip it.": {
+ "Frost, dew or rain on glass": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "<strong>Take a photo, record a video or write a few words.</strong> Videos can be up to a minute long. On supported iPhones, you can use both cameras at once to capture what was in front of you and how it felt.": {
+ "The threads in your clothes": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "<strong>A caption, a note or a voice note</strong> with every moment.": {
+ "A snail, a bug or a spiderweb": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "<strong>A calendar</strong> that shows which days you saved a moment. Tap a day to look back.": {
+ "The grain of a wooden surface": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "<strong>An optional reminder at a fixed time</strong> on a day without a moment, if you want one.": {
+ "A crumb": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "<strong>No streaks.</strong> Skip a day, nothing breaks.": {
+ "The tip of a pencil": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "<strong>A movie of the year.</strong> On December 31, open Movies › New movie and pick 2027. MimoDays makes a movie from your moments. You can add a few songs, record a voice-over and put captions on your favorite days. For a shorter movie, try One second per day mode.": {
+ "The center of a pinecone or a shell": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "It’s free, with every feature open, no account and no ads. Your photos stay on your iPhone.": {
+ "Peeling paint": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "<strong>Do I need a good camera?</strong><br>No. Your iPhone is more than enough. The challenge is about the habit, not the gear.": {
+ "A watch face or a clock hand": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "<strong>Can I start later than January 1?</strong><br>Yes. If you start on March 10, take your last photo on March 9 next year.": {
+ "Orange peel": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "<strong>Can I post my photos?</strong><br>Sure. You can share them with friends, post them online or keep the whole year to yourself.": {
+ "Your fingertips": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "Start your photo a day year.": {
+ "A key's teeth": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
- "Every day in its place: the MimoDays calendar for a month with a moment on each day": {
+ "A dried flower": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Ice in a glass": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A stitch or a seam": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "The ridges on a bottle cap": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "March: Outside your door": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Step outside and look around before you go anywhere.": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "What you see from your front step": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A puddle reflecting the sky": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A bird": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A tree you pass every day": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Something green pushing through concrete": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Clouds": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A stone that caught your eye": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "The moon, day or night": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Water running somewhere": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A plant on a neighbor's windowsill": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "An insect": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Moss or lichen": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A fallen leaf or a twig": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Something growing on a wall": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "The ground under your feet": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A plane trail across the sky": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Footprints in mud, sand or snow": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A branch against the sky": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Wildflowers or weeds": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "The first warm day, or the first cool one, where you live": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Birds on a wire or a roof": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Rain, or the wish for it": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A garden, big or small": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A tree trunk up close": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Wind in something": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A bird's nest or a birdhouse": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "The sky after sunset": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A path you've never taken": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Something blooming": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Grass between stones": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "The view from the nearest high point": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "April: Unexpected angles": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Same things, new angles. Crouch, climb, look up.": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Your lunch from straight above": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A tree from its roots, looking up": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A staircase from the top": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Your street from ground level": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A room from the floor": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Something through a glass": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Your feet from your eyes": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A building, looking straight up": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "The world through a fence": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A ceiling light from below": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Something through a keyhole or a gap": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Everything in your bag, from above": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A chair from under a table": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A mirror on the floor": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Something upside down": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A flower at its own height": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Through a window with raindrops": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A doorway from the next room": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A bicycle through its wheel": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A plate half out of the frame": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A book from the edge of its pages": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A fork from its tips": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Looking down a hallway": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A street through a car or bus window": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "The top of your head, as others see it": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Something seen through leaves": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Your closet from inside": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Steps from the bottom": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A corner of a room, very close": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "The same thing from two sides": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "May: Color": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A month of hunting for color in the places you already go.": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Something yellow": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Blue on blue": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Something green you can eat": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Pink": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Something orange": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A color you love": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A color you don't like": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Black and white": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Two colors that clash": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A rainbow of objects": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Something purple": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "All the colors on your kitchen counter": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A colorful door or wall": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "White on white": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Something gold or silver": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A color from nature": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Your favorite piece of clothing": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Brown, warm and cozy": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A single bright spot in a gray scene": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Colors of a market or a shop shelf": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "The brightest thing in your fridge": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Pastel": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A faded color on fabric": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Fruit in three colors": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A color that reminds you of someone": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Paint, chalk or crayons": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Something turquoise": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Colors of your street": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Neon": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A color that's new to your home": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "The most colorful thing in your bag": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "June: Light": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Follow the light: where it falls, what it does, how it changes.": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Morning light in your room": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Light through leaves": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Light through blinds": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A lamp you turn on every evening": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Light through a water bottle": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Golden hour": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A silhouette": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Light on water": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Candlelight": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Sunlight on a floor": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Light through a colored glass": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A shadow that looks like something else": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Backlit leaves or petals": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Window light on a face, yours is fine": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A streetlight coming on": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Light on a wall at sunset": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A bright spot in a dark room": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Sparkles on a glass or a spoon": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "The light in your fridge": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A rainbow from a glass or a sprinkler": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "The longest day, or the shortest, where you live": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A screen glowing in the dark": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Light and shadow on stairs": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Dappled light on the ground": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A night-light or a glowing power button": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Light through a curtain": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Light reflected on a ceiling": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A sunbeam with dust in it": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "The last sunlight on a building": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A window lit from inside": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "July: Motion": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Things that move. Blur is welcome.": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Something spinning": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Water pouring": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A flag or a curtain in the wind": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Traffic going by": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Hands kneading, stirring or chopping": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A bird taking off": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Steam rising": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A swing": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Someone walking away": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Leaves blowing": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Something falling": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A wheel turning": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Bubbles": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Laundry on a line": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Splashes": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A blurred train, bus or car": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A jump, your shadow counts": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Dancing, any kind": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Hair in the wind": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A ball in the air": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Rain falling": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A fan or a windmill": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A hand waving": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Fire or a flame flickering": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Something melting": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Running water in a sink": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Something bouncing": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Clouds moving": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A door swinging open": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Pages turning": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A rolling coin": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "August: Textures": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Photos you can almost touch.": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A wrinkled bedsheet": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Something soft": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Something rough": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Knitted wool": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Rust": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "The inside of a sponge": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Crumpled paper": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Sand or soil": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A brick wall": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Glass, smooth and clear": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A woven basket": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Fur, feathers or fleece": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Gravel": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Cracked earth or cracked paint": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A fruit's skin": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Metal": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Corrugated cardboard": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Leather": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Ripples on water": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Stone": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A rug or carpet": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Something sticky": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Bubbles or foam": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Lace or mesh": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Concrete": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A pile of leaves or grass": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Something shiny": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Velvet or corduroy": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Something old and worn smooth": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Clay or pottery": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Three textures in one picture": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "September: Your neighborhood": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "The place you live, one corner at a time.": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "The nearest shop": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Your bus stop or station": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A mural or graffiti": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A bench": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A local café": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Your mailbox": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A doorway you like": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "The house or building next door": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A crosswalk or a country road": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A bicycle parked somewhere": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A shop window": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A market or a farm stand": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A playground": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A post box or phone box": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A park": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A place that has changed": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A place where you always stop": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Stairs in your building": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A view you only see from your street": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A local landmark": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "The nearest tree that's older than you": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Something handmade by a neighbor": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Your street at night": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A noticeboard": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A delivery": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A fence or a gate": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Your street in the rain, or in the heat": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "The place where you buy bread": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A view of your home from outside": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Your neighborhood in one picture": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "October: Traces of people": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "No faces needed: people leave marks everywhere.": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A dent in a cushion": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "An empty chair": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A cup someone left behind": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Fingerprints on glass": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A worn path across grass": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Handwriting": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A lost glove or toy": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A bench with a story": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A note on a fridge": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Toys left out": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Shoes by the door": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "An unmade bed": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A queue or a line, without faces": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Coats on hooks": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A half-finished drink": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A worn doorknob or handrail": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Initials carved or written somewhere": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Crumbs after a meal": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Dishes after dinner": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A ticket or a receipt": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Something someone made for you": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A height chart on a door frame": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Wet towels": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A sticker someone left behind": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Chalk drawings": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A window with something on the sill": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "An empty clothes hanger": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A parked car full of stuff": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A message written in dust, sand or snow": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Something someone fixed": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Signs that someone lives here": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "November: Everyday rituals": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "What would someone notice if they followed you around for a day?": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Your alarm": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "The kettle boiling": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Getting dressed": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Making your bed": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Opening the curtains": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Brushing your teeth": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "What you check before leaving home": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Lunch, any lunch": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A break": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Doing the dishes": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Cooking something you always make": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Folding laundry": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Watering plants": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Shopping list": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Your evening walk": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Feeding someone, or a pet": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Taking out the trash": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Charging your phone": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A bedtime routine": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "What's beside your bed tonight": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Your usual weekend snack": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A weekly treat": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Paying for something": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Waiting": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A call with someone far away": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Setting the table": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Your favorite mug in use": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Tidying up": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Locking the door": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Lights off": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "December: Things with a story": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "The objects that carry your year, and the years before it.": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Something you've had for more than ten years": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A gift you still use": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A souvenir": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Something handed down": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A photo of a photo": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A ticket you kept": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A book that changed something": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Something you'd save in a fire": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "An object that reminds you of a person": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A letter or a card": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Something from your childhood": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Your oldest piece of clothing": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A scar on a thing": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A broken thing you won't throw away": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A tool you learned to use": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Something you learned this year": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A plant that grew this year": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "An ingredient you discovered this year": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Something new in your home this year": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Something that came home with you": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A decoration with a story": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A tradition": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Something on your fridge": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A keepsake box": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A table set for more people than usual": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A jar, box or drawer of memories": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A note to yourself for next year": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Something you finished this year": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Your favorite photo of this year, on your screen": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Something you're taking into next year": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "The last photo of the year": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Your year in photos": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "A year from today, scroll back to your first photo. What's changed? And there it is: that Tuesday in March.": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "If you'd like to watch your year back, <a href=\"/\">MimoDays</a> turns your daily photos into a movie on December 31. It reminds you at a random time each day, it's free, and your photos stay on your iPhone.": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "<strong>Do I have to start on January 1?</strong><br>No. Start on today's date and go around the year from there.": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "<strong>What if I live in the Southern Hemisphere?</strong><br>The prompts avoid seasons. The few that don't give you both options, like the longest or the shortest day.": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "<strong>What if a prompt is impossible today?</strong><br>Swap it with any other day of the same month, or take any photo at all.": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "<strong>Can I film instead?</strong><br>Yes. A few seconds of video works for every prompt.": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Start your 365 days.": {
+  "page": "guides/photo-a-day-challenge/index.html"
+ },
+ "Calendar of prompts": {
   "page": "guides/photo-a-day-challenge/index.html"
  },
  "BeReal without friends: how to make a private BeReal just for you": {

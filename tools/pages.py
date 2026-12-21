@@ -454,6 +454,18 @@ def guide_body(body, store):
         elif line.strip() == "[[store]]":
             out.append(f'      <p class="guide-store">{badge(store)}</p>')
             i += 1
+        elif line.strip() == "[[calendar]]":
+            out.append("""      <section class="year-cal" aria-label="Calendar of prompts">
+        <div class="year-cal__panel cut" data-radius="26" data-amp="3" aria-live="polite">
+          <p class="year-cal__label">Today’s prompt</p>
+          <p class="year-cal__date"></p>
+          <p class="year-cal__prompt"></p>
+        </div>
+        <div class="year-cal__months"></div>
+        <div class="year-cal__tip" role="tooltip" hidden></div>
+      </section>
+      <script src="/assets/calendar.js" defer></script>""")
+            i += 1
         elif m := re.match(r"^!\[([^\]]*)\]\(([^)]+)\)$", line.strip()):
             out.append(f'      <figure class="guide-shot cut" data-radius="30" data-amp="3"><img src="{m.group(2)}" '
                        f'alt="{html.escape(m.group(1), quote=True)}" width="552" height="1200" loading="lazy"></figure>')
@@ -545,7 +557,8 @@ GUIDE_PIECES = {
     "everyday-life-video-reels-tiktok": ("market", "dinner", "rain"), "hide-photos-iphone": ("cat", "coffee", "rain"),
     "mood-journal-iphone": ("rain", "coffee", "blossom"), "memory-journal-ideas": ("picnic", "cake", "train"),
     "movie-from-iphone-videos-voice-notes": ("sea", "hike", "cake"), "pattern-lock-iphone": ("cat", "baking", "snow"),
-    "photo-a-day-challenge": ("blossom", "dog", "baking"), "private-bereal-for-yourself": ("dinner", "coffee", "hike"),
+    "30-day-photo-challenge": ("blossom", "dog", "baking"), "photo-a-day-challenge": ("snow", "cake", "sea"),
+    "private-bereal-for-yourself": ("dinner", "coffee", "hike"),
     "private-diary-app-iphone": ("cat", "coffee", "rain"), "travel-diary-iphone-map": ("train", "sea", "hike"),
     "video-diary-iphone": ("coffee", "dog", "market"), "video-diary-prompts": ("rain", "baking", "dog"),
     "year-in-review-video-iphone": ("snow", "cake", "blossom"),

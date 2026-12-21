@@ -87,14 +87,15 @@
     path.setAttribute("vector-effect", "non-scaling-stroke");
     el.classList.add("is-drawn");
   };
-  const cuts = document.querySelectorAll(".cut");
-  cuts.forEach((el, i) => { if (!el.dataset.seed) el.dataset.seed = String(11 + i * 7); });
-  if ("ResizeObserver" in window) {
-    const ro = new ResizeObserver(entries => entries.forEach(e => draw(e.target)));
-    cuts.forEach(el => ro.observe(el));
-  } else {
-    cuts.forEach(draw);
-  }
+  const cutObserver = "ResizeObserver" in window ? new ResizeObserver(entries => entries.forEach(e => draw(e.target))) : null;
+  let cutSeed = 11;
+  const drawCuts = root => root.querySelectorAll(".cut").forEach(el => {
+    if (!el.dataset.seed) el.dataset.seed = String(cutSeed);
+    cutSeed += 7;
+    if (cutObserver) cutObserver.observe(el); else draw(el);
+  });
+  drawCuts(document);
+  window.mimoDrawCuts = drawCuts; // calendar.js draws its month cards with it
 
   // Pictures and videos cut by hand: .frame clips what is inside .frame__in and draws the cream edge over it.
   const frame = el => {
