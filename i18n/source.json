@@ -320,13 +320,13 @@
  "<img src=\"/assets/star.svg\" alt=\"MimoDays\" aria-hidden=\"true\">Guides": {
   "page": "index.html"
  },
+ "<a href=\"/guides/mood-journal-iphone/\">How to keep a mood journal on iPhone</a>": {
+  "page": "index.html"
+ },
  "<a href=\"/guides/baby-first-year-video/\">How to make a baby’s first year video</a>": {
   "page": "index.html"
  },
  "<a href=\"/guides/30-day-photo-challenge/\">30-day photo challenge</a>": {
-  "page": "index.html"
- },
- "<a href=\"/guides/travel-diary-iphone-map/\">Travel diary on iPhone with a map</a>": {
   "page": "index.html"
  },
  "<a href=\"/guides/\">All guides</a>": {
@@ -995,6 +995,9 @@
  "What a memory journal is, why we forget ordinary days, and 25 simple prompts to keep them. Paper or phone, and a habit without pressure.": {
   "page": "guides/index.html"
  },
+ "<a href=\"/guides/travel-diary-iphone-map/\">Travel diary on iPhone with a map</a>": {
+  "page": "guides/index.html"
+ },
  "How to keep a travel diary on iPhone without spending your trip on it: one moment a day, places on a map, voice notes, and a movie of the trip at the end.": {
   "page": "guides/index.html"
  },
@@ -1011,6 +1014,9 @@
   "page": "guides/index.html"
  },
  "How to make a “1 second a day” video from January 1: by hand with Camera, Photos and iMovie, or in MimoDays. Plus tips for the first week.": {
+  "page": "guides/index.html"
+ },
+ "Three ways to keep a mood journal on iPhone: the built-in Health app, a few words a day, and moods attached to real moments. What to log, and how to see patterns.": {
   "page": "guides/index.html"
  },
  "Try a 30-day photo challenge with 30 easy photo ideas and a few simple rules. Start any day with just your phone.": {
@@ -2723,6 +2729,144 @@
  "The MimoDays camera: saving a moment with a caption, a place and a voice note": {
   "page": "guides/memory-journal-ideas/index.html"
  },
+ "Mood journal on iPhone: how to track your mood without a spreadsheet": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "How to keep a mood journal on iPhone": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "At the end of a hard week, it’s easy to forget that Tuesday was lovely. A mood journal helps you remember how you felt each day. After a month, you might notice that you often feel better on days when you’ve slept well.": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "Here are three ways to keep one on iPhone, from the most minimal to the most personal, and a few tips that make the habit stick.": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "What to log": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "You don’t need much. Every good mood journal comes down to three things:": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "<strong>How you feel</strong>, on a short scale. Five steps is plenty: from great to heavy.": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "<strong>When</strong>. A time of day matters: many people feel different in the morning and in the evening.": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "<strong>A little context.</strong> Add a tag, a photo or a few words about what happened. Even “slept badly last night” can help when you look back.": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "Keep it short. If an entry takes ten seconds instead of half an hour, you’re more likely to keep going.": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "Option 1. State of Mind in the Health app": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "Since iOS 17 the Health app has a built-in mood log.": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "Open <strong>Health</strong> and tap Browse, then Mental Wellbeing.": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "Choose <strong>State of Mind</strong> and tap Log.": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "Pick how you feel right now or over the whole day, then words that describe it and what it’s connected to: work, family, health and so on.": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "You can also log from an Apple Watch with the Mindfulness app.": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "<strong>Good for:</strong> quick taps, charts in Health, reminders.<br><strong>Not so good for:</strong> remembering what actually happened. You can add a note, but a year later “Pleasant, work” and a line of text tell you little about the day.": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "Option 2. A few words a day": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "Open Notes or any journal app and write one line a day. Start with a word for how you feel, then add a sentence about your day.": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "<em>Calm. Long walk after lunch, finally finished the report.</em>": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "Add the same few tags each time, like #sleep, #friends or #work, and later you can search for them.": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "<strong>Good for:</strong> no new apps, full freedom.<br><strong>Not so good for:</strong> seeing patterns. Scrolling through a long note isn’t a chart, and nothing reminds you to write.": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "Option 3. Moods attached to real moments": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "Say you took a short video of your friends laughing over dinner. You can save how you felt alongside the video. Or record a voice note on the way home while the evening is still fresh in your mind.": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "<strong>MimoDays</strong> is a private photo and video diary for iPhone and iPad. You choose the hours, and the app sends you a surprise notification at a random time within them. Busy? Skip it. Otherwise, take a photo, record a video or write a few words. When you save the moment, tap <strong>Mood</strong> and choose one of five faces: Joyful, Calm, Okay, Low or Heavy.": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "You choose the mood yourself. MimoDays never guesses how you feel. Your diary stays on your phone. There’s no account and no tracking.": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "Nothing to film? On Today, tap Add a moment, then Log a mood: pick one of the five faces and add a few words if you like.": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "Later, open Search, tap Filters, then Mood. Choose Calm, for example, and look through the moments you saved. You might find that quite a few were on walks with the same friend.": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "MimoDays is free, with every feature open and no subscription.": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "How to see patterns": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "After two or three weeks, look back:": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "<strong>Which places and people come with your best moods?</strong> Filter for Joyful and look at the pictures.": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "<strong>When do the low days come?</strong> Mondays, after short nights, in the evenings?": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "<strong>What helped?</strong> If you often felt better after a walk, try making time for one this week.": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "Don’t judge the entries. It’s okay to have several Low or Heavy days in a row: they’re part of every honest record.": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "Tips that keep the habit": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "<strong>Log how you feel while it’s fresh.</strong> By bedtime, you might have forgotten how good you felt at lunch.": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "<strong>Use the same scale</strong> every time, so days can be compared.": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "<strong>Add a few words about what happened.</strong> “First coffee with Anna in months” is enough.": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "<strong>Miss a day? Just go on.</strong> A journal with gaps is still far better than no journal.": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "<strong>Is a mood journal the same as a mood tracker?</strong><br>Almost. A mood tracker usually means a scale and charts. A mood journal adds words or pictures, so you remember why you felt that way.": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "<strong>How often should I log my mood?</strong><br>Once or twice a day is enough. With MimoDays, the surprise notification picks a random moment for you, so you don’t have to remember.": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "<strong>Can a mood journal replace therapy?</strong><br>No. It can help you notice patterns and talk about them, but if you feel low for weeks, talk to a doctor or someone you trust.": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "<em>Health and Apple Watch are trademarks of Apple Inc. MimoDays isn’t affiliated with Apple.</em>": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "Keep how your days felt, not just what happened.": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
+ "Log a mood in MimoDays: a Joyful card with a few words, a place and the time": {
+  "page": "guides/mood-journal-iphone/index.html"
+ },
  "How to make a movie from iPhone videos, voice notes and notes": {
   "page": "guides/movie-from-iphone-videos-voice-notes/index.html"
  },
@@ -4302,9 +4446,6 @@
   "page": "guides/private-diary-app-iphone/index.html"
  },
  "Go to Settings › Backup to save your diary as one file. You choose where to keep it, in Files, on iCloud Drive or on a computer.": {
-  "page": "guides/private-diary-app-iphone/index.html"
- },
- "MimoDays is free, with every feature open and no subscription.": {
   "page": "guides/private-diary-app-iphone/index.html"
  },
  "A checklist for any diary app": {
