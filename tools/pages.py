@@ -23,6 +23,9 @@ CHECKED = "1 December 2026"
 # ---- What's new ---------------------------------------------------------------------------------------------------
 
 RELEASES = [
+    ("1.0.10", "December 2026", [
+        "Bug fix: on some newer iPhones the camera picture could be on its side. It’s upright now. Sorry about that!",
+    ]),
     ("1.0.9", "December 2026", [
         "Text, stickers, confetti, fireworks, sparklers, snow and hearts over your videos: move, turn and resize them with your fingers.",
         "Video looks: old film, faded, warm, cold, black and white, punchy.",

@@ -553,6 +553,8 @@
  "A new Today screen.": "Un nouvel écran Aujourd’hui.",
  "Coming next": "À venir",
  "Planned for the next versions, in no particular order. No dates: each one ships when it’s ready.": "Prévu pour les prochaines versions, sans ordre particulier. Pas de dates : chaque nouveauté sort quand elle est prête.",
+ "Version 1.0.10": "Version 1.0.10",
+ "Bug fix: on some newer iPhones the camera picture could be on its side. It’s upright now. Sorry about that!": "Correction : sur certains iPhone récents, l’image de la caméra pouvait être couchée sur le côté. C’est réparé. Toutes nos excuses pour ce bug !",
  "Version 1.0.9": "Version 1.0.9",
  "Simple rules that work": "Des règles simples qui marchent",
  "<strong>One photo, any photo.</strong> It doesn’t have to be good. It has to be from today.": "<strong>Une photo, n’importe laquelle.</strong> Pas besoin qu’elle soit bonne. Il faut qu’elle soit d’aujourd’hui.",

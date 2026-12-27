@@ -692,6 +692,12 @@
  "December 2026": {
   "page": "whats-new/index.html"
  },
+ "Version 1.0.10": {
+  "page": "whats-new/index.html"
+ },
+ "Bug fix: on some newer iPhones the camera picture could be on its side. It’s upright now. Sorry about that!": {
+  "page": "whats-new/index.html"
+ },
  "Version 1.0.9": {
   "page": "whats-new/index.html"
  },

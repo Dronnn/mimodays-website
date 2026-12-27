@@ -553,6 +553,8 @@
  "A new Today screen.": "Жаңа «Бүгін» экраны.",
  "Coming next": "Алда не бар",
  "Planned for the next versions, in no particular order. No dates: each one ships when it’s ready.": "Келесі нұсқаларға жоспарланғандар, белгілі бір ретсіз. Мерзімі жоқ: әрқайсысы дайын болғанда шығады.",
+ "Version 1.0.10": "1.0.10 нұсқасы",
+ "Bug fix: on some newer iPhones the camera picture could be on its side. It’s upright now. Sorry about that!": "Қате түзетілді: кейбір жаңа iPhone-дарда камера суреті бүйіріне жатып қалуы мүмкін еді. Енді бәрі түзу. Бұл қате үшін кешір!",
  "Version 1.0.9": "1.0.9 нұсқасы",
  "Simple rules that work": "Жұмыс істейтін қарапайым ережелер",
  "<strong>One photo, any photo.</strong> It doesn’t have to be good. It has to be from today.": "<strong>Бір фото, кез келген фото.</strong> Ол керемет болуы міндетті емес. Ол бүгін түсірілген болуы керек.",

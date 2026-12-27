@@ -553,6 +553,8 @@
  "A new Today screen.": "새로운 오늘 화면.",
  "Coming next": "다음 계획",
  "Planned for the next versions, in no particular order. No dates: each one ships when it’s ready.": "다음 버전들에 담을 계획이에요. 순서는 따로 없어요. 날짜도 정하지 않았어요. 준비되는 대로 하나씩 출시해요.",
+ "Version 1.0.10": "버전 1.0.10",
+ "Bug fix: on some newer iPhones the camera picture could be on its side. It’s upright now. Sorry about that!": "버그 수정: 일부 최신 iPhone에서 카메라 화면이 옆으로 누워 보일 수 있었어요. 이제 똑바로 나와요. 불편을 드려 죄송해요!",
  "Version 1.0.9": "버전 1.0.9",
  "Simple rules that work": "통하는 간단한 규칙",
  "<strong>One photo, any photo.</strong> It doesn’t have to be good. It has to be from today.": "<strong>사진 한 장, 아무 사진이나.</strong> 잘 찍을 필요는 없어요. 오늘 찍은 거면 돼요.",

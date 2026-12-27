@@ -553,6 +553,8 @@
  "A new Today screen.": "Новый экран «Сегодня».",
  "Coming next": "Что дальше",
  "Planned for the next versions, in no particular order. No dates: each one ships when it’s ready.": "Запланировано на следующие версии, в произвольном порядке. Без дат: каждая функция выйдет, когда будет готова.",
+ "Version 1.0.10": "Версия 1.0.10",
+ "Bug fix: on some newer iPhones the camera picture could be on its side. It’s upright now. Sorry about that!": "Исправлена ошибка: на некоторых новых iPhone картинка с камеры могла быть на боку. Теперь всё ровно. Извини за этот баг!",
  "Version 1.0.9": "Версия 1.0.9",
  "Simple rules that work": "Простые правила, которые работают",
  "<strong>One photo, any photo.</strong> It doesn’t have to be good. It has to be from today.": "<strong>Одно фото, любое.</strong> Не обязательно хорошее. Обязательно — сегодняшнее.",

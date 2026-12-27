@@ -553,6 +553,8 @@
  "A new Today screen.": "מסך היום חדש.",
  "Coming next": "מה בהמשך",
  "Planned for the next versions, in no particular order. No dates: each one ships when it’s ready.": "מתוכנן לגרסאות הבאות, בלי סדר מסוים. בלי תאריכים: כל תכונה יוצאת כשהיא מוכנה.",
+ "Version 1.0.10": "גרסה 1.0.10",
+ "Bug fix: on some newer iPhones the camera picture could be on its side. It’s upright now. Sorry about that!": "תיקון באג: במכשירי iPhone חדשים מסוימים תמונת המצלמה יכלה להופיע על הצד. עכשיו היא ישרה. סליחה על הבאג!",
  "Version 1.0.9": "גרסה 1.0.9",
  "Simple rules that work": "כללים פשוטים שעובדים",
  "<strong>One photo, any photo.</strong> It doesn’t have to be good. It has to be from today.": "<strong>תמונה אחת, כל תמונה.</strong> היא לא צריכה להיות טובה. היא צריכה להיות מהיום.",

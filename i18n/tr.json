@@ -553,6 +553,8 @@
  "A new Today screen.": "Yeni bir Bugün ekranı.",
  "Coming next": "Sırada ne var",
  "Planned for the next versions, in no particular order. No dates: each one ships when it’s ready.": "Sonraki sürümler için planlananlar, belirli bir sırası yok. Tarih de yok: her biri hazır olduğunda gelecek.",
+ "Version 1.0.10": "Sürüm 1.0.10",
+ "Bug fix: on some newer iPhones the camera picture could be on its side. It’s upright now. Sorry about that!": "Hata düzeltmesi: Bazı yeni iPhone’larda kamera görüntüsü yan dönmüş olabiliyordu. Artık düz. Bu hata için özür dileriz!",
  "Version 1.0.9": "Sürüm 1.0.9",
  "Simple rules that work": "İşe yarayan basit kurallar",
  "<strong>One photo, any photo.</strong> It doesn’t have to be good. It has to be from today.": "<strong>Bir fotoğraf, herhangi bir fotoğraf.</strong> İyi olmak zorunda değil. Bugünden olmak zorunda.",

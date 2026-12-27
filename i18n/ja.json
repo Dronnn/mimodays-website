@@ -553,6 +553,8 @@
  "A new Today screen.": "新しい「今日」画面。",
  "Coming next": "今後の予定",
  "Planned for the next versions, in no particular order. No dates: each one ships when it’s ready.": "次のバージョン以降に予定しているものです（順不同）。日程は決めていません。準備ができたものからリリースします。",
+ "Version 1.0.10": "バージョン1.0.10",
+ "Bug fix: on some newer iPhones the camera picture could be on its side. It’s upright now. Sorry about that!": "不具合の修正：一部の新しいiPhoneで、カメラの映像が横向きになることがありました。正しい向きに直しました。ご迷惑をおかけして申し訳ありません。",
  "Version 1.0.9": "バージョン1.0.9",
  "Simple rules that work": "うまくいくシンプルなルール",
  "<strong>One photo, any photo.</strong> It doesn’t have to be good. It has to be from today.": "<strong>写真は1枚、何でもいい。</strong>上手である必要はありません。今日のものであることが大切です。",

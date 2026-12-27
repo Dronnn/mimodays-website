@@ -553,6 +553,8 @@
  "A new Today screen.": "全新的「今天」畫面。",
  "Coming next": "接下來",
  "Planned for the next versions, in no particular order. No dates: each one ships when it’s ready.": "預計在後續版本推出，排名不分先後。沒有日期：每項功能準備好就會推出。",
+ "Version 1.0.10": "版本 1.0.10",
+ "Bug fix: on some newer iPhones the camera picture could be on its side. It’s upright now. Sorry about that!": "修正問題：在部分新款 iPhone 上，相機畫面可能是橫的。現在已經恢復正常。很抱歉出現這個問題！",
  "Version 1.0.9": "版本 1.0.9",
  "Simple rules that work": "簡單又有效的規則",
  "<strong>One photo, any photo.</strong> It doesn’t have to be good. It has to be from today.": "<strong>一張照片，什麼都可以。</strong>不用拍得好，只要是今天拍的。",
