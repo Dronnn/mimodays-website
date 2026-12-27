@@ -320,13 +320,13 @@
  "<img src=\"/assets/star.svg\" alt=\"MimoDays\" aria-hidden=\"true\">Guides": {
   "page": "index.html"
  },
+ "<a href=\"/guides/hide-photos-iphone/\">How to hide photos and videos on iPhone</a>": {
+  "page": "index.html"
+ },
  "<a href=\"/guides/mood-journal-iphone/\">How to keep a mood journal on iPhone</a>": {
   "page": "index.html"
  },
  "<a href=\"/guides/baby-first-year-video/\">How to make a baby’s first year video</a>": {
-  "page": "index.html"
- },
- "<a href=\"/guides/30-day-photo-challenge/\">30-day photo challenge</a>": {
   "page": "index.html"
  },
  "<a href=\"/guides/\">All guides</a>": {
@@ -1017,6 +1017,12 @@
   "page": "guides/index.html"
  },
  "Three ways to keep a mood journal on iPhone: the built-in Health app, a few words a day, and moods attached to real moments. What to log, and how to see patterns.": {
+  "page": "guides/index.html"
+ },
+ "Hide photos and videos on iPhone with the Hidden album, Face ID on the Photos app, a locked note, or a hidden vault that opens with a pattern. What each one really hides.": {
+  "page": "guides/index.html"
+ },
+ "<a href=\"/guides/30-day-photo-challenge/\">30-day photo challenge</a>": {
   "page": "guides/index.html"
  },
  "Try a 30-day photo challenge with 30 easy photo ideas and a few simple rules. Start any day with just your phone.": {
@@ -2536,6 +2542,132 @@
  },
  "A finished movie in MimoDays: save to Photos, share or save to Files": {
   "page": "guides/everyday-life-video-reels-tiktok/index.html"
+ },
+ "How to hide photos and videos on iPhone: 4 ways, from Hidden album to a secret vault": {
+  "page": "guides/hide-photos-iphone/index.html"
+ },
+ "How to hide photos and videos on iPhone": {
+  "page": "guides/hide-photos-iphone/index.html"
+ },
+ "You hand a friend your iPhone to show them a photo. They swipe to the next one. It’s a picture of the birthday present you bought them.": {
+  "page": "guides/hide-photos-iphone/index.html"
+ },
+ "Here are four ways to hide photos and videos on iPhone, from the built-in Hidden album to a vault that doesn’t show up anywhere, and what each one actually hides.": {
+  "page": "guides/hide-photos-iphone/index.html"
+ },
+ "Option 1. The Hidden album in Photos": {
+  "page": "guides/hide-photos-iphone/index.html"
+ },
+ "The quickest way, already on your iPhone.": {
+  "page": "guides/hide-photos-iphone/index.html"
+ },
+ "Open the photo or video in <strong>Photos</strong>.": {
+  "page": "guides/hide-photos-iphone/index.html"
+ },
+ "Tap the More button and choose <strong>Hide</strong>.": {
+  "page": "guides/hide-photos-iphone/index.html"
+ },
+ "It disappears from your library and moves to the <strong>Hidden</strong> album, under Utilities.": {
+  "page": "guides/hide-photos-iphone/index.html"
+ },
+ "Since iOS 16 the Hidden album opens only with Face ID, Touch ID or your passcode. In Settings › Apps › Photos you can also turn off Show Hidden Album, so it doesn’t appear in the list at all.": {
+  "page": "guides/hide-photos-iphone/index.html"
+ },
+ "<strong>Good for:</strong> a few photos, in seconds.<br><strong>Not so good for:</strong> keeping photos private from someone who knows your iPhone passcode. They can use it to open the Hidden album. If you use iCloud Photos, hidden pictures also sync to your other devices.": {
+  "page": "guides/hide-photos-iphone/index.html"
+ },
+ "Option 2. Lock the whole Photos app": {
+  "page": "guides/hide-photos-iphone/index.html"
+ },
+ "Since iOS 18 you can put almost any app behind Face ID. Touch and hold the <strong>Photos</strong> icon and choose Require Face ID. Now nobody can open Photos without your face or passcode, even on your unlocked phone.": {
+  "page": "guides/hide-photos-iphone/index.html"
+ },
+ "<strong>Good for:</strong> when you lend your phone for a call or a game.<br><strong>Not so good for:</strong> showing someone one photo. Once you open Photos, they can swipe through the rest of your library.": {
+  "page": "guides/hide-photos-iphone/index.html"
+ },
+ "Option 3. A locked note": {
+  "page": "guides/hide-photos-iphone/index.html"
+ },
+ "In <strong>Notes</strong>, create a note, add the photos to it, then tap the More button and choose Lock. The note opens only with Face ID, your iPhone passcode or your Notes password, and the photos are no longer in front of everyone in the library.": {
+  "page": "guides/hide-photos-iphone/index.html"
+ },
+ "Check that the photos are in the locked note. Then delete the originals from Photos and remove those same photos from Recently Deleted.": {
+  "page": "guides/hide-photos-iphone/index.html"
+ },
+ "<strong>Good for:</strong> a few documents or screenshots.<br><strong>Not so good for:</strong> videos, since a note with a video can’t be locked, or many photos. A note isn’t a gallery, and it’s easy to forget the copies left in Photos.": {
+  "page": "guides/hide-photos-iphone/index.html"
+ },
+ "Option 4. A hidden vault that shows up nowhere": {
+  "page": "guides/hide-photos-iphone/index.html"
+ },
+ "With the first three ways, there’s usually still something to see: an album, a locked app, a locked note. A vault goes further: nothing on screen tells anyone it’s there.": {
+  "page": "guides/hide-photos-iphone/index.html"
+ },
+ "This is how the <strong>Vault</strong> works in <strong>MimoDays</strong>, a private photo and video diary for iPhone and iPad:": {
+  "page": "guides/hide-photos-iphone/index.html"
+ },
+ "<strong>Shake your iPhone</strong> on any screen in MimoDays, and the pattern pad appears.": {
+  "page": "guides/hide-photos-iphone/index.html"
+ },
+ "<strong>Draw your pattern</strong> through the dots. You choose the grid when you set it: 3×3, 4×4 or 5×5.": {
+  "page": "guides/hide-photos-iphone/index.html"
+ },
+ "<strong>The Vault opens.</strong> Moments in it don’t appear anywhere else: not in Today, Memories, the calendar, search, the map, widgets, On this day, movies or counts.": {
+  "page": "guides/hide-photos-iphone/index.html"
+ },
+ "To hide a moment, tap the More button on its card and choose <strong>Move to the vault</strong>. To hide a whole day, touch and hold it in the calendar and choose <strong>Move the day to the vault</strong>. You can move moments back out later.": {
+  "page": "guides/hide-photos-iphone/index.html"
+ },
+ "If you draw the wrong pattern, the pad closes without a message. The Vault locks again when you leave the app or don’t touch the screen for a minute.": {
+  "page": "guides/hide-photos-iphone/index.html"
+ },
+ "Pick a pattern you’ll remember. MimoDays has no account or server, so <strong>a forgotten pattern can’t be reset</strong>. If you forget it, you’ll lose access to everything in the Vault.": {
+  "page": "guides/hide-photos-iphone/index.html"
+ },
+ "Your diary stays on your iPhone. If you make a backup, it includes the Vault too. Every feature is free. There’s no subscription, no account and no ads or trackers.": {
+  "page": "guides/hide-photos-iphone/index.html"
+ },
+ "<strong>A few photos you’d rather keep out of your library view:</strong> the Hidden album.": {
+  "page": "guides/hide-photos-iphone/index.html"
+ },
+ "<strong>You lend your phone often:</strong> lock the Photos app with Face ID.": {
+  "page": "guides/hide-photos-iphone/index.html"
+ },
+ "<strong>Documents and screenshots:</strong> a locked note.": {
+  "page": "guides/hide-photos-iphone/index.html"
+ },
+ "<strong>Nobody should even know there’s something hidden:</strong> a vault that shows up nowhere.": {
+  "page": "guides/hide-photos-iphone/index.html"
+ },
+ "Tips that keep hidden things hidden": {
+  "page": "guides/hide-photos-iphone/index.html"
+ },
+ "<strong>Check Recently Deleted.</strong> Deleted photos stay there for 30 days.": {
+  "page": "guides/hide-photos-iphone/index.html"
+ },
+ "<strong>Check shared albums and iCloud.</strong> A photo you hide on the iPhone may still be in a shared album or on your Mac.": {
+  "page": "guides/hide-photos-iphone/index.html"
+ },
+ "<strong>Turn off previews.</strong> Make sure notifications don’t show pictures on the Lock Screen.": {
+  "page": "guides/hide-photos-iphone/index.html"
+ },
+ "<strong>Lock quickly.</strong> Set Auto-Lock to 30 seconds or a minute.": {
+  "page": "guides/hide-photos-iphone/index.html"
+ },
+ "<strong>Can someone see my Hidden album?</strong><br>Only with your Face ID, Touch ID or passcode. But anyone who knows your passcode can open it, and the album itself is easy to find.": {
+  "page": "guides/hide-photos-iphone/index.html"
+ },
+ "<strong>Is there a pattern lock on iPhone, like on Android?</strong><br>Not for the iPhone itself, which uses a passcode and Face ID. Some apps have their own: in MimoDays a pattern opens the Vault, a locked day or a single locked moment.": {
+  "page": "guides/hide-photos-iphone/index.html"
+ },
+ "<strong>What happens if I forget my MimoDays pattern?</strong><br>You can’t reset your pattern. MimoDays has no account you can use to recover it, so you’ll lose access to everything in the Vault.": {
+  "page": "guides/hide-photos-iphone/index.html"
+ },
+ "<em>iPhone, Face ID and iCloud are trademarks of Apple Inc. MimoDays isn’t affiliated with Apple.</em>": {
+  "page": "guides/hide-photos-iphone/index.html"
+ },
+ "Keep your private moments really private.": {
+  "page": "guides/hide-photos-iphone/index.html"
  },
  "Memory journal ideas: 25 prompts to remember an ordinary year": {
   "page": "guides/memory-journal-ideas/index.html"
