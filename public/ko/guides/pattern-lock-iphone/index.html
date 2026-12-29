@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>iPhone 패턴 잠금: 일기, 하루, 항목 하나를 잠그는 법</title>
+  <meta name="description" content="iPhone에는 자체 패턴 잠금이 없지만, 일기에는 있을 수 있어요. 패턴이나 Face ID로 일기 전체, 하루, 항목 하나를 잠그는 법과 맞히기 어려운 패턴을 고르는 법.">
+  <link rel="canonical" href="https://mimodays.com/ko/guides/pattern-lock-iphone/">
+  <meta property="og:site_name" content="MimoDays">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="iPhone 패턴 잠금: 일기, 하루, 항목 하나를 잠그는 법">
+  <meta property="og:description" content="iPhone에는 자체 패턴 잠금이 없지만, 일기에는 있을 수 있어요. 패턴이나 Face ID로 일기 전체, 하루, 항목 하나를 잠그는 법과 맞히기 어려운 패턴을 고르는 법.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://mimodays.com/ko/guides/pattern-lock-iphone/">
+  <meta property="og:image" content="https://mimodays.com/assets/social-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="iPhone의 MimoDays: 오늘 화면과 두 시선을 함께 담는 카메라">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#F3E8DE" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#211C24" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/assets/icon-64.png" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="apple-itunes-app" content="app-id=6835025354">
+  <!-- i18n:theme -->
+  <script src="/assets/theme.js?v=0dba330580"></script>
+  <!-- /i18n:theme -->
+  <link rel="stylesheet" href="/assets/site.css?v=f21c30d069">
+  <link rel="stylesheet" href="/assets/home.css?v=eb5d2a3874">
+  <link rel="stylesheet" href="/assets/pages.css?v=3aa295897d">
+  <script src="/assets/site.js?v=6716c36194" defer></script>
+  <script src="/assets/home.js?v=8f94f73abb" defer></script>
+  <!-- i18n:alternates -->
+  <link rel="alternate" hreflang="en" href="https://mimodays.com/guides/pattern-lock-iphone/">
+  <link rel="alternate" hreflang="de" href="https://mimodays.com/de/guides/pattern-lock-iphone/">
+  <link rel="alternate" hreflang="fr" href="https://mimodays.com/fr/guides/pattern-lock-iphone/">
+  <link rel="alternate" hreflang="es" href="https://mimodays.com/es/guides/pattern-lock-iphone/">
+  <link rel="alternate" hreflang="it" href="https://mimodays.com/it/guides/pattern-lock-iphone/">
+  <link rel="alternate" hreflang="nl" href="https://mimodays.com/nl/guides/pattern-lock-iphone/">
+  <link rel="alternate" hreflang="sv" href="https://mimodays.com/sv/guides/pattern-lock-iphone/">
+  <link rel="alternate" hreflang="pl" href="https://mimodays.com/pl/guides/pattern-lock-iphone/">
+  <link rel="alternate" hreflang="pt-BR" href="https://mimodays.com/pt-br/guides/pattern-lock-iphone/">
+  <link rel="alternate" hreflang="ru" href="https://mimodays.com/ru/guides/pattern-lock-iphone/">
+  <link rel="alternate" hreflang="uk" href="https://mimodays.com/uk/guides/pattern-lock-iphone/">
+  <link rel="alternate" hreflang="be" href="https://mimodays.com/be/guides/pattern-lock-iphone/">
+  <link rel="alternate" hreflang="hy" href="https://mimodays.com/hy/guides/pattern-lock-iphone/">
+  <link rel="alternate" hreflang="ka" href="https://mimodays.com/ka/guides/pattern-lock-iphone/">
+  <link rel="alternate" hreflang="kk" href="https://mimodays.com/kk/guides/pattern-lock-iphone/">
+  <link rel="alternate" hreflang="tr" href="https://mimodays.com/tr/guides/pattern-lock-iphone/">
+  <link rel="alternate" hreflang="he" href="https://mimodays.com/he/guides/pattern-lock-iphone/">
+  <link rel="alternate" hreflang="ar" href="https://mimodays.com/ar/guides/pattern-lock-iphone/">
+  <link rel="alternate" hreflang="ja" href="https://mimodays.com/ja/guides/pattern-lock-iphone/">
+  <link rel="alternate" hreflang="ko" href="https://mimodays.com/ko/guides/pattern-lock-iphone/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://mimodays.com/zh-hans/guides/pattern-lock-iphone/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://mimodays.com/zh-hant/guides/pattern-lock-iphone/">
+  <link rel="alternate" hreflang="x-default" href="https://mimodays.com/guides/pattern-lock-iphone/">
+  <!-- /i18n:alternates -->
+  <!-- i18n:analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "2186fbebbad44d60b2a0423bd4247046"}'></script><!-- /i18n:analytics -->
+  <!-- i18n:breadcrumbs -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "MimoDays", "item": "https://mimodays.com/ko/"}, {"@type": "ListItem", "position": 2, "name": "가이드", "item": "https://mimodays.com/ko/guides/"}, {"@type": "ListItem", "position": 3, "name": "iPhone 패턴 잠금: 일기, 하루, 한 항목 잠그기", "item": "https://mimodays.com/ko/guides/pattern-lock-iphone/"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "iPhone 패턴 잠금: 일기, 하루, 한 항목 잠그기", "inLanguage": "ko", "datePublished": "2026-12-29", "dateModified": "2026-12-29", "author": {"@type": "Person", "name": "Andrew Maier"}, "publisher": {"@type": "Organization", "name": "MimoDays", "logo": "https://mimodays.com/assets/icon-512.png"}, "image": "https://mimodays.com/assets/social-card.jpg", "mainEntityOfPage": "https://mimodays.com/ko/guides/pattern-lock-iphone/"}</script>
+  <!-- /i18n:breadcrumbs -->
+</head>
+<body class="home fpage">
+  <a class="skip" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="wordmark" href="/ko/" aria-label="MimoDays 홈">MimoDays<img src="/assets/star.svg" alt="MimoDays" aria-hidden="true"></a>
+      <nav class="nav" id="site-nav" aria-label="주 메뉴">
+        <ul>
+          <li><a href="/ko/features/">기능</a></li>
+          <li><a href="/ko/#movie">무비</a></li>
+          <li><a href="/ko/#privacy">개인정보 보호</a></li>
+          <li><a href="/ko/guides/">가이드</a></li>
+          <li><a href="/ko/whats-new/">새로운 기능</a></li>
+          <li class="nav__more"><a href="/ko/compare/">비교</a></li>
+        </ul>
+      </nav>
+      <!-- i18n:switch -->
+      <details class="lang-switch theme-switch"><summary><svg class="lang-switch__globe theme-switch__icon" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><g class="theme-switch__light"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.2M12 19v2.2M2.8 12h2.2M19 12h2.2M5.5 5.5l1.6 1.6M16.9 16.9l1.6 1.6M5.5 18.5l1.6-1.6M16.9 7.1l1.6-1.6"/></g><path class="theme-switch__dark" d="M19.6 14.6A8 8 0 0 1 9.4 4.4a8 8 0 1 0 10.2 10.2z"/><g class="theme-switch__auto"><circle cx="12" cy="12" r="8.6"/><path d="M12 3.4a8.6 8.6 0 0 1 0 17.2z" fill="currentColor"/></g></g></svg><span class="visually-hidden">테마</span></summary><div class="lang-switch__panel theme-switch__panel cut" data-seed="9" data-radius="20"><ul><li><button type="button" data-theme-pick="light">라이트</button></li><li><button type="button" data-theme-pick="dark">다크</button></li><li><button type="button" data-theme-pick="auto">자동</button></li></ul></div></details>
+      <details class="lang-switch"><summary><svg class="lang-switch__globe" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.6"/><path d="M3.6 12h16.8M12 3.4c2.4 2.5 3.6 5.4 3.6 8.6s-1.2 6.1-3.6 8.6c-2.4-2.5-3.6-5.4-3.6-8.6s1.2-6.1 3.6-8.6z"/></g></svg><span class="lang-switch__code">KO</span><span class="visually-hidden"> 언어: 한국어</span></summary><div class="lang-switch__panel cut" data-seed="5" data-radius="20"><ul><li><a href="/guides/pattern-lock-iphone/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/de/guides/pattern-lock-iphone/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/fr/guides/pattern-lock-iphone/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/es/guides/pattern-lock-iphone/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/it/guides/pattern-lock-iphone/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/nl/guides/pattern-lock-iphone/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="/sv/guides/pattern-lock-iphone/" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="/pl/guides/pattern-lock-iphone/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/pt-br/guides/pattern-lock-iphone/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li><li><a href="/ru/guides/pattern-lock-iphone/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/uk/guides/pattern-lock-iphone/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/be/guides/pattern-lock-iphone/" hreflang="be" lang="be" data-lang="be">Беларуская</a></li><li><a href="/hy/guides/pattern-lock-iphone/" hreflang="hy" lang="hy" data-lang="hy">Հայերեն</a></li><li><a href="/ka/guides/pattern-lock-iphone/" hreflang="ka" lang="ka" data-lang="ka">ქართული</a></li><li><a href="/kk/guides/pattern-lock-iphone/" hreflang="kk" lang="kk" data-lang="kk">Қазақ тілі</a></li><li><a href="/tr/guides/pattern-lock-iphone/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/he/guides/pattern-lock-iphone/" hreflang="he" lang="he" data-lang="he">עברית</a></li><li><a href="/ar/guides/pattern-lock-iphone/" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li><li><a href="/ja/guides/pattern-lock-iphone/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/ko/guides/pattern-lock-iphone/" hreflang="ko" lang="ko" data-lang="ko" aria-current="true">한국어</a></li><li><a href="/zh-hans/guides/pattern-lock-iphone/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-hans">简体中文</a></li><li><a href="/zh-hant/guides/pattern-lock-iphone/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-hant">繁體中文</a></li></ul></div></details>
+      <!-- /i18n:switch -->
+      <a class="store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-ko.svg" alt="App Store에서 다운로드" width="120" height="40"></a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span><span class="visually-hidden">메뉴</span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="fhero ghero" aria-labelledby="page-title">
+      <div class="wrap fhero__row">
+        <div class="fhero__words">
+          <p class="eyebrow"><a href="/ko/guides/">가이드</a></p>
+          <h1 class="h1" id="page-title">iPhone 패턴 잠금: 일기, 하루, 한 항목 잠그기</h1>
+          <p class="lead">Android에서 iPhone으로 넘어왔다면 휴대폰을 열 때 패턴을 그리는 게 그리울 수 있어요. iPhone에는 패턴 잠금이 없어요. 대신 암호나 Face ID, Touch ID를 써요.</p>
+        </div>
+        <div class="fhero__view"><div class="gpieces" aria-hidden="true"><img src="/assets/home/cat.webp" alt="" width="440" height="475"><img src="/assets/home/baking.webp" alt="" width="440" height="543"><img src="/assets/home/snow.webp" alt="" width="349" height="383"></div></div>
+      </div>
+    </section>
+
+    <article class="prose guide">
+      <div class="wrap prose__col">
+      <p>그런데 패턴 잠금은 휴대폰 전체에만 쓰는 게 아니에요. 일기도 통째로, 또는 한 편씩 패턴으로 잠글 수 있어요. 방법과 아무도 못 맞힐 패턴을 고르는 법을 알려드릴게요.</p>
+      <h2>앱만 잠그지 않고 항목 하나씩 잠그는 이유</h2>
+      <p>앱 전체를 Face ID로 잠그는 건 좋은 시작이에요. iOS 18부터는 거의 모든 앱에서 할 수 있어요. 아이콘을 길게 누르고 ‘Face ID 요구’를 선택하면 돼요.</p>
+      <p>친구에게 강아지 영상을 보여 주고 싶다고 해요. 그 바로 옆에 친구에게는 보여 주고 싶지 않은 일기 기록이 있어요. 앱을 열면 친구가 둘 다 볼 수 있죠.</p>
+      <p>그 기록만 잠그면, 옆에 뭐가 있든 신경 쓰지 않고 친구에게 영상을 보여 줄 수 있어요.</p>
+      <h2>MimoDays의 패턴 잠금</h2>
+      <p><strong>MimoDays</strong> 는 iPhone과 iPad를 위한 사적인 사진·동영상 다이어리이고, 패턴 잠금은 일기 전체, 하루, 컬렉션, 또는 순간 하나에 쓸 수 있어요:</p>
+      <ol>
+        <li><strong>일기 전체.</strong> 설정 › 개인정보 보호 및 앱 잠금으로 가요. Face ID만, 패턴만, 또는 Face ID 다음에 패턴으로 골라요.</li>
+        <li><strong>하루.</strong> 캘린더에서 그날을 길게 누르고 ‘이날 잠그기’를 선택해요.</li>
+        <li><strong>순간 하나.</strong> 순간 카드에서 더 보기 버튼을 누르고 ‘이 순간 잠그기’를 선택해요.</li>
+      </ol>
+      <p>오늘, 캘린더, 추억, 검색에서는 순간 대신 자물쇠가 보여요. 검색에서는 글도 가려져요. 잠긴 순간은 이날의 추억, 위젯, 자동 무비에 나타나지 않아요. 잠긴 순간을 열려면 패턴을 그려요.</p>
+      <p>설정 › 개인정보 보호 및 앱 잠금 › 패턴 설정으로 가요. 3×3, 4×4, 5×5 격자 중에서 고르세요. 점을 네 개 이상 이어서 그리고, 같은 패턴을 한 번 더 그려 확인해요. 다섯 번 틀리면 그때부터는 한 번 틀릴 때마다 기다리는 시간이 조금씩 길어져요.</p>
+      <p>순간을 완전히 숨기고 싶다면 금고에 넣으세요. 금고를 열려면 MimoDays가 열려 있을 때 iPhone을 흔든 다음, 패턴을 그리면 돼요. 금고 속 순간은 오늘, 캘린더, 검색, 위젯, 무비에 나타나지 않아요. <a href="/ko/guides/hide-photos-iphone/">iPhone에서 사진과 동영상을 숨기는 방법</a>도 더 알아보세요.</p>
+      <p>일기는 휴대폰 안에만 남아요. MimoDays에는 계정도, 서버도, 추적기도 없어요. <strong>패턴을 잊어버리면 재설정할 방법이 없어요.</strong> 기억할 수 있는 패턴을 고르세요. 모든 기능이 무료이고, 구독도 없어요.</p>
+      <p class="guide-store"><a class="store" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-ko.svg" alt="App Store에서 다운로드" width="120" height="40"></a></p>
+      <h2>맞히기 어려운 패턴 고르는 법</h2>
+      <ul>
+        <li><strong>익숙한 모양은 피하세요.</strong> L, Z, 사각형이나 자기 이름의 첫 글자는 맞히기 쉬워요.</li>
+        <li><strong>모서리에서 시작하지 마세요.</strong> 대부분 모서리에서 시작해서 제일 먼저 맞혀요.</li>
+        <li><strong>점을 더 많이 쓰세요.</strong> 다섯 개 이상, 방향은 적어도 한 번 바꾸면서요.</li>
+        <li><strong>자기 선을 가로지르세요.</strong> 되돌아가는 패턴은 어깨너머로 보기가 훨씬 어려워요.</li>
+        <li><strong>더 큰 격자를 골라 보세요.</strong> 4×4나 5×5 격자는 3×3보다 만들 수 있는 패턴이 훨씬 많아요.</li>
+        <li><strong>가끔 화면을 닦으세요.</strong> 기름때 자국이 패턴을 알려 줄 수 있어요.</li>
+      </ul>
+      <h2>자주 묻는 질문</h2>
+      <p><strong>iPhone 자체에 패턴 잠금을 쓸 수 있나요?</strong><br>아니요. iOS는 휴대폰에 암호와 Face ID, Touch ID만 제공해요. 패턴 잠금은 그 기능을 제공하는 앱 안에서만 가능해요.</p>
+      <p><strong>패턴 대신 Face ID로 잠긴 항목을 열 수 있나요?</strong><br>네. MimoDays에서 <strong>잠긴 순간은 Face ID로 열기</strong> 를 켜면 돼요. 패턴도 그대로 쓸 수 있어요.</p>
+      <p><strong>패턴이 암호보다 안전한가요?</strong><br>보통 3×3 패턴은 여섯 자리 암호보다 맞히기 쉬워요. 더 큰 격자에 긴 패턴을 그리면 도움이 되지만, 5×5 격자에서도 L 모양은 여전히 맞히기 쉬워요.</p>
+      <p class="compare-note"><em>iPhone, Face ID, Touch ID는 Apple Inc.의 상표예요. MimoDays는 Apple과 제휴 관계가 없어요.</em></p>
+      </div>
+    </article>
+    <section class="reads" aria-labelledby="cards-title">
+      <div class="wrap">
+        <h2 class="h2" id="cards-title">다음 글</h2>
+        <ul class="cards">
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/blossom.webp" alt="" width="349" height="383" loading="lazy"><h3><a href="/ko/guides/30-day-photo-challenge/">30일 사진 챌린지</a></h3><p>30일 사진 챌린지에 도전해 보세요. 하루 한 장, 쉬운 사진 주제 30가지와 간단한 규칙 몇 가지만 있으면 돼요. 아무 날에나 휴대폰만으로 시작해요.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/coffee.webp" alt="" width="540" height="362" loading="lazy"><h3><a href="/ko/guides/video-diary-iphone/">iPhone에서 비디오 일기 쓰는 법</a></h3><p>수고 없이 iPhone 비디오 일기: 기본 카메라와 사진, Apple Journal, MimoDays. 무엇을 찍을지, 얼마나 찍을지, 무비로 바꾸는 법.</p></div></li>
+          <li class="card"><div class="card__in cut" data-radius="26" data-amp="4"><img src="/assets/home/train.webp" alt="" width="440" height="319" loading="lazy"><h3><a href="/ko/guides/1-second-everyday-alternatives/">1 Second Everyday 대안 앱</a></h3><p>iPhone에서 1 Second Everyday 대신 쓸 수 있는 것: 사진과 iMovie, Apple Journal, Day One, MimoDays. 각각의 기능, 비용, 어울리는 사람.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="last" aria-labelledby="final-title">
+      <div class="wrap">
+        <div class="last__panel cut" data-amp="6" data-radius="38">
+          <div class="last__words">
+            <h2 class="h2" id="final-title">일기의 사적인 날은 사적으로.</h2>
+            <p class="lead">무료, 계정도 광고도 없어요.</p>
+            <div class="cta-row"><a class="store store--large" href="https://apps.apple.com/app/id6835025354?ppid=d59cde56-5661-4c10-9de2-7039775059a0"><img src="/assets/badges/app-store-ko.svg" alt="App Store에서 다운로드" width="150" height="50" loading="lazy"></a></div>
+          </div>
+          <div class="last__pieces"><img src="/assets/home/cake.webp" alt="" width="401" height="528" loading="lazy"><img src="/assets/home/blossom.webp" alt="" width="350" height="384" loading="lazy"><img src="/assets/home/market.webp" alt="" width="380" height="442" loading="lazy"><img src="/assets/home/coffee.webp" alt="" width="541" height="363" loading="lazy"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>
+        <a class="wordmark" href="/ko/">MimoDays</a>
+        <p>작은 조각으로 담아낸 일상. iPhone과 iPad를 위한 나만의 추억 일기예요.</p>
+        <div class="footer-qr"><a class="footer-qr__code cut" data-radius="14" data-amp="2" href="https://apps.apple.com/app/id6835025354"><img src="/assets/app-store-qr.svg" alt="App Store의 MimoDays QR 코드" width="88" height="88" loading="lazy"></a><p>iPhone 카메라로 스캔하면 App Store에서 MimoDays를 받을 수 있어요.</p></div>
+        <a class="store footer-store" href="https://apps.apple.com/app/id6835025354"><img src="/assets/badges/app-store-ko.svg" alt="App Store에서 다운로드" width="120" height="40" loading="lazy"></a>
+      </div>
+      <ul class="footer-links">
+        <li><a href="/ko/features/">기능</a></li>
+        <li><a href="/ko/whats-new/">새로운 기능</a></li>
+        <li><a href="/ko/compare/">비교</a></li>
+        <li><a href="/ko/guides/">가이드</a></li>
+        <li><a href="/ko/privacy-policy/">개인정보 처리방침</a></li>
+        <li><a href="/ko/terms/">이용약관</a></li>
+        <li><a href="/ko/support/">지원</a></li>
+      </ul>
+      <!-- i18n:languages -->
+      <details class="languages"><summary aria-label="언어: 한국어">한국어</summary><ul><li><a href="/guides/pattern-lock-iphone/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/de/guides/pattern-lock-iphone/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/fr/guides/pattern-lock-iphone/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/es/guides/pattern-lock-iphone/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/it/guides/pattern-lock-iphone/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/nl/guides/pattern-lock-iphone/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="/sv/guides/pattern-lock-iphone/" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="/pl/guides/pattern-lock-iphone/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/pt-br/guides/pattern-lock-iphone/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li><li><a href="/ru/guides/pattern-lock-iphone/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/uk/guides/pattern-lock-iphone/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/be/guides/pattern-lock-iphone/" hreflang="be" lang="be" data-lang="be">Беларуская</a></li><li><a href="/hy/guides/pattern-lock-iphone/" hreflang="hy" lang="hy" data-lang="hy">Հայերեն</a></li><li><a href="/ka/guides/pattern-lock-iphone/" hreflang="ka" lang="ka" data-lang="ka">ქართული</a></li><li><a href="/kk/guides/pattern-lock-iphone/" hreflang="kk" lang="kk" data-lang="kk">Қазақ тілі</a></li><li><a href="/tr/guides/pattern-lock-iphone/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/he/guides/pattern-lock-iphone/" hreflang="he" lang="he" data-lang="he">עברית</a></li><li><a href="/ar/guides/pattern-lock-iphone/" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li><li><a href="/ja/guides/pattern-lock-iphone/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/ko/guides/pattern-lock-iphone/" hreflang="ko" lang="ko" data-lang="ko" aria-current="true">한국어</a></li><li><a href="/zh-hans/guides/pattern-lock-iphone/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-hans">简体中文</a></li><li><a href="/zh-hant/guides/pattern-lock-iphone/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-hant">繁體中文</a></li></ul></details>
+      <!-- /i18n:languages -->
+      <p class="legal-line"><span>© 2026 Andrew Maier</span><span>Apple, Apple 로고 및 iPhone은 Apple Inc.의 상표예요.</span></p>
+    </div>
+  </footer>
+</body>
+</html>

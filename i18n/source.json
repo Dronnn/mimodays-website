@@ -320,13 +320,13 @@
  "<img src=\"/assets/star.svg\" alt=\"MimoDays\" aria-hidden=\"true\">Guides": {
   "page": "index.html"
  },
+ "<a href=\"/guides/pattern-lock-iphone/\">Pattern lock on iPhone: lock a diary, a day or one entry</a>": {
+  "page": "index.html"
+ },
  "<a href=\"/guides/hide-photos-iphone/\">How to hide photos and videos on iPhone</a>": {
   "page": "index.html"
  },
  "<a href=\"/guides/mood-journal-iphone/\">How to keep a mood journal on iPhone</a>": {
-  "page": "index.html"
- },
- "<a href=\"/guides/baby-first-year-video/\">How to make a baby’s first year video</a>": {
   "page": "index.html"
  },
  "<a href=\"/guides/\">All guides</a>": {
@@ -1007,6 +1007,9 @@
  "How to keep a travel diary on iPhone without spending your trip on it: one moment a day, places on a map, voice notes, and a movie of the trip at the end.": {
   "page": "guides/index.html"
  },
+ "<a href=\"/guides/baby-first-year-video/\">How to make a baby’s first year video</a>": {
+  "page": "guides/index.html"
+ },
  "How to make a baby’s first year video on iPhone: what to film month by month, how to make the montage, and how to keep the videos private.": {
   "page": "guides/index.html"
  },
@@ -1026,6 +1029,9 @@
   "page": "guides/index.html"
  },
  "Hide photos and videos on iPhone with the Hidden album, Face ID on the Photos app, a locked note, or a hidden vault that opens with a pattern. What each one really hides.": {
+  "page": "guides/index.html"
+ },
+ "iPhone has no pattern lock of its own, but a diary can. How to lock your whole diary, one day or one entry with a pattern or Face ID, and how to pick a pattern that’s hard to guess.": {
   "page": "guides/index.html"
  },
  "<a href=\"/guides/30-day-photo-challenge/\">30-day photo challenge</a>": {
@@ -3127,6 +3133,93 @@
  },
  "Turn your moments into a movie.": {
   "page": "guides/movie-from-iphone-videos-voice-notes/index.html"
+ },
+ "Pattern lock on iPhone: how to lock a diary, a day or a single entry": {
+  "page": "guides/pattern-lock-iphone/index.html"
+ },
+ "Pattern lock on iPhone: lock a diary, a day or one entry": {
+  "page": "guides/pattern-lock-iphone/index.html"
+ },
+ "If you’ve switched from Android, you might miss drawing a pattern to open your phone. The iPhone doesn’t have a pattern lock. You use a passcode, Face ID or Touch ID instead.": {
+  "page": "guides/pattern-lock-iphone/index.html"
+ },
+ "But a pattern lock isn’t only for the whole phone. You can lock your diary with one too, whole or one entry at a time. Here’s how, and how to choose a pattern nobody will guess.": {
+  "page": "guides/pattern-lock-iphone/index.html"
+ },
+ "Why lock single entries, not just the app": {
+  "page": "guides/pattern-lock-iphone/index.html"
+ },
+ "Locking the whole app with Face ID is a good start. Since iOS 18 you can do it for almost any app: touch and hold its icon and choose Require Face ID.": {
+  "page": "guides/pattern-lock-iphone/index.html"
+ },
+ "Say you want to show a friend a video of your dog. Right next to it is a diary entry you’d rather keep to yourself. Once you open the app, your friend can see both.": {
+  "page": "guides/pattern-lock-iphone/index.html"
+ },
+ "Lock that entry and you can show your friend the video without worrying about what’s next to it.": {
+  "page": "guides/pattern-lock-iphone/index.html"
+ },
+ "Pattern lock in MimoDays": {
+  "page": "guides/pattern-lock-iphone/index.html"
+ },
+ "<strong>MimoDays</strong> is a private photo and video diary for iPhone and iPad, and its pattern lock works for the whole diary, a day, a collection or a single moment:": {
+  "page": "guides/pattern-lock-iphone/index.html"
+ },
+ "<strong>The whole diary.</strong> Go to Settings › Privacy &amp; App Lock. Choose Face ID alone, a pattern alone, or Face ID followed by a pattern.": {
+  "page": "guides/pattern-lock-iphone/index.html"
+ },
+ "<strong>One day.</strong> In the calendar, touch and hold a day and choose Lock this day.": {
+  "page": "guides/pattern-lock-iphone/index.html"
+ },
+ "<strong>One moment.</strong> On a moment’s card, tap the More button and choose Lock this moment.": {
+  "page": "guides/pattern-lock-iphone/index.html"
+ },
+ "In Today, the calendar, Memories and search, you’ll see a lock instead of the moment. Search also hides its text. Locked moments don’t appear in On this day, widgets or automatic movies. To open a locked moment, draw your pattern.": {
+  "page": "guides/pattern-lock-iphone/index.html"
+ },
+ "Go to Settings › Privacy &amp; App Lock › Set pattern. Choose a 3×3, 4×4 or 5×5 grid. Connect at least four dots, then draw the same pattern again to confirm it. After five wrong tries, you’ll have to wait a little longer after each wrong guess.": {
+  "page": "guides/pattern-lock-iphone/index.html"
+ },
+ "If you’d rather hide a moment completely, put it in the Vault. To open the Vault, shake your iPhone while MimoDays is open, then draw your pattern. Moments in the Vault don’t appear in Today, the calendar, search, widgets or movies. Read more about <a href=\"/guides/hide-photos-iphone/\">how to hide photos and videos on iPhone</a>.": {
+  "page": "guides/pattern-lock-iphone/index.html"
+ },
+ "Your diary stays on your phone. MimoDays has no accounts, servers or trackers. <strong>If you forget your pattern, there’s no way to reset it.</strong> Pick one you’ll remember. Every feature is free, and there’s no subscription.": {
+  "page": "guides/pattern-lock-iphone/index.html"
+ },
+ "How to choose a pattern that’s hard to guess": {
+  "page": "guides/pattern-lock-iphone/index.html"
+ },
+ "<strong>Avoid familiar shapes.</strong> An L, a Z, a square or the first letter of your name are easy to guess.": {
+  "page": "guides/pattern-lock-iphone/index.html"
+ },
+ "<strong>Don’t start in a corner.</strong> Most people do, so it’s the first guess.": {
+  "page": "guides/pattern-lock-iphone/index.html"
+ },
+ "<strong>Use more dots.</strong> Five or more, with at least one change of direction.": {
+  "page": "guides/pattern-lock-iphone/index.html"
+ },
+ "<strong>Cross your own line.</strong> Patterns that double back are much harder to read over your shoulder.": {
+  "page": "guides/pattern-lock-iphone/index.html"
+ },
+ "<strong>Try a bigger grid.</strong> A 4×4 or 5×5 grid gives you more possible patterns than a 3×3 grid.": {
+  "page": "guides/pattern-lock-iphone/index.html"
+ },
+ "<strong>Wipe the screen now and then.</strong> A greasy trace can give a pattern away.": {
+  "page": "guides/pattern-lock-iphone/index.html"
+ },
+ "<strong>Can I use a pattern lock for the iPhone itself?</strong><br>No. iOS only offers a passcode, Face ID and Touch ID for the phone. A pattern lock is possible inside apps that offer one.": {
+  "page": "guides/pattern-lock-iphone/index.html"
+ },
+ "<strong>Can Face ID open my locked entries instead of the pattern?</strong><br>Yes. Turn on <strong>Locked moments open with Face ID</strong> in MimoDays. You can still use your pattern.": {
+  "page": "guides/pattern-lock-iphone/index.html"
+ },
+ "<strong>Is a pattern safer than a passcode?</strong><br>A 3×3 pattern is generally easier to guess than a six-digit passcode. A longer pattern on a bigger grid can help, but an L is still easy to guess even on a 5×5 grid.": {
+  "page": "guides/pattern-lock-iphone/index.html"
+ },
+ "<em>iPhone, Face ID and Touch ID are trademarks of Apple Inc. MimoDays isn’t affiliated with Apple.</em>": {
+  "page": "guides/pattern-lock-iphone/index.html"
+ },
+ "Keep your diary’s private days private.": {
+  "page": "guides/pattern-lock-iphone/index.html"
  },
  "365 photo challenge 2027: a prompt for every day of the year": {
   "page": "guides/photo-a-day-challenge/index.html"
